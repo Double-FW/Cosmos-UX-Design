@@ -11,7 +11,7 @@ description: "Help people read, navigate and take part in a discussion."
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -57,7 +57,12 @@ For a reversible reaction, use a button with a stable visible label and update `
 
 For overflow actions, use a [Disclosure](Disclosure.md) with the actions immediately after the trigger. Follow [Share Tools](Share%20Tools.md) for sharing links. Keep buttons, sorting controls and focus indicators visible in forced colours.
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Comments from the prompt and acceptance scenarios](build-patterns/Comments.md).
+
 
 <span id="implementation"></span>
 
@@ -65,54 +70,7 @@ For overflow actions, use a [Disclosure](Disclosure.md) with the actions immedia
 
 This fragment shows one public comment with a reply. The host service supplies the discussion URL, form submission, validation, character count updates and announcements. Use real comment IDs and timestamps from the service.
 
-```html
-<aside aria-labelledby="discussion-title">
-  <h2 id="discussion-title">Comments on the proposed walking route</h2>
-
-  <form action="/discussion/comments" method="post">
-    <p>Keep comments on the route and avoid sharing personal details.</p>
-    <label for="comment-text">Your comment</label>
-    <p id="comment-limit">Maximum 500 characters.</p>
-    <textarea id="comment-text" name="comment" required maxlength="500"
-              aria-describedby="comment-limit"></textarea>
-    <button type="submit">Post comment</button>
-  </form>
-  <p id="comment-status" role="status"></p>
-
-  <p>2 comments, including replies</p>
-  <form action="/discussion" method="get">
-    <label for="comment-sort">Sort comments</label>
-    <select id="comment-sort" name="sort">
-      <option value="latest">Latest first</option>
-      <option value="oldest">Oldest first</option>
-    </select>
-    <button type="submit">Apply sort</button>
-  </form>
-
-  <ul>
-    <li id="comment-12" tabindex="-1">
-      <h3>
-        <a href="#comment-12">
-          Walker 1, <time datetime="2026-06-09T10:15:00Z">10:15 on 9 June</time>
-        </a>
-      </h3>
-      <p>The path by the river has several places to rest.</p>
-      <ul>
-        <li id="comment-13" tabindex="-1">
-          <h3>
-            <a href="#comment-13">
-              Walker 2, <time datetime="2026-06-09T10:22:00Z">10:22 on 9 June</time>
-            </a>
-          </h3>
-          <p>Are any of the benches near the entrance?</p>
-        </li>
-      </ul>
-    </li>
-  </ul>
-
-  <a href="#comment-text">Leave a comment</a>
-</aside>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Comments.md#L68-L115)
 
 Keep fragment IDs stable through sorting and refreshes. If comments load asynchronously, make the linked comment available before directing the reader to it. Check that the target can be read and that the next Tab continues from the comment. Where enhanced posting and sorting are provided, prefer working server routes as the baseline. If a feature depends on scripts, explain what is unavailable and give an alternative where the service provides one.
 

@@ -11,7 +11,7 @@ description: "Present a short status, category or count alongside the content it
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -43,7 +43,12 @@ Keep the current value readable on first load without a live announcement. When 
 
 Update the displayed count when the value is confirmed. If one action produces several intermediate values, announce the final result of that action. Avoid rolling-number animation. If a badge disappears and the change matters, make the new state clear in the page content and announce it when it is a status message. Keep important information available for people who need more time to read it.
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Badge from the prompt and acceptance scenarios](build-patterns/Badge.md).
+
 
 <span id="implementation"></span>
 
@@ -53,30 +58,13 @@ Use plain text in a `span`. Its contents are read as text in context. A generic 
 
 The following fragment works without scripts. Style the badge and dot in the host design system. Use a list for a meaningful group of badges. If removing the markers also removes list semantics in a supported browser, retain those semantics with `role="list"`.
 
-```html
-<ul>
-  <li>
-    <span class="badge">
-      <span class="badge-dot" aria-hidden="true"></span>
-      Offline
-    </span>
-  </li>
-  <li><span class="badge">Maintenance scheduled</span></li>
-</ul>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Badge.md#L56-L66)
 
 ### Associating a badge with a control
 
 Keep the badge next to the item it describes in source order. If an adjacent badge provides information that people need when the control receives focus, reference the badge’s unique ID using `aria-describedby`. In this example, ‘Cotton shirt’ identifies the destination and ‘Backorder’ describes availability.
 
-```html
-<p>
-  <a href="/products/cotton-shirt" aria-describedby="shirt-availability">
-    Cotton shirt
-  </a>
-  <span id="shirt-availability" class="badge">Backorder</span>
-</p>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Badge.md#L72-L79)
 
 When reading the page, users can find both the link and the stock status. On focus, the link has the name ‘Cotton shirt’ and the description ‘Backorder’. In a screen reader’s list of links, the link name still identifies the product.
 
@@ -88,33 +76,7 @@ Show what the number counts. If the visible context identifies the count, such a
 
 This example starts with three items. It uses the shared visually hidden class linked above. Call the function with a non-negative whole number after the application confirms the final count for an action. Replace the sample route with the real basket destination. In a translated interface, use the project’s localisation system to format the complete link wording and status message, including the number and plural form.
 
-```html
-<a href="/basket">
-  Basket <span id="basket-count" class="badge">3</span><span id="basket-unit" class="visually-hidden"> items</span>
-</a>
-<p id="basket-update" role="status" aria-atomic="true" class="visually-hidden"></p>
-
-<script>
-  function updateBasketCount(count) {
-    if (!Number.isSafeInteger(count) || count < 0) {
-      return;
-    }
-
-    const countText = String(count);
-    const unit = count === 1 ? 'item' : 'items';
-    const visibleCount = document.getElementById('basket-count');
-
-    if (visibleCount.textContent === countText) {
-      return;
-    }
-
-    visibleCount.textContent = countText;
-    document.getElementById('basket-unit').textContent = ' ' + unit;
-    document.getElementById('basket-update').textContent =
-      countText + ' ' + unit + ' in your basket';
-  }
-</script>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Badge.md#L91-L117)
 
 ## Testing Approach and ACT Scripts
 

@@ -11,7 +11,7 @@ description: "Help people operate web video and use its accessibility features."
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -61,7 +61,12 @@ For a recording, use seconds for `min`, `max` and `value`, and set the maximum f
 
 For live media, use the actual seekable window if the stream supports seeking. When seeking is unavailable, remove or disable the seek control and explain its availability where that helps people understand the player.
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Video Controls from the prompt and acceptance scenarios](build-patterns/Video%20Controls.md).
+
 
 <span id="implementation"></span>
 
@@ -69,16 +74,7 @@ For live media, use the actual seekable window if the stream supports seeking. W
 
 This baseline uses native playback and text-track controls. Replace the example media and track paths with working assets. Use `kind="captions"` for tracks that include dialogue and relevant sounds. Label each track in the player so people can find the right language. The link outside the player remains available if the browser supports video but cannot load the source.
 
-```html
-<div role="group" aria-labelledby="journey-video-title">
-  <h2 id="journey-video-title">Using the station entrance</h2>
-  <video controls preload="metadata">
-    <source src="journey.mp4" type="video/mp4">
-    <track kind="captions" src="journey-en.vtt" srclang="en" label="English">
-  </video>
-  <p><a href="journey.mp4">Open the station entrance video file</a></p>
-</div>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Video%20Controls.md#L72-L81)
 
 Select a fallback that can be used independently, such as an accessible video destination or a download with its matching caption file where appropriate. Provide access to the transcript or described version when supplied.
 
@@ -88,12 +84,7 @@ Keep custom controls hidden until their event handling, state updates and availa
 
 This snapshot shows a finite recording 15 seconds into a 95-second duration. It needs script to update the slider and visible time from the media, and to seek when the person moves the slider. Keep these updates in step with confirmed position changes.
 
-```html
-<label for="journey-timeline">Video timeline</label>
-<input id="journey-timeline" type="range" min="0" max="95" value="15"
-  aria-valuetext="15 seconds of 1 minute 35 seconds">
-<span>0:15 / 1:35</span>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Video%20Controls.md#L91-L96)
 
 ## Testing Approach and ACT Scripts
 

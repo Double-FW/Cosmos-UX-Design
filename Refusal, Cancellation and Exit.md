@@ -11,7 +11,7 @@ description: "Help people decline optional choices, leave a task or cancel an on
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -45,7 +45,12 @@ Compare starting and ending the service from equivalent starting points. Record 
 
 When someone declines an optional invitation, carry that decision forward while it applies. Keep any optional alternative offer easy to pass so it does not interrupt the exit. If circumstances change and a new decision is genuinely needed, explain the change before asking again.
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Refusal, Cancellation and Exit from the prompt and acceptance scenarios](build-patterns/Refusal%2C%20Cancellation%20and%20Exit.md).
+
 
 ### Worked example
 

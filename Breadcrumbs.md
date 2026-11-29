@@ -11,7 +11,7 @@ description: "A navigational indicator for displaying the current location withi
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -41,22 +41,18 @@ Between each link there should be a separator, such as a chevron or a slash. The
 
 Let people follow ancestor links through ordinary browser navigation. Update the current-page marker as they move through the hierarchy.
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Breadcrumbs from the prompt and acceptance scenarios](build-patterns/Breadcrumbs.md).
+
 
 <span id="implementation"></span>
 
 The breadcrumb should be a list of links, using either an `<ol>` or `<ul>` element. The last item in the list should indicate the current page and should not be linked. The list of links should be contained within a `<nav>` element with an appropriate accessible name, such as "breadcrumb".
 
-``` html
-<nav aria-label="breadcrumb" data-ddp-component-breadcrumb>
-  <ol>
-    <li><a href="#">Home</a></li>
-    <li><a href="#">Section 1</a></li>
-    <li><a href="#">Section 2</a></li>
-    <li aria-current="page">Current Page</li>
-  </ol>
-</nav>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Breadcrumbs.md#L50-L59)
 
 > Screen reader: "breadcrumb, navigation"
 > Screen reader: "list, 4 items"

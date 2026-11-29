@@ -1,0 +1,17 @@
+# Tabs optional sources
+
+| Retrieve | Question or decision |
+| --- | --- |
+| [Owning guide, recommended behaviour](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Tabs.md#recommended-behaviour) | Which focus, feedback and recovery decisions apply to this variant? |
+| [Original implementation](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Tabs.md#reference-implementation) | Which details belong to the illustrative markup? The supplied focus procedure expects focus in the panel. Applying it to standard tabs would make arrow exploration stop after activation. Use that procedure only for the existing panel-focus model. Standard horizontal tabs use Left and Right, vertical tabs Up and Down. Home and End are optional. Automatic activation needs confirmation with actual panel latency. |
+| [Contract template](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Component%20Semantics%20Contract.md#contract-template) | Which states, transitions and evidence fields must travel with the implementation? |
+| [Pinned matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/testing-matrix/Design%20Patterns.md#L21) | Which canonical IDs apply and which outcomes require the owning guide? |
+| [Client-side Routing](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Client-side%20Routing.md#back-and-forward) | Restore selection when browser history changes. |
+| [Progressive Enhancement](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Progressive%20Enhancement.md#implementation) | Choose when to replace ordinary links with widget semantics. |
+| [PRACTICE-KEY-01](https://github.com/Double-FW/QA_Accessibility_Testing/blob/9cddf3a1ed3def130ff78bcc4592d5cc49b0c2ca/Accessibility_ACT-Style_Test_System.md#L651) | Exercise the complete keyboard route. |
+| [PRACTICE-PE-01](https://github.com/Double-FW/QA_Accessibility_Testing/blob/9cddf3a1ed3def130ff78bcc4592d5cc49b0c2ca/Accessibility_ACT-Style_Test_System.md#L699) | Check the core task without enhancement. |
+| [ARIA required owned elements (bc4a75)](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/qa/w3c-act/bc4a75.md) | Formal W3C ACT rule, proposed in the baseline. Apply its applicability and expectation only to matching elements. |
+| [Element with role attribute has required states and properties (4e8ab6)](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/qa/w3c-act/4e8ab6.md) | Formal W3C ACT rule, proposed in the baseline. Apply its applicability and expectation only to matching elements. |
+| [Element with aria-hidden has no content in sequential focus navigation (6cfa84)](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/qa/w3c-act/6cfa84.md) | Formal W3C ACT rule, proposed in the baseline. Apply its applicability and expectation only to matching elements. |
+| [WHATWG HTML Living Standard](https://html.spec.whatwg.org/multipage/browsing-the-web.html#scroll-to-fragid) | Checked 28 November 2026. HTML fragment navigation. The tab keyboard model is a Cosmos choice based on APG. |
+| [APG tabs keyboard interaction](https://www.w3.org/WAI/ARIA/apg/patterns/tabs/) | Compare automatic and manual interaction when choosing the standard variant. |

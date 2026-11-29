@@ -11,7 +11,7 @@ description: "Help people reach the main areas of a service, search and manage t
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -52,32 +52,18 @@ For an ordinary disclosure, leave focus on the button when it opens and let the 
 
 If the drawer moves focus on opening, open and close it without animation when operated by keyboard. Make the focus target visible before moving focus. Follow [Motion and Animation](Motion%20and%20Animation.md) for reduced-motion handling. If text resizing or zoom changes which links fit, keep the focused link available until the user can move on.
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Global Navigation from the prompt and acceptance scenarios](build-patterns/Global%20Navigation.md).
+
 
 <span id="implementation"></span>
 
 This fragment shows a baseline with a skip link, a home destination, account and notification links, and a separate search destination. Replace the sample routes with working service routes. A script can group overflow links behind a native button once the enhancement is ready. Keep the baseline list available until then.
 
-```html
-<a href="#main">Skip to main content</a>
-<header>
-  <nav aria-label="Service navigation">
-    <a href="/">Home</a>
-    <ul>
-      <li><a href="/services">Services</a></li>
-      <li><a href="/support">Support</a></li>
-    </ul>
-    <ul>
-      <li><a href="/sign-in">Sign in</a></li>
-      <li><a href="/notifications">Notifications</a></li>
-    </ul>
-    <a href="/search">Search this service</a>
-  </nav>
-</header>
-<main id="main" tabindex="-1">
-  <h1>Service overview</h1>
-</main>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Global%20Navigation.md#L61-L80)
 
 If you enhance a destination link into a drawer, keep the link as a fallback until the replacement button and panel work. For an embedded search form, use the search landmark guidance in [Search](Search.md). For a notification drawer, provide access to the full notifications page when the drawer only shows recent items.
 

@@ -11,7 +11,7 @@ description: "Help people decide whether to explore featured content, play a pre
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -48,7 +48,12 @@ Keep the headline and primary action easy to identify. Let image and text stack 
 
 Let people choose when to start playback. A card with both a player and a CTA should let people operate each independently.
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Promotional Cards from the prompt and acceptance scenarios](build-patterns/Promotional%20Cards.md).
+
 
 <span id="implementation"></span>
 
@@ -60,18 +65,7 @@ For a card with an embedded player or an action button, keep the surrounding car
 
 This fragment shows a promotional card with optional in-place playback and a separate link to booking. Supply the poster, video, caption file and destination. The heading level assumes the card sits beneath a level-two section.
 
-```html
-<li>
-  <h3>Guided coastal walks</h3>
-  <p>Watch the route preview or view dates and prices for a guided walk.</p>
-  <video controls preload="none" poster="coastal-walk.jpg"
-         aria-label="Guided coastal walks preview">
-    <source src="coastal-walk.mp4" type="video/mp4">
-    <track kind="captions" src="coastal-walk-en.vtt" srclang="en" label="English">
-  </video>
-  <p><a href="/guided-walks">View guided walk dates and prices</a></p>
-</li>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Promotional%20Cards.md#L63-L74)
 
 Insert the example in a list of peer cards. The host service supplies the booking page and the media alternatives the preview requires.
 

@@ -11,7 +11,7 @@ description: "Help every customer give feedback, including people who cannot sta
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -56,76 +56,18 @@ Explain who sees the feedback and whether it can be linked to an account or jour
 
 Submit only on an explicit action. Keep answers available while a request is pending and after a failure where it is safe to retain them. Provide a way to retry without creating duplicates. Confirm receipt after the service accepts the response. Say whether a reply will follow and give a route back to the service. For an in-place response, use [persistent inline feedback](Notifications%20and%20Status%20Messages.md#persistent-inline-feedback) and keep focus usable.
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Customer Surveys and Feedback from the prompt and acceptance scenarios](build-patterns/Customer%20Surveys%20and%20Feedback.md).
+
 
 ### Give feedback about a task
 
 This vanilla HTML and JavaScript fixture runs locally. Replace the example destination links with your service routes. The fixture simulates a save in memory and clears the response on reload. It sends nothing over the network. Change `data-demo-result` to `failure` to exercise recovery. In a service, post the form to a working server endpoint so submission also works without scripts. Add server-side validation and show confirmation only after acceptance.
 
-```html
-<!doctype html>
-<html lang="en-GB">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Give feedback</title>
-<main>
-  <h1>Give feedback</h1>
-  <p>Tell us how the service worked for you. This is optional and takes about a minute.</p>
-  <p><a href="/support">Get help with your task</a></p>
-
-  <form id="customer-feedback" data-demo-result="success">
-    <fieldset>
-      <legend>How easy was it to use this service? (optional)</legend>
-      <p><label><input type="radio" name="ease" value="very-difficult"> Very difficult</label></p>
-      <p><label><input type="radio" name="ease" value="difficult"> Difficult</label></p>
-      <p><label><input type="radio" name="ease" value="neither"> Neither easy nor difficult</label></p>
-      <p><label><input type="radio" name="ease" value="easy"> Easy</label></p>
-      <p><label><input type="radio" name="ease" value="very-easy"> Very easy</label></p>
-      <p><label><input type="radio" name="ease" value="not-applicable"> Not applicable</label></p>
-    </fieldset>
-
-    <p><label for="feedback-comment">What could we improve? (optional)</label></p>
-    <p id="comment-hint">Leave out passwords and account details.</p>
-    <textarea name="comment" id="feedback-comment" rows="4"
-      aria-describedby="comment-hint"></textarea>
-
-    <p><button type="submit" hidden>Submit feedback</button></p>
-    <p id="feedback-result" role="status"></p>
-  </form>
-  <noscript><p>This local example needs JavaScript to simulate submission.</p></noscript>
-  <p><a href="/service">Return to the service</a></p>
-</main>
-<script>
-  const form = document.getElementById('customer-feedback');
-  const result = document.getElementById('feedback-result');
-  const submit = form.querySelector('button[type="submit"]');
-  let received = null;
-
-  form.addEventListener('submit', event => {
-    event.preventDefault();
-    if (received) return;
-
-    const data = new FormData(form);
-    const ease = data.get('ease');
-    const comment = data.get('comment').trim();
-
-    if (!ease && !comment) {
-      result.textContent = 'Choose a rating or enter a comment to send feedback.';
-      return;
-    }
-    if (form.dataset.demoResult === 'failure') {
-      result.textContent = 'Feedback could not be sent. Your answers are still here. Try again.';
-      return;
-    }
-
-    received = { ease, comment };
-    submit.setAttribute('aria-disabled', 'true');
-    result.textContent = 'Thank you. This example recorded your feedback for this visit only.';
-  });
-
-  submit.hidden = false;
-</script>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Customer%20Surveys%20and%20Feedback.md#L65-L128)
 
 A customer may answer either question or use the return link to skip the survey. The simulated submit control stays focusable after receipt so the page does not drop focus. The handler prevents a second submission. For a multi-page survey that needs draft recovery, follow [Saving and Resuming a Task](Saving%20and%20Resuming%20a%20Task.md).
 

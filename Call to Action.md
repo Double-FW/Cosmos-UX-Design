@@ -11,7 +11,7 @@ description: "Help people find, understand and activate the next step in a journ
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -62,19 +62,18 @@ Use the element that matches the outcome.
 
 After an action, show the result or explain what the person can do to recover. If applying a discount fails, explain why and keep the basket available. Follow [status message guidance](Dynamic%20Content.md#status-messages) for in-place feedback.
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Call to Action from the prompt and acceptance scenarios](build-patterns/Call%20to%20Action.md).
+
 
 <span id="implementation"></span>
 
 This fragment shows two distinct actions. The link opens the offer details and the button submits a form to apply an offer. The service supplies both routes and reports the result of submission.
 
-```html
-<p><a href="/offers/delivery">View the delivery offer</a></p>
-
-<form action="/basket/discount" method="post">
-  <button type="submit">Apply delivery discount</button>
-</form>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Call%20to%20Action.md#L71-L77)
 
 ## Testing Approach and ACT Scripts
 

@@ -49,7 +49,7 @@ Feature: Tabs
   Scenario: TABS-P2-08 — The page loads
     Given a URL identifies a panel or a descendant in it
     When the page loads
-    Then the matching panel opens before its target is reached, an unrelated fragment keeps its own destination and an unmatched target leaves the first panel selected
+    Then the matching panel opens before its target is reached, on fresh load an unrelated fragment keeps its own destination and an unmatched target leaves the first panel selected
 
   Scenario: TABS-P2-09 — The person selects another panel twice then uses Back and Forward
     Given selection updates history and the initial URL has no fragment
@@ -60,6 +60,12 @@ Feature: Tabs
     Given focus and selection can occupy different tabs
     When the person uses forced colours, narrow width and enlarged text in separate runs
     Then labels remain readable, focus and selection distinguishable and the visible orientation matches the keyboard commands
+
+  Scenario: TABS-HISTORY-11 — Follow a link outside the tab set
+    Given the second panel is selected
+    When the person follows a same-page link to a heading outside the tab set
+    Then the browser reaches that heading and the second panel remains selected
+
 ```
 
 Scenario IDs map to the following checks in scenario order. TABS-P2-01 → CTL-167, CTL-169 · TABS-P2-02 → PRACTICE-KEY-01 · TABS-P2-03 → Cosmos standard tabs · TABS-P2-04 → Cosmos standard tabs · TABS-P2-05 → PRACTICE-KEY-01 · TABS-P2-06 → Supplied Test Case 1 · TABS-P2-07 → CTL-168, PRACTICE-PE-01 · TABS-P2-08 → Cosmos direct links · TABS-P2-09 → Cosmos history check · TABS-P2-10 → CTL-004, Supplied Test Cases 4 and 5.
@@ -95,7 +101,7 @@ Run each row from its Given state using its When action. Compare with the comple
 | TABS-P2-05 | PRACTICE-KEY-01 | Automated. Run when manual arrow navigation has left focus on an unselected tab. | Tab reaches the active panel start or its first meaningful control and reverse entry returns to the selected tab. | Browser assertion trace with before and after state. |
 | TABS-P2-06 | Supplied Test Case 1 | Automated. Run when an existing panel-focus variant exposes each tab in the Tab sequence. | Focus moves to its named panel outside the tab sequence, tab continues into or after the content and shift+tab from the panel returns to the list. | Browser assertion trace with before and after state. |
 | TABS-P2-07 | CTL-168, PRACTICE-PE-01 | Automated. Run when scripts are blocked or enhancement fails before initialisation. | All headed sections remain visible and each link reaches its destination without tab roles. | Browser assertion trace with before and after state. |
-| TABS-P2-08 | Cosmos direct links | Automated. Run when a URL identifies a panel or a descendant in it. | The matching panel opens before its target is reached, an unrelated fragment keeps its own destination and an unmatched target leaves the first panel selected. | Browser assertion trace with before and after state. |
+| TABS-P2-08 | Cosmos direct links | Automated. Run when a URL identifies a panel or a descendant in it. | The matching panel opens before its target is reached, on fresh load an unrelated fragment keeps its own destination and an unmatched target leaves the first panel selected. | Browser assertion trace with before and after state. |
 | TABS-P2-09 | Cosmos history check | Automated. Run when selection updates history and the initial URL has no fragment. | One back restores the default panel, forward restores the selected panel and focus remains usable even if its former panel closes. | Browser assertion trace with before and after state. |
 | TABS-P2-10 | CTL-004, Supplied Test Cases 4 and 5 | Human judgement. Run when focus and selection can occupy different tabs. | Labels remain readable, focus and selection distinguishable and the visible orientation matches the keyboard commands. | Participant or tester observation, task result and supported environment. |
 
@@ -106,3 +112,5 @@ Use the [manual procedures](https://github.com/Double-FW/Cosmos-UX-Design/blob/4
 Accept a variant when the rendered contract matches every applicable transition, the host tests pass and the human evaluations record successful task completion. Record build, input, browser, device, assistive technology, observed outcome and evidence per scenario. Give a reason for every not applicable or not run result. A fail needs correction and retest. An applicable not run result leaves acceptance open.
 
 Confirm the chosen keyboard model with real panel content, history integration and real latency for automatic activation. Ask a person using a supported screen reader to find a panel and return.
+
+TABS-HISTORY-11 uses the Cosmos direct-link procedure. Record the selected tab and fragment destination before and after following the link.

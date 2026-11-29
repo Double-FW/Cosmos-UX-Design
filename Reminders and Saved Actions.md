@@ -11,7 +11,7 @@ description: "Help people remember a future action and find it even when a remin
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -52,7 +52,12 @@ Show the timing, channel and current status with the saved item. Let people chan
 
 Keep external previews and lock-screen messages free of sensitive details. Take the person to the relevant task after any required sign-in. If it is complete or expired, explain that state and give a useful next step where available.
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Reminders and Saved Actions from the prompt and acceptance scenarios](build-patterns/Reminders%20and%20Saved%20Actions.md).
+
 
 <span id="implementation"></span>
 

@@ -11,7 +11,7 @@ description: "Help people find content through site-wide or collection search."
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -49,7 +49,12 @@ A local search can stay visible within the collection it searches. If you offer 
 - When suggestions are empty, unavailable or the query is cleared, remove stale links. If it would help, explain that people can still submit the query. If a refresh would remove a focused suggestion, keep it available until focus leaves or return focus to the field before removing it. Ensure a response for an older query cannot replace the current suggestions.
 - Prefer a simple reveal. If you animate the suggestions, honour [reduced motion preferences](Motion%20and%20Animation.md#reduced-motion-preferences).
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Search from the prompt and acceptance scenarios](build-patterns/Search.md).
+
 
 <span id="implementation"></span>
 
@@ -63,22 +68,7 @@ Use `type="search"` for the query field. Use `enterkeyhint="search"` on the fiel
 
 This always-visible local search submits without JavaScript. Replace the example action with the service’s search endpoint. Give each form and label pair its own IDs where needed. The native `<search>` element identifies the search interface and can wrap the form and suggestions.
 
-```html
-<search aria-label="Help centre">
-  <form action="/help/search" method="get">
-    <label for="help-query">Search the help centre</label>
-    <input id="help-query" name="q" type="search" enterkeyhint="search">
-    <button type="submit">Search</button>
-  </form>
-
-  <p id="help-search-status" role="status"></p>
-
-  <section aria-labelledby="help-suggestions-heading" hidden>
-    <h2 id="help-suggestions-heading">Suggested help pages</h2>
-    <ul id="help-suggestion-links"></ul>
-  </section>
-</search>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Search.md#L66-L81)
 
 The markup starts with an empty status message and hidden list. To enhance it, populate the list with working links for the current query, remove `hidden` from the section and update the existing status text with the count. When hiding the section, clear or update the status text to match. Keep the status element in the document and outside the hidden section so it is available before the update. See [Notifications and Status Messages](Notifications%20and%20Status%20Messages.md#persistent-inline-feedback).
 

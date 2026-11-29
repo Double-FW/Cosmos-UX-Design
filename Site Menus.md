@@ -11,7 +11,7 @@ description: "Help people find pages within the current site or service."
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -55,64 +55,18 @@ If you collapse the site menu at narrow widths, put a native ‘Menu’ button b
 
 Start with all destinations available through ordinary links. Reveal any enhancement controls only after they work. If scripts are blocked or fail to initialise, keep the navigation and its nested links available. See [Progressive Enhancement](Progressive%20Enhancement.md).
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Site Menus from the prompt and acceptance scenarios](build-patterns/Site%20Menus.md).
+
 
 <span id="implementation"></span>
 
 This example shows one enhanced submenu with a separate parent link. The site menu itself stays visible at all widths. Replace the routes with working destinations and set the current-page attribute from the page being served. Use unique IDs if there is more than one menu.
 
-```html
-<nav class="site-menu" aria-label="Help centre">
-  <ul>
-    <li><a href="/help">Home</a></li>
-    <li>
-      <a href="/help/orders">Orders</a>
-      <button type="button" id="orders-toggle" aria-controls="orders-links" hidden>
-        Order topics <span class="site-menu-marker" aria-hidden="true"></span>
-      </button>
-      <ul id="orders-links">
-        <li><a href="/help/orders/tracking" aria-current="page">Track an order</a></li>
-        <li><a href="/help/orders/returns">Return an order</a></li>
-      </ul>
-    </li>
-    <li><a href="/help/contact">Contact us</a></li>
-  </ul>
-</nav>
-
-<style>
-  .site-menu-marker::before { content: "+"; }
-  .site-menu [aria-expanded="true"] .site-menu-marker::before { content: "−"; }
-  .site-menu [aria-current="page"] { font-weight: bold; }
-  .site-menu :focus-visible { outline: 2px solid currentColor; }
-</style>
-
-<script>
-  const orderToggle = document.getElementById('orders-toggle');
-  const orderLinks = document.getElementById('orders-links');
-
-  function setOrderTopicsExpanded(expanded) {
-    orderToggle.setAttribute('aria-expanded', String(expanded));
-    orderLinks.hidden = !expanded;
-  }
-
-  orderToggle.addEventListener('click', () => {
-    if (!orderLinks.hidden && orderLinks.contains(document.activeElement)) {
-      orderToggle.focus();
-    }
-    setOrderTopicsExpanded(orderLinks.hidden);
-  });
-
-  orderLinks.addEventListener('keydown', event => {
-    if (event.key !== 'Escape' || event.defaultPrevented) return;
-    event.preventDefault();
-    orderToggle.focus();
-    setOrderTopicsExpanded(false);
-  });
-
-  setOrderTopicsExpanded(Boolean(orderLinks.querySelector('[aria-current="page"]')));
-  orderToggle.hidden = false;
-</script>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Site%20Menus.md#L64-L115)
 
 ## Testing Approach and ACT Scripts
 
