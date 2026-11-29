@@ -73,108 +73,6 @@ Feature: Tooltips
     Given the host offers the applicable Tooltips variant
     When the tester follows this procedure: Disable scripts or the enhancement where feasible.
     Then The control’s name and all essential task information remain available.
-
-  @TOOLTIPS-11
-  Scenario: **Using a screen reader, navigate through the page without interacting with the trigger element to ensure the tooltip content is n
-    Given the host offers the applicable Tooltips variant
-    When the person browses or operates the applicable variant
-    Then **Using a screen reader, navigate through the page without interacting with the trigger element to ensure the tooltip content is not announced in its default state.**
-
-  @TOOLTIPS-12
-  Scenario: **Focus on the trigger element using the keyboard or the screen reader’s virtual cursor.**
-    Given the host offers the applicable Tooltips variant
-    When the person browses or operates the applicable variant
-    Then **Focus on the trigger element using the keyboard or the screen reader’s virtual cursor.**
-
-  @TOOLTIPS-13
-  Scenario: **Confirm that the screen reader announces the tooltip’s presence and content.**
-    Given the host offers the applicable Tooltips variant
-    When the person browses or operates the applicable variant
-    Then **Confirm that the screen reader announces the tooltip’s presence and content.**
-
-  @TOOLTIPS-14
-  Scenario: **Hover the mouse over the trigger element and verify that the tooltip becomes visible.**
-    Given the host offers the applicable Tooltips variant
-    When the person browses or operates the applicable variant
-    Then **Hover the mouse over the trigger element and verify that the tooltip becomes visible.**
-
-  @TOOLTIPS-15
-  Scenario: **Move the cursor from the trigger element to the tooltip and back without the tooltip hiding.**
-    Given the host offers the applicable Tooltips variant
-    When the person browses or operates the applicable variant
-    Then **Move the cursor from the trigger element to the tooltip and back without the tooltip hiding.**
-
-  @TOOLTIPS-16
-  Scenario: **Move the cursor away from both the trigger element and the tooltip, ensuring the tooltip hides.**
-    Given the host offers the applicable Tooltips variant
-    When the person browses or operates the applicable variant
-    Then **Move the cursor away from both the trigger element and the tooltip, ensuring the tooltip hides.**
-
-  @TOOLTIPS-17
-  Scenario: **Tab to focus the trigger element and verify that the tooltip becomes visible.**
-    Given the host offers the applicable Tooltips variant
-    When the person browses or operates the applicable variant
-    Then **Tab to focus the trigger element and verify that the tooltip becomes visible.**
-
-  @TOOLTIPS-18
-  Scenario: **While the tooltip is visible, press the escape key and check that it hides.**
-    Given the host offers the applicable Tooltips variant
-    When the person browses or operates the applicable variant
-    Then **While the tooltip is visible, press the escape key and check that it hides.**
-
-  @TOOLTIPS-19
-  Scenario: **Tab away from the trigger element to another focusable element and ensure the tooltip hides.**
-    Given the host offers the applicable Tooltips variant
-    When the person browses or operates the applicable variant
-    Then **Tab away from the trigger element to another focusable element and ensure the tooltip hides.**
-
-  @TOOLTIPS-20
-  Scenario: **Activate a tooltip by hovering or focusing on a trigger element.**
-    Given the host offers the applicable Tooltips variant
-    When the person browses or operates the applicable variant
-    Then **Activate a tooltip by hovering or focusing on a trigger element.**
-
-  @TOOLTIPS-21
-  Scenario: **Without dismissing the first tooltip, activate another tooltip by hovering or focusing on a different trigger element.**
-    Given the host offers the applicable Tooltips variant
-    When the person browses or operates the applicable variant
-    Then **Without dismissing the first tooltip, activate another tooltip by hovering or focusing on a different trigger element.**
-
-  @TOOLTIPS-22
-  Scenario: **Verify that the first tooltip hides when the second tooltip becomes visible.**
-    Given the host offers the applicable Tooltips variant
-    When the person browses or operates the applicable variant
-    Then **Verify that the first tooltip hides when the second tooltip becomes visible.**
-
-  @TOOLTIPS-23
-  Scenario: **On a touchscreen device, tap on an element with an attached tooltip to verify the primary action of the element is executed with
-    Given the host offers the applicable Tooltips variant
-    When the person browses or operates the applicable variant
-    Then **On a touchscreen device, tap on an element with an attached tooltip to verify the primary action of the element is executed without displaying the tooltip.**
-
-  @TOOLTIPS-24
-  Scenario: **If a tooltip is displayed (e.g., after a long press), tapping outside the tooltip or on another element hides the tooltip.**
-    Given the host offers the applicable Tooltips variant
-    When the person browses or operates the applicable variant
-    Then **If a tooltip is displayed (e.g., after a long press), tapping outside the tooltip or on another element hides the tooltip.**
-
-  @TOOLTIPS-25
-  Scenario: **Verify the tooltip content meets the minimum contrast ratio requirements against its background.**
-    Given the host offers the applicable Tooltips variant
-    When the person browses or operates the applicable variant
-    Then **Verify the tooltip content meets the minimum contrast ratio requirements against its background.**
-
-  @TOOLTIPS-26
-  Scenario: **Test the tooltip’s visibility and readability during scrolling, zooming in, resizing the window, or rotating the device.**
-    Given the host offers the applicable Tooltips variant
-    When the person browses or operates the applicable variant
-    Then **Test the tooltip’s visibility and readability during scrolling, zooming in, resizing the window, or rotating the device.**
-
-  @TOOLTIPS-27
-  Scenario: **Enable high contrast mode and ensure the tooltip content remains visible and readable.**
-    Given the host offers the applicable Tooltips variant
-    When the person browses or operates the applicable variant
-    Then **Enable high contrast mode and ensure the tooltip content remains visible and readable.**
 ```
 
 ## Retrieval pack
@@ -189,32 +87,26 @@ Feature: Tooltips
 
 Run Cosmos hover/focus, Escape, description, touch and layout cases and apply field-label checks only to a relevant field trigger. Automated checks can collect Computed description, focus, Escape and visibility. For agent-assisted review retain before and after observations. Human judgement: Can a participant discover supplemental information and use the trigger without needing the tooltip?
 
-- `TOOLTIPS-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#L82)
-- `TOOLTIPS-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#L83)
-- `TOOLTIPS-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#L84)
-- `TOOLTIPS-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#L85)
-- `TOOLTIPS-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#L86)
-- `TOOLTIPS-06` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#L87)
-- `TOOLTIPS-07` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#L88)
-- `TOOLTIPS-08` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#L89)
-- `TOOLTIPS-09` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#L90)
-- `TOOLTIPS-10` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#L91)
-- `TOOLTIPS-11` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#L123)
-- `TOOLTIPS-12` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#L124)
-- `TOOLTIPS-13` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#L125)
-- `TOOLTIPS-14` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#L140)
-- `TOOLTIPS-15` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#L141)
-- `TOOLTIPS-16` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#L142)
-- `TOOLTIPS-17` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#L156)
-- `TOOLTIPS-18` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#L157)
-- `TOOLTIPS-19` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#L158)
-- `TOOLTIPS-20` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#L172)
-- `TOOLTIPS-21` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#L173)
-- `TOOLTIPS-22` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#L174)
-- `TOOLTIPS-23` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#L188)
-- `TOOLTIPS-24` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#L189)
-- `TOOLTIPS-25` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#L203)
-- `TOOLTIPS-26` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#L204)
-- `TOOLTIPS-27` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#L205)
+- `TOOLTIPS-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/a1597c4e14cb8bac2755e6ab122f51c410f2620b/Tooltips.md#L87)
+- `TOOLTIPS-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/a1597c4e14cb8bac2755e6ab122f51c410f2620b/Tooltips.md#L88)
+- `TOOLTIPS-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/a1597c4e14cb8bac2755e6ab122f51c410f2620b/Tooltips.md#L89)
+- `TOOLTIPS-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/a1597c4e14cb8bac2755e6ab122f51c410f2620b/Tooltips.md#L90)
+- `TOOLTIPS-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/a1597c4e14cb8bac2755e6ab122f51c410f2620b/Tooltips.md#L91)
+- `TOOLTIPS-06` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/a1597c4e14cb8bac2755e6ab122f51c410f2620b/Tooltips.md#L92)
+- `TOOLTIPS-07` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/a1597c4e14cb8bac2755e6ab122f51c410f2620b/Tooltips.md#L93)
+- `TOOLTIPS-08` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/a1597c4e14cb8bac2755e6ab122f51c410f2620b/Tooltips.md#L94)
+- `TOOLTIPS-09` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/a1597c4e14cb8bac2755e6ab122f51c410f2620b/Tooltips.md#L95)
+- `TOOLTIPS-10` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/a1597c4e14cb8bac2755e6ab122f51c410f2620b/Tooltips.md#L96)
+
+The imported procedures are preserved in the owning guide. Use this crosswalk when reading older trial records. Imported keyboard-focus and screen-reader browse commands have distinct expectations. The guide’s focus scenario governs visual opening.
+
+| Imported case | Build scenarios | Former step IDs |
+| --- | --- | --- |
+| 1 · Screen reader and hidden state | 01, 02 | 11–13 |
+| 2 · Mouse visibility | 03 | 14–16 |
+| 3 · Keyboard and Escape | 04, 05 | 17–19 |
+| 4 · Single tooltip | 06 | 20–22 |
+| 5 · Touch | 07 | 23–24 |
+| 6 · Contrast and visibility | 08, 09 | 25–27 |
 
 Use the [manual and ACT procedures](../Tooltips.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

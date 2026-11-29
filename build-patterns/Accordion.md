@@ -45,40 +45,40 @@ Feature: Accordion
     Then The closed content is invisible, absent from screen reader navigation and skipped by Tab. Once open, it follows its control in reading order and its interactive elements are reachable. After closing, the content leaves reading and focus order again.
 
   @ACCORDION-06
-  Scenario: Open two panels in sequence
-    Given the host offers the applicable Accordion variant
-    When the person browses or operates the applicable variant
-    Then Open two panels in sequence. In an independent group, both stay open. In a single-open group, the first closes. If the last panel may close, activate its header again and check that the group can have no open panels.
+  Scenario: both remain open in an independent group and only the second stays open in a single-open group
+    Given two panels can be opened
+    When the person opens them in sequence
+    Then both remain open in an independent group and only the second stays open in a single-open group. Closing the last panel leaves none open where allowed.
 
   @ACCORDION-07
-  Scenario: If one panel must stay open, Tab to its button and listen for the expanded and disabled states
-    Given the host offers the applicable Accordion variant
-    When the person browses or operates the applicable variant
-    Then If one panel must stay open, Tab to its button and listen for the expanded and disabled states. Activate it and confirm that the panel stays open. Open another panel and verify that the disabled state moves to its button while both controls remain reachable.
+  Scenario: the first activation leaves the panel open
+    Given one panel must remain open
+    When the person activates its expanded header and then opens another panel
+    Then the first activation leaves the panel open. Both headers remain reachable and the expanded and disabled states follow the new open panel.
 
   @ACCORDION-08
-  Scenario: If bulk controls are provided, activate Expand all and then Collapse all
-    Given the host offers the applicable Accordion variant
-    When the person browses or operates the applicable variant
-    Then If bulk controls are provided, activate Expand all and then Collapse all. Check every panel and control state after each action. Focus stays on the bulk control used.
+  Scenario: every panel and control reflects the action and focus stays on the control used
+    Given bulk controls are available
+    When the person uses Expand all and Collapse all in turn
+    Then every panel and control reflects the action and focus stays on the control used.
 
   @ACCORDION-09
-  Scenario: Where the guide supports links into panels, open a direct URL targeting a collapsed panel, then follow an in-page link to a differ
-    Given the host offers the applicable Accordion variant
-    When the person browses or operates the applicable variant
-    Then Where the guide supports links into panels, open a direct URL targeting a collapsed panel, then follow an in-page link to a different collapsed panel. Check that the target becomes visible and that reading and keyboard navigation can continue from it.
+  Scenario: each target becomes visible and reading and keyboard navigation continue from it
+    Given links can target content within closed panels
+    When the person loads a direct link and then follows an in-page link to a different closed panel
+    Then each target becomes visible and reading and keyboard navigation continue from it.
 
   @ACCORDION-10
-  Scenario: Block JavaScript and reload
-    Given the host offers the applicable Accordion variant
-    When the person browses or operates the applicable variant
-    Then Block JavaScript and reload. Check that native panels can be opened and that custom panels remain readable as baseline content. In a separate run, disable CSS with scripts enabled. Check that the labels and content remain readable, the controls still operate and collapsed panels stay hidden.
+  Scenario: native accordions remain operable without scripts and enhanced content is readable
+    Given native and enhanced accordions have baseline content
+    When the person loads each with scripts blocked and repeats with CSS disabled and scripts enabled
+    Then native accordions remain operable without scripts and enhanced content is readable. Without CSS the labels remain readable and collapsed panels remain hidden.
 
   @ACCORDION-11
-  Scenario: Increase text size and check that labels wrap and remain legible
-    Given the host offers the applicable Accordion variant
-    When the person browses or operates the applicable variant
-    Then Increase text size and check that labels wrap and remain legible. In a separate check, narrow the viewport and confirm the labels, indicators and controls fit without overlap and the panel still follows its own control.
+  Scenario: labels wrap and remain legible
+    Given the accordion contains long labels
+    When the person enlarges the text and separately narrows the viewport
+    Then labels wrap and remain legible. Indicators and controls fit without overlap and each panel follows its own control.
 ```
 
 ## Retrieval pack
