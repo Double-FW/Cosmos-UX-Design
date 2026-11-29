@@ -11,7 +11,7 @@ description: Provide brief, non-interactive supplementary information without hi
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Accessibility Requirements](#accessibility-requirements)
 - [ACT Test Cases](#act-test-cases)
@@ -57,7 +57,12 @@ Use a different pattern when people need to interact with the content or deliber
 
 When content appears on pointer hover or keyboard focus, assess [WCAG 2.2 Success Criterion 1.4.13, Content on Hover or Focus](https://www.w3.org/WAI/WCAG22/Understanding/content-on-hover-or-focus.html). Where it applies, the additional content must be dismissible without moving the pointer or focus (unless it does not obscure or replace other content), hoverable, and persistent until the trigger condition is removed or it is dismissed.
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Tooltips from the prompt and acceptance scenarios](build-patterns/Tooltips.md).
+
 
 A complete tooltip needs coordinated visibility, pointer and focus handling, Escape dismissal, positioning and accessible-description behaviour. These details vary by host and supported browser/assistive technology combinations, so this guide does not present a short HTML fragment as a complete implementation.
 

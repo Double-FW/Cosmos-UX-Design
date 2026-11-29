@@ -5,6 +5,8 @@ description: "Help people switch between related sections of content in one plac
 
 # Tabs
 
+Choose a related section and read its content. For a new set assume horizontal manual activation. Confirm orientation, activation policy, fragment and history policy, first meaningful panel content and any maintained legacy keyboard model. Use ordinary links to headed sections until enhancement succeeds. Four or five labels is a design heuristic.
+
 ## Contents
 
 - [Introduction](#introduction)
@@ -39,7 +41,7 @@ Keep the full labels readable at narrow widths and when people enlarge text. If 
 
 ### Standard tabs
 
-Use the [ARIA Authoring Practices Guide tabs pattern](https://www.w3.org/WAI/ARIA/apg/patterns/tabs/) for new tab sets. The example below uses manual activation so people can explore tab labels before opening a panel.
+Use the [ARIA Authoring Practices Guide tabs pattern](https://www.w3.org/WAI/ARIA/apg/patterns/tabs/) for new tab sets. The baseline example uses manual activation so people can explore tab labels before opening a panel.
 
 - Tab enters the tab list at the selected tab. Left and Right Arrow move between horizontal tabs, wrapping at the ends. For vertical tabs, set `aria-orientation="vertical"` on the tab list and use Up and Down Arrow. If implemented, Home and End move to the first and last tab.
 - In manual activation, arrow keys move focus and leave the panel unchanged. Enter and Space select the focused tab. Click or tap also selects a tab. On selection, keep focus on the tab, expose its panel and hide the others. Change the selected styling and `aria-selected` together.
@@ -54,23 +56,18 @@ If you maintain this variant, document it explicitly. Let people reach each tab 
 
 ### Direct links and browser history
 
-Start with in-page links to visible sections. Keep the same fragment IDs when enhancing those sections into panels. On first load, select the panel containing the fragment target, including a target inside a panel. Use the first panel when the URL has no matching target. Leave normal browser navigation intact for a fragment elsewhere on the page.
+Start with in-page links to visible sections. Keep the same fragment IDs when enhancing those sections into panels. On first load, select the panel containing the fragment target, including a target inside a panel. Use the first panel when the URL has no matching target. Leave normal browser navigation intact for a fragment elsewhere on the page. Following that link within the current page preserves the selected panel.
 
 If selection updates the URL, record a history entry only when the selected destination changes. Restore the appropriate panel on Back and Forward, including the default panel when returning to the initial URL without a fragment. Reveal a hidden panel before moving to a fragment inside it. Keep focus where it is if it remains usable. When a history change would hide the focused element, move focus to a sensible visible target, such as the newly selected tab. See [Client-side Routing](Client-side%20Routing.md#back-and-forward) for history across views.
 
-## Build this pattern
-
 <span id="reference-implementation"></span>
 <span id="implementation"></span>
-
-Use the [standalone tabs build brief and Gherkin outcomes](build-patterns/Tabs.md) to choose a variant, write a component semantics contract and verify the implementation. The companion includes a retrieval pack, source-check mapping and manual test links.
-
-The [original reference implementation](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Tabs.md#reference-implementation) remains available at its source revision.
-
 <span id="markup-example"></span>
-- [Original markup example example](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Tabs.md#markup-example)
 <span id="enhanced-markup"></span>
-- [Original enhanced markup example](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Tabs.md#enhanced-markup)
+
+## Build this pattern
+
+[Build Tabs](build-patterns/Tabs.md) using the prompt, retrieval pack and verification plan. [Original examples at the pilot baseline](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Tabs.md#reference-implementation).
 
 ## Testing Approach and ACT Scripts
 

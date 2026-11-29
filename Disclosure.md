@@ -5,6 +5,8 @@ description: "Show or hide supplementary content in place."
 
 # Disclosure
 
+Read optional details in place and return to the same point. Prefer native details with a first summary. Use an enhanced button when the host needs custom behaviour. Keep the panel immediately after the trigger. A named region is optional. Confirm initial openness, meaningful label and whether the panel contains a control.
+
 ## Contents
 
 - [Introduction](#introduction)
@@ -35,19 +37,14 @@ Keep the control visible in both states. Provide a visible expanded or collapsed
 
 Keep focus on the disclosure control when it opens or closes. After opening, let the next Tab reach the first interactive item in the panel if there is one.
 
-## Build this pattern
-
 <span id="reference-implementation"></span>
 <span id="implementation"></span>
-
-Use the [standalone disclosure build brief and Gherkin outcomes](build-patterns/Disclosure.md) to choose a variant, write a component semantics contract and verify the implementation. The companion includes a retrieval pack, source-check mapping and manual test links.
-
-The [original reference implementation](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Disclosure.md#reference-implementation) remains available at its source revision.
-
 <span id="native-html"></span>
-- [Original native html example](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Disclosure.md#native-html)
 <span id="custom-html"></span>
-- [Original custom html example](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Disclosure.md#custom-html)
+
+## Build this pattern
+
+[Build Disclosure](build-patterns/Disclosure.md) using the prompt, retrieval pack and verification plan. [Original examples at the pilot baseline](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Disclosure.md#reference-implementation).
 
 ## Testing Approach and ACT Scripts
 

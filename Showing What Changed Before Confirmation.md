@@ -11,7 +11,7 @@ description: "Help people review material changes and confirm the details they i
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -51,7 +51,12 @@ For an in-place update, preserve focus where it remains useful. If an attempted 
 
 Use a confirmation action that describes the actual commitment, such as ‘Pay £28’. After the action, show the accepted outcome or explain that it is pending or failed. Follow [Call to Action](Call%20to%20Action.md) for action labels and [Forms](Forms.md#correcting-a-field) for form recovery.
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Showing What Changed Before Confirmation from the prompt and acceptance scenarios](build-patterns/Showing%20What%20Changed%20Before%20Confirmation.md).
+
 
 <span id="implementation"></span>
 

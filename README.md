@@ -120,6 +120,8 @@ Principles and techniques that apply across components, pages and journeys.
 
 ## Using the guides
 
+Open the [experimental build companions and coverage index](Pattern%20coverage.md) to build a pattern against its acceptance scenarios.
+
 - [Component Semantics Contract](Component%20Semantics%20Contract.md) — specify semantics, states, interactions and testable outcomes for each variant.
 - [Accessibility testing matrix](testing-matrix/README.md) — map guides to QA tests and choose automated, assisted and human evidence.
 - [Targeted accessibility QA](qa/README.md) — find supplied scripts and W3C ACT rule text, and check the coverage gaps.

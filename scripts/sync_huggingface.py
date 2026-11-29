@@ -154,6 +154,49 @@ CHUNKS = [
     "Video Controls.md",
     "Visually Hidden Content.md",
 ]
+BUILD_GUIDES = [
+    "Tooltips.md",
+    "build-patterns/Accordion.md",
+    "build-patterns/Authentication.md",
+    "build-patterns/Badge.md",
+    "build-patterns/Baskets and Checkout.md",
+    "build-patterns/Breadcrumbs.md",
+    "build-patterns/Calendars and Date Pickers.md",
+    "build-patterns/Call to Action.md",
+    "build-patterns/Cards.md",
+    "build-patterns/Carousels and Sliders.md",
+    "build-patterns/Chatbots.md",
+    "build-patterns/Comments.md",
+    "build-patterns/Customer Surveys and Feedback.md",
+    "build-patterns/Data Tables.md",
+    "build-patterns/Disclosure.md",
+    "build-patterns/Drag and Drop.md",
+    "build-patterns/Drawer.md",
+    "build-patterns/Expandable Content Previews.md",
+    "build-patterns/Filter and Sort.md",
+    "build-patterns/Global Navigation.md",
+    "build-patterns/Information Panels.md",
+    "build-patterns/Load More.md",
+    "build-patterns/Mega Menu.md",
+    "build-patterns/Metadata Strips.md",
+    "build-patterns/Modal Dialogs.md",
+    "build-patterns/Notifications and Status Messages.md",
+    "build-patterns/Promotional Cards.md",
+    "build-patterns/Rating Stars.md",
+    "build-patterns/Refusal, Cancellation and Exit.md",
+    "build-patterns/Reminders and Saved Actions.md",
+    "build-patterns/Saving and Resuming a Task.md",
+    "build-patterns/Search.md",
+    "build-patterns/Share Tools.md",
+    "build-patterns/Showing What Changed Before Confirmation.md",
+    "build-patterns/Site Menus.md",
+    "build-patterns/Support, Escalation and Handoffs.md",
+    "build-patterns/Tabs.md",
+    "build-patterns/Tooltips.md",
+    "build-patterns/Video Controls.md"
+]
+DOCS.extend(BUILD_GUIDES)
+CHUNKS.extend(BUILD_GUIDES)
 SOURCE_FILES = DOCS + ["LICENSE"]
 MANAGED = [
     "README.md",
@@ -256,7 +299,7 @@ def make_records(content, commit, date):
         text = content[path]
         documents.append(make_record(
             text, text, path, commit, date, Path(path).stem, "full_document",
-            1, len(text.splitlines()), [], "doc-" + slug(Path(path).stem),
+            1, len(text.splitlines()), [], "doc-" + slug(str(Path(path).with_suffix(""))),
         ))
 
     chunks = []
@@ -283,7 +326,7 @@ def make_records(content, commit, date):
             chunks.append(make_record(
                 section, text, path, commit, date, title, "section",
                 start + 1, start + len(section.splitlines()), heading_path,
-                "section-" + slug(Path(path).stem) + "-" + str(start + 1),
+                "section-" + slug(str(Path(path).with_suffix(""))) + "-" + str(start + 1),
             ))
     return documents, chunks
 

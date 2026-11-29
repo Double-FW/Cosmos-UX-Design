@@ -1,104 +1,116 @@
----
-title: "Build tabs"
-description: "Standalone build brief, behaviour scenarios, retrieval pack and verification routes for tabs."
-document_type: "pattern_build_specification"
-language: "en-GB"
-pattern: "tabs"
-status: "pilot"
----
+# Build Tabs
 
-# Build tabs
+## A. Standalone build prompt
 
-## Standalone build prompt
+Choose a related section and read its content. For a new set assume horizontal manual activation. Confirm orientation, activation policy, fragment and history policy, first meaningful panel content and any maintained legacy keyboard model. Use ordinary links to headed sections until enhancement succeeds. Four or five labels is a design heuristic.
 
-Implement the selected web variant in the host’s framework, design system and brand. Use the existing host primitives where their rendered HTML and behaviour satisfy the outcomes below. Use semantic HTML, native controls and token-driven presentation. In the absence of a host, build a plain HTML fixture. Ask only for missing input that prevents useful work.
+The supplied focus procedure expects focus in the panel. Applying it to standard tabs would make arrow exploration stop after activation. Use that procedure only for the existing panel-focus model. Standard horizontal tabs use Left and Right, vertical tabs Up and Down. Home and End are optional. Automatic activation needs confirmation with actual panel latency.
 
-- Record the selected variant, user task, scope, the host stack, design tokens and supported browsers, devices, input modes and assistive technologies. Mark unresolved dependencies and assumptions.
-- Consult the current WHATWG HTML Living Standard for the relevant elements and attributes. Record the section and date consulted in the handover. [links](https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-a-element) · [focus and tabindex](https://html.spec.whatwg.org/multipage/interaction.html#the-tabindex-attribute) · [ARIA tab behaviour](https://www.w3.org/WAI/ARIA/apg/patterns/tabs/)
-- Before implementation, create or update a versioned [Component Semantics Contract](../Component%20Semantics%20Contract.md) for the selected variant. Record elements, names, roles, relationships, initial and reachable states, focus, announcements, fallback and check IDs. Preserve this record for future changes. Update the contract when implementation or verification changes what is supported.
-- Deliver the implementation, semantics contract and verification results keyed by scenario ID. Apply every scenario whose preconditions match the selected variant. Use **pass**, **fail**, **not applicable**, **not run** or **cannot tell**, with evidence or reasons. Treat the [QA test matrix](../testing-matrix/README.md) as the source crosswalk. It is not a substitute for evidence from the rendered product.
-
-Build a set of related panels in the same view. Default to standard horizontal manual activation for new sets. Use vertical orientation only with corresponding arrow commands, or automatic activation only with promptly available panels. Keep the existing focus-moving variant only when explicitly required. Baseline is a labelled set of working fragment links to visible sections with headings. After enhancement, use a named tablist with named tabs and one labelled tabpanel per tab, unique associated IDs and exactly one selected visible panel. Keep the tab list before the panels. Keep selected and focus styles distinct, labels readable and available in forced colours. For standard tabs, Tab enters on selection, orientation-specific arrows wrap and move focus, Enter or Space selects in manual mode, and Tab reaches the active panel or its first meaningful control. Restore the selected entry point on leaving without selection. Automatic activation selects on arrow focus. For the existing variant, Tab reaches each tab and activation focuses its named panel programmatically. Document whether selection writes history. Support deep links in either case. On a fresh load with an unrelated fragment, show the default panel and let the browser reach the unrelated destination. For a same-page move to that destination, preserve the current selection. Use Home and End if supported.
-
-## Gherkin acceptance outcomes
-
-The block is a portable feature specification. To run it in a BDD runner, bind the steps to host fixtures and assertions. For agent execution without a BDD runner, perform the actions and capture the same evidence against each scenario ID.
+Use native HTML where it supplies the behaviour. Use host components and brand tokens where they preserve these outcomes. Before coding, copy the [Cosmos semantics contract template](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Component%20Semantics%20Contract.md#contract-template) for each materially different variant. Record names, roles, states, relationships, focus, keyboard commands, feedback, fallback, recovery and the supported environments. Mark unresolved host decisions. Deliver the implementation, the contract reconciled against the rendered interface, and evidence against the [Tabs matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/testing-matrix/Design%20Patterns.md#L21). Accept each applicable scenario only with observed evidence. Record pass, fail, not applicable or not run and explain exclusions and gaps.
 
 ```gherkin
-Feature: Accessible tabs
-  Build the variant declared in the build brief.
-  Evaluate conditional scenarios only where their Given conditions apply.
+Feature: Tabs
 
-  @TAB-01
-  Scenario: Tabs have one selected associated panel
-    Given an enhanced tab set with two or more panels
-    When the person selects each tab using supported inputs
-    Then each named tab controls its own named panel, exactly one tab is selected and only its panel is available after the tab list
+  Scenario: TABS-P2-01 — The person selects a tab by click or tap
+    Given an enhanced named tablist has two or more labelled tabs
+    When the person selects a tab by click or tap
+    Then only its associated labelled panel is exposed, only that tab is selected and the other panels and their controls leave the reading and Tab sequences
 
-  @TAB-02
-  Scenario: Manual activation separates focus from selection
-    Given standard manual tabs with focus on the selected tab
-    When the person uses an orientation-appropriate arrow then activates the focused tab
-    Then arrow focus wraps without changing selection, activation selects while retaining tab focus, and Tab then Shift+Tab connects the active panel and tab list. If the panel begins with non-interactive content the panel itself is the first Tab stop, otherwise its first meaningful interactive control is
+  Scenario: TABS-P2-02 — The person arrows past the last tab then activates the focused tab with Enter or Space
+    Given focus has entered a standard manual tablist on its selected tab
+    When the person arrows past the last tab then activates the focused tab with Enter or Space
+    Then focus wraps to the first tab, selection waits for activation and focus stays on that tab
 
-  @TAB-03
-  Scenario: Automatic activation selects on arrow focus
-    Given standard automatic tabs with promptly available content
-    When the person moves to a tab using its orientation-specific arrow
-    Then the newly focused tab becomes selected and the corresponding panel is available without further activation
+  Scenario: TABS-P2-03 — The person moves focus with an orientation arrow
+    Given a standard automatically activated tablist has immediate panels
+    When the person moves focus with an orientation arrow
+    Then selection follows focus and the matching content appears without interrupting exploration
 
-  @TAB-04
-  Scenario: The existing variant moves focus into its panel
-    Given an explicitly selected focus-moving variant
-    When the person Tabs to a tab and activates it
-    Then focus moves to the newly visible named panel, the next Tab proceeds into or past the panel and Shift+Tab from the panel returns to the list
+  Scenario: TABS-P2-04 — The person uses Down and Up across its ends
+    Given a vertical tablist exposes vertical orientation
+    When the person uses Down and Up across its ends
+    Then focus wraps in the corresponding direction under the declared activation policy
 
-  @TAB-05
-  Scenario: Baseline links reach visible content
-    Given a tab set ready to load
-    When scripts are blocked or enhancement fails before it is ready
-    Then all headed sections and their fragment links remain usable without tab widget roles or hidden panels
+  Scenario: TABS-P2-05 — The person presses Tab then Shift+Tab
+    Given manual arrow navigation has left focus on an unselected tab
+    When the person presses Tab then Shift+Tab
+    Then Tab reaches the active panel start or its first meaningful control and reverse entry returns to the selected tab
 
-  @TAB-06
-  Scenario: Fragments and history preserve the destination
-    Given a tab set with direct panel and nested fragments
-    When the person loads those fragments and uses Back and Forward if selection writes the URL
-    Then the target panel is exposed before reaching the target, an unrelated fragment keeps normal navigation without changing an existing selection, and supported history restores selection and keeps focus usable
+  Scenario: TABS-P2-06 — The person activates a tab with Enter, Space, click or tap
+    Given an existing panel-focus variant exposes each tab in the Tab sequence
+    When the person activates a tab with Enter, Space, click or tap
+    Then focus moves to its named panel outside the Tab sequence, Tab continues into or after the content and Shift+Tab from the panel returns to the list
 
-  @TAB-07
-  Scenario: Selection and focus remain distinguishable
-    Given tabs in default and forced-colour display modes
-    When the person enlarges text or narrows the viewport in separate runs and repeats selection and navigation
-    Then labels remain readable, selection and focus stay distinct and visible orientation agrees with keyboard behaviour
+  Scenario: TABS-P2-07 — The person follows a section link
+    Given scripts are blocked or enhancement fails before initialisation
+    When the person follows a section link
+    Then all headed sections remain visible and each link reaches its destination without tab roles
+
+  Scenario: TABS-P2-08 — The page loads
+    Given a URL identifies a panel or a descendant in it
+    When the page loads
+    Then the matching panel opens before its target is reached, on fresh load an unrelated fragment keeps its own destination and an unmatched target leaves the first panel selected
+
+  Scenario: TABS-P2-09 — The person selects another panel twice then uses Back and Forward
+    Given selection updates history and the initial URL has no fragment
+    When the person selects another panel twice then uses Back and Forward
+    Then one Back restores the default panel, Forward restores the selected panel and focus remains usable even if its former panel closes
+
+  Scenario: TABS-P2-10 — The person uses forced colours, narrow width and enlarged text in separate runs
+    Given focus and selection can occupy different tabs
+    When the person uses forced colours, narrow width and enlarged text in separate runs
+    Then labels remain readable, focus and selection distinguishable and the visible orientation matches the keyboard commands
+
+  Scenario: TABS-HISTORY-11 — Follow a link outside the tab set
+    Given the second panel is selected
+    When the person follows a same-page link to a heading outside the tab set
+    Then the browser reaches that heading and the second panel remains selected
+
 ```
 
-## Retrieval pack
+Scenario IDs map to the following checks in scenario order. TABS-P2-01 → CTL-167, CTL-169 · TABS-P2-02 → PRACTICE-KEY-01 · TABS-P2-03 → Cosmos standard tabs · TABS-P2-04 → Cosmos standard tabs · TABS-P2-05 → PRACTICE-KEY-01 · TABS-P2-06 → Supplied Test Case 1 · TABS-P2-07 → CTL-168, PRACTICE-PE-01 · TABS-P2-08 → Cosmos direct links · TABS-P2-09 → Cosmos history check · TABS-P2-10 → CTL-004, Supplied Test Cases 4 and 5.
 
-| Retrieve | Use it for |
+## B. Retrieval pack
+
+| Retrieve | Question or decision |
 | --- | --- |
-| [Owning pattern guide](../Tabs.md) | Purpose, named variants, markup and interaction; apply only to the declared variant. |
-| [Pinned original implementation](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Tabs.md#reference-implementation) | Source fixtures and code decisions reverse-engineered into the outcomes above. Preserve this revision when comparing or restoring examples. |
-| [Component Semantics Contract](../Component%20Semantics%20Contract.md#contract-template) | Record a durable shared expectation before coding. |
-| [links](https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-a-element) · [focus and tabindex](https://html.spec.whatwg.org/multipage/interaction.html#the-tabindex-attribute) · [ARIA tab behaviour](https://www.w3.org/WAI/ARIA/apg/patterns/tabs/) | Current web semantics and pattern interpretation. Check the exact section when implementing. |
-| [Guide-specific QA matrix](../testing-matrix/Design%20Patterns.md#design-patterns-testing-matrix) and [canonical ID definitions](../testing-matrix/Canonical%20References.md) | Find the Tabs row, applicable canonical checks and test procedure links. |
-| [ACT applicability review](../qa/Review.md#contradictions-and-applicability) and [matrix gaps](../testing-matrix/Review.md#coverage-gaps) | Resolve conflicts and keep WCAG, pattern expectations and usability evidence distinct. |
-| [Guide checks](../Tabs.md#testing-approach-and-act-scripts) and [supplied ACT-style cases](../qa/supplied/tabs.md#act-test-cases) | Manual procedures and variant checks. |
-| [ACT bc4a75](../qa/w3c-act/bc4a75.md) · [ACT 4e8ab6](../qa/w3c-act/4e8ab6.md) · [ACT 6cfa84](../qa/w3c-act/6cfa84.md) | Run only where the rule’s actual applicability matches. Preserve each rule’s status and record the exact assertion. |
+| [Owning guide, recommended behaviour](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Tabs.md#recommended-behaviour) | Which focus, feedback and recovery decisions apply to this variant? |
+| [Original implementation](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Tabs.md#reference-implementation) | Which details belong to the illustrative markup? The supplied focus procedure expects focus in the panel. Applying it to standard tabs would make arrow exploration stop after activation. Use that procedure only for the existing panel-focus model. Standard horizontal tabs use Left and Right, vertical tabs Up and Down. Home and End are optional. Automatic activation needs confirmation with actual panel latency. |
+| [Contract template](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Component%20Semantics%20Contract.md#contract-template) | Which states, transitions and evidence fields must travel with the implementation? |
+| [Pinned matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/testing-matrix/Design%20Patterns.md#L21) | Which canonical IDs apply and which outcomes require the owning guide? |
+| [Client-side Routing](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Client-side%20Routing.md#back-and-forward) | Restore selection when browser history changes. |
+| [Progressive Enhancement](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Progressive%20Enhancement.md#implementation) | Choose when to replace ordinary links with widget semantics. |
+| [PRACTICE-KEY-01](https://github.com/Double-FW/QA_Accessibility_Testing/blob/9cddf3a1ed3def130ff78bcc4592d5cc49b0c2ca/Accessibility_ACT-Style_Test_System.md#L651) | Exercise the complete keyboard route. |
+| [PRACTICE-PE-01](https://github.com/Double-FW/QA_Accessibility_Testing/blob/9cddf3a1ed3def130ff78bcc4592d5cc49b0c2ca/Accessibility_ACT-Style_Test_System.md#L699) | Check the core task without enhancement. |
+| [ARIA required owned elements (bc4a75)](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/qa/w3c-act/bc4a75.md) | Formal W3C ACT rule, proposed in the baseline. Apply its applicability and expectation only to matching elements. |
+| [Element with role attribute has required states and properties (4e8ab6)](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/qa/w3c-act/4e8ab6.md) | Formal W3C ACT rule, proposed in the baseline. Apply its applicability and expectation only to matching elements. |
+| [Element with aria-hidden has no content in sequential focus navigation (6cfa84)](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/qa/w3c-act/6cfa84.md) | Formal W3C ACT rule, proposed in the baseline. Apply its applicability and expectation only to matching elements. |
+| [WHATWG HTML Living Standard](https://html.spec.whatwg.org/multipage/browsing-the-web.html#scroll-to-fragid) | Checked 28 November 2026. HTML fragment navigation. The tab keyboard model is a Cosmos choice based on APG. |
+| [APG tabs keyboard interaction](https://www.w3.org/WAI/ARIA/apg/patterns/tabs/) | Compare automatic and manual interaction when choosing the standard variant. |
 
-Apply imported Expectation 10 and any all-tabs-in-Tab-sequence steps only to the focus-moving variant. Expectation 15 describes the active content following the set, not relocating every panel in the DOM. Preserve the original scripts and their numbering. A review of selected/hidden states is shared evidence across the overlapping checks.
+## C. Verification plan
 
-## Verification and traceability
+Run each row from its Given state using its When action. Compare with the complete Then outcome. Record method and executor separately. Each row starts as **not run** for the host.
 
-T. The table names candidate agent checks. Tool or fixture availability determines what can be executed. Save the variant, fixture/build, browser or tool version, command, expected and observed outcome. Use the linked manual procedures for effects beyond the available automation.
+| Scenario | Existing coverage | Applicability and method | Expected result | Evidence |
+| --- | --- | --- | --- | --- |
+| TABS-P2-01 | CTL-167, CTL-169 | Automated. Run when an enhanced named tablist has two or more labelled tabs. | Only its associated labelled panel is exposed, only that tab is selected and the other panels and their controls leave the reading and tab sequences. | Browser assertion trace with before and after state. |
+| TABS-P2-02 | PRACTICE-KEY-01 | Automated. Run when focus has entered a standard manual tablist on its selected tab. | Focus wraps to the first tab, selection waits for activation and focus stays on that tab. | Browser assertion trace with before and after state. |
+| TABS-P2-03 | Cosmos standard tabs | Human judgement. Run when a standard automatically activated tablist has immediate panels. | Selection follows focus and the matching content appears without interrupting exploration. | Participant or tester observation, task result and supported environment. |
+| TABS-P2-04 | Cosmos standard tabs | Automated. Run when a vertical tablist exposes vertical orientation. | Focus wraps in the corresponding direction under the declared activation policy. | Browser assertion trace with before and after state. |
+| TABS-P2-05 | PRACTICE-KEY-01 | Automated. Run when manual arrow navigation has left focus on an unselected tab. | Tab reaches the active panel start or its first meaningful control and reverse entry returns to the selected tab. | Browser assertion trace with before and after state. |
+| TABS-P2-06 | Supplied Test Case 1 | Automated. Run when an existing panel-focus variant exposes each tab in the Tab sequence. | Focus moves to its named panel outside the tab sequence, tab continues into or after the content and shift+tab from the panel returns to the list. | Browser assertion trace with before and after state. |
+| TABS-P2-07 | CTL-168, PRACTICE-PE-01 | Automated. Run when scripts are blocked or enhancement fails before initialisation. | All headed sections remain visible and each link reaches its destination without tab roles. | Browser assertion trace with before and after state. |
+| TABS-P2-08 | Cosmos direct links | Automated. Run when a URL identifies a panel or a descendant in it. | The matching panel opens before its target is reached, on fresh load an unrelated fragment keeps its own destination and an unmatched target leaves the first panel selected. | Browser assertion trace with before and after state. |
+| TABS-P2-09 | Cosmos history check | Automated. Run when selection updates history and the initial URL has no fragment. | One back restores the default panel, forward restores the selected panel and focus remains usable even if its former panel closes. | Browser assertion trace with before and after state. |
+| TABS-P2-10 | CTL-004, Supplied Test Cases 4 and 5 | Human judgement. Run when focus and selection can occupy different tabs. | Labels remain readable, focus and selection distinguishable and the visible orientation matches the keyboard commands. | Participant or tester observation, task result and supported environment. |
 
-| Outcome | Source checks | Agent evidence and limits |
-| --- | --- | --- |
-| TAB-01 | T1–T3; supplied E1/E5/E12/E15 and cases 1/2/3; CTL-167/169; ACT bc4a75/4e8ab6/6cfa84 as applicable | Assert names, roles, relationships, state, DOM order, pointer and touch activation; confirm actual browse behaviour manually |
-| TAB-02 | T5; supplied 1 variant subset; CTL-061/091/157 | Record active element, roving tabindex, wrap and selected panel |
-| TAB-03 | T5; CTL-157/169 | Record focus and selection together; manually assess delay if relevant |
-| TAB-04 | T6; supplied E10 and cases 1/2; CTL-061/091 | Exercise actual tab order and programmatic focus |
-| TAB-05 | T7; supplied 7; CTL-168 | Load with scripts blocked and with simulated failed initialization |
-| TAB-06 | T8–T9; Cosmos behaviour | Drive navigation across fragment, unrelated fragment and initial URLs |
-| TAB-07 | T4/T10; supplied E3/E4 and cases 1/4/5; CTL-095 | Browser inputs and layout signals; human visual and voice checks |
+Use the [manual procedures](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/qa/supplied/tabs.md) to assess panel discovery by speech, screen reader browsing, forced colours and layout. Apply panel-focus expectations only to the maintained variant. These are Cosmos or supplied checks. The proposed W3C ACT rules above cover narrower element-level expectations.
 
-[Manual checks in the owning guide](../Tabs.md#testing-approach-and-act-scripts) · [Supplied ACT-style manual procedures](../qa/supplied/tabs.md#act-test-cases)
+## D. Definition of done
+
+Accept a variant when the rendered contract matches every applicable transition, the host tests pass and the human evaluations record successful task completion. Record build, input, browser, device, assistive technology, observed outcome and evidence per scenario. Give a reason for every not applicable or not run result. A fail needs correction and retest. An applicable not run result leaves acceptance open.
+
+Confirm the chosen keyboard model with real panel content, history integration and real latency for automatic activation. Ask a person using a supported screen reader to find a panel and return.
+
+TABS-HISTORY-11 uses the Cosmos direct-link procedure. Record the selected tab and fragment destination before and after following the link.

@@ -11,7 +11,7 @@ description: "Help people reach support, know who owns the next step and recover
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -41,7 +41,12 @@ Track whether the receiving team or service took ownership. If a transfer fails,
 
 Show how to follow up when the issue remains unresolved. Let the person use their existing reference and provide a route that remains usable if the original channel or account is unavailable. Escalation works when a named team can act on the request and the person can tell where responsibility sits.
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Support, Escalation and Handoffs from the prompt and acceptance scenarios](build-patterns/Support%2C%20Escalation%20and%20Handoffs.md).
+
 
 ### Worked example
 

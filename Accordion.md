@@ -11,7 +11,7 @@ description: "Help people find and expand relevant sections on the same page."
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -49,7 +49,12 @@ For an independent group with many items, consider offering ‘Expand all’ and
 
 If a URL fragment targets content within a collapsed panel, reveal the containing panel on direct entry and when the fragment changes. For an enhanced accordion that manages fragment navigation, let people continue reading at the target. When moving focus to a non-interactive target is needed, use `tabindex="-1"` so it stays out of the ordinary tab order. Preserve the normal tab stop of a target that is already interactive.
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Accordion from the prompt and acceptance scenarios](build-patterns/Accordion.md).
+
 
 <span id="implementation"></span>
 
@@ -59,19 +64,7 @@ Build on the [native disclosure example](Disclosure.md#native-html) when the bro
 
 This HTML example starts with both panels closed and needs no script or stylesheet. Remove the shared `name` attributes for independent panels.
 
-```html
-<section aria-labelledby="delivery-accordion-title">
-  <h2 id="delivery-accordion-title">Ordering and delivery</h2>
-  <details name="ordering-information">
-    <summary>When will my order arrive?</summary>
-    <p>Standard delivery takes three to five working days.</p>
-  </details>
-  <details name="ordering-information">
-    <summary>Can I change my delivery address?</summary>
-    <p>You can change your address before submitting the order.</p>
-  </details>
-</section>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Accordion.md#L62-L74)
 
 ### Custom HTML
 

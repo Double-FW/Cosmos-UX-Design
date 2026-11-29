@@ -11,7 +11,7 @@ description: "Let people reveal long content and resume reading at the point whe
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -43,64 +43,18 @@ When the user expands the preview, reveal the remainder, update the button’s e
 
 When the user collapses the preview, keep focus on the same button. Hide the continuation marker and remainder, and update the button label and expanded state. Leave the preview and surrounding content available.
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Expandable Content Previews from the prompt and acceptance scenarios](build-patterns/Expandable%20Content%20Previews.md).
+
 
 <span id="implementation"></span>
 
 The example uses a fixed content boundary and needs no application framework or network request. Place the fragment inside the page’s main content. The rest of the guide starts visible and the button starts hidden. When the script is available, it installs the handler before collapsing the remainder.
 
-```html
-<article>
-  <h2>Walking route guide</h2>
-  <p>The route starts beside the station and follows the river.</p>
-
-  <div id="route-remainder">
-    <p id="route-continuation" tabindex="-1" hidden>Continue reading</p>
-    <p>After the footbridge, follow the path towards the park entrance.</p>
-    <h3>Returning to the station</h3>
-    <p>Follow the marked path back from the park.</p>
-  </div>
-
-  <button type="button" id="route-preview-button"
-          aria-controls="route-remainder" hidden>Show full route guide</button>
-</article>
-
-<style>
-  #route-continuation:focus {
-    outline: 2px solid currentColor;
-    outline-offset: 2px;
-  }
-</style>
-
-<script>
-  const previewButton = document.getElementById('route-preview-button');
-  const remainder = document.getElementById('route-remainder');
-  const continuation = document.getElementById('route-continuation');
-
-  function setPreviewExpanded(expanded) {
-    remainder.hidden = !expanded;
-    continuation.hidden = !expanded;
-    previewButton.setAttribute('aria-expanded', String(expanded));
-    previewButton.textContent = expanded
-      ? 'Show less of the route guide'
-      : 'Show full route guide';
-  }
-
-  previewButton.addEventListener('click', () => {
-    const expanded = previewButton.getAttribute('aria-expanded') === 'true';
-    if (expanded) {
-      previewButton.focus();
-    }
-    setPreviewExpanded(!expanded);
-    if (!expanded) {
-      continuation.focus();
-    }
-  });
-
-  setPreviewExpanded(false);
-  previewButton.hidden = false;
-</script>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Expandable%20Content%20Previews.md#L52-L103)
 
 ### Boundaries that change with layout
 

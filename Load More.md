@@ -11,7 +11,7 @@ description: "Help people request another batch of results and continue from whe
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -51,7 +51,12 @@ Use a named navigation landmark for pagination. Mark the current page with `aria
 4. On failure, leave previous results and their order intact. Explain that the next batch could not load and let people retry or follow a working pagination link. A failed request should leave the next page available.
 5. When there are no more results, say so and remove the unavailable action. If the button still has focus and there is no new batch marker, move focus to the end-of-results message before removing the button. Keep the rest of the page reachable.
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Load More from the prompt and acceptance scenarios](build-patterns/Load%20More.md).
+
 
 <span id="implementation"></span>
 
@@ -59,33 +64,13 @@ Use a named navigation landmark for pagination. Mark the current page with `aria
 
 This fragment shows the first results page. The server renders the initial results, the correct current-page marker and the pagination URLs. Replace the sample routes and query parameters with working ones.
 
-```html
-<ul id="results">
-  <li><a href="/routes/riverside">Riverside walk</a></li>
-  <li><a href="/routes/woodland">Woodland walk</a></li>
-</ul>
-
-<p id="results-status" role="status"></p>
-<button type="button" id="load-results" hidden>Load more results</button>
-
-<nav aria-label="Results pages" id="results-pagination">
-  <a href="/routes?q=walking&amp;page=1" aria-current="page">Page 1</a>
-  <a href="/routes?q=walking&amp;page=2">Page 2</a>
-  <a href="/routes?q=walking&amp;page=2">Next page</a>
-</nav>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Load%20More.md#L62-L76)
 
 Reveal the enhancement button only after the request and response handlers are ready. If the enhancement replaces the pagination controls, retain a working route to the next page for recovery. Keep the status region available to assistive technology before writing to it.
 
 Insert the new batch immediately before the status and controls. For example, the next batch can use this structure. Use the actual range and choose a heading level that fits the results section.
 
-```html
-<h2 tabindex="-1">Results 3 to 4</h2>
-<ul>
-  <li><a href="/routes/park">Park loop</a></li>
-  <li><a href="/routes/hill">Hill walk</a></li>
-</ul>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Load%20More.md#L82-L88)
 
 ## Testing Approach and ACT Scripts
 

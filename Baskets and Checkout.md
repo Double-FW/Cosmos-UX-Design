@@ -11,7 +11,7 @@ description: "Help people review what they intend to buy, correct it and complet
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -57,61 +57,24 @@ If payment opens another service, explain the transition and keep the basket rec
 
 Explain the actual result. Give a confirmed order a reference, a summary and the next step. Distinguish payment that failed from a payment whose outcome is still unknown. If the answer is unknown, let people check the existing order before asking them to pay again. The service should recognise retries and prevent duplicate orders or charges. Preserve the basket and valid checkout details when people go back or return after interruption, subject to the service’s retention rules. See [Saving and Resuming a Task](Saving%20and%20Resuming%20a%20Task.md).
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Baskets and Checkout from the prompt and acceptance scenarios](build-patterns/Baskets%20and%20Checkout.md).
+
 
 ### Edit a basket item
 
 This vanilla HTML fragment shows a server-rendered basket with one item. Replace the sample routes and item identifier with service values, and include the service’s request verification fields. The server validates quantity and availability, recalculates the price and returns the updated basket or an error with the entered values preserved. Use separate submit actions for update and removal. The form and review link work without JavaScript once connected to those routes.
 
-```html
-<h1>Your basket</h1>
-
-<section aria-labelledby="mug-heading">
-  <h2 id="mug-heading">Travel mug</h2>
-  <p>£12 each</p>
-  <form method="post" action="/basket/items/travel-mug">
-    <label for="mug-quantity">Quantity of Travel mug</label>
-    <input id="mug-quantity" name="quantity" type="number"
-      min="1" step="1" value="2" required>
-    <button type="submit" name="action" value="update">
-      Update Travel mug quantity
-    </button>
-    <button type="submit" name="action" value="remove" formnovalidate>
-      Remove Travel mug
-    </button>
-  </form>
-</section>
-
-<h2>Basket summary</h2>
-<dl>
-  <dt>Items subtotal</dt><dd>£24</dd>
-  <dt>Delivery</dt><dd>Calculated when you choose a delivery option</dd>
-</dl>
-<p><a href="/checkout/delivery">Continue to delivery options</a></p>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Baskets%20and%20Checkout.md#L66-L91)
 
 ### Review the order before payment
 
 This fragment shows the next relevant step after delivery has been chosen. Render the total and commitment text from the same server-side order record. Replace the example routes and review identifier. Add the service’s request verification fields. The payment handler verifies that the reviewed order still matches the current order and prevents duplicate commitments. Only render the final button at the step where it actually places the order.
 
-```html
-<h1>Review your order</h1>
-<p>2 × Travel mug</p>
-
-<dl>
-  <dt>Items</dt><dd>£24</dd>
-  <dt>Standard delivery</dt><dd>£4, within three to five working days</dd>
-  <dt>Total including delivery</dt><dd>£28</dd>
-</dl>
-
-<p><a href="/basket">Change basket items</a></p>
-<p><a href="/checkout/delivery">Change delivery option</a></p>
-
-<form method="post" action="/checkout/place-order">
-  <input type="hidden" name="review" value="example-review-id">
-  <button type="submit">Place order and pay £28</button>
-</form>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Baskets%20and%20Checkout.md#L97-L114)
 
 ## Testing Approach and ACT Scripts
 

@@ -1,105 +1,121 @@
----
-title: "Build authentication"
-description: "Standalone build brief, behaviour scenarios, retrieval pack and verification routes for authentication."
-document_type: "pattern_build_specification"
-language: "en-GB"
-pattern: "authentication"
-status: "pilot"
----
+# Build Authentication
 
-# Build authentication
+## A. Standalone build prompt
 
-## Standalone build prompt
+Prove access, recover when a method fails and return to the authorised task. Agree enrolment, sign-in, additional verification, session expiry, recovery and sign-out with the identity owner. Confirm approved methods, assurance, devices, third-party returns, retained work, supported password managers and no-script route. Use fictitious accounts in tests.
 
-Implement the selected web variant in the host’s framework, design system and brand. Use the existing host primitives where their rendered HTML and behaviour satisfy the outcomes below. Use semantic HTML, native controls and token-driven presentation. In the absence of a host, build a plain HTML fixture with an explicitly simulated service. Ask only for missing input that prevents useful work.
+The example suggests an email address and sample routes. The host owns its identifier and endpoints. Use username, current-password, new-password and one-time-code tokens for their respective purposes. Use numeric inputmode only for digits-only text codes. WCAG 2.2 SC 3.3.8 applies at each authentication step. Document the applicable alternative, assistance mechanism or specified exception. A passkey is a recommendation conditional on assurance, platform and recovery.
 
-- Record the selected variant, user task, scope, the host stack, design tokens and supported browsers, devices, input modes and assistive technologies. Mark unresolved dependencies and assumptions.
-- Consult the current WHATWG HTML Living Standard for the relevant elements and attributes. Record the section and date consulted in the handover. [forms](https://html.spec.whatwg.org/multipage/forms.html#the-form-element) · [autocomplete](https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#autofill) · [input modes](https://html.spec.whatwg.org/multipage/interaction.html#input-modalities:-the-inputmode-attribute)
-- Before implementation, create or update a versioned [Component Semantics Contract](../Component%20Semantics%20Contract.md) for the selected variant. Record elements, names, roles, relationships, initial and reachable states, focus, announcements, fallback and check IDs. Preserve this record for future changes. Update the contract when implementation or verification changes what is supported.
-- Deliver the implementation, semantics contract and verification results keyed by scenario ID. Apply every scenario whose preconditions match the selected variant. Use **pass**, **fail**, **not applicable**, **not run** or **cannot tell**, with evidence or reasons. Treat the [QA test matrix](../testing-matrix/README.md) as the source crosswalk. It is not a substitute for evidence from the rendered product.
-
-Build only the web interface and approved integration for the declared journey: enrolment, sign-in, verification, recovery, session return and sign-out where in scope. Ask for the approved identity provider or service contract, allowed methods, recovery paths, retention policy and safe test fixtures when they materially block implementation. Without them deliver a clearly labelled UI fixture with deterministic simulated responses. Never use real credentials or replace backend identity decisions. Use a native labelled form with explicit submit, appropriate autocomplete tokens for username, current and new passwords, and one-time code; permit paste and password managers. Mask passwords by default and give an optional non-submit toggle a name describing its next action. Restore masking on submit and when the page returns through browser history if the visibility enhancement is enabled. Use a single text input for codes, with numeric input mode only for digits-only codes. Provide accessible error, resend and alternative routes and task return after successful verification. Use WCAG 2.2 SC 3.3.8 at every applicable step: offer a route that avoids the cognitive test, provide an assisting mechanism or document an applicable exception. Treat security assurance as a service-owner review. Use authorised synthetic fixtures only.
-
-## Gherkin acceptance outcomes
-
-The block is a portable feature specification. To run it in a BDD runner, bind the steps to host fixtures and assertions. For agent execution without a BDD runner, perform the actions and capture the same evidence against each scenario ID.
+Use native HTML where it supplies the behaviour. Use host components and brand tokens where they preserve these outcomes. Before coding, copy the [Cosmos semantics contract template](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Component%20Semantics%20Contract.md#contract-template) for each materially different variant. Record names, roles, states, relationships, focus, keyboard commands, feedback, fallback, recovery and the supported environments. Mark unresolved host decisions. Deliver the implementation, the contract reconciled against the rendered interface, and evidence against the [Authentication matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/testing-matrix/Design%20Patterns.md#L38). Accept each applicable scenario only with observed evidence. Record pass, fail, not applicable or not run and explain exclusions and gaps.
 
 ```gherkin
-Feature: Accessible authentication
-  Build the variant declared in the build brief.
-  Evaluate conditional scenarios only where their Given conditions apply.
+Feature: Authentication
 
-  @AUTH-01
-  Scenario: Labels and assisted entry support authentication
-    Given a supported password sign-in or password creation form
-    When the person completes the form with keyboard, paste, autofill or a supported password manager
-    Then visible labels and computed names identify the fields, autocomplete serves the declared purpose and submission occurs only on explicit activation
+  Scenario: AUTH-P2-01 — The person uses a password manager or pastes credentials and submits
+    Given the sign-in form offers a labelled identifier and initially masked password
+    When the person uses a password manager or pastes credentials and submits
+    Then assisted entry works and an approved sign-in proceeds without forced recall or transcription
 
-  @AUTH-02
-  Scenario: Password visibility is reversible
-    Given a masked password form with a visibility control
-    When the person toggles visibility with keyboard input and then submits or returns through browser history
-    Then toggling preserves the value and focus, changes the action name and does not submit the form, and the password is masked again on submission or page return
+  Scenario: AUTH-P2-02 — The person activates Show password then Hide password by keyboard
+    Given a visibility button is available beside a filled masked password
+    When the person activates Show password then Hide password by keyboard
+    Then masking and the next-action name change together, the value survives and focus stays on the button
 
-  @AUTH-03
-  Scenario: Verification accepts a complete code and supports expiry recovery
-    Given a verification form with a digits-only test code starting with zero
-    When the person pastes the complete code, then encounters a simulated expiry and requests another
-    Then the full text including the leading zero is retained, the feedback explains the next action and resend does not demand unrelated input
+  Scenario: AUTH-P2-03 — The person pastes a complete code beginning with zero
+    Given a single labelled text field requests a one-time code
+    When the person pastes a complete code beginning with zero
+    Then the entire code including the zero remains available for submission
 
-  @AUTH-04
-  Scenario: The user can recover when a method is unavailable
-    Given an offered verification method that can be cancelled or is unavailable
-    When the person cancels or attempts to continue without the usual authenticator
-    Then an approved alternative or recovery route is reachable and each in-scope authentication step avoids a cognitive test, offers assistance or has a documented applicable exception
+  Scenario: AUTH-P2-04 — The person submits it and requests a replacement
+    Given a code sent to the indicated destination has expired
+    When the person submits it and requests a replacement
+    Then feedback explains expiry and the reachable resend route lets them continue without repeating unrelated details
 
-  @AUTH-05
-  Scenario: Failure gives a usable next step
-    Given a supported sign-in, reset or provider-return failure using approved synthetic responses
-    When the person reaches the failure and follows feedback
-    Then they can reach the stated retry or recovery route, errors identify what can be corrected and messaging does not disclose account state
+  Scenario: AUTH-P2-05 — The person submits the form
+    Given a required field is empty or the identity service declines sign-in
+    When the person submits the form
+    Then a field error identifies what to correct, while a service refusal gives an actionable form-level message without revealing account state
 
-  @AUTH-06
-  Scenario: Reauthentication restores eligible work
-    Given an authorised task with progress eligible for retention
-    When the session expires and the person reauthenticates
-    Then they can tell what was retained and resume the authorised task with eligible progress intact and credentials excluded from drafts
+  Scenario: AUTH-P2-06 — They request recovery for a known and an unknown identifier in separate test runs
+    Given the customer cannot use their normal authenticator
+    When they request recovery for a known and an unknown identifier in separate test runs
+    Then both receive consistent public responses and an eligible customer can complete the approved recovery route without sharing secrets with support
 
-  @AUTH-07
-  Scenario: Authentication remains usable under display changes and lost enhancement
-    Given an authentication route with its approved fallback
-    When the person enlarges text, narrows the viewport, uses forced colours or blocks scripts in separate runs
-    Then fields, errors and focus remain usable and the baseline or an accessible alternative remains available
+  Scenario: AUTH-P2-07 — The person cancels the platform prompt or lacks their usual device
+    Given the service offers passkey enrolment or sign-in
+    When the person cancels the platform prompt or lacks their usual device
+    Then they return to an identifiable step with an approved usable alternative
+
+  Scenario: AUTH-P2-08 — The provider returns an error or the person cancels
+    Given sign-in delegates verification to another provider
+    When the provider returns an error or the person cancels
+    Then the service identifies the current step and offers a reachable retry or alternative
+
+  Scenario: AUTH-P2-09 — They encounter the warning and then reauthenticate after expiry
+    Given the person has eligible unfinished work in an expiring session
+    When they encounter the warning and then reauthenticate after expiry
+    Then they understand the available time and retained work and return to the authorised task with eligible progress and no credentials saved in the draft
+
+  Scenario: AUTH-P2-10 — They follow the baseline form or offered accessible sign-in route
+    Given the person needs sign-in with scripts blocked
+    When they follow the baseline form or offered accessible sign-in route
+    Then they can authenticate and return to the intended task
+
+  Scenario: AUTH-P2-11 — A person enrols using a supported method and later signs out
+    Given the service offers enrolment and sign-out
+    When a person enrols using a supported method and later signs out
+    Then they can identify completion at each step and protected content requires fresh authorisation after sign-out
+
+  Scenario: AUTH-P2-12 — The person enlarges text, narrows the viewport and enables forced colours in separate runs
+    Given a sign-in error appears beside the form
+    When the person enlarges text, narrows the viewport and enables forced colours in separate runs
+    Then the error, next step and focused control remain readable and reachable
 ```
 
-## Retrieval pack
+Scenario IDs map to the following checks in scenario order. AUTH-P2-01 → CTL-118, CTL-134 · AUTH-P2-02 → Authentication check 1 · AUTH-P2-03 → CTL-116, Authentication check 2 · AUTH-P2-04 → Authentication check 2 · AUTH-P2-05 → PRACTICE-FORM-02 · AUTH-P2-06 → Authentication check 4 · AUTH-P2-07 → Authentication check 3 · AUTH-P2-08 → Authentication check 4 · AUTH-P2-09 → CTL-197, CTL-198, CTL-199 · AUTH-P2-10 → Authentication check 6 · AUTH-P2-11 → PRACTICE-MULTI-01 · AUTH-P2-12 → Authentication check 6.
 
-| Retrieve | Use it for |
+## B. Retrieval pack
+
+| Retrieve | Question or decision |
 | --- | --- |
-| [Owning pattern guide](../Authentication.md) | Purpose, named variants, markup and interaction; apply only to the declared variant. |
-| [Pinned original implementation](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Authentication.md#reference-implementation) | Source fixtures and code decisions reverse-engineered into the outcomes above. Preserve this revision when comparing or restoring examples. |
-| [Component Semantics Contract](../Component%20Semantics%20Contract.md#contract-template) | Record a durable shared expectation before coding. |
-| [forms](https://html.spec.whatwg.org/multipage/forms.html#the-form-element) · [autocomplete](https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#autofill) · [input modes](https://html.spec.whatwg.org/multipage/interaction.html#input-modalities:-the-inputmode-attribute) | Current web semantics and pattern interpretation. Check the exact section when implementing. |
-| [Guide-specific QA matrix](../testing-matrix/Design%20Patterns.md#design-patterns-testing-matrix) and [canonical ID definitions](../testing-matrix/Canonical%20References.md) | Find the Authentication row, applicable canonical checks and test procedure links. |
-| [ACT applicability review](../qa/Review.md#contradictions-and-applicability) and [matrix gaps](../testing-matrix/Review.md#coverage-gaps) | Resolve conflicts and keep WCAG, pattern expectations and usability evidence distinct. |
-| [Guide checks](../Authentication.md#testing-approach-and-act-scripts) | Manual procedures and variant checks. |
-| [ACT e086e5](../qa/w3c-act/e086e5.md) · [ACT 73f2c2](../qa/w3c-act/73f2c2.md) · [ACT 97a4e1](../qa/w3c-act/97a4e1.md) | Run only where the rule’s actual applicability matches. Preserve each rule’s status and record the exact assertion. |
-| [WCAG 2.2 SC 3.3.8](https://www.w3.org/TR/WCAG22/#accessible-authentication-minimum) and [Forms error guidance](../Forms.md#error-messages) | Evaluate the complete journey and field-specific recovery separately. |
+| [Owning guide, recommended behaviour](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Authentication.md#recommended-behaviour) | Which focus, feedback and recovery decisions apply to this variant? |
+| [Original implementation](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Authentication.md#reference-implementation) | Which details belong to the illustrative markup? The example suggests an email address and sample routes. The host owns its identifier and endpoints. Use username, current-password, new-password and one-time-code tokens for their respective purposes. Use numeric inputmode only for digits-only text codes. WCAG 2.2 SC 3.3.8 applies at each authentication step. Document the applicable alternative, assistance mechanism or specified exception. A passkey is a recommendation conditional on assurance, platform and recovery. |
+| [Contract template](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Component%20Semantics%20Contract.md#contract-template) | Which states, transitions and evidence fields must travel with the implementation? |
+| [Pinned matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/testing-matrix/Design%20Patterns.md#L38) | Which canonical IDs apply and which outcomes require the owning guide? |
+| [HTML Form Elements](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/HTML%20Form%20Elements.md#input-purpose-and-autofill) | Select the correct credential token. |
+| [Forms](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Forms.md#error-messages) | Route a correctable field error to its field. |
+| [Saving and Resuming a Task](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Saving%20and%20Resuming%20a%20Task.md#return-and-reauthenticate) | Decide which task data may survive expiry. |
+| [PRACTICE-FORM-02](https://github.com/Double-FW/QA_Accessibility_Testing/blob/9cddf3a1ed3def130ff78bcc4592d5cc49b0c2ca/Accessibility_ACT-Style_Test_System.md#L603) | Assess correction after invalid submission. |
+| [PRACTICE-MULTI-01](https://github.com/Double-FW/QA_Accessibility_Testing/blob/9cddf3a1ed3def130ff78bcc4592d5cc49b0c2ca/Accessibility_ACT-Style_Test_System.md#L687) | Compare task completion across input modes. |
+| [Form field has non-empty accessible name (e086e5)](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/qa/w3c-act/e086e5.md) | Formal W3C ACT rule, proposed in the baseline. Apply its applicability and expectation only to matching elements. |
+| [Autocomplete attribute has valid value (73f2c2)](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/qa/w3c-act/73f2c2.md) | Formal W3C ACT rule, proposed in the baseline. Apply its applicability and expectation only to matching elements. |
+| [Button has non-empty accessible name (97a4e1)](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/qa/w3c-act/97a4e1.md) | Formal W3C ACT rule, proposed in the baseline. Apply its applicability and expectation only to matching elements. |
+| [WHATWG HTML Living Standard](https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#autofill) | Checked 28 November 2026. Autofill field names and their purposes. A valid token alone cannot demonstrate password-manager interoperability. |
+| [WCAG 2.2 SC 3.3.8](https://www.w3.org/TR/WCAG22/#accessible-authentication-minimum) | Assess every authentication step including a delegated step against the criterion and exceptions. |
 
-There is no supplied Authentication-specific ACT suite or canonical matrix relationship for SC 3.3.8. Use the owning guide and the normative criterion. ACT rules cover naming and token semantics, while the journey checks depend on an authorised identity integration. Approve assurance, service response handling and credential protection with the service owner.
+## C. Verification plan
 
-## Verification and traceability
+Run each row from its Given state using its When action. Compare with the complete Then outcome. Record method and executor separately. Each row starts as **not run** for the host.
 
-A. The table names candidate agent checks. Tool or fixture availability determines what can be executed. Save the variant, fixture/build, browser or tool version, command, expected and observed outcome. Use the linked manual procedures for effects beyond the available automation.
+| Scenario | Existing coverage | Applicability and method | Expected result | Evidence |
+| --- | --- | --- | --- | --- |
+| AUTH-P2-01 | CTL-118, CTL-134 | Human judgement. Run when the sign-in form offers a labelled identifier and initially masked password. | Assisted entry works and an approved sign-in proceeds without forced recall or transcription. | Participant or tester observation, task result and supported environment. |
+| AUTH-P2-02 | Authentication check 1 | Automated. Run when a visibility button is available beside a filled masked password. | Masking and the next-action name change together, the value survives and focus stays on the button. | Browser assertion trace with before and after state. |
+| AUTH-P2-03 | CTL-116, Authentication check 2 | Automated. Run when a single labelled text field requests a one-time code. | The entire code including the zero remains available for submission. | Browser assertion trace with before and after state. |
+| AUTH-P2-04 | Authentication check 2 | Agent-assisted. Run when a code sent to the indicated destination has expired. | Feedback explains expiry and the reachable resend route lets them continue without repeating unrelated details. | Redacted step trace, environment and service-owner review. |
+| AUTH-P2-05 | PRACTICE-FORM-02 | Automated. Run when a required field is empty or the identity service declines sign-in. | A field error identifies what to correct, while a service refusal gives an actionable form-level message without revealing account state. | Browser assertion trace with before and after state. |
+| AUTH-P2-06 | Authentication check 4 | Agent-assisted. Run when the customer cannot use their normal authenticator. | Both receive consistent public responses and an eligible customer can complete the approved recovery route without sharing secrets with support. | Redacted step trace, environment and service-owner review. |
+| AUTH-P2-07 | Authentication check 3 | Human judgement. Run when the service offers passkey enrolment or sign-in. | They return to an identifiable step with an approved usable alternative. | Participant or tester observation, task result and supported environment. |
+| AUTH-P2-08 | Authentication check 4 | Agent-assisted. Run when sign-in delegates verification to another provider. | The service identifies the current step and offers a reachable retry or alternative. | Redacted step trace, environment and service-owner review. |
+| AUTH-P2-09 | CTL-197, CTL-198, CTL-199 | Human judgement. Run when the person has eligible unfinished work in an expiring session. | They understand the available time and retained work and return to the authorised task with eligible progress and no credentials saved in the draft. | Participant or tester observation, task result and supported environment. |
+| AUTH-P2-10 | Authentication check 6 | Agent-assisted. Run when the person needs sign-in with scripts blocked. | They can authenticate and return to the intended task. | Redacted step trace, environment and service-owner review. |
+| AUTH-P2-11 | PRACTICE-MULTI-01 | Agent-assisted. Run when the service offers enrolment and sign-out. | They can identify completion at each step and protected content requires fresh authorisation after sign-out. | Redacted step trace, environment and service-owner review. |
+| AUTH-P2-12 | Authentication check 6 | Human judgement. Run when a sign-in error appears beside the form. | The error, next step and focused control remain readable and reachable. | Participant or tester observation, task result and supported environment. |
 
-| Outcome | Source checks | Agent evidence and limits |
-| --- | --- | --- |
-| AUTH-01 | A1; ACT e086e5/73f2c2/97a4e1; CTL-072/118; SC 3.3.8 | Assert accessible names, tokens, paste and submit; verify real autofill and password managers separately |
-| AUTH-02 | A1; password fixture; ACT 97a4e1 | Assert type, accessible name, value, focus and submit count |
-| AUTH-03 | A2; code fixture; ACT e086e5/73f2c2; CTL-126 | Assert input value, attributes, explicit submit and fixture expiry/resend handling |
-| AUTH-04 | A3; SC 3.3.8 | Exercise fixture routing; verify actual platform prompts, supported methods and criterion exceptions with direct evidence |
-| AUTH-05 | A4; CTL-126; PRACTICE-FORM-02 | Check fixture message, links, state and associations; human review of service behaviour and recovery |
-| AUTH-06 | A5; CTL-129/198/199; Cosmos journey | Exercise synthetic state and destination; require real integration evidence for session and retention behaviour |
-| AUTH-07 | A6; password fixture; PRACTICE-FORM-01 | Check browser layout and baseline button/form semantics; human visual and assistive technology confirmation |
+Use the [manual procedures](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Authentication.md#testing-approach-and-act-scripts) to assess real assisted entry, platform cancellation, lost-device recovery and return to the task. The matrix has no dedicated end-to-end test for authenticator enrolment and sign-out. These are Cosmos or supplied checks. The proposed W3C ACT rules above cover narrower element-level expectations.
 
-[Manual checks in the owning guide](../Authentication.md#testing-approach-and-act-scripts). Use approved service fixtures and supported password managers, assistive technology and authenticators.
+## D. Definition of done
+
+Accept a variant when the rendered contract matches every applicable transition, the host tests pass and the human evaluations record successful task completion. Record build, input, browser, device, assistive technology, observed outcome and evidence per scenario. Give a reason for every not applicable or not run result. A fail needs correction and retest. An applicable not run result leaves acceptance open.
+
+Use approved test accounts for provider returns, recovery, session expiry and server-side sign-out. Retain redacted evidence. Ask people to complete recovery without their usual device and explain what happened to their work.

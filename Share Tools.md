@@ -11,7 +11,7 @@ description: "Help people share a page through a service or copy its link."
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -51,7 +51,12 @@ Provide a visible, labelled, read-only field containing the page address you int
 
 If you add a ‘Copy link’ button, copy only when someone activates it, and keep focus on the button. Confirm success in visible text only after the copy operation succeeds. If it fails, explain how to select and copy the link manually. Make both messages available without moving focus by following the [persistent inline feedback guidance](Notifications%20and%20Status%20Messages.md#persistent-inline-feedback).
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Share Tools from the prompt and acceptance scenarios](build-patterns/Share%20Tools.md).
+
 
 <span id="implementation"></span>
 
@@ -59,26 +64,7 @@ If you add a ‘Copy link’ button, copy only when someone activates it, and ke
 
 This example shows an always-visible group and a skip destination. Replace the sample address with the page’s shareable URL and generate the email link with that address URL-encoded in the message body. The native link and selectable field work without scripts.
 
-```html
-<aside aria-labelledby="share-heading">
-  <h2 id="share-heading">Share this guide</h2>
-  <a href="#related-heading">Skip sharing</a>
-
-  <ul>
-    <li>
-      <a href="mailto:?body=https%3A%2F%2Fexample.org%2Fguides%2Frepairs">
-        Share by email
-      </a>
-    </li>
-  </ul>
-
-  <label for="share-address">Link to this guide</label>
-  <input id="share-address" type="text"
-    value="https://example.org/guides/repairs" readonly>
-</aside>
-
-<h2 id="related-heading" tabindex="-1">Related guidance</h2>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Share%20Tools.md#L62-L81)
 
 Keep the links and field available until any panel enhancement works. If you add a copy button, reveal it only after its action has been set up. Keep the read-only field available if clipboard access fails or scripts are blocked. See [Progressive Enhancement](Progressive%20Enhancement.md).
 

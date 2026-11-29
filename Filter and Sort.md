@@ -11,7 +11,7 @@ description: "Help people narrow a set of results and choose the order they appe
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -47,7 +47,12 @@ Show the updated results, including an explanation when no items match and a way
 
 Use [Disclosure](Disclosure.md) for a control labelled ‘More filters’ or similarly specific wording. Keep focus on the button when it opens. Put the overflow links immediately after it so the first revealed link is next in the Tab sequence. When the list closes, its links leave keyboard and screen reader navigation. If dismissal starts from inside the panel, return focus to the trigger before hiding it.
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Filter and Sort from the prompt and acceptance scenarios](build-patterns/Filter%20and%20Sort.md).
+
 
 <span id="implementation"></span>
 
@@ -55,30 +60,7 @@ Use [Disclosure](Disclosure.md) for a control labelled ‘More filters’ or sim
 
 This fragment shows the results page for the selected ‘Articles’ filter with ‘Relevance’ sorting. The host service supplies the sample results routes, recognises the query parameters and renders the current states. The links work without an enhancement script.
 
-```html
-<nav aria-labelledby="filter-label">
-  <p id="filter-label">Filter by content type</p>
-  <ul>
-    <li><a href="/search?q=walking&amp;sort=relevance">All types</a></li>
-    <li>
-      <a href="/search?q=walking&amp;type=article&amp;sort=relevance"
-         aria-current="page">Articles</a>
-    </li>
-    <li><a href="/search?q=walking&amp;type=video&amp;sort=relevance">Videos</a></li>
-  </ul>
-</nav>
-
-<nav aria-labelledby="sort-label">
-  <p id="sort-label">Sort by</p>
-  <ul>
-    <li>
-      <a href="/search?q=walking&amp;type=article&amp;sort=relevance"
-         aria-current="page">Relevance</a>
-    </li>
-    <li><a href="/search?q=walking&amp;type=article&amp;sort=newest">Newest first</a></li>
-  </ul>
-</nav>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Filter%20and%20Sort.md#L58-L81)
 
 ### Enhancing a narrow layout
 

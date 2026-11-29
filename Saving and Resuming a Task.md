@@ -11,7 +11,7 @@ description: "Help people pause a task, recover their work and find the next act
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -59,7 +59,12 @@ Distinguish session expiry from draft expiry. Explain what remains, what was los
 
 If another tab or device has changed the draft, identify the newer state and offer a way to review or reconcile the difference. Keep recoverable work where the service can safely retain it. Require an explicit choice before replacing a newer draft with older conflicting work.
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Saving and Resuming a Task from the prompt and acceptance scenarios](build-patterns/Saving%20and%20Resuming%20a%20Task.md).
+
 
 <span id="implementation"></span>
 

@@ -1,0 +1,114 @@
+---
+title: "Build Modal Dialogs"
+description: "Specify and verify the Modal Dialogs pattern in the host interface."
+---
+
+# Build Modal Dialogs
+
+## Standalone build prompt
+
+Build Modal Dialogs to manage focus, dismissal and return when a task requires a dialog. <span id="modal-dialog"></span>
+
+Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [QA matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/testing-matrix/Design%20Patterns.md#L25) to select additional checks.
+
+```gherkin
+Feature: Modal Dialogs
+
+  @MODAL-DIALOGS-01
+  Scenario: Before opening, the dialog is hidden visually and from assistive technology
+    Given the host offers the applicable Modal Dialogs variant
+    When the page loads
+    Then the dialog is absent visually and from the accessibility tree.
+
+  @MODAL-DIALOGS-02
+  Scenario: The trigger has a clear name and works with the keyboard
+    Given the host offers the applicable Modal Dialogs variant
+    When the person opens the dialog
+    Then focus moves to a useful element inside the named dialog and its role is exposed.
+
+  @MODAL-DIALOGS-03
+  Scenario: Tab and Shift+Tab can reach all relevant modal controls without moving focus onto the underlying page
+    Given the host offers the applicable Modal Dialogs variant
+    When the person tabs through its controls
+    Then Tab and Shift+Tab stay inside the dialog and the underlying page is unavailable to pointer and screen reader navigation.
+
+  @MODAL-DIALOGS-04
+  Scenario: A visible backdrop or equivalent treatment indicates that the underlying page is inactive
+    Given the host offers the applicable Modal Dialogs variant
+    When the person scrolls within the dialog
+    Then the underlying page remains visibly inactive and scrolling keeps the dialog usable.
+
+  @MODAL-DIALOGS-05
+  Scenario: The content and controls remain usable when text is resized and at narrow widths
+    Given the host offers the applicable Modal Dialogs variant
+    When the person enlarges the text
+    Then the content and controls remain reachable at the supported text sizes and widths.
+
+  @MODAL-DIALOGS-06
+  Scenario: The visible close or cancel control closes the modal
+    Given the host offers the applicable Modal Dialogs variant
+    When the person attempts dismissal
+    Then the close control works and Escape and outside activation follow the declared dismissal policy.
+
+  @MODAL-DIALOGS-07
+  Scenario: After closing, the underlying page is usable again and focus returns to the trigger or the next logical location
+    Given the host offers the applicable Modal Dialogs variant
+    When the dialog closes
+    Then the underlying page is usable and focus returns to the trigger or the documented continuation.
+
+  @MODAL-DIALOGS-08
+  Scenario: With the enhancement script blocked, verify that the user can reach any essential information or action by the documented fallback
+    Given the host offers the applicable Modal Dialogs variant
+    When the person blocks scripts
+    Then the essential information or action remains reachable through the fallback.
+
+  @MODAL-DIALOGS-09
+  Scenario: Open the dialog from a control midway through a page
+    Given the host offers the applicable Modal Dialogs variant
+    When the person opens the dialog midway through a task
+    Then focus enters the dialog and the person can identify the decision.
+
+  @MODAL-DIALOGS-10
+  Scenario: Check initial focus, read the heading and choices, cancel, and resume at the trigger
+    Given the host offers the applicable Modal Dialogs variant
+    When the person cancels the decision
+    Then the dialog closes and focus returns to the trigger with the original task available.
+
+  @MODAL-DIALOGS-11
+  Scenario: If a choice leads to another page, check that it is a link and opens the intended destination
+    Given the host offers the applicable Modal Dialogs variant
+    When the person activates a choice
+    Then a navigation choice opens its named destination and an in-place action completes its stated operation.
+```
+
+## Retrieval pack
+
+- [Markup](../Modal%20Dialogs.md#recommended-markup) — which structure and relationships does the variant need?
+- [Layout](../Modal%20Dialogs.md#recommended-layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Modal%20Dialogs.md#recommended-behaviour) — which transitions apply to this host?
+- [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Modal%20Dialogs.md#reference-implementation) — inspect dependencies and starting state when translating the example.
+- [Sources](../Modal%20Dialogs.md#sources) — check the scope of each technical claim.
+
+### Variant and interaction decisions
+
+- [Managing focus](../Modal%20Dialogs.md#managing-focus)
+- [Dismissal](../Modal%20Dialogs.md#dismissal)
+- [Interrupting a task](../Modal%20Dialogs.md#interrupting-a-task)
+
+## Verification and acceptance
+
+Verify naming, initial focus, background inertness, Escape, close and return. Use CHAIN-01 only for an existing chain. Automated checks can collect Inert state and keyboard focus boundaries. For agent-assisted review retain before and after observations. Human judgement: Can the person understand the decision, cancel or complete it, and resume?
+
+- `MODAL-DIALOGS-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Modal%20Dialogs.md#L125)
+- `MODAL-DIALOGS-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Modal%20Dialogs.md#L126)
+- `MODAL-DIALOGS-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Modal%20Dialogs.md#L127)
+- `MODAL-DIALOGS-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Modal%20Dialogs.md#L128)
+- `MODAL-DIALOGS-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Modal%20Dialogs.md#L129)
+- `MODAL-DIALOGS-06` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Modal%20Dialogs.md#L130)
+- `MODAL-DIALOGS-07` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Modal%20Dialogs.md#L131)
+- `MODAL-DIALOGS-08` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Modal%20Dialogs.md#L132)
+- `MODAL-DIALOGS-09` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Modal%20Dialogs.md#L142)
+- `MODAL-DIALOGS-10` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Modal%20Dialogs.md#L143)
+- `MODAL-DIALOGS-11` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Modal%20Dialogs.md#L144)
+
+Use the [manual and ACT procedures](../Modal%20Dialogs.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable or not run for each outcome, with environment and evidence.

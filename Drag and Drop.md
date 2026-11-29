@@ -11,7 +11,7 @@ description: "Help people move, reorder or drop items with controls they can use
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -60,82 +60,18 @@ If the move saves remotely, distinguish pending, accepted and failed states. Aft
 
 Use native controls as the baseline and add drag only when the enhancement is ready. Where ordering is essential to the service, provide server-backed move actions or a working alternative if JavaScript is blocked. A file chooser should remain available when a drop area cannot initialise. See [Progressive Enhancement](Progressive%20Enhancement.md).
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Drag and Drop from the prompt and acceptance scenarios](build-patterns/Drag%20and%20Drop.md).
+
 
 ### Reorder a list without dragging
 
 This vanilla HTML and JavaScript example shows the controls that make a reorder available without dragging. The order is local and resets on reload. The list stays readable when scripts are blocked. Use a server-backed equivalent for required editing. If you add a drag handle, route a valid drop through the same ordering and feedback logic.
 
-```html
-<!doctype html>
-<html lang="en-GB">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Reorder review tasks</title>
-<style>
-  #review-tasks button { margin: 0.25rem; }
-  #review-tasks [aria-disabled="true"] { border-style: dashed; }
-  #review-tasks button:focus-visible {
-    outline: 2px solid currentColor;
-    outline-offset: 2px;
-  }
-</style>
-
-<h1>Review tasks</h1>
-<ol id="review-tasks">
-  <li><span>Check content</span></li>
-  <li><span>Accessibility review</span></li>
-  <li><span>Publish</span></li>
-</ol>
-<p id="move-result" role="status"></p>
-
-<script>
-  const list = document.getElementById('review-tasks');
-  const result = document.getElementById('move-result');
-
-  function updateButtons() {
-    const items = [...list.children];
-    items.forEach((item, index) => {
-      item.querySelector('[data-direction="up"]')
-        .setAttribute('aria-disabled', String(index === 0));
-      item.querySelector('[data-direction="down"]')
-        .setAttribute('aria-disabled', String(index === items.length - 1));
-    });
-  }
-
-  for (const item of list.children) {
-    const name = item.querySelector('span').textContent;
-    for (const direction of ['up', 'down']) {
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.dataset.direction = direction;
-      button.textContent = 'Move ' + name + ' ' + direction;
-
-      button.addEventListener('click', () => {
-        const neighbour = direction === 'up'
-          ? item.previousElementSibling : item.nextElementSibling;
-        if (!neighbour) return;
-
-        const hadFocus = document.activeElement === button;
-        if (direction === 'up') {
-          list.insertBefore(item, neighbour);
-        } else {
-          list.insertBefore(item, neighbour.nextElementSibling);
-        }
-
-        updateButtons();
-        if (hadFocus) button.focus();
-        const position = [...list.children].indexOf(item) + 1;
-        result.textContent = name + ' moved to position ' + position +
-          ' of ' + list.children.length + '.';
-      });
-
-      item.append(button);
-    }
-  }
-  updateButtons();
-</script>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Drag%20and%20Drop.md#L69-L138)
 
 At a boundary, an unavailable button stays focusable and exposes `aria-disabled="true"`. The handler also guards against activation. This lets someone keep their place after a move and choose the opposite direction. A production design should give this state a clear visual treatment.
 

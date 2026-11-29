@@ -11,7 +11,7 @@ description: "Help people browse slides or scrolling content and distinguish tho
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -65,7 +65,12 @@ Keep automatic advance off by default. If people can start it, put a visible Sta
 
 WCAG 2.2 [2.2.2 Pause, Stop, Hide](https://www.w3.org/TR/WCAG22/#pause-stop-hide) (Level A) applies to non-essential automatic movement presented alongside other content when it lasts more than five seconds. For non-essential automatic updates presented alongside other content, provide a way to pause, stop, hide or control update frequency. That clause has no five-second threshold. Follow [Motion and Animation](Motion%20and%20Animation.md) for the related motion guidance.
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Carousels and Sliders from the prompt and acceptance scenarios](build-patterns/Carousels%20and%20Sliders.md).
+
 
 <span id="implementation"></span>
 
@@ -73,62 +78,7 @@ WCAG 2.2 [2.2.2 Pause, Stop, Hide](https://www.w3.org/TR/WCAG22/#pause-stop-hide
 
 This example shows one slide at a time, with no rotation or animation. All content starts visible. The script sets up the buttons before hiding inactive slides. The enhanced set uses a named group. Use a landmark instead when the carousel is important enough to be an entry in the page’s landmark list. When using `aria-roledescription`, localise ‘carousel’ and ‘slide’, retain the underlying roles and test how the names and roles are presented.
 
-```html
-<div id="plant-steps">
-  <h2 id="plant-steps-title">Planting steps</h2>
-  <div data-controls hidden>
-    <button type="button" data-previous>Previous slide</button>
-    <button type="button" data-next>Next slide</button>
-  </div>
-  <p role="status" data-position></p>
-
-  <div data-slide>
-    <h3 id="prepare-title">Prepare the pot</h3>
-    <p>Fill it with damp compost.</p>
-  </div>
-  <div data-slide>
-    <h3 id="sow-title">Sow the seeds</h3>
-    <p>Follow the spacing on the seed packet.</p>
-  </div>
-</div>
-
-<script>
-  const carousel = document.getElementById('plant-steps');
-  const previous = carousel.querySelector('[data-previous]');
-  const next = carousel.querySelector('[data-next]');
-  const slides = Array.from(carousel.querySelectorAll('[data-slide]'));
-  const position = carousel.querySelector('[data-position]');
-  let current = 0;
-
-  function showSlide(index) {
-    current = index;
-    slides.forEach((slide, i) => {
-      slide.hidden = i !== current;
-    });
-    previous.setAttribute('aria-disabled', String(current === 0));
-    next.setAttribute('aria-disabled', String(current === slides.length - 1));
-    position.textContent = 'Slide ' + (current + 1) + ' of ' + slides.length;
-  }
-
-  previous.addEventListener('click', () => {
-    if (current > 0) showSlide(current - 1);
-  });
-  next.addEventListener('click', () => {
-    if (current < slides.length - 1) showSlide(current + 1);
-  });
-
-  carousel.setAttribute('role', 'group');
-  carousel.setAttribute('aria-labelledby', 'plant-steps-title');
-  carousel.setAttribute('aria-roledescription', 'carousel');
-  slides.forEach(slide => {
-    slide.setAttribute('role', 'group');
-    slide.setAttribute('aria-labelledby', slide.querySelector('h3').id);
-    slide.setAttribute('aria-roledescription', 'slide');
-  });
-  showSlide(0);
-  carousel.querySelector('[data-controls]').hidden = false;
-</script>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Carousels%20and%20Sliders.md#L76-L131)
 
 In production, style the unavailable buttons so their condition is visible alongside their focus indicator. If content depends on find-in-page or direct links, test whether people can find hidden items and consider providing a visible index or a ‘View all’ route. See [Progressive Enhancement](Progressive%20Enhancement.md).
 

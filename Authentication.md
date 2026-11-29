@@ -5,6 +5,8 @@ description: "Help people sign in, verify their identity and recover access with
 
 # Authentication
 
+Prove access, recover when a method fails and return to the authorised task. Agree enrolment, sign-in, additional verification, session expiry, recovery and sign-out with the identity owner. Confirm approved methods, assurance, devices, third-party returns, retained work, supported password managers and no-script route. Use fictitious accounts in tests.
+
 ## Contents
 
 - [Introduction](#introduction)
@@ -52,19 +54,14 @@ Keep the approved recovery route accessible if a customer loses their usual auth
 
 If sign-in expires, explain what happened and what work is still available. Where permitted, return the person to the intended task after verifying access and preserve eligible progress. Keep credentials and one-time codes out of saved drafts. Apply the same checks to any identity provider or payment verification step. See [Saving and Resuming a Task](Saving%20and%20Resuming%20a%20Task.md#return-and-reauthenticate) and [Baskets and Checkout](Baskets%20and%20Checkout.md).
 
-## Build this pattern
-
 <span id="reference-implementation"></span>
 <span id="implementation"></span>
-
-Use the [standalone authentication build brief and Gherkin outcomes](build-patterns/Authentication.md) to choose a variant, write a component semantics contract and verify the implementation. The companion includes a retrieval pack, source-check mapping and manual test links.
-
-The [original reference implementation](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Authentication.md#reference-implementation) remains available at its source revision.
-
 <span id="sign-in-with-a-password"></span>
-- [Original sign in with a password example](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Authentication.md#sign-in-with-a-password)
 <span id="enter-a-digits-only-verification-code"></span>
-- [Original enter a digits only verification code example](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Authentication.md#enter-a-digits-only-verification-code)
+
+## Build this pattern
+
+[Build Authentication](build-patterns/Authentication.md) using the prompt, retrieval pack and verification plan. [Original examples at the pilot baseline](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Authentication.md#reference-implementation).
 
 ## Testing Approach and ACT Scripts
 

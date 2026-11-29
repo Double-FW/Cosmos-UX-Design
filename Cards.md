@@ -11,7 +11,7 @@ description: "Help people browse related items and use content and actions withi
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -45,7 +45,12 @@ Use [Disclosure](Disclosure.md) when readers can explore supplementary informati
 
 Use a modal dialog when a task needs the user’s attention and the underlying page must be inactive. Follow [Modal Dialogs](Modal%20Dialogs.md) for implementation, dismissal and focus restoration.
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Cards from the prompt and acceptance scenarios](build-patterns/Cards.md).
+
 
 <span id="implementation"></span>
 
@@ -53,29 +58,7 @@ Use a modal dialog when a task needs the user’s attention and the underlying p
 
 This HTML example shows a list with a linked headline and an in-place disclosure. It needs no script or stylesheet. Replace the sample routes with the destination URLs.
 
-```html
-<section aria-labelledby="walks-heading">
-  <h2 id="walks-heading">Local walks</h2>
-  <ul>
-    <li>
-      <h3><a href="/walks/woodland">Woodland walk</a></h3>
-      <p>A short loop through the woods.</p>
-      <details>
-        <summary>Route details for the woodland walk</summary>
-        <p>The path is uneven after the bridge.</p>
-      </details>
-    </li>
-    <li>
-      <h3><a href="/walks/riverside">Riverside walk</a></h3>
-      <p>A level route beside the river.</p>
-      <details>
-        <summary>Route details for the riverside walk</summary>
-        <p>There are benches along the path.</p>
-      </details>
-    </li>
-  </ul>
-</section>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Cards.md#L56-L78)
 
 ### Card content
 

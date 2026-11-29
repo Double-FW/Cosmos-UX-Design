@@ -11,7 +11,7 @@ description: "Help people compare values across rows and columns, including when
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -49,7 +49,12 @@ Put a native button in each sortable column header. Use the column label as part
 
 Choose an initial direction that fits the data. On a repeat activation of the same button, reverse the direction. Reorder complete rows and sort by the underlying number, date or text value where display formatting could give the wrong order. For example, compare the numeric values of ‘2’ and ‘10’ as numbers. Keep focus on the activated button so the user can check the result or change direction.
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Data Tables from the prompt and acceptance scenarios](build-patterns/Data%20Tables.md).
+
 
 <span id="implementation"></span>
 
@@ -59,39 +64,9 @@ Prefer native `table`, `tr`, `th` and `td` elements. Use `scope="col"` and `scop
 
 The example shows a read-only table with a keyboard-scrollable wrapper. It needs no script. Place it where the surrounding layout lets the wrapper shrink to the available width.
 
-```html
-<div class="table-scroll" role="group" aria-labelledby="collection-caption" tabindex="0">
-  <table>
-    <caption id="collection-caption">Collection times by location</caption>
-    <thead>
-      <tr>
-        <th scope="col">Location</th>
-        <th scope="col">Weekday collection</th>
-        <th scope="col">Weekend collection</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <th scope="row">Town hall</th>
-        <td>10:00</td>
-        <td>11:30</td>
-      </tr>
-      <tr>
-        <th scope="row">Community centre</th>
-        <td>09:30</td>
-        <td>12:00</td>
-      </tr>
-    </tbody>
-  </table>
-</div>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Data%20Tables.md#L62-L87)
 
-```css
-.table-scroll {
-  max-inline-size: 100%;
-  overflow-x: auto;
-}
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Data%20Tables.md#L89-L94)
 
 Keep the default focus outline or use the [focus indication guidance](Focus.md#focus-indication). If you enhance the wrapper with `ResizeObserver`, compare its scrollable width with its visible width as the wrapper or table changes size. Remove the extra tab stop when the whole table fits, without moving a person who is already using the wrapper. Restore the tab stop when overflow returns. Keep the keyboard-scrollable baseline if the enhancement is unavailable.
 
