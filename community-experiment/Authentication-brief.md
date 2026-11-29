@@ -6,7 +6,9 @@ Prove access, recover when a method fails and return to the authorised task. Agr
 
 The example suggests an email address and sample routes. The host owns its identifier and endpoints. Use username, current-password, new-password and one-time-code tokens for their respective purposes. Use numeric inputmode only for digits-only text codes. WCAG 2.2 SC 3.3.8 applies at each authentication step. Document the applicable alternative, assistance mechanism or specified exception. A passkey is a recommendation conditional on assurance, platform and recovery.
 
-Use native HTML where it supplies the behaviour. Use host components and brand tokens where they preserve these outcomes. Before coding, copy the [Cosmos semantics contract template](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Component%20Semantics%20Contract.md#contract-template) for each materially different variant. Record names, roles, states, relationships, focus, keyboard commands, feedback, fallback, recovery and the supported environments. Mark unresolved host decisions. Deliver the implementation, the contract reconciled against the rendered interface, and evidence against the [Authentication matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/testing-matrix/Design%20Patterns.md#L38). Accept each applicable scenario only with observed evidence. Record pass, fail, not applicable or not run and explain exclusions and gaps.
+Make the password visibility control a non-submit button (type="button") so toggling never submits the form. Restore masking when the form is submitted and when the person returns to the page through browser history, so a revealed password is not left exposed.
+
+Use native HTML where it supplies the behaviour. Use host components and brand tokens where they preserve these outcomes. Before coding, copy the [Cosmos semantics contract template](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Component%20Semantics%20Contract.md#contract-template) for each materially different variant. Record names, roles, states, relationships, focus, keyboard commands, feedback, fallback, recovery and the supported environments. Mark unresolved host decisions. Deliver the implementation, the contract reconciled against the rendered interface, and evidence against the [Authentication matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/testing-matrix/Design%20Patterns.md#L38). Accept each applicable scenario only with observed evidence. Record pass, fail, not applicable, not run or cannot tell and explain exclusions and gaps.
 
 ```gherkin
 Feature: Authentication
@@ -70,6 +72,16 @@ Feature: Authentication
     Given a sign-in error appears beside the form
     When the person enlarges text, narrows the viewport and enables forced colours in separate runs
     Then the error, next step and focused control remain readable and reachable
+
+  Scenario: AUTH-P2-13 — The person activates the visibility button with Enter or Space
+    Given a visibility button is available beside a filled masked password
+    When the person activates the visibility button with Enter or Space
+    Then the password visibility changes and the form is not submitted
+
+  Scenario: AUTH-P2-14 — The person reveals the password, submits, then returns through browser history
+    Given a visibility button has revealed a password
+    When the person reveals the password, submits, then returns through browser history
+    Then the password is masked again after submission and when the page is restored
 ```
 
-Scenario IDs map to the following checks in scenario order. AUTH-P2-01 → CTL-118, CTL-134 · AUTH-P2-02 → Authentication check 1 · AUTH-P2-03 → CTL-116, Authentication check 2 · AUTH-P2-04 → Authentication check 2 · AUTH-P2-05 → PRACTICE-FORM-02 · AUTH-P2-06 → Authentication check 4 · AUTH-P2-07 → Authentication check 3 · AUTH-P2-08 → Authentication check 4 · AUTH-P2-09 → CTL-197, CTL-198, CTL-199 · AUTH-P2-10 → Authentication check 6 · AUTH-P2-11 → PRACTICE-MULTI-01 · AUTH-P2-12 → Authentication check 6.
+Scenario IDs map to the following checks in scenario order. AUTH-P2-01 → CTL-118, CTL-134 · AUTH-P2-02 → Authentication check 1 · AUTH-P2-03 → CTL-116, Authentication check 2 · AUTH-P2-04 → Authentication check 2 · AUTH-P2-05 → PRACTICE-FORM-02 · AUTH-P2-06 → Authentication check 4 · AUTH-P2-07 → Authentication check 3 · AUTH-P2-08 → Authentication check 4 · AUTH-P2-09 → CTL-197, CTL-198, CTL-199 · AUTH-P2-10 → Authentication check 6 · AUTH-P2-11 → PRACTICE-MULTI-01 · AUTH-P2-12 → Authentication check 6 · AUTH-P2-13 and AUTH-P2-14 → no existing canonical check; added to cover the toggle type and re-masking.
