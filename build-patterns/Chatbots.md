@@ -1,0 +1,73 @@
+---
+title: "Build Chatbots"
+description: "Specify and verify the Chatbots pattern in the host interface."
+---
+
+# Build Chatbots
+
+## Standalone build prompt
+
+Build Chatbots to conversation, announcements and alternative support. Use a chatbot to help people complete a defined task or find support. Tell people they are using an automated service, what it can help with and how to get help another way. Keep the alternative available before and during chat. Someone who cannot use the conversation, or whose question is outside its scope, still needs a route to complete the task. See Support, Escalation and Handoffs.
+
+Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [QA matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/testing-matrix/Design%20Patterns.md#L32) to select additional checks.
+
+```gherkin
+Feature: Chatbots
+
+  @CHATBOTS-01
+  Scenario: The launcher identifies chat and exposes its state
+    Given the host offers the applicable Chatbots variant
+    When the tester follows this procedure: Start with chat closed. Use Tab and a supported screen reader to find, open, navigate and close chat. In a separate run, block scripts.
+    Then The launcher identifies chat and exposes its state. Focus is usable after closing. Hidden controls are skipped and the alternative support route is available.
+
+  @CHATBOTS-02
+  Scenario: Enter allows a line break in the textarea and the message is sent only through the intended action
+    Given the host offers the applicable Chatbots variant
+    When the tester follows this procedure: Type multiple lines and send using the named button. Test any optional keyboard shortcut with input-method composition.
+    Then Enter allows a line break in the textarea and the message is sent only through the intended action. The composer has a clear name and remains usable.
+
+  @CHATBOTS-03
+  Scenario: The draft and reading location remain usable
+    Given the host offers the applicable Chatbots variant
+    When the tester follows this procedure: Send a message, begin a new draft or read earlier messages, then let the reply arrive. Repeat with streamed responses and rapid updates where offered.
+    Then The draft and reading location remain usable. Feedback identifies progress and completion without repeating the transcript or individual tokens. The latest reply and older messages can be reached on demand.
+
+  @CHATBOTS-04
+  Scenario: Stop prevents further output for the cancelled response
+    Given the host offers the applicable Chatbots variant
+    When the tester follows this procedure: Stop a pending response, retry after a failed request, and close and reopen with a draft.
+    Then Stop prevents further output for the cancelled response. Partial output is identified if retained. A retry does not duplicate an accepted message, and any draft loss is explained.
+
+  @CHATBOTS-05
+  Scenario: Chat and its support route stay operable
+    Given the host offers the applicable Chatbots variant
+    When the tester follows this procedure: Increase text size, then separately test a narrow viewport, forced colours and the touch keyboard. If the host uses a modal, test focus containment and return.
+    Then Chat and its support route stay operable. The composer and chat panel do not hide focused controls. The modal variant follows the Modal Dialogs checks.
+
+  @CHATBOTS-06
+  Scenario: The service explains the route and any wait or data transfer
+    Given the host offers the applicable Chatbots variant
+    When the tester follows this procedure: Ask a question outside the tool’s scope and follow the human support or alternative route. If handoff is offered, try accepting and declining the transfer.
+    Then The service explains the route and any wait or data transfer. People can continue safely in either case.
+```
+
+## Retrieval pack
+
+- [Markup](../Chatbots.md#recommended-markup) — which structure and relationships does the variant need?
+- [Layout](../Chatbots.md#recommended-layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Chatbots.md#recommended-behaviour) — which transitions apply to this host?
+- [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Chatbots.md#reference-implementation) — inspect dependencies and starting state when translating the example.
+- [Sources](../Chatbots.md#sources) — check the scope of each technical claim.
+
+## Verification and acceptance
+
+Send, stream, interrupt, retry and hand off and test focus, ordered transcript and useful announcements. Automated checks can collect Message order, retry state and focus. For agent-assisted review retain before and after observations. Human judgement: Can the person review answers and reach human help without restarting?
+
+- `CHATBOTS-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Chatbots.md#L194)
+- `CHATBOTS-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Chatbots.md#L195)
+- `CHATBOTS-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Chatbots.md#L196)
+- `CHATBOTS-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Chatbots.md#L197)
+- `CHATBOTS-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Chatbots.md#L198)
+- `CHATBOTS-06` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Chatbots.md#L199)
+
+Use the [manual and ACT procedures](../Chatbots.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable or not run for each outcome, with environment and evidence.

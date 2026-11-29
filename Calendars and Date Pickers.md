@@ -11,7 +11,7 @@ description: "Help people enter known dates, find available dates and review the
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -58,42 +58,24 @@ Separate moving through dates from selecting one. Apply the selected value on th
 
 Explain the time zone when dates are paired with times or a service deadline depends on it. Recheck availability when the person confirms. If a date becomes unavailable, keep other valid entries and help them choose again. For a date range, show both endpoints and any effect on availability or price before commitment. See [Informed Choice and Preferences](Informed%20Choice%20and%20Preferences.md#show-what-the-choice-means).
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Calendars and Date Pickers from the prompt and acceptance scenarios](build-patterns/Calendars%20and%20Date%20Pickers.md).
+
 
 ### Enter a date of birth
 
 This vanilla HTML fragment works without scripts. Put it inside the service form and validate the three fields together on the server. Adjust the order and example together for other locales.
 
-```html
-<fieldset aria-describedby="birth-date-hint">
-  <legend>What is your date of birth?</legend>
-  <p id="birth-date-hint">For example, 27 3 1985.</p>
-  <p><label for="birth-day">Day</label>
-    <input id="birth-day" name="birth-day" type="text"
-      inputmode="numeric" autocomplete="bday-day"></p>
-  <p><label for="birth-month">Month</label>
-    <input id="birth-month" name="birth-month" type="text"
-      inputmode="numeric" autocomplete="bday-month"></p>
-  <p><label for="birth-year">Year</label>
-    <input id="birth-year" name="birth-year" type="text"
-      inputmode="numeric" autocomplete="bday-year"></p>
-</fieldset>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Calendars%20and%20Date%20Pickers.md#L67-L81)
 
 ### Choose from available dates
 
 This server-rendered list works without JavaScript. Integrate it into a booking form and replace the illustrative options with current availability. If you add a calendar view, use the same date values and availability for both routes. Omit the group when there are no available dates and give a way to search another period.
 
-```html
-<fieldset>
-  <legend>Choose a collection date</legend>
-  <p><label><input type="radio" name="collection-date"
-    value="2027-03-01" required> Monday 1 March 2027</label></p>
-  <p><label><input type="radio" name="collection-date"
-    value="2027-03-03" required> Wednesday 3 March 2027</label></p>
-</fieldset>
-<button type="submit">Review collection date</button>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Calendars%20and%20Date%20Pickers.md#L87-L96)
 
 ## Testing Approach and ACT Scripts
 

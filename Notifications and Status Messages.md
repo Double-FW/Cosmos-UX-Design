@@ -11,7 +11,7 @@ description: "Give people feedback they can read at their own pace, act on and f
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -47,7 +47,12 @@ A toast appears briefly and may vanish before someone can find it, read it or re
 
 Review any time-limited prompt that pressures people to act or makes it harder to find a choice or material condition. See [Deceptive Patterns and Inclusive Experience Evaluation](https://github.com/Double-FW/Deceptive_Patterns_and-Inclusive_Experience_Evaluation).
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Notifications and Status Messages from the prompt and acceptance scenarios](build-patterns/Notifications%20and%20Status%20Messages.md).
+
 
 <span id="implementation"></span>
 
@@ -57,10 +62,7 @@ Place the message by the action or content it concerns. State the outcome and, i
 
 For a routine update, put an empty, visible `role="status"` container in the document before writing to it. The role provides a polite live region. Update its text when the outcome is known. Keep any recovery link or button nearby in the ordinary tab order. Reserve assertive announcements for genuinely urgent information.
 
-```html
-<button type="submit">Save preferences</button>
-<p id="preferences-status" role="status"></p>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Notifications%20and%20Status%20Messages.md#L60-L63)
 
 Place this fragment in the service’s form. After a successful save, the host writes ‘Your preferences were saved’ into the status region. If saving fails, show the failure and its recovery action instead. See [Dynamic Content](Dynamic%20Content.md#announcing-status-updates) for the update technique and [WCAG 2.2 4.1.3 Status Messages](https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html) (Level AA) for its scope.
 
@@ -83,25 +85,9 @@ When new items arrive in the background, keep the person’s current focus and r
 
 The first fragment belongs in the site header after the report has finished. The second belongs in the centre’s main content. The routes, identifier and time are illustrative. The host service provides the destinations and form handler, and uses the same stored read state to render the count and history. After a form submission without scripts, return to the centre with the updated entry.
 
-```html
-<a href="/notifications">Notifications (1 unread)</a>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Notifications%20and%20Status%20Messages.md#L86-L88)
 
-```html
-<main>
-  <h1>Notifications</h1>
-  <ul>
-    <li id="notice-report-42">
-      <h2>Your travel report is ready</h2>
-      <p>Unread · <time datetime="2026-06-09T10:15:00+01:00">9 June, 10:15</time></p>
-      <p><a href="/reports/42">Open your travel report</a></p>
-      <form action="/notifications/report-42/read" method="post">
-        <button type="submit">Mark report notification as read</button>
-      </form>
-    </li>
-  </ul>
-</main>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Notifications%20and%20Status%20Messages.md#L90-L104)
 
 After the change, show ‘Read’ in the entry and update the header count. When there are no unread notices, the link can read ‘Notifications’. The [notification tray design reference](https://design.visa.com/patterns/notification-tray/) gives examples of counts, timestamps and read actions.
 

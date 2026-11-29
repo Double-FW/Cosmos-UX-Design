@@ -11,7 +11,7 @@ description: "Display a rating or let people choose a value on a star scale."
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -60,50 +60,20 @@ Use native radio buttons in a `fieldset` with a `legend` for a short discrete sc
 
 Keep the rating value and selection understandable when images or styles are unavailable. If you add stars to the labels, keep their text and use graphics such as inline SVGs that can follow the surrounding colour. Let the native radio show its checked state or provide an equally clear shape or mark for the selected value. Keep that cue distinguishable from keyboard focus in light and dark themes and forced colours. See [Focus](Focus.md#focus-indication).
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Rating Stars from the prompt and acceptance scenarios](build-patterns/Rating%20Stars.md).
+
 
 ### Example implementation
 
 This example keeps labels and native radio buttons visible. It starts with no selection and needs no script. Replace the sample route with the service’s submission endpoint. The service validates the rating and shows the outcome.
 
-```html
-<form action="/reviews/rating" method="post">
-  <fieldset>
-    <legend>Your rating out of 5 (required)</legend>
-    <div class="rating-options">
-      <label class="rating-option"><input type="radio" name="rating" value="1" required> 1 star</label>
-      <label class="rating-option"><input type="radio" name="rating" value="2"> 2 stars</label>
-      <label class="rating-option"><input type="radio" name="rating" value="3"> 3 stars</label>
-      <label class="rating-option"><input type="radio" name="rating" value="4"> 4 stars</label>
-      <label class="rating-option"><input type="radio" name="rating" value="5"> 5 stars</label>
-    </div>
-  </fieldset>
-  <button type="submit">Submit rating</button>
-</form>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Rating%20Stars.md#L69-L83)
 
-```css
-.rating-options {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
-
-.rating-option {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.25rem;
-  box-sizing: border-box;
-  min-inline-size: 44px;
-  min-block-size: 44px;
-  padding-inline: 0.5em;
-}
-
-.rating-option:focus-within {
-  outline: 2px solid currentColor;
-  outline-offset: 2px;
-}
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Rating%20Stars.md#L85-L106)
 
 ### Supporting internationalization
 

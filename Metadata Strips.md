@@ -11,7 +11,7 @@ description: "Present supporting content details such as publication time, sourc
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -39,7 +39,12 @@ Use spacing or a decorative border to separate entries. Avoid adding separator c
 
 Most details are static. Where a value links somewhere, give the link wording that identifies its destination. Keep it distinguishable without colour, for example with an underline. If a link opens a new tab, give people advance notice. See [Anchors and Links](Anchors%20and%20Links.md#new-tabs) for new-tab behaviour and [Colour, Contrast and Meaning](Colour%2C%20Contrast%20and%20Meaning.md) for visual cues.
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Metadata Strips from the prompt and acceptance scenarios](build-patterns/Metadata%20Strips.md).
+
 
 <span id="implementation"></span>
 
@@ -49,16 +54,7 @@ Use an unordered list for a set of short details. Use a description list for exp
 
 This fragment shows three details for a recording. The date and destination are illustrative. Replace them with the content’s actual publication date and category URL. The example needs no script or stylesheet.
 
-```html
-<dl>
-  <dt>Published</dt>
-  <dd><time datetime="2026-06-09">9 June 2026</time></dd>
-  <dt>Duration</dt>
-  <dd><time datetime="PT4M">4 minutes</time></dd>
-  <dt>Category</dt>
-  <dd><a href="/topics/local-travel">Local travel</a></dd>
-</dl>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Metadata%20Strips.md#L52-L61)
 
 ### Compact variants
 

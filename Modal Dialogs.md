@@ -11,7 +11,7 @@ description: "A guide to making accessible modal dialogs."
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -60,61 +60,18 @@ Use an action dialog when someone needs to make a decision before continuing the
 
 Use a heading that identifies the decision and label each action with its consequence. Preserve access to the underlying task after cancellation. Keep the boundary of the dialog and its controls visible in forced colours.
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Modal Dialogs from the prompt and acceptance scenarios](build-patterns/Modal%20Dialogs.md).
+
 
 ### Working with the native dialog HTML element
 
 The example is self-contained. The fallback link gives users an inline route to the same information when scripts or the native modal API are unavailable. In a real service, point the fallback at the information or task the user needs.
 
-```html
-<div>
-  <a id="help-fallback" href="#delivery-help">Delivery help</a>
-  <button id="open-delivery-dialog" type="button" hidden>Delivery help</button>
-
-  <dialog id="delivery-dialog" aria-labelledby="delivery-dialog-title" hidden>
-    <h2 id="delivery-dialog-title">Delivery help</h2>
-    <p>You can update delivery instructions before submitting your order.</p>
-    <form method="dialog">
-      <button type="submit" autofocus>Close</button>
-    </form>
-  </dialog>
-</div>
-
-<section id="delivery-help-inline" aria-labelledby="delivery-help">
-  <h2 id="delivery-help" tabindex="-1">Delivery help</h2>
-  <p>You can update delivery instructions before submitting your order.</p>
-</section>
-
-<style>
-  #delivery-dialog {
-    box-sizing: border-box;
-    max-inline-size: min(36rem, calc(100% - 2rem));
-    max-block-size: calc(100% - 2rem);
-    overflow: auto;
-    overflow-wrap: anywhere;
-  }
-
-  #delivery-dialog::backdrop {
-    background: rgb(0 0 0 / 65%);
-  }
-</style>
-
-<script>
-  const deliveryDialog = document.getElementById('delivery-dialog');
-  const openDeliveryDialog = document.getElementById('open-delivery-dialog');
-
-  if (typeof deliveryDialog.showModal === 'function') {
-    openDeliveryDialog.addEventListener('click', () => {
-      deliveryDialog.showModal();
-    });
-
-    deliveryDialog.hidden = false;
-    document.getElementById('delivery-help-inline').hidden = true;
-    document.getElementById('help-fallback').hidden = true;
-    openDeliveryDialog.hidden = false;
-  }
-</script>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Modal%20Dialogs.md#L69-L117)
 
 ## Testing Approach and ACT Scripts
 

@@ -11,7 +11,7 @@ description: "Let people open and dismiss supplementary information without leav
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -43,7 +43,12 @@ On opening, reveal the panel, update the expanded state and move focus to its Cl
 
 Close the panel when the user activates Close, presses Escape inside it or activates the opener again. Return focus to the opener if closing would hide the focused element. When someone tabs out or clicks another control, let them keep their new focus. If a click outside dismisses the panel and leaves no usable focus target, return focus to the opener.
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Information Panels from the prompt and acceptance scenarios](build-patterns/Information%20Panels.md).
+
 
 <span id="implementation"></span>
 
@@ -51,64 +56,7 @@ Build on [custom disclosure behaviour](Disclosure.md#custom-html). Use a native 
 
 This standalone example shows an in-flow panel so it works without positioning code. The information is readable at first. The script connects the actions before it hides the panel and reveals its trigger. Replace the sample link with the relevant service route.
 
-```html
-<div id="delivery-info">
-  <button type="button" id="delivery-trigger" aria-controls="delivery-panel" hidden>
-    Delivery details
-  </button>
-  <div id="delivery-panel" role="group" aria-labelledby="delivery-title">
-    <h2 id="delivery-title">Delivery details</h2>
-    <button type="button" id="delivery-close" hidden>Close delivery details</button>
-    <p>Standard delivery takes three to five working days.</p>
-    <a href="/delivery">View delivery options</a>
-  </div>
-</div>
-
-<script>
-  const deliveryInfo = document.getElementById('delivery-info');
-  const trigger = document.getElementById('delivery-trigger');
-  const panel = document.getElementById('delivery-panel');
-  const closeButton = document.getElementById('delivery-close');
-
-  function setPanelOpen(open, returnFocus = false) {
-    trigger.setAttribute('aria-expanded', String(open));
-    if (returnFocus) trigger.focus();
-    panel.hidden = !open;
-    if (open) closeButton.focus();
-  }
-
-  trigger.addEventListener('click', () => {
-    const opening = panel.hidden;
-    setPanelOpen(opening, !opening);
-  });
-  closeButton.addEventListener('click', () => setPanelOpen(false, true));
-
-  deliveryInfo.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && !panel.hidden) {
-      event.preventDefault();
-      setPanelOpen(false, true);
-    }
-  });
-
-  document.addEventListener('focusin', event => {
-    if (!panel.hidden && !deliveryInfo.contains(event.target)) {
-      setPanelOpen(false);
-    }
-  });
-
-  document.addEventListener('click', event => {
-    if (panel.hidden || deliveryInfo.contains(event.target)) return;
-
-    const active = document.activeElement;
-    const returnFocus = panel.contains(active) || active === document.body;
-    setPanelOpen(false, returnFocus);
-  });
-
-  setPanelOpen(false);
-  closeButton.hidden = false;
-  trigger.hidden = false;
-</script>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Information%20Panels.md#L54-L111)
 
 If you position the panel as an overlay, set a maximum width that accounts for page padding. Recheck the position after zoom or resize. If you add an arrow, make it decorative and test the appearance with forced colours. Avoid relying on a solid background or shadow alone to show the boundary.
 

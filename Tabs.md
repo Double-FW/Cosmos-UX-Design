@@ -56,7 +56,7 @@ If you maintain this variant, document it explicitly. Let people reach each tab 
 
 ### Direct links and browser history
 
-Start with in-page links to visible sections. Keep the same fragment IDs when enhancing those sections into panels. On first load, select the panel containing the fragment target, including a target inside a panel. Use the first panel when the URL has no matching target. Leave normal browser navigation intact for a fragment elsewhere on the page.
+Start with in-page links to visible sections. Keep the same fragment IDs when enhancing those sections into panels. On first load, select the panel containing the fragment target, including a target inside a panel. Use the first panel when the URL has no matching target. Leave normal browser navigation intact for a fragment elsewhere on the page. Following that link within the current page preserves the selected panel.
 
 If selection updates the URL, record a history entry only when the selected destination changes. Restore the appropriate panel on Back and Forward, including the default panel when returning to the initial URL without a fragment. Reveal a hidden panel before moving to a fragment inside it. Keep focus where it is if it remains usable. When a history change would hide the focused element, move focus to a sensible visible target, such as the newly selected tab. See [Client-side Routing](Client-side%20Routing.md#back-and-forward) for history across views.
 

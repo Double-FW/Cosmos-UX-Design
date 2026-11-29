@@ -11,7 +11,7 @@ description: "Help people use a panel at the edge of a page while keeping or pau
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -66,7 +66,12 @@ Prefer keeping the same interaction at different widths. A non-modal drawer can 
 
 Make opening and closing work without a swipe, drag, hover or click on the backdrop. Treat sliding as optional motion. Use [reduced motion preferences](Motion%20and%20Animation.md#reduced-motion-preferences) and keep focus visible during any transition. If scripts or enhancement are unavailable, keep the task reachable through visible content, a native disclosure or a working link. See [Progressive Enhancement](Progressive%20Enhancement.md).
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Drawer from the prompt and acceptance scenarios](build-patterns/Drawer.md).
+
 
 <span id="implementation"></span>
 
@@ -74,40 +79,7 @@ Make opening and closing work without a swipe, drag, hover or click on the backd
 
 This standalone example uses a native disclosure. At wider widths it sits beside the order summary. At narrow widths it falls below the summary. The summary control remains available and also closes the drawer. Native disclosure needs no script and keeps focus on its summary when toggled.
 
-```html
-<div class="order-layout">
-  <section aria-labelledby="order-heading">
-    <h2 id="order-heading">Order summary</h2>
-    <p>Your order has two items.</p>
-  </section>
-
-  <details class="order-drawer">
-    <summary>Delivery details</summary>
-    <p>Standard delivery takes three to five working days.</p>
-  </details>
-</div>
-
-<style>
-  .order-layout {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: start;
-    gap: 1rem;
-  }
-
-  .order-layout > section {
-    flex: 2 1 26rem;
-    min-inline-size: 0;
-  }
-
-  .order-drawer {
-    flex: 1 1 16rem;
-    min-inline-size: 0;
-    border: 1px solid currentColor;
-    padding: 1rem;
-  }
-</style>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Drawer.md#L77-L110)
 
 ### Modal implementation
 

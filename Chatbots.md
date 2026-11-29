@@ -11,7 +11,7 @@ description: "Help people start, read and control a text conversation and reach 
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
+- [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -48,136 +48,16 @@ If a response can be interrupted, offer ‘Stop generating’. Where you retain 
 
 Give concise replies and make next actions explicit. Identify whether a person will take over, when support is available and what information will be shared. Ask before transferring conversation details where handoff needs permission. Keep the alternative usable if chat fails or scripts are blocked. Use [Support, Escalation and Handoffs](Support%2C%20Escalation%20and%20Handoffs.md#carry-the-task-across-a-handoff) for the support journey. If the chatbot can perform consequential actions, show the details for review and obtain confirmation before acting.
 
-## Reference implementation
+<span id="reference-implementation"></span>
+
+## Build this pattern
+
+[Build Chatbots from the prompt and acceptance scenarios](build-patterns/Chatbots.md).
+
 
 This standalone fixture demonstrates an in-flow panel, labelled composer, controlled announcement, stop action and latest-reply link. Copy it into an HTML file to try it. It generates a fixed local reply and keeps messages and drafts in memory until reload. The support link points to a local example section. Replace that section with working support for a real service. Use the production checks below for transport failures, streaming and handoff.
 
-```html
-<!doctype html>
-<html lang="en-GB">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chat accessibility example</title>
-
-<style>
-  #chat-panel { max-inline-size: 42rem; overflow-wrap: anywhere; }
-  #chat-panel textarea { inline-size: 100%; box-sizing: border-box; }
-  #chat-panel :focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
-  #chat-panel [aria-disabled="true"] { border-style: dashed; }
-</style>
-
-<main>
-  <h1>Booking support</h1>
-  <p><a href="#other-support">View other ways to get help</a></p>
-  <button type="button" id="chat-open" aria-controls="chat-panel"
-    aria-expanded="false" hidden>Open booking chat</button>
-
-  <section id="chat-panel" aria-labelledby="chat-title" hidden>
-    <h2 id="chat-title">Booking chat</h2>
-    <p>Automated assistant for booking questions. This example uses fixed replies.</p>
-    <button type="button" id="chat-close">Close booking chat</button>
-    <h3 id="history" tabindex="-1">Conversation</h3>
-    <ol id="chat-history"></ol>
-    <p><a href="#history">Read conversation from the start</a></p>
-    <p><a id="chat-latest" hidden>Read latest reply</a></p>
-    <form id="chat-form">
-      <label for="chat-message">Your message</label>
-      <textarea id="chat-message" rows="3" required></textarea>
-      <button type="submit" id="chat-send">Send message</button>
-      <button type="button" id="chat-stop" aria-disabled="true">Stop generating</button>
-    </form>
-    <p id="chat-status" role="status"></p>
-  </section>
-
-  <section id="other-support" tabindex="-1">
-    <h2>Other ways to get help</h2>
-    <p>Example support route. In a live service, provide working contact options here.</p>
-  </section>
-</main>
-
-<script>
-  const byId = id => document.getElementById(id);
-  const opener = byId('chat-open');
-  const panel = byId('chat-panel');
-  const form = byId('chat-form');
-  const message = byId('chat-message');
-  const send = byId('chat-send');
-  const stop = byId('chat-stop');
-  const status = byId('chat-status');
-  const latest = byId('chat-latest');
-  let pending = null;
-  let messageNumber = 0;
-  let replyNumber = 0;
-
-  function addMessage(sender, content, replyId) {
-    const item = document.createElement('li');
-    const heading = document.createElement('h4');
-    heading.textContent = sender + ', message ' + (++messageNumber);
-    if (replyId) {
-      heading.id = replyId;
-      heading.tabIndex = -1;
-    }
-    const body = document.createElement('p');
-    body.textContent = content;
-    item.append(heading, body);
-    if (replyId) {
-      const back = document.createElement('a');
-      back.href = '#chat-message';
-      back.textContent = 'Back to your message';
-      item.append(back);
-    }
-    byId('chat-history').append(item);
-  }
-
-  function setBusy(busy, feedback) {
-    send.setAttribute('aria-disabled', String(busy));
-    stop.setAttribute('aria-disabled', String(!busy));
-    status.textContent = feedback;
-  }
-
-  opener.addEventListener('click', () => {
-    panel.hidden = !panel.hidden;
-    opener.setAttribute('aria-expanded', String(!panel.hidden));
-  });
-
-  byId('chat-close').addEventListener('click', () => {
-    opener.focus();
-    panel.hidden = true;
-    opener.setAttribute('aria-expanded', 'false');
-  });
-
-  form.addEventListener('submit', event => {
-    event.preventDefault();
-    if (pending !== null) return;
-    const text = message.value.trim();
-    if (!text) {
-      status.textContent = 'Enter a message to send.';
-      return;
-    }
-    addMessage('You', text);
-    message.value = '';
-    setBusy(true, 'Generating reply.');
-    pending = window.setTimeout(() => {
-      pending = null;
-      const replyId = 'chat-reply-' + (++replyNumber);
-      addMessage('Automated assistant',
-        'You can open your saved booking to check its collection time.', replyId);
-      latest.href = '#' + replyId;
-      latest.hidden = false;
-      setBusy(false, 'Reply ready. Use Read latest reply to find it.');
-    }, 1200);
-  });
-
-  stop.addEventListener('click', () => {
-    if (pending === null) return;
-    window.clearTimeout(pending);
-    pending = null;
-    setBusy(false, 'Generation stopped. Your conversation is still available.');
-  });
-
-  opener.hidden = false;
-</script>
-```
+[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Chatbots.md#L55-L180)
 
 The example announces status through a single region and leaves the transcript available through normal navigation. Render plain message text as text. If your product supports formatted replies, audit its renderer and let people use headings, lists, links and controls with the same semantics as on the rest of the site.
 
