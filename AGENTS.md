@@ -1,6 +1,6 @@
 ---
 title: "Cosmos agent instructions"
-description: "Operating guidance for AI agents using Cosmos to design accessible systems, patterns and journeys, integrate targeted QA, and carry out remediation."
+description: "Operating guidance for AI agents using Cosmos to design accessible systems, patterns and journeys, integrate targeted QA, carry out remediation and integrate human evidence into agent-led delivery."
 document_id: "cosmos-ux-design-agents"
 document_type: "repository_agent_instructions"
 schema_version: "1.0"
@@ -14,11 +14,11 @@ license: "MIT"
 license_file: "LICENSE"
 guide_index: {"patterns":"README.md#design-patterns","practices":"README.md#design-practices","shared_implementation":"README.md#shared-implementation-guidance"}
 audiences: ["design agents","engineering agents","research and service design agents","QA and remediation agents","human reviewers"]
-workflows: [{"id":"design_system","section":"build-a-ux-design-system","output":["inventory","dependency map","component contracts","adoption and verification plan"]},{"id":"design_pattern","section":"create-an-accessible-design-pattern","output":["design pattern guide","reference example","acceptance checks"]},{"id":"customer_journey","section":"design-an-inclusive-customer-journey","output":["journey and state map","access and recovery routes","outcome checks"]},{"id":"targeted_qa","section":"integrate-targeted-qa","output":["test crosswalk","executable procedures","coverage and evidence record"]},{"id":"remediation","section":"plan-and-execute-remediation","output":["finding and impact","scoped fix or implementation brief","retest and disposition"]}]
+workflows: [{"id":"design_system","section":"build-a-ux-design-system","output":["inventory","dependency map","component contracts","adoption and verification plan"]},{"id":"design_pattern","section":"create-an-accessible-design-pattern","output":["design pattern guide","build companion","acceptance checks"]},{"id":"agent_led_delivery","section":"integrate-cosmos-into-agent-led-delivery","output":["versioned delivery record","human verification handoffs","user evidence and decisions"]},{"id":"customer_journey","section":"design-an-inclusive-customer-journey","output":["journey and state map","access and recovery routes","outcome checks"]},{"id":"targeted_qa","section":"integrate-targeted-qa","output":["test crosswalk","executable procedures","coverage and evidence record"]},{"id":"remediation","section":"plan-and-execute-remediation","output":["finding and impact","scoped fix or implementation brief","retest and disposition"]}]
 task_inputs: ["user goal","host and delivery surface","scope and variants","existing guidance and implementation","supported inputs, browsers and assistive technologies","applicable baseline","available tools and test evidence","authorised actions"]
-evidence_states: ["pass","fail","not applicable","not run","cannot tell"]
+evidence_states: ["pass","fail","not applicable","not run","blocked","cannot tell"]
 evidence_reference_fields: ["source repository","path or rule URL","section or stable ID","revision or version","applicability"]
-authority_roles: {"cosmos":"Design intent and reference implementations","primary_standards":"Normative text for standards claims","qa_framework":"Canonical QA identifiers, mappings and evidence governance","product":"Confirmed requirements, support matrix and release decisions"}
+authority_roles: {"cosmos":"Design intent, build companions and pattern checks","primary_standards":"Normative text for standards claims","qa_framework":"Canonical QA identifiers, mappings and evidence governance","product":"Confirmed requirements, support matrix and release decisions"}
 tags: ["inclusive design","accessibility","design patterns","design practices","customer experience","quality assurance","remediation","agent retrieval"]
 ---
 
@@ -81,6 +81,43 @@ Use the primary standard for normative statements. Cite the edition, criterion o
 4. Build a test record with variant and applicability, fixture or route, starting state, method, actions, expected result, relevant environments, source and evidence to retain. Exercise real changes, for example open and close, error and correction, or expiry and return. Document keyboard, touch, pointer, speech input and assistive technology where relevant.
 5. Automate deterministic assertions such as control names, DOM states, focus and synchronised data. Use human review for meaning, logical order and practical recovery. Use real assistive technology for announcements and navigation. Where novice testers need guidance, give the supported screen reader's start steps, commands, exact action and observable result. Verify commands against the platform documentation. Use appropriately authorised user research for understanding and task outcomes.
 6. Treat local ACT-style scripts as pattern checks. Use published W3C ACT rules only where their applicability matches, retain their published status and link to the exact rule. Record exclusions and tool limitations. A successful scan, rule or isolated component test supports only the assertion and environment it covered.
+
+## Integrate Cosmos into agent-led delivery
+
+Use Cosmos as a versioned input to the host’s planning, implementation, QA and remediation processes. At intake, record the authorised actions, repository and environment, supported modes, decision owners and evidence available. Keep a delivery record that can pass between an orchestrator, specialist agents and people. Store it in the host’s existing issue, pipeline artefact or test system. Use the host’s access controls and link restricted evidence from records with comparable permissions.
+
+| Stage | Agent action and handoff |
+| --- | --- |
+| Intake and scope | Identify the user task, variants, failure and recovery states, and the impact of getting them wrong. Record the host baseline and pin the Cosmos and QA revisions. Ask the product or service owner for any decision that changes the task, policy, support scope or acceptable fallback. Continue with reversible assumptions where safe and record how they will be checked. |
+| Design and retrieval | Retrieve the owning guide, companion, relevant shared practices and test rows. Record why the chosen variant fits. Use the semantics contract and scenario IDs to define observable outcomes. Ask design or content reviewers to resolve competing interpretations where names, comprehension, consequences or interaction expectations change. |
+| Implementation | Use the approved host components and policies where they meet the contract. Build the variant in an authorised workspace. Inspect the rendered result, including composition with other patterns. Attach the diff or fixture, updated contract, source decisions and reproducible launch instructions for QA. |
+| Verification | Map each scenario to applicable local procedures, canonical IDs and ACT rules. Run deterministic assertions and preserve raw output. Send the remaining checks to a named tester, researcher or service owner with the route, starting state, actions, expected result and evidence required. |
+| Review and release | Verify the acceptance evidence against the exact build proposed for release. Bring unresolved failures, assumptions and missing evidence to the accountable release owner. Record the decision, rationale and any agreed follow-up. Carry failed outcomes into remediation with a retest path and close the loop with evidence. |
+
+### Decide where people enter the workflow
+
+Evaluate each material outcome before assigning a method. Identify the question, the evidence that answers it, the environment, the owner and the point in delivery when the answer is needed.
+
+| Signal | Route the work |
+| --- | --- |
+| The expected result is deterministic and the relevant state is reproducible | Run an automated assertion. Record the assertion, fixture, environment and observed result. Agent execution of a repeatable assertion is automated evidence. |
+| A tool can expose symptoms and the result depends on interpretation | Use agent-assisted inspection to surface the evidence. Ask a qualified reviewer to judge meaning, logical order, visual distinctions or practical recovery where needed. |
+| The claim concerns spoken feedback, reading navigation, speech commands, touch or magnification | Assign a human technical tester to use the relevant supported combination. Provide the starting state, commands, expected information or behaviour, and how to record it. Treat accessibility-tree inspection as evidence of exposed semantics. |
+| The claim concerns finding an action, understanding consequences, effort or completing a journey independently | Ask the research owner for relevant existing evidence, then plan a representative task with people who use the affected access methods where a gap remains. Define completion, assistance and recovery measures before the session. |
+| The outcome depends on provider behaviour, policy or a consequential product decision | Involve the accountable owner. Use a representative integration with authorised test accounts or controlled states where feasible. Record simulated outcomes as fixture evidence and track the live-service check separately. |
+
+### Use user evidence at the point of decision
+
+- **Scope and prioritise.** Use authorised research findings, support themes and aggregate journey data to identify affected tasks and plausible barriers. Record the source, dates, population, context and gaps. A drop-off trend can help choose which task to investigate. Observe the task or consult relevant research to establish why people stopped.
+- **Design and validate.** Use evidence from people with relevant access needs and preferences before settling a consequential interaction choice. Capture the question, agreed population and support needs. Record task completion, assistance and recovery separately from what participants report about effort or confidence. Document underrepresented routes or access methods.
+- **Monitor and remediate.** Compare post-release evidence with the earlier baseline in comparable conditions. Turn reports into reproducible checks and trace them to the relevant variant and scenario. Escalate evidence of repeated barriers to the service owner and retest after the fix.
+- **Handle data in the authorised context.** Confirm the purpose, permissions, retention and permitted tools with the data or research owner before collecting or sharing data. Use synthetic case data for routine fixtures and use the smallest useful aggregation or de-identified extract for delivery records. Keep participant-level material, credentials and customer identifiers within approved systems. Record unavailable evidence as a gap and avoid inferring disability from product telemetry.
+
+### Pass a usable evidence record
+
+For each outcome record the task, variant and starting state, contract revision and scenario ID, applicable test IDs and source revisions, verification method and assigned executor, build and environment, expected and observed results, and evidence location. Add any unresolved assumption, accountable owner, next action and decision point. Use **blocked** when a dependency prevents execution and **cannot tell** when a run produces inconclusive evidence. Pending human checks and missing user evidence travel with the build to review.
+
+Use the [build and QA walkthrough](README.md#using-the-guides), [evidence allocation guidance](testing-matrix/README.md#allocate-execution) and [recording and reuse rules](testing-matrix/README.md#record-and-reuse-evidence).
 
 ## Plan and execute remediation
 
