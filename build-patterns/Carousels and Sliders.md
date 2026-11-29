@@ -90,4 +90,4 @@ Test slide boundaries, hidden controls, announcements and rotation separately fr
 - `CAROUSELS-AND-SLIDERS-07` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Carousels%20and%20Sliders.md#L157)
 - `CAROUSELS-AND-SLIDERS-08` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Carousels%20and%20Sliders.md#L158)
 
-Use the [manual and ACT procedures](../Carousels%20and%20Sliders.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable or not run for each outcome, with environment and evidence.
+Use the [manual and ACT procedures](../Carousels%20and%20Sliders.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

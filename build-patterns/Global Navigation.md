@@ -89,4 +89,4 @@ Check current link, collapsed links, focus on dismissal and bypass across pages.
 - `GLOBAL-NAVIGATION-07` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Global%20Navigation.md#L100)
 - `GLOBAL-NAVIGATION-08` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Global%20Navigation.md#L101)
 
-Use the [manual and ACT procedures](../Global%20Navigation.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable or not run for each outcome, with environment and evidence.
+Use the [manual and ACT procedures](../Global%20Navigation.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

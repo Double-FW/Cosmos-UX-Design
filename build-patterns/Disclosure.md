@@ -8,7 +8,7 @@ The worked contract uses a paragraph. Its example cannot exercise the next-Tab r
 
 Make the enhanced trigger a non-submit button (type="button") so activating it never submits an enclosing form. If the host adds motion when the panel opens or closes, honour the person's reduced-motion preference by removing or minimising it.
 
-Use native HTML where it supplies the behaviour. Use host components and brand tokens where they preserve these outcomes. Before coding, copy the [Cosmos semantics contract template](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Component%20Semantics%20Contract.md#contract-template) for each materially different variant. Record names, roles, states, relationships, focus, keyboard commands, feedback, fallback, recovery and the supported environments. Mark unresolved host decisions. Deliver the implementation, the contract reconciled against the rendered interface, and evidence against the [Disclosure matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/testing-matrix/Design%20Patterns.md#L17). Accept each applicable scenario only with observed evidence. Record pass, fail, not applicable or not run and explain exclusions and gaps.
+Use native HTML where it supplies the behaviour. Use host components and brand tokens where they preserve these outcomes. Before coding, copy the [Cosmos semantics contract template](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Component%20Semantics%20Contract.md#contract-template) for each materially different variant. Record names, roles, states, relationships, focus, keyboard commands, feedback, fallback, recovery and the supported environments. Mark unresolved host decisions. Deliver the implementation, the contract reconciled against the rendered interface, and evidence against the [Disclosure matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/testing-matrix/Design%20Patterns.md#L17). Accept each applicable scenario only with observed evidence. Record pass, fail, not applicable, not run or cannot tell and explain exclusions and gaps.
 
 ```gherkin
 Feature: Disclosure
@@ -93,6 +93,6 @@ Use the [manual procedures](https://github.com/Double-FW/Cosmos-UX-Design/blob/4
 
 ## D. Definition of done
 
-Accept a variant when the rendered contract matches every applicable transition, the host tests pass and the human evaluations record successful task completion. Record build, input, browser, device, assistive technology, observed outcome and evidence per scenario. Give a reason for every not applicable or not run result. A fail needs correction and retest. An applicable not run result leaves acceptance open.
+Accept a variant when the rendered contract matches every applicable transition, the host tests pass and the human evaluations record successful task completion. Record build, input, browser, device, assistive technology, observed outcome and evidence per scenario. Give a reason for every not applicable, not run or cannot tell result. A fail needs correction and retest. An applicable not run or cannot tell result leaves acceptance open.
 
 Confirm the hidden panel has no reachable descendants and observe the spoken state and label in the host.

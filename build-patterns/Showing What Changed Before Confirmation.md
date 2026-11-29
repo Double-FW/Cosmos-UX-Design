@@ -68,4 +68,4 @@ Compare previous and revised data, edit again, decline and confirm and inspect s
 - `SHOWING-WHAT-CHANGED-BEFORE-CONFIRMATION-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Showing%20What%20Changed%20Before%20Confirmation.md#L85)
 - `SHOWING-WHAT-CHANGED-BEFORE-CONFIRMATION-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Showing%20What%20Changed%20Before%20Confirmation.md#L86)
 
-Use the [manual and ACT procedures](../Showing%20What%20Changed%20Before%20Confirmation.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable or not run for each outcome, with environment and evidence.
+Use the [manual and ACT procedures](../Showing%20What%20Changed%20Before%20Confirmation.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

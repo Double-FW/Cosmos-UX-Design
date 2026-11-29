@@ -76,4 +76,4 @@ Enter a date by typing, navigate the calendar, select, close and recover from an
 - `CALENDARS-AND-DATE-PICKERS-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Calendars%20and%20Date%20Pickers.md#L112)
 - `CALENDARS-AND-DATE-PICKERS-06` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Calendars%20and%20Date%20Pickers.md#L113)
 
-Use the [manual and ACT procedures](../Calendars%20and%20Date%20Pickers.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable or not run for each outcome, with environment and evidence.
+Use the [manual and ACT procedures](../Calendars%20and%20Date%20Pickers.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.
