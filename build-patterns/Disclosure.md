@@ -6,6 +6,8 @@ Read optional details in place and return to the same point. Prefer native detai
 
 The worked contract uses a paragraph. Its example cannot exercise the next-Tab requirement. Include an interactive descendant in a test fixture. The native relationship comes from containment. For the custom variant use a button, synchronise aria-expanded and hidden, and link aria-controls to the panel. Keep decorative state marks out of the name.
 
+Make the enhanced trigger a non-submit button (type="button") so activating it never submits an enclosing form. If the host adds motion when the panel opens or closes, honour the person's reduced-motion preference by removing or minimising it.
+
 Use native HTML where it supplies the behaviour. Use host components and brand tokens where they preserve these outcomes. Before coding, copy the [Cosmos semantics contract template](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Component%20Semantics%20Contract.md#contract-template) for each materially different variant. Record names, roles, states, relationships, focus, keyboard commands, feedback, fallback, recovery and the supported environments. Mark unresolved host decisions. Deliver the implementation, the contract reconciled against the rendered interface, and evidence against the [Disclosure matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/testing-matrix/Design%20Patterns.md#L17). Accept each applicable scenario only with observed evidence. Record pass, fail, not applicable or not run and explain exclusions and gaps.
 
 ```gherkin
@@ -40,9 +42,19 @@ Feature: Disclosure
     Given a person is using a supported screen reader or voice control
     When they find the trigger by its visible label and toggle it
     Then they can identify what will open and determine whether its content is available
+
+  Scenario: DISC-P2-07 — The person activates the enhanced trigger with Enter or Space
+    Given the enhanced trigger sits inside a form
+    When the person activates the enhanced trigger with Enter or Space
+    Then the panel toggles and the form is not submitted
+
+  Scenario: DISC-P2-08 — The person opens and closes the disclosure
+    Given the host adds motion to opening or closing and the person has requested reduced motion
+    When the person opens and closes the disclosure
+    Then the panel changes state without non-essential movement and the state cues stay the same
 ```
 
-Scenario IDs map to the following checks in scenario order. disclosure-state-sync → DISC-01 · disclosure-panel-exposure → CTL-163, CTL-164 · disclosure-baseline → DISC-03 · DISC-P2-04 → DISC-02, DISC-03 · DISC-P2-05 → Cosmos checkpoint 4 · DISC-P2-06 → Supplied Test Cases 2 and 4.
+Scenario IDs map to the following checks in scenario order. disclosure-state-sync → DISC-01 · disclosure-panel-exposure → CTL-163, CTL-164 · disclosure-baseline → DISC-03 · DISC-P2-04 → DISC-02, DISC-03 · DISC-P2-05 → Cosmos checkpoint 4 · DISC-P2-06 → Supplied Test Cases 2 and 4 · DISC-P2-07 and DISC-P2-08 → no existing canonical check; added to cover trigger type and reduced motion.
 
 ## B. Retrieval pack
 
@@ -74,6 +86,8 @@ Run each row from its Given state using its When action. Compare with the comple
 | DISC-P2-04 | DISC-02, DISC-03 | Human judgement. Run when the trigger and panel use host styles. | The person can distinguish focus and state and read the full label and content. | Participant or tester observation, task result and supported environment. |
 | DISC-P2-05 | Cosmos checkpoint 4 | Automated. Run when style sheets are disabled. | The control remains identifiable and panel text is available when open. | Browser assertion trace with before and after state. |
 | DISC-P2-06 | Supplied Test Cases 2 and 4 | Human judgement. Run when a person is using a supported screen reader or voice control. | They can identify what will open and determine whether its content is available. | Participant or tester observation, task result and supported environment. |
+| DISC-P2-07 | None yet | Automated. Run when the enhanced trigger sits inside a form. | The panel toggles and the form is not submitted. | Browser assertion trace with before and after state. |
+| DISC-P2-08 | None yet | Automated. Run when the host adds motion and reduced motion is requested through browser emulation or system settings. | The panel changes state without non-essential movement and the state cues stay the same. | Browser assertion trace with before and after state. |
 
 Use the [manual procedures](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/qa/supplied/disclosure.md) to assess spoken state, voice activation by label and focus visibility. These are Cosmos or supplied checks. The proposed W3C ACT rules above cover narrower element-level expectations.
 
