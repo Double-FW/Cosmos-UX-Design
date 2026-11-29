@@ -120,21 +120,26 @@ Principles and techniques that apply across components, pages and journeys.
 
 ## Using the guides
 
-Open the [experimental build companions and coverage index](Pattern%20coverage.md) to build a pattern against its acceptance scenarios.
+Use a build companion to specify the behaviour you want, then use Cosmos QA to check that behaviour in your own product.
 
-- [Component Semantics Contract](Component%20Semantics%20Contract.md) — specify semantics, states, interactions and testable outcomes for each variant.
-- [Accessibility testing matrix](testing-matrix/README.md) — map guides to QA tests and choose automated, assisted and human evidence.
-- [Targeted accessibility QA](qa/README.md) — find supplied scripts and W3C ACT rule text, and check the coverage gaps.
-- [Agent instructions](AGENTS.md) — workflows for design systems, patterns, customer journeys, targeted QA and remediation.
+### Build a pattern
 
-1. Open the relevant guide for the design or component and follow its links to shared implementation guidance.
-2. Turn applicable checkpoints into acceptance criteria. Record the WCAG criterion and level separately from any additional design-system requirement.
-3. Test in the host product with the supported browser and assistive technology combinations. Include keyboard-only use, screen reader use, resize and reflow, forced colours, reduced motion and blocked scripts where relevant.
-4. Record the barrier, its impact, the affected component or journey, and the result of retesting after the fix.
+1. **Start with the task.** Find the pattern in the [Design Patterns index](#design-patterns). Read its introduction, variants and recommended behaviour. Choose the variant that helps the person complete the task and note its dependencies. For a journey with several patterns, record the entry point, completion condition and recovery routes before choosing the components.
+2. **Open the build companion.** Follow **Build this pattern** in the guide or choose the matching file in [Build patterns](build-patterns/). Copy the standalone prompt, including its Gherkin scenarios, into your implementation brief or agent session. Add the host product, scope, supported inputs, browsers and assistive technology, and any service or design-system constraints.
+3. **Use the retrieval pack when a decision needs context.** Follow the named source sections to compare variants, find shared guidance or resolve an exception. Record the decision, source revision and any assumption that needs confirmation.
+4. **Write the contract before implementation.** Use the [Component Semantics Contract template](Component%20Semantics%20Contract.md#contract-template) for each variant with distinct behaviour. Capture labels, names, roles, states, relationships, focus, feedback, fallback and recovery as applicable. Use the scenario IDs to connect the contract to the build and tests. Reconcile the contract with the interface that actually renders.
 
-The examples appear as code on GitHub. Copy a self-contained HTML example to a local HTML file to try it in a browser. Snippets with sample images, media, routes or project styles need those resources supplied by the implementing project.
+### Check the outcomes with Cosmos QA
 
-For the ACT-style checks, record the tested variant, method, observed outcome and evidence. Use pass, fail, not applicable or not run. These local checks cover the specified component behaviour. A WCAG conformance assessment also needs the other applicable requirements and journey states.
+1. **Select the checks.** Start with the companion’s verification plan and the owning guide’s **Testing Approach and ACT Scripts**. Open the pattern row in the [accessibility testing matrix](testing-matrix/README.md). Use its canonical references to confirm test IDs, scope and any WCAG relationship. Keep standards, design-system expectations and usability findings identifiable in the record.
+2. **Confirm what applies.** Read the [targeted QA index](qa/README.md) and the linked procedures. Apply imported and local ACT-style checks only to the variants they cover. For a W3C ACT rule, confirm its published status, applicability and expected outcome. Add a host check for any outcome the existing tests only partly cover.
+3. **Prepare the test.** For each applicable scenario, record a route or fixture, initial state, actions and observable expected result. Include relevant errors, recovery and fallback, and test the pattern both on its own and where it is used in a real task. Gherkin describes the intended result. To run it in a test runner, bind the steps to actions and assertions for your build.
+4. **Choose who or what runs each check.** Use automation for repeatable assertions such as exposed state and focus destination. An agent can run those checks, collect evidence and flag discrepancies. Use human technical testing for actual assistive technology behaviour and judgements such as whether feedback is clear. Use representative tasks with users to assess discoverability, understanding and independent completion.
+5. **Record and act on the evidence.** Keep the scenario and test IDs, build revision, variant, environment, method, expected and observed results, evidence and owner. Use the matrix’s result states and explain exclusions, blockers and uncertainty. Fix failed outcomes and retest the affected states. Give pending checks and decisions a named owner so they remain visible at release review.
+
+For example, when building manual Tabs, check that the arrow keys move focus while selection stays put, Enter or Space changes the selected panel, and reverse keyboard entry reaches the selected tab. A browser test can assert those transitions. A tester using a supported screen reader can check whether the tab and panel are understandable during real navigation. [Tabs build companion](build-patterns/Tabs.md) · [Tabs guide and tests](Tabs.md#testing-approach-and-act-scripts)
+
+[Agent instructions for integrating Cosmos into delivery](AGENTS.md#integrate-cosmos-into-agent-led-delivery)
 
 ## Shared implementation guidance
 
