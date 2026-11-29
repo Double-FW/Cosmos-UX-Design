@@ -39,28 +39,28 @@ Feature: Data Tables
     Then Column headers stay above their data and row headers stay beside their data. No cell wraps into another row or column. Any necessary two-dimensional scrolling stays within the table area and the surrounding page reflows.
 
   @DATA-TABLES-05
-  Scenario: At a narrow width, Tab to an overflowing table
-    Given the host offers the applicable Data Tables variant
-    When the person browses or operates the applicable variant
-    Then At a narrow width, Tab to an overflowing table. Scroll to its last column with the keyboard and then Tab onward. Check that the overflow cue and focus indicator are visible, that every cell can be brought into view and that focus can leave the area. If conditional focus is implemented, widen and narrow the viewport again to check that the tab stop responds to overflow.
+  Scenario: the overflow cue and focus are visible, every cell can be brought into view and focus can leave
+    Given a table overflows at a narrow width
+    When the person Tabs to its scroll area, scrolls to the last column and Tabs onward
+    Then the overflow cue and focus are visible, every cell can be brought into view and focus can leave. Where the tab stop is conditional it tracks changes in overflow.
 
   @DATA-TABLES-06
-  Scenario: Increase text size and check that cell text remains readable without changing its header association
-    Given the host offers the applicable Data Tables variant
-    When the person browses or operates the applicable variant
-    Then Increase text size and check that cell text remains readable without changing its header association. In a separate run, increase page zoom on a long table. Scroll down and focus a control near the sticky header if one is present. Check that the header stays aligned and leaves enough room to read and operate the table.
+  Scenario: cells stay readable and associated with their headers
+    Given a long table uses associated headers and may include a sticky header
+    When the person enlarges text, then separately zooms, scrolls and focuses a nearby control
+    Then cells stay readable and associated with their headers. Any sticky header stays aligned and leaves controls and content readable and operable.
 
   @DATA-TABLES-07
-  Scenario: Activate a sort button twice, then activate another column
-    Given the host offers the applicable Data Tables variant
-    When the person browses or operates the applicable variant
-    Then Activate a sort button twice, then activate another column. Check the complete row order, the visible sort direction and the exposed sort direction. Confirm that focus stays on the activated button and that only the current header has `aria-sort`.
+  Scenario: whole rows reorder, the visible and exposed directions agree, only the current header exposes sort direction and focus stays on the activated button
+    Given at least two columns offer sorting
+    When the person activates one sort button twice and then activates another
+    Then whole rows reorder, the visible and exposed directions agree, only the current header exposes sort direction and focus stays on the activated button.
 
   @DATA-TABLES-08
-  Scenario: Block scripts and reload
-    Given the host offers the applicable Data Tables variant
-    When the person browses or operates the applicable variant
-    Then Block scripts and reload. Check that the table remains readable in its initial order and that an overflowing table still scrolls with the keyboard. Check any baseline sort offered by the service.
+  Scenario: the initial table is readable, the overflow scrolls by keyboard and the baseline sort works where offered
+    Given an overflowing table has an initial order
+    When the person reloads with scripts blocked and tries the keyboard scroll and any baseline sort
+    Then the initial table is readable, the overflow scrolls by keyboard and the baseline sort works where offered.
 ```
 
 ## Retrieval pack

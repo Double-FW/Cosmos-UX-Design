@@ -33,34 +33,34 @@ Feature: Cards
     Then The alternative conveys the relevant information from the image without just repeating the headline.
 
   @CARDS-04
-  Scenario: In a collection, use the keyboard to open and close the second card’s disclosure
-    Given the host offers the applicable Cards variant
-    When the person browses or operates the applicable variant
-    Then In a collection, use the keyboard to open and close the second card’s disclosure. Check that the label identifies the card, its panel is next in reading order and the other cards keep their state. When closed, the panel’s links and controls are skipped by Tab and screen reader navigation. If Escape is supported, press it from inside the open panel and check that focus returns to its trigger.
+  Scenario: the label identifies its card and the panel follows its trigger
+    Given a collection has two cards with disclosures
+    When the person opens and closes the second disclosure by keyboard
+    Then the label identifies its card and the panel follows its trigger. The first card keeps its state. Closed content is skipped by Tab and screen reader navigation. If Escape is supported, it closes the panel and returns focus to its trigger.
 
   @CARDS-05
-  Scenario: Open a modal from one card using the keyboard
-    Given the host offers the applicable Cards variant
-    When the person browses or operates the applicable variant
-    Then Open a modal from one card using the keyboard. Check that the content and accessible name identify the selected item. Dismiss it and check that focus returns to the opener, unless the action takes the user to a new page or step. Repeat from a different card.
+  Scenario: each dialog name and content identify its card and dismissal restores focus to its opener when the page remains active
+    Given two cards open item-specific modals
+    When the person opens and dismisses each modal by keyboard
+    Then each dialog name and content identify its card and dismissal restores focus to its opener when the page remains active.
 
   @CARDS-06
-  Scenario: Operate any save or share actions from two different cards
-    Given the host offers the applicable Cards variant
-    When the person browses or operates the applicable variant
-    Then Operate any save or share actions from two different cards. Verify that each action affects the intended item and that a toggle’s exposed pressed state matches its visible state. For cards with video, verify that playback waits for activation, captions are available for dialogue and the player controls can be reached and operated.
+  Scenario: each action affects its own item
+    Given two cards offer item actions and one includes a video
+    When the person uses each action and then operates the player
+    Then each action affects its own item. A toggle exposes the visible pressed state. Playback waits for activation, captions are available for dialogue and controls are operable.
 
   @CARDS-07
-  Scenario: Block scripts and verify that readers can reach supplementary information
-    Given the host offers the applicable Cards variant
-    When the person browses or operates the applicable variant
-    Then Block scripts and verify that readers can reach supplementary information. In a separate run with CSS disabled, verify that each headline, its content and its actions can still be read in order.
+  Scenario: there is a usable route to the supplementary information without scripts
+    Given a card has supplementary information
+    When the person blocks scripts and then separately disables CSS
+    Then there is a usable route to the supplementary information without scripts. Without CSS the headline, content and actions are readable in order.
 
   @CARDS-08
-  Scenario: Increase text size and check for clipping or overlap
-    Given the host offers the applicable Cards variant
-    When the person browses or operates the applicable variant
-    Then Increase text size and check for clipping or overlap. In a separate run, narrow the viewport. Check that cards fit, controls remain reachable and images retain their proportions. With forced colours enabled, check the focus indicator and any borders needed to distinguish cards or controls.
+  Scenario: content fits without clipping or overlap, controls remain reachable, images retain their proportions and essential boundaries and focus remain visible
+    Given the collection contains visible controls and images
+    When the person enlarges text, narrows the viewport and enables forced colours in separate runs
+    Then content fits without clipping or overlap, controls remain reachable, images retain their proportions and essential boundaries and focus remain visible.
 ```
 
 ## Retrieval pack

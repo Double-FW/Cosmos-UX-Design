@@ -15,64 +15,64 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Promotional Cards
 
   @PROMOTIONAL-CARDS-01
-  Scenario: Follow the headline link
-    Given the host offers the applicable Promotional Cards variant
-    When the person browses or operates the applicable variant
-    Then Follow the headline link. Check that it contains text and that its wording identifies the same content as the destination page title and main heading.
+  Scenario: its text identifies the same content as the destination title and main heading
+    Given the card has a headline link
+    When the person reads and follows it
+    Then its text identifies the same content as the destination title and main heading.
 
   @PROMOTIONAL-CARDS-02
-  Scenario: Inspect the source order
-    Given the host offers the applicable Promotional Cards variant
-    When the person browses or operates the applicable variant
-    Then Inspect the source order. Only the optional image and its media indicator may precede the headline link. Check that any description follows the headline and precedes any metadata.
+  Scenario: only the optional image and media indicator precede the headline and the description precedes the metadata
+    Given the card contains an image, headline, description and metadata
+    When the person reads it in source order
+    Then only the optional image and media indicator precede the headline and the description precedes the metadata.
 
   @PROMOTIONAL-CARDS-03
-  Scenario: Check the image alternative against the information the image adds
-    Given the host offers the applicable Promotional Cards variant
-    When the person browses or operates the applicable variant
-    Then Check the image alternative against the information the image adds. Read the promo with a screen reader. A decorative image is skipped. A meaningful image before the headline is described before the link. Check that the image has no separate link.
+  Scenario: a decorative image is skipped and a meaningful image is described before the headline
+    Given the card includes an image
+    When the person reads the card with a screen reader and navigates its links
+    Then a decorative image is skipped and a meaningful image is described before the headline. The image adds no separate link.
 
   @PROMOTIONAL-CARDS-04
-  Scenario: For a media indicator, check that the icon is hidden from assistive technology and that the headline link conveys the same format
-    Given the host offers the applicable Promotional Cards variant
-    When the person browses or operates the applicable variant
-    Then For a media indicator, check that the icon is hidden from assistive technology and that the headline link conveys the same format and any displayed duration. Listen to the link on its own to confirm the information is available once.
+  Scenario: the name conveys the format and displayed duration once and the decorative icon is hidden from assistive technology
+    Given the card shows a media format and duration
+    When the person reads its headline link on its own with a screen reader
+    Then the name conveys the format and displayed duration once and the decorative icon is hidden from assistive technology.
 
   @PROMOTIONAL-CARDS-05
-  Scenario: Tab through the promo
-    Given the host offers the applicable Promotional Cards variant
-    When the person browses or operates the applicable variant
-    Then Tab through the promo. Check that the primary destination has one tab stop, that focus is visible and that any secondary link has its own visible focus indicator. Repeat with forced colours enabled and check that the card boundary remains visible.
+  Scenario: the primary destination has one tab stop and each focused link is apparent
+    Given the card contains primary and secondary links
+    When the person Tabs through it in normal and forced colours
+    Then the primary destination has one tab stop and each focused link is apparent. Any boundary needed to distinguish the card remains visible.
 
   @PROMOTIONAL-CARDS-06
-  Scenario: Use the headline link’s browser menu to open the destination in a new tab
-    Given the host offers the applicable Promotional Cards variant
-    When the person browses or operates the applicable variant
-    Then Use the headline link’s browser menu to open the destination in a new tab. If the pointer target extends across the card, activate its surface. Then activate any secondary link. Check that each opens its intended destination.
+  Scenario: each activation reaches its own destination
+    Given the card contains a headline link and a secondary link
+    When the person opens the headline in a new tab, uses any extended pointer target and follows the secondary link
+    Then each activation reaches its own destination.
 
   @PROMOTIONAL-CARDS-07
-  Scenario: Narrow the viewport until the promo stacks
-    Given the host offers the applicable Promotional Cards variant
-    When the person browses or operates the applicable variant
-    Then Narrow the viewport until the promo stacks. Read it again and check that the sequence is unchanged, the image keeps its proportions and the content remains readable.
+  Scenario: reading order is preserved, images keep their proportions and all content stays readable
+    Given the card uses a wide layout
+    When the person narrows the viewport until it stacks
+    Then reading order is preserved, images keep their proportions and all content stays readable.
 
   @PROMOTIONAL-CARDS-08
-  Scenario: For a card linking to a video, activate its headline and check that it opens the named destination
-    Given the host offers the applicable Promotional Cards variant
-    When the person browses or operates the applicable variant
-    Then For a card linking to a video, activate its headline and check that it opens the named destination. Confirm that the still image or media indicator adds no separate tab stop and that the link name conveys the format.
+  Scenario: the named destination opens, the format is conveyed and the still image and indicator add no tab stop
+    Given the headline leads to a video
+    When the person follows it and checks the link name and tab sequence
+    Then the named destination opens, the format is conveyed and the still image and indicator add no tab stop.
 
   @PROMOTIONAL-CARDS-09
-  Scenario: For a card with a video and CTA, Tab through the player and activate the CTA separately
-    Given the host offers the applicable Promotional Cards variant
-    When the person browses or operates the applicable variant
-    Then For a card with a video and CTA, Tab through the player and activate the CTA separately. Repeat with a pointer. Playback starts only when requested. The CTA remains available while the video is paused, playing and finished. Neither action triggers the other, and focus stays visible.
+  Scenario: playback starts on request, the action remains available before, during and after playback, neither control triggers the other and focus stays visible
+    Given the card includes an embedded video and a separate call to action
+    When the person operates them separately by keyboard and pointer
+    Then playback starts on request, the action remains available before, during and after playback, neither control triggers the other and focus stays visible.
 
   @PROMOTIONAL-CARDS-10
-  Scenario: Read the CTA on its own with a screen reader
-    Given the host offers the applicable Promotional Cards variant
-    When the person browses or operates the applicable variant
-    Then Read the CTA on its own with a screen reader. Check that the role matches its behaviour, the name identifies the action or destination, and any conditions needed to decide are available before activation.
+  Scenario: its role matches its behaviour, its name identifies the action or destination and relevant conditions are available before activation
+    Given the card offers a call to action
+    When the person reads the action independently with a screen reader
+    Then its role matches its behaviour, its name identifies the action or destination and relevant conditions are available before activation.
 ```
 
 ## Retrieval pack
