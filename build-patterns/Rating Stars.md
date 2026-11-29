@@ -76,4 +76,4 @@ Test read-only value and scale separately from interactive rating, keyboard sele
 - `RATING-STARS-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Rating%20Stars.md#L124)
 - `RATING-STARS-06` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Rating%20Stars.md#L125)
 
-Use the [manual and ACT procedures](../Rating%20Stars.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable or not run for each outcome, with environment and evidence.
+Use the [manual and ACT procedures](../Rating%20Stars.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

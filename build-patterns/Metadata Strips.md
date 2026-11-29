@@ -56,4 +56,4 @@ Inspect metadata reading order and equivalents, wrap labels and activate any lin
 - `METADATA-STRIPS-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Metadata%20Strips.md#L79)
 - `METADATA-STRIPS-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Metadata%20Strips.md#L80)
 
-Use the [manual and ACT procedures](../Metadata%20Strips.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable or not run for each outcome, with environment and evidence.
+Use the [manual and ACT procedures](../Metadata%20Strips.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

@@ -111,4 +111,4 @@ Verify naming, initial focus, background inertness, Escape, close and return. Us
 - `MODAL-DIALOGS-10` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Modal%20Dialogs.md#L143)
 - `MODAL-DIALOGS-11` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Modal%20Dialogs.md#L144)
 
-Use the [manual and ACT procedures](../Modal%20Dialogs.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable or not run for each outcome, with environment and evidence.
+Use the [manual and ACT procedures](../Modal%20Dialogs.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

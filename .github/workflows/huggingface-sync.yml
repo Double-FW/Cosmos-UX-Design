@@ -71,6 +71,8 @@ on:
       - "Typography.md"
       - "Video Controls.md"
       - "Visually Hidden Content.md"
+      - "Tooltips.md"
+      - "build-patterns/**"
       - "LICENSE"
       - "huggingface/export-config.json"
       - "huggingface/requirements.txt"

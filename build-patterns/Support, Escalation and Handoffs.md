@@ -54,4 +54,4 @@ Traverse primary and alternative support and inspect consent, status and recover
 - `SUPPORT-ESCALATION-AND-HANDOFFS-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Support%2C%20Escalation%20and%20Handoffs.md#L59)
 - `SUPPORT-ESCALATION-AND-HANDOFFS-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Support%2C%20Escalation%20and%20Handoffs.md#L60)
 
-Use the [manual and ACT procedures](../Support%2C%20Escalation%20and%20Handoffs.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable or not run for each outcome, with environment and evidence.
+Use the [manual and ACT procedures](../Support%2C%20Escalation%20and%20Handoffs.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

@@ -55,4 +55,4 @@ Decline, cancel or leave without confirmation side effects and verify cancellati
 - `REFUSAL-CANCELLATION-AND-EXIT-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Refusal%2C%20Cancellation%20and%20Exit.md#L63)
 - `REFUSAL-CANCELLATION-AND-EXIT-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Refusal%2C%20Cancellation%20and%20Exit.md#L64)
 
-Use the [manual and ACT procedures](../Refusal%2C%20Cancellation%20and%20Exit.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable or not run for each outcome, with environment and evidence.
+Use the [manual and ACT procedures](../Refusal%2C%20Cancellation%20and%20Exit.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.
