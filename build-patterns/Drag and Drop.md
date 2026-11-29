@@ -59,6 +59,12 @@ Feature: Drag and Drop
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Drag%20and%20Drop.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Drag%20and%20Drop.md#sources) — check the scope of each technical claim.
 
+### Variant and interaction decisions
+
+- [Move or reorder](../Drag%20and%20Drop.md#move-or-reorder)
+- [Cancel or recover](../Drag%20and%20Drop.md#cancel-or-recover)
+- [Keep a usable baseline](../Drag%20and%20Drop.md#keep-a-usable-baseline)
+
 ## Verification and acceptance
 
 Move, reorder, cancel and undo using keyboard and a single pointer without dragging and check resulting order and feedback. Automated checks can collect Item order and status after move or cancel. For agent-assisted review retain before and after observations. Human judgement: Can the person predict the destination and recover from a wrong move?

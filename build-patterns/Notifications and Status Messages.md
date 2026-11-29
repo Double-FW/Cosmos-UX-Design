@@ -65,6 +65,10 @@ Feature: Notifications and Status Messages
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Notifications%20and%20Status%20Messages.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Notifications%20and%20Status%20Messages.md#sources) — check the scope of each technical claim.
 
+### Variant and interaction decisions
+
+- [Why avoid toasts](../Notifications%20and%20Status%20Messages.md#why-avoid-toasts)
+
 ## Verification and acceptance
 
 Trigger success, repeated updates and failure and verify appropriate announcements, persistence and review where offered. Automated checks can collect Message visibility, live region changes and focus. For agent-assisted review retain before and after observations. Human judgement: Can the person understand what happened and find the message later?

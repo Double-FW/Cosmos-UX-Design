@@ -59,6 +59,12 @@ Feature: Customer Surveys and Feedback
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Customer%20Surveys%20and%20Feedback.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Customer%20Surveys%20and%20Feedback.md#sources) — check the scope of each technical claim.
 
+### Variant and interaction decisions
+
+- [Invite without blocking the task](../Customer%20Surveys%20and%20Feedback.md#invite-without-blocking-the-task)
+- [Ask only for what you need](../Customer%20Surveys%20and%20Feedback.md#ask-only-for-what-you-need)
+- [Confirm receipt and support recovery](../Customer%20Surveys%20and%20Feedback.md#confirm-receipt-and-support-recovery)
+
 ## Verification and acceptance
 
 Exercise optional invitation, skip, submit, correct and alternative channel. Automated checks can collect Optional fields, validation and decline route. For agent-assisted review retain before and after observations. Human judgement: Can customers give comparable feedback or decline without pressure or unnecessary disclosure?

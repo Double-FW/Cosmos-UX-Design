@@ -53,6 +53,11 @@ Feature: Showing What Changed Before Confirmation
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Showing%20What%20Changed%20Before%20Confirmation.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Showing%20What%20Changed%20Before%20Confirmation.md#sources) — check the scope of each technical claim.
 
+### Variant and interaction decisions
+
+- [Decide what needs another review](../Showing%20What%20Changed%20Before%20Confirmation.md#decide-what-needs-another-review)
+- [Make the review usable](../Showing%20What%20Changed%20Before%20Confirmation.md#make-the-review-usable)
+
 ## Verification and acceptance
 
 Compare previous and revised data, edit again, decline and confirm and inspect state and reading order. Automated checks can collect Old/new values, state after edit and confirmation. For agent-assisted review retain before and after observations. Human judgement: Can the person explain the change and its consequence before committing?

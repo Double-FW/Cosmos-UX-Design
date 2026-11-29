@@ -41,6 +41,11 @@ Feature: Support, Escalation and Handoffs
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Support%2C%20Escalation%20and%20Handoffs.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Support%2C%20Escalation%20and%20Handoffs.md#sources) — check the scope of each technical claim.
 
+### Variant and interaction decisions
+
+- [Carry the task across a handoff](../Support%2C%20Escalation%20and%20Handoffs.md#carry-the-task-across-a-handoff)
+- [Provide an escalation path](../Support%2C%20Escalation%20and%20Handoffs.md#provide-an-escalation-path)
+
 ## Verification and acceptance
 
 Traverse primary and alternative support and inspect consent, status and recovery in a representative handoff. Automated checks can collect Handoff status, retained state and return destination. For agent-assisted review retain before and after observations. Human judgement: Can the person identify who owns the next step and continue without retelling unnecessarily?

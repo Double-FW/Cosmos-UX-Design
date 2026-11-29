@@ -89,6 +89,11 @@ Feature: Accordion
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Accordion.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Accordion.md#sources) — check the scope of each technical claim.
 
+### Variant and interaction decisions
+
+- [Grouped panels](../Accordion.md#grouped-panels)
+- [Links to a section](../Accordion.md#links-to-a-section)
+
 ## Verification and acceptance
 
 Test native and custom variants separately and verify state, associated content and exclusive behaviour where configured. Automated checks can collect Button state, native open state and reachable descendants. For agent-assisted review retain before and after observations. Human judgement: Can the person find a section and compare content where multiple panels can open?

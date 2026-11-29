@@ -77,6 +77,11 @@ Feature: Search
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Search.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Search.md#sources) — check the scope of each technical claim.
 
+### Variant and interaction decisions
+
+- [Open and close search](../Search.md#open-and-close-search)
+- [Use suggestions or submit a query](../Search.md#use-suggestions-or-submit-a-query)
+
 ## Verification and acceptance
 
 Type a query, navigate suggestions, dismiss, submit and handle no results. Automated checks can collect Query, active suggestion and results state. For agent-assisted review retain before and after observations. Human judgement: Can the person distinguish searching from selecting a suggestion and recover from no results?

@@ -53,6 +53,12 @@ Feature: Saving and Resuming a Task
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Saving%20and%20Resuming%20a%20Task.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Saving%20and%20Resuming%20a%20Task.md#sources) — check the scope of each technical claim.
 
+### Variant and interaction decisions
+
+- [Save and leave](../Saving%20and%20Resuming%20a%20Task.md#save-and-leave)
+- [Return and reauthenticate](../Saving%20and%20Resuming%20a%20Task.md#return-and-reauthenticate)
+- [Recover changes and expiry](../Saving%20and%20Resuming%20a%20Task.md#recover-changes-and-expiry)
+
 ## Verification and acceptance
 
 Save, abandon, reload, reauthenticate and resume after changes and verify restored state. Automated checks can collect Saved fields and resume destination. For agent-assisted review retain before and after observations. Human judgement: Can the person tell what was saved and reach the correct continuation point?

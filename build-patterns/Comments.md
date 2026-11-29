@@ -65,6 +65,12 @@ Feature: Comments
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Comments.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Comments.md#sources) — check the scope of each technical claim.
 
+### Variant and interaction decisions
+
+- [Posting and replying](../Comments.md#posting-and-replying)
+- [Sorting and loading](../Comments.md#sorting-and-loading)
+- [Reactions and other actions](../Comments.md#reactions-and-other-actions)
+
 ## Verification and acceptance
 
 Follow a reply, submit successfully and fail and check thread structure, feedback and preserved text. Automated checks can collect Reply nesting and submission status. For agent-assisted review retain before and after observations. Human judgement: Can the person find the relevant reply and know whether their comment was posted?

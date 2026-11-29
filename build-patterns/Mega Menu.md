@@ -59,6 +59,10 @@ Feature: Mega Menu
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Mega%20Menu.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Mega%20Menu.md#sources) — check the scope of each technical claim.
 
+### Variant and interaction decisions
+
+- [Behaviour](../Mega%20Menu.md#behaviour)
+
 ## Verification and acceptance
 
 Open panels and test Escape inside and outside, Tab out and outside click. Automated checks can collect Open panel count and active element. For agent-assisted review retain before and after observations. Human judgement: Can the person move between sections without losing their place?

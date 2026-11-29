@@ -65,6 +65,12 @@ Feature: Share Tools
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Share%20Tools.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Share%20Tools.md#sources) — check the scope of each technical claim.
 
+### Variant and interaction decisions
+
+- [Bypass the tools](../Share%20Tools.md#bypass-the-tools)
+- [Open a service or show more options](../Share%20Tools.md#open-a-service-or-show-more-options)
+- [Copy the link](../Share%20Tools.md#copy-the-link)
+
 ## Verification and acceptance
 
 Test share and copy paths including cancelled sharing and blocked clipboard. Automated checks can collect Copied value and simulated clipboard rejection. For agent-assisted review retain before and after observations. Human judgement: Can the person distinguish share destinations and confirm the intended link was copied?

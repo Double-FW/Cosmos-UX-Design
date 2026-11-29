@@ -71,6 +71,11 @@ Feature: Data Tables
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Data%20Tables.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Data%20Tables.md#sources) — check the scope of each technical claim.
 
+### Variant and interaction decisions
+
+- [Scrolling and sticky headers](../Data%20Tables.md#scrolling-and-sticky-headers)
+- [Sorting](../Data%20Tables.md#sorting)
+
 ## Verification and acceptance
 
 Check actual header associations while reading and sorting and test keyboard scrolling at narrow widths. Automated checks can collect Header associations in supported fixtures and scroll position. For agent-assisted review retain before and after observations. Human judgement: Can the person compare values without losing the associated headers?

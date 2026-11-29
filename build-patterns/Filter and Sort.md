@@ -59,6 +59,11 @@ Feature: Filter and Sort
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Filter%20and%20Sort.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Filter%20and%20Sort.md#sources) — check the scope of each technical claim.
 
+### Variant and interaction decisions
+
+- [Choosing and applying options](../Filter%20and%20Sort.md#choosing-and-applying-options)
+- [Revealing overflow choices](../Filter%20and%20Sort.md#revealing-overflow-choices)
+
 ## Verification and acceptance
 
 Apply, clear and combine filters, sort, navigate back and repeat with zero results. Automated checks can collect Filter values, URL and item count. For agent-assisted review retain before and after observations. Human judgement: Can the person tell what changed and recover their results?

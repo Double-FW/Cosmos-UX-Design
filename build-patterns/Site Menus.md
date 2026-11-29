@@ -65,6 +65,12 @@ Feature: Site Menus
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Site%20Menus.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Site%20Menus.md#sources) — check the scope of each technical claim.
 
+### Variant and interaction decisions
+
+- [Open and close a submenu](../Site%20Menus.md#open-and-close-a-submenu)
+- [Show the current page](../Site%20Menus.md#show-the-current-page)
+- [Adapt the whole menu at narrow widths](../Site%20Menus.md#adapt-the-whole-menu-at-narrow-widths)
+
 ## Verification and acceptance
 
 Check nested links, disclosure state, current branch, Escape and script fallback. Automated checks can collect Expanded state and current link. For agent-assisted review retain before and after observations. Human judgement: Can the person identify the current branch and reach a neighbouring page?

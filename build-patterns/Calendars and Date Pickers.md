@@ -59,6 +59,12 @@ Feature: Calendars and Date Pickers
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Calendars%20and%20Date%20Pickers.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Calendars%20and%20Date%20Pickers.md#sources) — check the scope of each technical claim.
 
+### Variant and interaction decisions
+
+- [Enter and validate a date](../Calendars%20and%20Date%20Pickers.md#enter-and-validate-a-date)
+- [Browse and select in a calendar](../Calendars%20and%20Date%20Pickers.md#browse-and-select-in-a-calendar)
+- [Keep availability current](../Calendars%20and%20Date%20Pickers.md#keep-availability-current)
+
 ## Verification and acceptance
 
 Enter a date by typing, navigate the calendar, select, close and recover from an unavailable or invalid date. Automated checks can collect Selected date, focus and validation state. For agent-assisted review retain before and after observations. Human judgement: Can the person recognise the format and choose a valid date through either route?

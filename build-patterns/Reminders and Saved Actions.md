@@ -59,6 +59,11 @@ Feature: Reminders and Saved Actions
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Reminders%20and%20Saved%20Actions.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Reminders%20and%20Saved%20Actions.md#sources) — check the scope of each technical claim.
 
+### Variant and interaction decisions
+
+- [Save the action and schedule the reminder](../Reminders%20and%20Saved%20Actions.md#save-the-action-and-schedule-the-reminder)
+- [Let people manage or stop reminders](../Reminders%20and%20Saved%20Actions.md#let-people-manage-or-stop-reminders)
+
 ## Verification and acceptance
 
 Opt in, edit, disable and return from a reminder or saved item and confirm no unintended opt-in. Automated checks can collect Preference persistence and scheduled-state changes. For agent-assisted review retain before and after observations. Human judgement: Can the person control reminders and understand what remains saved?

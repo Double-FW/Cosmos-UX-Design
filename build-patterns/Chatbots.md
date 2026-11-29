@@ -59,6 +59,12 @@ Feature: Chatbots
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Chatbots.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Chatbots.md#sources) — check the scope of each technical claim.
 
+### Variant and interaction decisions
+
+- [Open, read and close](../Chatbots.md#open-read-and-close)
+- [Send, wait and recover](../Chatbots.md#send-wait-and-recover)
+- [Provide another route and protect the task](../Chatbots.md#provide-another-route-and-protect-the-task)
+
 ## Verification and acceptance
 
 Send, stream, interrupt, retry and hand off and test focus, ordered transcript and useful announcements. Automated checks can collect Message order, retry state and focus. For agent-assisted review retain before and after observations. Human judgement: Can the person review answers and reach human help without restarting?

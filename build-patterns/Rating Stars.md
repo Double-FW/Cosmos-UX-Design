@@ -59,6 +59,12 @@ Feature: Rating Stars
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Rating%20Stars.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Rating%20Stars.md#sources) — check the scope of each technical claim.
 
+### Variant and interaction decisions
+
+- [Interactive star rating](../Rating%20Stars.md#interactive-star-rating)
+- [Use web form elements](../Rating%20Stars.md#use-web-form-elements)
+- [Avoid background images](../Rating%20Stars.md#avoid-background-images)
+
 ## Verification and acceptance
 
 Test read-only value and scale separately from interactive rating, keyboard selection and submission. Automated checks can collect Displayed value, checked state and group name. For agent-assisted review retain before and after observations. Human judgement: Can the person interpret the scale and correct an accidental rating?

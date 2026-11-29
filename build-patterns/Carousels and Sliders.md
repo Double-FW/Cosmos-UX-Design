@@ -71,6 +71,12 @@ Feature: Carousels and Sliders
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Carousels%20and%20Sliders.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Carousels%20and%20Sliders.md#sources) — check the scope of each technical claim.
 
+### Variant and interaction decisions
+
+- [Paged carousel](../Carousels%20and%20Sliders.md#paged-carousel)
+- [Horizontal scrolling list](../Carousels%20and%20Sliders.md#horizontal-scrolling-list)
+- [Automatic advance](../Carousels%20and%20Sliders.md#automatic-advance)
+
 ## Verification and acceptance
 
 Test slide boundaries, hidden controls, announcements and rotation separately from scroll lists and range inputs. Automated checks can collect Visible slide selection and focused descendant. For agent-assisted review retain before and after observations. Human judgement: Can the person find a later item, stop motion and continue reading without losing their place?

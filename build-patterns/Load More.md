@@ -59,6 +59,11 @@ Feature: Load More
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Load%20More.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Load%20More.md#sources) — check the scope of each technical claim.
 
+### Variant and interaction decisions
+
+- [Pagination](../Load%20More.md#pagination)
+- [Loading another batch](../Load%20More.md#loading-another-batch)
+
 ## Verification and acceptance
 
 Append, fail, retry and exhaust results and check count, focus and continuation. Automated checks can collect Added items, retry state and active element. For agent-assisted review retain before and after observations. Human judgement: Can the person resume from the first new item without rereading the list?

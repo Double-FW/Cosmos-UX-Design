@@ -41,6 +41,12 @@ Feature: Refusal, Cancellation and Exit
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Refusal%2C%20Cancellation%20and%20Exit.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Refusal%2C%20Cancellation%20and%20Exit.md#sources) — check the scope of each technical claim.
 
+### Variant and interaction decisions
+
+- [Show the route and the result](../Refusal%2C%20Cancellation%20and%20Exit.md#show-the-route-and-the-result)
+- [Compare the effort](../Refusal%2C%20Cancellation%20and%20Exit.md#compare-the-effort)
+- [Respect a refusal](../Refusal%2C%20Cancellation%20and%20Exit.md#respect-a-refusal)
+
 ## Verification and acceptance
 
 Decline, cancel or leave without confirmation side effects and verify cancellation state and return. Automated checks can collect Cancellation state and destination. For agent-assisted review retain before and after observations. Human judgement: Can the person find and complete refusal as readily as acceptance?

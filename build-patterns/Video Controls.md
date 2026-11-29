@@ -77,6 +77,12 @@ Feature: Video Controls
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Video%20Controls.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Video%20Controls.md#sources) — check the scope of each technical claim.
 
+### Variant and interaction decisions
+
+- [Playback and sound](../Video%20Controls.md#playback-and-sound)
+- [Looping and playing the next video](../Video%20Controls.md#looping-and-playing-the-next-video)
+- [Seek through the video](../Video%20Controls.md#seek-through-the-video)
+
 ## Verification and acceptance
 
 Start, pause, seek and change tracks and verify fallback, captions and relevant visual information. Automated checks can collect Playback state, current time and track presence. For agent-assisted review retain before and after observations. Human judgement: Can the person find and retain control of playback and access the media’s meaning?

@@ -71,6 +71,11 @@ Feature: Global Navigation
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Global%20Navigation.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Global%20Navigation.md#sources) — check the scope of each technical claim.
 
+### Variant and interaction decisions
+
+- [Baseline navigation](../Global%20Navigation.md#baseline-navigation)
+- [More destinations](../Global%20Navigation.md#more-destinations)
+
 ## Verification and acceptance
 
 Check current link, collapsed links, focus on dismissal and bypass across pages. Automated checks can collect Expanded state and hidden focus targets. For agent-assisted review retain before and after observations. Human judgement: Can the person find a primary destination and recognise where they are?

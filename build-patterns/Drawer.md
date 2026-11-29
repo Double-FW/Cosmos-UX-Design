@@ -65,6 +65,12 @@ Feature: Drawer
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Drawer.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Drawer.md#sources) — check the scope of each technical claim.
 
+### Variant and interaction decisions
+
+- [Non-modal drawer](../Drawer.md#non-modal-drawer)
+- [Modal drawer](../Drawer.md#modal-drawer)
+- [Resizing, motion and fallback](../Drawer.md#resizing-motion-and-fallback)
+
 ## Verification and acceptance
 
 Check modal and non-modal variants separately and verify background access and return focus. Automated checks can collect Background operability and focus destination. For agent-assisted review retain before and after observations. Human judgement: Can the person close the drawer and continue their original task?

@@ -33,7 +33,7 @@ Feature: Promotional Cards
     Then Check the image alternative against the information the image adds. Read the promo with a screen reader. A decorative image is skipped. A meaningful image before the headline is described before the link. Check that the image has no separate link.
 
   @PROMOTIONAL-CARDS-04
-  Scenario: For a media indicator, check that the icon is hidden from assistive technology and that the headline link conveys the same format 
+  Scenario: For a media indicator, check that the icon is hidden from assistive technology and that the headline link conveys the same format
     Given the host offers the applicable Promotional Cards variant
     When the person browses or operates the applicable variant
     Then For a media indicator, check that the icon is hidden from assistive technology and that the headline link conveys the same format and any displayed duration. Listen to the link on its own to confirm the information is available once.

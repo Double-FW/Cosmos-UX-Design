@@ -53,6 +53,12 @@ Feature: Baskets and Checkout
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Baskets%20and%20Checkout.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Baskets%20and%20Checkout.md#sources) — check the scope of each technical claim.
 
+### Variant and interaction decisions
+
+- [Update the basket](../Baskets%20and%20Checkout.md#update-the-basket)
+- [Complete checkout](../Baskets%20and%20Checkout.md#complete-checkout)
+- [Confirm or recover](../Baskets%20and%20Checkout.md#confirm-or-recover)
+
 ## Verification and acceptance
 
 Edit quantities, review totals, attempt validation failure, return and verify payment outcome in a safe fixture. Automated checks can collect Totals, validation and test payment state. For agent-assisted review retain before and after observations. Human judgement: Can the person verify cost and recover from payment failure without paying twice?

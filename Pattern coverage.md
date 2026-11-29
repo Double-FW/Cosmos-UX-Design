@@ -50,3 +50,50 @@ Anchors and Links, Client-side Routing, Headings, Landmarks, Layout, Page Metada
 Specification clarity needs independent build evidence. Verification covers the mapped guide procedures. Product tests and community runs are not run in this conversion. Guide-level canonical IDs identify candidate tests; assess each rule’s applicability. Human checks and service dependencies remain with the owning guide.
 
 [Community experiment materials](community-experiment/README.md)
+
+## Review each pattern before adoption
+
+The guide procedures supply the initial scenario coverage. Exact mappings from individual implementation details to scenarios and canonical test IDs need a second review. The pinned originals are the recovery source. A guide-level canonical ID alone does not establish that every scenario supports a standards claim.
+
+| Pattern | Candidate automated evidence | Remaining human question | Execution |
+| --- | --- | --- | --- |
+| [Breadcrumbs](Breadcrumbs.md#testing-approach-and-act-scripts) | Landmark role and current item count. | Can the person identify their level and return to an ancestor? | Not run |
+| [Filter and Sort](Filter%20and%20Sort.md#testing-approach-and-act-scripts) | Filter values, URL and item count. | Can the person tell what changed and recover their results? | Not run |
+| [Global Navigation](Global%20Navigation.md#testing-approach-and-act-scripts) | Expanded state and hidden focus targets. | Can the person find a primary destination and recognise where they are? | Not run |
+| [Load More](Load%20More.md#testing-approach-and-act-scripts) | Added items, retry state and active element. | Can the person resume from the first new item without rereading the list? | Not run |
+| [Mega Menu](Mega%20Menu.md#testing-approach-and-act-scripts) | Open panel count and active element. | Can the person move between sections without losing their place? | Not run |
+| [Search](Search.md#testing-approach-and-act-scripts) | Query, active suggestion and results state. | Can the person distinguish searching from selecting a suggestion and recover from no results? | Not run |
+| [Site Menus](Site%20Menus.md#testing-approach-and-act-scripts) | Expanded state and current link. | Can the person identify the current branch and reach a neighbouring page? | Not run |
+| [Accordion](Accordion.md#testing-approach-and-act-scripts) | Button state, native open state and reachable descendants. | Can the person find a section and compare content where multiple panels can open? | Not run |
+| [Cards](Cards.md#testing-approach-and-act-scripts) | Heading order and link destinations. | Can the person distinguish the card’s destination from other actions? | Not run |
+| [Carousels and Sliders](Carousels%20and%20Sliders.md#testing-approach-and-act-scripts) | Visible slide selection and focused descendant. | Can the person find a later item, stop motion and continue reading without losing their place? | Not run |
+| [Disclosure](Disclosure.md#testing-approach-and-act-scripts) | Expanded state and panel exposure. | Can the person predict and find what the disclosure reveals? | Not run |
+| [Expandable Content Previews](Expandable%20Content%20Previews.md#testing-approach-and-act-scripts) | Continuation target and next Tab destination. | Can the person resume at the first new content? | Not run |
+| [Metadata Strips](Metadata%20Strips.md#testing-approach-and-act-scripts) | Metadata DOM order and link name. | Can the person tell what time, source or duration refers to? | Not run |
+| [Promotional Cards](Promotional%20Cards.md#testing-approach-and-act-scripts) | Primary destination, play state and second action. | Can the person tell whether activation plays a preview or takes them elsewhere? | Not run |
+| [Tabs](Tabs.md#testing-approach-and-act-scripts) | Selected state, visibility and active element. | Can the person find a panel and return to the tab list? | Not run |
+| [Tooltips](Tooltips.md#testing-approach-and-act-scripts) | Computed description, focus, Escape and visibility. | Can a participant discover supplemental information and use the trigger without needing the tooltip? | Not run |
+| [Drawer](Drawer.md#testing-approach-and-act-scripts) | Background operability and focus destination. | Can the person close the drawer and continue their original task? | Not run |
+| [Information Panels](Information%20Panels.md#testing-approach-and-act-scripts) | Visibility and focus after close routes. | Can the person find the detail and resume their task? | Not run |
+| [Modal Dialogs](Modal%20Dialogs.md#testing-approach-and-act-scripts) | Inert state and keyboard focus boundaries. | Can the person understand the decision, cancel or complete it, and resume? | Not run |
+| [Calendars and Date Pickers](Calendars%20and%20Date%20Pickers.md#testing-approach-and-act-scripts) | Selected date, focus and validation state. | Can the person recognise the format and choose a valid date through either route? | Not run |
+| [Data Tables](Data%20Tables.md#testing-approach-and-act-scripts) | Header associations in supported fixtures and scroll position. | Can the person compare values without losing the associated headers? | Not run |
+| [Drag and Drop](Drag%20and%20Drop.md#testing-approach-and-act-scripts) | Item order and status after move or cancel. | Can the person predict the destination and recover from a wrong move? | Not run |
+| [Rating Stars](Rating%20Stars.md#testing-approach-and-act-scripts) | Displayed value, checked state and group name. | Can the person interpret the scale and correct an accidental rating? | Not run |
+| [Video Controls](Video%20Controls.md#testing-approach-and-act-scripts) | Playback state, current time and track presence. | Can the person find and retain control of playback and access the media’s meaning? | Not run |
+| [Badge](Badge.md#testing-approach-and-act-scripts) | Badge text and owning item association. | Can the person tell what the badge describes and whether action is needed? | Not run |
+| [Chatbots](Chatbots.md#testing-approach-and-act-scripts) | Message order, retry state and focus. | Can the person review answers and reach human help without restarting? | Not run |
+| [Comments](Comments.md#testing-approach-and-act-scripts) | Reply nesting and submission status. | Can the person find the relevant reply and know whether their comment was posted? | Not run |
+| [Customer Surveys and Feedback](Customer%20Surveys%20and%20Feedback.md#testing-approach-and-act-scripts) | Optional fields, validation and decline route. | Can customers give comparable feedback or decline without pressure or unnecessary disclosure? | Not run |
+| [Notifications and Status Messages](Notifications%20and%20Status%20Messages.md#testing-approach-and-act-scripts) | Message visibility, live region changes and focus. | Can the person understand what happened and find the message later? | Not run |
+| [Share Tools](Share%20Tools.md#testing-approach-and-act-scripts) | Copied value and simulated clipboard rejection. | Can the person distinguish share destinations and confirm the intended link was copied? | Not run |
+| [Support, Escalation and Handoffs](Support%2C%20Escalation%20and%20Handoffs.md#testing-approach-and-act-scripts) | Handoff status, retained state and return destination. | Can the person identify who owns the next step and continue without retelling unnecessarily? | Not run |
+| [Authentication](Authentication.md#testing-approach-and-act-scripts) | Field semantics and recovery transitions in test accounts. | Can the person regain access without memorisation, unnecessary assistance or losing the task? | Not run |
+| [Baskets and Checkout](Baskets%20and%20Checkout.md#testing-approach-and-act-scripts) | Totals, validation and test payment state. | Can the person verify cost and recover from payment failure without paying twice? | Not run |
+| [Call to Action](Call%20to%20Action.md#testing-approach-and-act-scripts) | Role, computed name and click target geometry. | Can the person predict the next step and distinguish it from neighbouring actions? | Not run |
+| [Refusal, Cancellation and Exit](Refusal%2C%20Cancellation%20and%20Exit.md#testing-approach-and-act-scripts) | Cancellation state and destination. | Can the person find and complete refusal as readily as acceptance? | Not run |
+| [Reminders and Saved Actions](Reminders%20and%20Saved%20Actions.md#testing-approach-and-act-scripts) | Preference persistence and scheduled-state changes. | Can the person control reminders and understand what remains saved? | Not run |
+| [Saving and Resuming a Task](Saving%20and%20Resuming%20a%20Task.md#testing-approach-and-act-scripts) | Saved fields and resume destination. | Can the person tell what was saved and reach the correct continuation point? | Not run |
+| [Showing What Changed Before Confirmation](Showing%20What%20Changed%20Before%20Confirmation.md#testing-approach-and-act-scripts) | Old/new values, state after edit and confirmation. | Can the person explain the change and its consequence before committing? | Not run |
+
+HTML source checks on 29 November 2026 covered [summary](https://html.spec.whatwg.org/multipage/interactive-elements.html#the-summary-element) and [button](https://html.spec.whatwg.org/multipage/form-elements.html#the-button-element). Wider claim-by-claim standards verification is pending.

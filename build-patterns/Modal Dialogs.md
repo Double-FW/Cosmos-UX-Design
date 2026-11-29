@@ -89,6 +89,12 @@ Feature: Modal Dialogs
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Modal%20Dialogs.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Modal%20Dialogs.md#sources) — check the scope of each technical claim.
 
+### Variant and interaction decisions
+
+- [Managing focus](../Modal%20Dialogs.md#managing-focus)
+- [Dismissal](../Modal%20Dialogs.md#dismissal)
+- [Interrupting a task](../Modal%20Dialogs.md#interrupting-a-task)
+
 ## Verification and acceptance
 
 Verify naming, initial focus, background inertness, Escape, close and return. Use CHAIN-01 only for an existing chain. Automated checks can collect Inert state and keyboard focus boundaries. For agent-assisted review retain before and after observations. Human judgement: Can the person understand the decision, cancel or complete it, and resume?

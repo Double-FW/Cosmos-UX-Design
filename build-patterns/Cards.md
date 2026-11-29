@@ -71,6 +71,10 @@ Feature: Cards
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Cards.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Cards.md#sources) — check the scope of each technical claim.
 
+### Variant and interaction decisions
+
+- [Revealing content or opening a dialog](../Cards.md#revealing-content-or-opening-a-dialog)
+
 ## Verification and acceptance
 
 Inspect reading order and heading and traverse primary and secondary controls through each variant. Automated checks can collect Heading order and link destinations. For agent-assisted review retain before and after observations. Human judgement: Can the person distinguish the card’s destination from other actions?
