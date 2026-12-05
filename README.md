@@ -173,3 +173,7 @@ For example, when building manual Tabs, check that the arrow keys move focus whi
 ## Licence
 
 See the [MIT licence](LICENSE) — copyright, contributor credits and terms of reuse.
+
+## Agentic experience guidance
+
+For patterns and journeys where an agent proposes, changes or completes actions, use the [LGIR+S Agentic Experience Principles](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles) to consider legibility, governance, interpretation, robustness and satisfactory outcomes. LGIR+S is an editorial draft. Evaluate its relevance and outcomes with people affected by the experience.
