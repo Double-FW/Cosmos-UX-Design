@@ -17,7 +17,7 @@ description: "Help people request another batch of results and continue from whe
 
 ## Introduction
 
-Use Load More when people are exploring a list and want to request more results without leaving the page. Automatic loading can move the reading position or make it hard to reach the content after the results. Give people a button to request each batch and provide working pagination as the baseline.
+Use Load More when people are exploring a list and want to request more results without leaving the page. Automatic loading can move the reading position or make it hard to reach the content after the results. Give people a button to request each batch and provide working [numbered pagination](Numbered%20Pagination.md) as the baseline.
 
 Use [Expandable Content Previews](Expandable%20Content%20Previews.md) when the button reveals content already on the page.
 
