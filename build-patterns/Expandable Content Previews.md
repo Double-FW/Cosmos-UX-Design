@@ -16,31 +16,31 @@ Feature: Expandable Content Previews
 
   @EXPANDABLE-CONTENT-PREVIEWS-01
   Scenario: The hidden content is skipped in both reading and tab order
-    Given the host offers the applicable Expandable Content Previews variant
+    Given a collapsed preview ends in a visible link and contains additional hidden links
     When the tester follows this procedure: Start collapsed. Read through the preview with a screen reader. Tab from the final visible link.
     Then The hidden content is skipped in both reading and tab order. Focus reaches the expansion button, whose name and collapsed state identify what can be opened.
 
   @EXPANDABLE-CONTENT-PREVIEWS-02
   Scenario: Focus moves to the visible continuation marker immediately before the revealed content
-    Given the host offers the applicable Expandable Content Previews variant
+    Given a collapsed preview has a defined continuation target immediately after its visible content
     When the tester follows this procedure: Activate the expansion button. Read forward from the focus target, then press Tab.
     Then Focus moves to the visible continuation marker immediately before the revealed content. Reading continues at the boundary and Tab reaches the next link or control.
 
   @EXPANDABLE-CONTENT-PREVIEWS-03
   Scenario: Focus stays on the control
-    Given the host offers the applicable Expandable Content Previews variant
+    Given a preview is expanded and its Collapse control is reachable
     When the tester follows this procedure: Reach the collapse control and activate it.
     Then Focus stays on the control. Its name and state reflect the collapsed preview. The remainder leaves visual, reading and focus order.
 
   @EXPANDABLE-CONTENT-PREVIEWS-04
   Scenario: No text or controls are partly hidden
-    Given the host offers the applicable Expandable Content Previews variant
+    Given a responsive preview can change its visible cutoff near a focusable link
     When the tester follows this procedure: Increase text size, then test a narrow viewport separately. If the boundary adapts, resize while a link near it has focus.
     Then No text or controls are partly hidden. Resizing leaves focus on usable content. The button, boundary and continuation focus indicator remain clear in forced colours.
 
   @EXPANDABLE-CONTENT-PREVIEWS-05
   Scenario: With scripts blocked the full content is readable
-    Given the host offers the applicable Expandable Content Previews variant
+    Given the baseline exposes the full content or a working onward route
     When the tester follows this procedure: Block scripts and reload. Then enable scripts and disable CSS in a separate run.
     Then With scripts blocked the full content is readable. With CSS disabled, the working control and reading order remain available.
 ```
@@ -54,6 +54,8 @@ Feature: Expandable Content Previews
 - [Sources](../Expandable%20Content%20Previews.md#sources) — check the scope of each technical claim.
 
 ## Verification and acceptance
+
+Reuse the disclosure state and exposure checks where both patterns agree. For a preview that moves focus, check the continuation target and collapse return separately. Use a screen reader to confirm where reading resumes. [QA applicability and review](../qa/Review.md#contradictions-and-applicability).
 
 Expand with focus on the trigger and verify continuation target and next Tab. Automated checks can collect Continuation target and next Tab destination. For agent-assisted review retain before and after observations. Human judgement: Can the person resume at the first new content?
 

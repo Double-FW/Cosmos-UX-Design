@@ -16,19 +16,19 @@ Feature: Cards
 
   @CARDS-01
   Scenario: A descriptive collection heading precedes a `ul`
-    Given the host offers the applicable Cards variant
+    Given a grouped collection has at least two cards with headings and list relationships where appropriate
     When the tester follows this procedure: Inspect the collection structure. Navigate by headings and list items with a screen reader.
     Then A descriptive collection heading precedes a `ul`. Each peer card is a `li`. Card headings share a level one below the collection heading.
 
   @CARDS-02
   Scenario: Each card has a headline marked up as a heading
-    Given the host offers the applicable Cards variant
+    Given a link-led card and a card with independent actions appear in the collection
     When the tester follows this procedure: Inspect the markup and read from the start of each card with a screen reader.
     Then Each card has a headline marked up as a heading. It is the first text encountered in the card, including text alternatives for media.
 
   @CARDS-03
   Scenario: The alternative conveys the relevant information from the image without just repeating the headline
-    Given the host offers the applicable Cards variant
+    Given a card has an informative image whose content contributes to its purpose
     When the tester follows this procedure: Read the alternative text of an image that is central to the card. Compare it with the image and headline.
     Then The alternative conveys the relevant information from the image without just repeating the headline.
 
@@ -76,6 +76,8 @@ Feature: Cards
 - [Revealing content or opening a dialog](../Cards.md#revealing-content-or-opening-a-dialog)
 
 ## Verification and acceptance
+
+Use the supplied headline-first check on the applicable card variant. Review the meaningful image order and secondary actions against the owning guide. Test how a person reads the links, headings and actions in a representative collection. [QA applicability and review](../qa/Review.md#contradictions-and-applicability).
 
 Inspect reading order and heading and traverse primary and secondary controls through each variant. Automated checks can collect Heading order and link destinations. For agent-assisted review retain before and after observations. Human judgement: Can the person distinguish the card’s destination from other actions?
 

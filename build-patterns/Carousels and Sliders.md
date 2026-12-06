@@ -16,51 +16,51 @@ Feature: Carousels and Sliders
 
   @CAROUSELS-AND-SLIDERS-01
   Scenario: Focus stays visible and moves predictably
-    Given the host offers the applicable Carousels and Sliders variant
+    Given a finite paged carousel has three slides and at least one inactive slide has a link
     When the tester follows this procedure: Tab into the carousel. Activate both directions with Enter and Space in separate runs. Reach both ends, then Tab and Shift+Tab through the page.
     Then Focus stays visible and moves predictably. Inactive slide controls are skipped. Unavailable actions are identified and do nothing.
 
   @CAROUSELS-AND-SLIDERS-02
   Scenario: Names identify the collection, slides and buttons
-    Given the host offers the applicable Carousels and Sliders variant
+    Given a manual carousel names its collection, slides and direction controls
     When the tester follows this procedure: With a supported screen reader, find the collection, change slides and browse the result. Try each button by its visible label using supported voice control.
     Then Names identify the collection, slides and buttons. Position is available without duplicate announcements. Voice activation has the same effect as a click.
 
   @CAROUSELS-AND-SLIDERS-03
   Scenario: Both directions work without dragging
-    Given the host offers the applicable Carousels and Sliders variant
+    Given a paged carousel can advance in both directions and has a touch-operable control
     When the tester follows this procedure: Repeat by touch. If a swipe or drag is available, also change slides by tapping the controls without a gesture.
     Then Both directions work without dragging. Controls and visible slide content are usable.
 
   @CAROUSELS-AND-SLIDERS-04
   Scenario: Rotation is off initially and stops on focus entry or hover
-    Given the host offers the applicable Carousels and Sliders variant
+    Given a paged carousel offers optional user-started rotation and starts paused
     When the tester follows this procedure: If rotation is offered, start it, enter by keyboard and repeat by hovering. Leave, then restart explicitly. Repeat with reduced motion enabled.
     Then Rotation is off initially and stops on focus entry or hover. It stays stopped until requested. The content remains usable without non-essential motion.
 
   @CAROUSELS-AND-SLIDERS-05
   Scenario: Text and controls remain usable
-    Given the host offers the applicable Carousels and Sliders variant
+    Given the tested variant presents long labels and a horizontal list includes focusable items
     When the tester follows this procedure: Enlarge text to 200%, then separately narrow the viewport. Enable forced colours.
     Then Text and controls remain usable. Focus and current position are distinguishable. A scrolling list reveals focused items.
 
   @CAROUSELS-AND-SLIDERS-06
   Scenario: All content is reachable through the baseline or equivalent route
-    Given the host offers the applicable Carousels and Sliders variant
+    Given the collection has a baseline route to all items and its enhancement can be disabled
     When the tester follows this procedure: Block scripts and reload. In a separate run, restore scripts and disable CSS. Test find-in-page and any ‘View all’ route.
     Then All content is reachable through the baseline or equivalent route. Behaviour remains understandable without styling and people have a reliable way to find the items.
 
   @CAROUSELS-AND-SLIDERS-07
   Scenario: The collections are distinguishable
-    Given the host offers the applicable Carousels and Sliders variant
+    Given a page presents two named carousels alongside essential content
     When the tester follows this procedure: Where several carousels are present, read and use the surrounding page, then operate each carousel.
     Then The collections are distinguishable. Each control affects its own collection. Essential information stays available without traversing each sequence.
 
   @CAROUSELS-AND-SLIDERS-08
   Scenario: Value, units and limits make sense
-    Given the host offers the applicable Carousels and Sliders variant
-    When the tester follows this procedure: For a value slider, use the keyboard, tap without dragging and check the output with a supported screen reader, including touch where relevant.
-    Then Value, units and limits make sense. The displayed value follows the control, and any alternative input changes the same setting.
+    Given a native volume range starts at 50 per cent with bounds of 0 and 100 and a step of 10
+    When the tester follows this procedure: Increase the volume once with the keyboard, then decrease it to its minimum and attempt another decrease. In a separate run, use a tap or other single-pointer alternative to set a valid value, such as 70 per cent. Read the value with a supported screen reader.
+    Then The value changes from 50 to 60 per cent after one increase and stays at 0 when the minimum is reached. The visual value and the value available to assistive technology match each selection, including the single-pointer change. Any alternate numeric control changes the same setting.
 ```
 
 ## Retrieval pack
@@ -76,8 +76,11 @@ Feature: Carousels and Sliders
 - [Paged carousel](../Carousels%20and%20Sliders.md#paged-carousel)
 - [Horizontal scrolling list](../Carousels%20and%20Sliders.md#horizontal-scrolling-list)
 - [Automatic advance](../Carousels%20and%20Sliders.md#automatic-advance)
+- [Value sliders](../Carousels%20and%20Sliders.md#value-sliders)
 
 ## Verification and acceptance
+
+Apply the supplied carousel suite to paged slides. Use the scroll-list checks for native scrolling and the range scenario for numeric values. During optional rotation, test user-started changes separately from automatic movement and record what is announced. [QA applicability and review](../qa/Review.md#contradictions-and-applicability).
 
 Test slide boundaries, hidden controls, announcements and rotation separately from scroll lists and range inputs. Automated checks can collect Visible slide selection and focused descendant. For agent-assisted review retain before and after observations. Human judgement: Can the person find a later item, stop motion and continue reading without losing their place?
 
