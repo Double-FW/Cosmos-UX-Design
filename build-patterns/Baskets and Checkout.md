@@ -70,3 +70,5 @@ Edit quantities, review totals, attempt validation failure, return and verify pa
 - `BASKETS-AND-CHECKOUT-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Baskets%20and%20Checkout.md#L130)
 
 Use the [manual and ACT procedures](../Baskets%20and%20Checkout.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.
+
+Use the [interrupted checkout journey checks](../qa/journeys/interrupted-checkout.md) to verify recovery across the basket, payment, sign-in and support in a single host flow.
