@@ -65,6 +65,7 @@ Reusable components and service journeys that help people complete a specific ta
 
 - [Authentication](Authentication.md) — sign-in, verification and account recovery.
 - [Baskets and Checkout](Baskets%20and%20Checkout.md) — basket editing, order review, payment and recovery.
+- [Form Error Recovery](Form%20Error%20Recovery.md) — help people find, correct and resubmit form errors without losing valid answers.
 - [Call to Action](Call%20to%20Action.md) — help people recognise and use the next step in a journey.
 - [Refusal, Cancellation and Exit](Refusal%2C%20Cancellation%20and%20Exit.md) — let people decline an offer, leave a task or cancel a service.
 - [Reminders and Saved Actions](Reminders%20and%20Saved%20Actions.md) — optional reminders and a reliable route back.
