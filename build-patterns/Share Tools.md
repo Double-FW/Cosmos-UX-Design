@@ -16,43 +16,43 @@ Feature: Share Tools
 
   @SHARE-TOOLS-01
   Scenario: The group and links have clear names
-    Given the host offers the applicable Share Tools variant
+    Given a group has two service links with distinct destinations
     When the tester follows this procedure: Use a supported screen reader and keyboard to reach the group and move through each service link. Activate each link.
     Then The group and links have clear names. Any new tab is identified before activation. The destination receives the intended page address.
 
   @SHARE-TOOLS-02
   Scenario: The link is visible on focus
-    Given the host offers the applicable Share Tools variant
+    Given a group is followed by a usable control and has a working skip link
     When the tester follows this procedure: Tab to ‘Skip sharing’, activate it and press Tab again. Repeat for each group if there are several.
     Then The link is visible on focus. It moves focus past its own group, and the next Tab reaches the next control after it.
 
   @SHARE-TOOLS-03
   Scenario: The expanded state and visible contents agree
-    Given the host offers the applicable Share Tools variant
+    Given share controls are hidden in a closed enhanced panel
     When the tester follows this procedure: Open the sharing panel from its button. Close it with Close and Escape in separate runs. Reopen and Tab onward.
     Then The expanded state and visible contents agree. Closing from inside restores focus to the opener. Closed controls are skipped and Tab can continue beyond the panel.
 
   @SHARE-TOOLS-04
   Scenario: Focusing the field leaves the clipboard alone
-    Given the host offers the applicable Share Tools variant
+    Given a group exposes its address in a selectable field
     When the tester follows this procedure: Tab into the address field, then select all and copy using the platform shortcut. Repeat using touch selection on a supported device. Paste into a text editor.
     Then Focusing the field leaves the clipboard alone. Manual copying gives the full address from the field.
 
   @SHARE-TOOLS-05
   Scenario: Focus stays on the button
-    Given the host offers the applicable Share Tools variant
+    Given an enhanced group has a working clipboard action that can be blocked
     When the tester follows this procedure: Activate ‘Copy link’ with the keyboard. Paste into a text editor. Then repeat with clipboard access blocked.
     Then Focus stays on the button. The success message follows a successful copy. On failure, visible and announced instructions explain how to copy manually.
 
   @SHARE-TOOLS-06
   Scenario: The baseline sharing options are usable
-    Given the host offers the applicable Share Tools variant
+    Given the baseline offers an ordinary service link and the shareable address
     When the tester follows this procedure: Block scripts and reload. Try the service link and copy the address manually.
     Then The baseline sharing options are usable. Enhancement controls that cannot work are unavailable.
 
   @SHARE-TOOLS-07
   Scenario: Labels, controls and focus remain visible
-    Given the host offers the applicable Share Tools variant
+    Given the group includes adjacent controls and visible keyboard focus styles
     When the tester follows this procedure: Enable forced colours. Tab through the tools. Increase text size, then separately narrow the viewport.
     Then Labels, controls and focus remain visible. Tools wrap without hiding content or changing the tab order.
 ```
@@ -72,6 +72,8 @@ Feature: Share Tools
 - [Copy the link](../Share%20Tools.md#copy-the-link)
 
 ## Verification and acceptance
+
+Run clipboard assertions only for the copy enhancement and exercise the ordinary link and manual copy baseline independently. With assistive technology, check that names identify the destination and feedback reports the actual result. [QA applicability and review](../qa/Review.md#contradictions-and-applicability).
 
 Test share and copy paths including cancelled sharing and blocked clipboard. Automated checks can collect Copied value and simulated clipboard rejection. For agent-assisted review retain before and after observations. Human judgement: Can the person distinguish share destinations and confirm the intended link was copied?
 

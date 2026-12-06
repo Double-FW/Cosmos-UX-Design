@@ -16,31 +16,31 @@ Feature: Showing What Changed Before Confirmation
 
   @SHOWING-WHAT-CHANGED-BEFORE-CONFIRMATION-01
   Scenario: Both paths prevent commitment to unseen values
-    Given the host offers the applicable Showing What Changed Before Confirmation variant
+    Given a consequential review can change before or during submission
     When the tester follows this procedure: Review a booking or order. Change a material value before activation, then repeat with the change occurring after activation and before acceptance.
     Then Both paths prevent commitment to unseen values. The review identifies the affected item, current values, consequence and next action.
 
   @SHOWING-WHAT-CHANGED-BEFORE-CONFIRMATION-02
   Scenario: The affected entity can be identified without recalling an earlier view
-    Given the host offers the applicable Showing What Changed Before Confirmation variant
+    Given two similar destinations differ in a detail that affects the choice
     When the tester follows this procedure: Compare two similar recipients or destinations. Change one distinguishing detail after review.
     Then The affected entity can be identified without recalling an earlier view. The change is clear in text and the correction action goes to the right place.
 
   @SHOWING-WHAT-CHANGED-BEFORE-CONFIRMATION-03
   Scenario: Focus stays usable or reaches the review heading as appropriate
-    Given the host offers the applicable Showing What Changed Before Confirmation variant
+    Given the fixture supports both in-place updates and a separate revised review view
     When the tester follows this procedure: Use keyboard and a supported screen reader to review an in-place change and a change that opens a new review view. Go back to edit.
     Then Focus stays usable or reaches the review heading as appropriate. The change can be reread without competing announcements. Valid selections and answers remain available.
 
   @SHOWING-WHAT-CHANGED-BEFORE-CONFIRMATION-04
   Scenario: The routine update does not force another decision
-    Given the host offers the applicable Showing What Changed Before Confirmation variant
+    Given a review contains a routine editable detail and a material selected option
     When the tester follows this procedure: Change a routine detail that leaves the decision intact, then remove a selected option.
     Then The routine update does not force another decision. The unavailable option is explained and the person can choose a valid replacement.
 
   @SHOWING-WHAT-CHANGED-BEFORE-CONFIRMATION-05
   Scenario: The accepted outcome matches the reviewed values
-    Given the host offers the applicable Showing What Changed Before Confirmation variant
+    Given a revised review can be accepted and the response can delay or report another material change
     When the tester follows this procedure: Accept an updated review, then repeat with a delayed response, a retry and a further material change.
     Then The accepted outcome matches the reviewed values. A retry does not duplicate the action. A further material change requires another review before commitment.
 ```
@@ -59,6 +59,8 @@ Feature: Showing What Changed Before Confirmation
 - [Make the review usable](../Showing%20What%20Changed%20Before%20Confirmation.md#make-the-review-usable)
 
 ## Verification and acceptance
+
+Use a known old and new value and a controlled response delay. Record what the person reviewed, when acceptance occurred and which version the host actually accepted. [QA applicability and review](../qa/Review.md#contradictions-and-applicability).
 
 Compare previous and revised data, edit again, decline and confirm and inspect state and reading order. Automated checks can collect Old/new values, state after edit and confirmation. For agent-assisted review retain before and after observations. Human judgement: Can the person explain the change and its consequence before committing?
 

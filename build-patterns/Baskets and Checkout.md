@@ -16,31 +16,31 @@ Feature: Baskets and Checkout
 
   @BASKETS-AND-CHECKOUT-01
   Scenario: Each action identifies its item
-    Given the host offers the applicable Baskets and Checkout variant
+    Given a basket contains two distinct items and their quantities can change
     When the tester follows this procedure: Add two items. Use keyboard and a supported screen reader to identify and edit each quantity. Remove the focused item, then remove the last item.
     Then Each action identifies its item. Totals reflect accepted changes. Focus stays usable and the empty basket gives a next step.
 
   @BASKETS-AND-CHECKOUT-02
   Scenario: The basket stays intact after the discount error
-    Given the host offers the applicable Baskets and Checkout variant
+    Given order review can return a discount failure or detect a delivery or availability change
     When the tester follows this procedure: Try a discount that fails. Then change delivery or make an item unavailable between review and payment.
     Then The basket stays intact after the discount error. Material changes are explained and the person can review the current order before committing.
 
   @BASKETS-AND-CHECKOUT-03
   Scenario: The guest route is findable
-    Given the host offers the applicable Baskets and Checkout variant
+    Given the service offers a guest route and a review view with change links
     When the tester follows this procedure: Complete guest checkout where offered. Use Back and the review page’s change links to edit an address or delivery choice.
     Then The guest route is findable. Valid details remain available and the person can return to review without re-entering them unnecessarily.
 
   @BASKETS-AND-CHECKOUT-04
   Scenario: Payment outcomes are distinguishable
-    Given the host offers the applicable Baskets and Checkout variant
+    Given a sandbox payment flow can return success, decline, timeout or an uncertain result
     When the tester follows this procedure: Complete payment using keyboard and a supported screen reader, including any external step. Then simulate a decline, timeout or uncertain result and retry through the offered route.
     Then Payment outcomes are distinguishable. The result provides an appropriate next action and a retry creates no duplicate order or charge.
 
   @BASKETS-AND-CHECKOUT-05
   Scenario: Item actions, summary and focus remain visible
-    Given the host offers the applicable Baskets and Checkout variant
+    Given the full basket and checkout can be tested at narrow widths and without enhancement
     When the tester follows this procedure: Enlarge text, then test narrow width, forced colours and blocked scripts in separate runs.
     Then Item actions, summary and focus remain visible. The baseline basket and checkout routes work, or the service offers a working alternative.
 ```
@@ -60,6 +60,8 @@ Feature: Baskets and Checkout
 - [Confirm or recover](../Baskets%20and%20Checkout.md#confirm-or-recover)
 
 ## Verification and acceptance
+
+Use a payment sandbox for positive, uncertain, declined and failed outcomes. Check transaction records and repeated submission there, then review whether people can understand the order state and recover in a representative journey. [QA applicability and review](../qa/Review.md#contradictions-and-applicability).
 
 Edit quantities, review totals, attempt validation failure, return and verify payment outcome in a safe fixture. Automated checks can collect Totals, validation and test payment state. For agent-assisted review retain before and after observations. Human judgement: Can the person verify cost and recover from payment failure without paying twice?
 
