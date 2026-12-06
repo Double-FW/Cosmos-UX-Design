@@ -47,6 +47,7 @@ Reusable components and service journeys that help people complete a specific ta
 
 - [Calendars and Date Pickers](Calendars%20and%20Date%20Pickers.md) — date entry, calendar selection and availability.
 - [Data Tables](Data%20Tables.md) — keep headers and values associated when people compare or sort data.
+- [Combobox](Combobox.md) — help people choose a value from a list of suggestions while typing.
 - [Drag and Drop](Drag%20and%20Drop.md) — accessible moves, reordering and alternatives to dragging.
 - [Rating Stars](Rating%20Stars.md) — show the score and scale, or let people choose a rating.
 - [Video Controls](Video%20Controls.md) — make playback, seeking, captions and audio description operable.

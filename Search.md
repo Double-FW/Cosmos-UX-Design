@@ -72,7 +72,7 @@ This always-visible local search submits without JavaScript. Replace the example
 
 The markup starts with an empty status message and hidden list. To enhance it, populate the list with working links for the current query, remove `hidden` from the section and update the existing status text with the count. When hiding the section, clear or update the status text to match. Keep the status element in the document and outside the hidden section so it is available before the update. See [Notifications and Status Messages](Notifications%20and%20Status%20Messages.md#persistent-inline-feedback).
 
-When suggestions fill in a query value, choose a pattern for that interaction, such as [Combobox](https://www.w3.org/TR/wai-aria-practices/#combobox). Use ordinary links for suggestions that lead directly to pages.
+When suggestions fill in a query value, choose a pattern for that interaction, such as the [Cosmos Combobox pattern](Combobox.md). Use ordinary links for suggestions that lead directly to pages.
 
 ## Testing Approach and ACT Scripts
 
