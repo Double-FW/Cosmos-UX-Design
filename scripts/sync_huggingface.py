@@ -165,6 +165,7 @@ BUILD_GUIDES = [
     "build-patterns/Call to Action.md",
     "build-patterns/Cards.md",
     "build-patterns/Carousels and Sliders.md",
+    "build-patterns/Charts, Graphs and Maps.md",
     "build-patterns/Chatbots.md",
     "build-patterns/Comments.md",
     "build-patterns/Customer Surveys and Feedback.md",

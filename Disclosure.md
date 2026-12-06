@@ -25,7 +25,13 @@ Use a disclosure when people can choose whether to read supplementary informatio
 
 ## Recommended markup
 
-Use native `details` and `summary` where they fit. For a custom disclosure, use a button and keep its expanded state in step with the panel.
+### Native HTML
+
+Use native `details` with `summary` as its first child. Give the summary a label that identifies the content it opens and retain a visible state indicator. The browser exposes the open state and lets the control work without JavaScript.
+
+### Custom HTML
+
+Use a native `button type="button"` when the host needs custom behaviour. Associate the button with its panel and synchronise `aria-expanded` with whether the panel is visible. Make the content available until the enhanced control works.
 
 ## Recommended layout
 
@@ -39,8 +45,6 @@ Keep focus on the disclosure control when it opens or closes. After opening, let
 
 <span id="reference-implementation"></span>
 <span id="implementation"></span>
-<span id="native-html"></span>
-<span id="custom-html"></span>
 
 ## Build this pattern
 

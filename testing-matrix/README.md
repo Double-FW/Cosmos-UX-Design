@@ -9,7 +9,7 @@ status: "Planning reference"
 
 # Accessibility testing matrix
 
-Use this cross-reference to choose verification for a Cosmos guide and turn it into reproducible tests for a specific build. It covers 38 design patterns and 28 design practices. The selections link to 191 canonical QA tests and 66 supporting procedures. The matrix describes planned evidence. Record results only after execution in the product.
+Use this cross-reference to choose verification for a Cosmos guide and turn it into reproducible tests for a specific build. The baseline cross-reference covered 38 design patterns and 28 design practices and linked to 191 canonical QA tests and 66 supporting procedures. The linked matrices also include later pattern checks and indicate which assertions need local evidence. The matrix describes planned evidence. Record results only after execution in the product.
 
 | Use | Open |
 | --- | --- |
