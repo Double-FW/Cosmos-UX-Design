@@ -16,43 +16,43 @@ Feature: Comments
 
   @COMMENTS-01
   Scenario: The discussion has a clear name
-    Given the host offers the applicable Comments variant
+    Given a discussion contains a heading, sorting controls and a thread with replies
     When the tester follows this procedure: Read the discussion heading, sort control and list with a screen reader. Navigate by headings and list items, including replies.
     Then The discussion has a clear name. The total’s scope is understandable. Individual comments are distinguishable and replies are nested with their parent.
 
   @COMMENTS-02
   Scenario: The intended comment is available and keyboard navigation can continue from it
-    Given the host offers the applicable Comments variant
+    Given a published comment has a stable permalink and the page offers a contribution route
     When the tester follows this procedure: Activate a comment permalink with the keyboard, open the copied URL directly, then try ‘Leave a comment’ after the stream.
     Then The intended comment is available and keyboard navigation can continue from it. The link at the end takes the reader to the available comment field or sign-in control.
 
   @COMMENTS-03
   Scenario: The limit, remaining count and recovery instructions are available
-    Given the host offers the applicable Comments variant
+    Given the comment form has a known length limit and can simulate failure and moderation
     When the tester follows this procedure: Submit an empty comment, edit a draft near its limit and simulate a failed submission. Then try successful public posting and moderation where supported.
     Then The limit, remaining count and recovery instructions are available. Failed submissions retain the draft. Successful submissions clear it and communicate the actual outcome without losing focus. The public list and total reflect published comments.
 
   @COMMENTS-04
   Scenario: The labelled field receives focus and identifies its parent
-    Given the host offers the applicable Comments variant
+    Given a published comment has its own Reply control and the service accepts a response
     When the tester follows this procedure: Open Reply on a specific comment, cancel, then reopen it and submit a reply.
     Then The labelled field receives focus and identifies its parent. Cancelling returns focus to Reply. A published reply appears under the correct parent.
 
   @COMMENTS-05
   Scenario: The selection and displayed order agree after success
-    Given the host offers the applicable Comments variant
+    Given two sort orders produce known thread sequences and a loading response can fail
     When the tester follows this procedure: Change the sort order with the keyboard. Repeat with a slow or failed response.
     Then The selection and displayed order agree after success. Replies stay with their parents. Focus stays on a usable control and any wait or failure is communicated.
 
   @COMMENTS-06
   Scenario: Reaction labels stay stable, pressed states and totals agree, and selected states are visible without colour
-    Given the host offers the applicable Comments variant
+    Given the host offers optional reactions or an overflow actions menu
     When the tester follows this procedure: Select, switch and withdraw reactions where supported. Open and close any overflow actions.
     Then Reaction labels stay stable, pressed states and totals agree, and selected states are visible without colour. Overflow actions are reachable when open and skipped when collapsed.
 
   @COMMENTS-07
   Scenario: The documented baseline is available
-    Given the host offers the applicable Comments variant
+    Given the baseline includes readable comments and essential contribution routes where available
     When the tester follows this procedure: Block scripts and reload. In separate runs, narrow the viewport, increase text size and enable forced colours.
     Then The documented baseline is available. The stream, reply structure, controls and keyboard focus remain visible and usable in the supported layouts.
 ```
@@ -72,6 +72,8 @@ Feature: Comments
 - [Reactions and other actions](../Comments.md#reactions-and-other-actions)
 
 ## Verification and acceptance
+
+Apply reply nesting and moderation checks only where the host offers those states. Record preserved draft, comment order and focus after failed, pending and successful submissions. [QA applicability and review](../qa/Review.md#contradictions-and-applicability).
 
 Follow a reply, submit successfully and fail and check thread structure, feedback and preserved text. Automated checks can collect Reply nesting and submission status. For agent-assisted review retain before and after observations. Human judgement: Can the person find the relevant reply and know whether their comment was posted?
 

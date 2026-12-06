@@ -16,19 +16,19 @@ Feature: Support, Escalation and Handoffs
 
   @SUPPORT-ESCALATION-AND-HANDOFFS-01
   Scenario: An accessible route can handle the same problem
-    Given the host offers the applicable Support, Escalation and Handoffs variant
+    Given a representative task fails and its normal support channel can be unavailable
     When the tester follows this procedure: Start from a failed task and try to reach support with the available keyboard and screen reader routes. Repeat with the usual channel unavailable.
     Then An accessible route can handle the same problem. The person can find any requirements and know what to expect.
 
   @SUPPORT-ESCALATION-AND-HANDOFFS-02
   Scenario: The person knows who owns the next step and can use an existing reference
-    Given the host offers the applicable Support, Escalation and Handoffs variant
+    Given a support request can pass between two teams or channels with an existing reference
     When the tester follows this procedure: Follow a request across a team or channel transfer.
     Then The person knows who owns the next step and can use an existing reference. Relevant information carries forward where appropriate.
 
   @SUPPORT-ESCALATION-AND-HANDOFFS-03
   Scenario: The original request remains available
-    Given the host offers the applicable Support, Escalation and Handoffs variant
+    Given the transfer can fail or exceed the stated response time
     When the tester follows this procedure: Simulate a failed transfer or no response within the stated time. Follow the retry or escalation route.
     Then The original request remains available. The person can tell who to contact and can continue without starting the original task again.
 ```
@@ -47,6 +47,8 @@ Feature: Support, Escalation and Handoffs
 - [Provide an escalation path](../Support%2C%20Escalation%20and%20Handoffs.md#provide-an-escalation-path)
 
 ## Verification and acceptance
+
+Use a representative fixture with both teams or channels and the agreed response time. Verify whether the request reference reaches the next team and whether the person can follow up through an available route. [QA applicability and review](../qa/Review.md#contradictions-and-applicability).
 
 Traverse primary and alternative support and inspect consent, status and recovery in a representative handoff. Automated checks can collect Handoff status, retained state and return destination. For agent-assisted review retain before and after observations. Human judgement: Can the person identify who owns the next step and continue without retelling unnecessarily?
 
