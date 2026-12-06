@@ -33,6 +33,8 @@ A live region is an announcement mechanism. Pair it with visible inline feedback
 
 ## Recommended markup
 
+Use [Progress Indicators](Progress%20Indicators.md) when people need the measure or stage of a running task.
+
 Keep feedback available in text. Use a status region for routine announcements where appropriate, and native links or buttons for recovery.
 
 ## Recommended layout

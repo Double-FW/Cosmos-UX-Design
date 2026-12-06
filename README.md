@@ -58,6 +58,7 @@ Reusable components and service journeys that help people complete a specific ta
 - [Comments](Comments.md) — help people read, navigate and contribute to a discussion.
 - [Customer Surveys and Feedback](Customer%20Surveys%20and%20Feedback.md) — accessible feedback throughout the customer journey.
 - [Notifications and Status Messages](Notifications%20and%20Status%20Messages.md) — make updates noticeable, actionable and available to revisit.
+- [Progress Indicators](Progress%20Indicators.md) — show whether a task is running, how far it has got when known, and what someone can do next.
 - [Share Tools](Share%20Tools.md) — let people share a page or copy its link.
 - [Support, Escalation and Handoffs](Support%2C%20Escalation%20and%20Handoffs.md) — help people reach support and understand who owns the next step.
 
