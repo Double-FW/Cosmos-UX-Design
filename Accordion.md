@@ -60,7 +60,7 @@ If a URL fragment targets content within a collapsed panel, reveal the containin
 
 ### Native HTML
 
-Build on the [native disclosure example](Disclosure.md#native-html) when the browser behaviour meets the need. Use an ungrouped `details` element for each independent panel. A shared `name` makes the panels mutually exclusive in supporting browsers. Use this variant when people may close the last open panel. If the browser lacks support for grouping, people can still read and operate the individual disclosures.
+Build on the [native disclosure markup](Disclosure.md#native-html) when the browser behaviour meets the need. Use an ungrouped `details` element for each independent panel. A shared `name` makes the panels mutually exclusive in supporting browsers. Use this variant when people may close the last open panel. If the browser lacks support for grouping, people can still read and operate the individual disclosures.
 
 This HTML example starts with both panels closed and needs no script or stylesheet. Remove the shared `name` attributes for independent panels.
 
@@ -68,7 +68,7 @@ This HTML example starts with both panels closed and needs no script or styleshe
 
 ### Custom HTML
 
-Build on the [custom disclosure example](Disclosure.md#custom-html) when the pattern needs custom behaviour. Start with readable content and introduce working controls before hiding panels. For a section with a heading, put a native `button type="button"` inside the heading to keep both semantics. Give each button an `aria-controls` value matching its panel’s unique ID. Set `aria-expanded="true"` only while that panel is visible and use `hidden` on collapsed panels. A panel can be a named region when a landmark helps people navigate its contents. In that case, use `role="region"` and label it with `aria-labelledby` pointing to its button.
+Build on the [custom disclosure markup](Disclosure.md#custom-html) when the pattern needs custom behaviour. Start with readable content and introduce working controls before hiding panels. For a section with a heading, put a native `button type="button"` inside the heading to keep both semantics. Give each button an `aria-controls` value matching its panel’s unique ID. Set `aria-expanded="true"` only while that panel is visible and use `hidden` on collapsed panels. A panel can be a named region when a landmark helps people navigate its contents. In that case, use `role="region"` and label it with `aria-labelledby` pointing to its button.
 
 For a single-open group, update both the newly opened panel and the one that closes. If one panel must always stay open, put `aria-disabled="true"` on the open panel’s button and have the script ignore attempts to close that panel through its button. Keep the button in the tab order. Remove `aria-disabled` from the previously open panel’s button when another opens. If all panels can close, leave the open panel’s button operable. See the [ARIA Authoring Practices accordion pattern](https://www.w3.org/WAI/ARIA/apg/patterns/accordion/).
 

@@ -4,7 +4,7 @@ Reviewed the supplied ACT Tests document against the Cosmos guide index and Mark
 
 ## Coverage
 
-All **38 indexed design patterns** have an existing testing section. **20** link to at least one supplied suite, including suites that cover only a specific variant or a shared behaviour. **18** have no corresponding suite in the attachment. The table flags both situations. **37** link to at least one W3C ACT rule. **Tooltips** has six component ACT-style test cases and a Cosmos checklist updated from separately supplied guidance. It has no linked W3C ACT rule. A linked W3C rule checks its defined assertion, such as whether a button has a name. It does not establish coverage of the surrounding pattern or service journey.
+At the baseline review, all **38 indexed design patterns** had a testing section. Later guides link to their own procedures and applicability notes from the current testing matrix. **20** link to at least one supplied suite, including suites that cover only a specific variant or a shared behaviour. **18** have no corresponding suite in the attachment. The table flags both situations. **37** link to at least one W3C ACT rule. **Tooltips** has six component ACT-style test cases and a Cosmos checklist updated from separately supplied guidance. It has no linked W3C ACT rule. A linked W3C rule checks its defined assertion, such as whether a button has a name. It does not establish coverage of the surrounding pattern or service journey.
 
 | Design pattern | Supplied suite | Existing guide tests | Linked W3C ACT rules |
 | --- | --- | --- | --- |
