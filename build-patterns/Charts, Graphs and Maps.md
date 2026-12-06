@@ -54,6 +54,13 @@ Feature: Charts, graphs and maps support equivalent tasks through structured alt
     When the person operates it without hover or dragging and the update returns no results or fails
     Then the scope, outcome and available recovery are clear
     And focus remains on a meaningful control or result heading
+
+  @CGM-06
+  Scenario: Enter, use and leave an embedded map with a keyboard
+    Given a host page offers a working embedded map and an independent location list
+    When the person enters the map, uses its zoom or location controls, dismisses any popup and continues to the next host control
+    Then the frame and its controls are identifiable, keyboard focus stays visible and the person can leave the map
+    And the location list remains usable if the embed is blocked
 ```
 
 ## Retrieval pack
@@ -66,6 +73,8 @@ Feature: Charts, graphs and maps support equivalent tasks through structured alt
 
 ## Verification and acceptance
 
+Apply the embedded-map check only where the provider map is interactive. Evaluate the location list as its own route and verify the supported provider build separately from a simulated failure.
+
 | Scenario | Check and evidence |
 | --- | --- |
 | CGM-01 | Compare the rendered values, units and filter state across views against a fixture. Ask a tester to answer the same comparison question from the chart and the structured alternative. |
@@ -73,5 +82,6 @@ Feature: Charts, graphs and maps support equivalent tasks through structured alt
 | CGM-03 | Compare the route and directions before and after a simulated lift closure. Ask a tester to find the affected step and a usable alternative where one is available. |
 | CGM-04 | Block the applicable dependency in separate runs. Record the fallback content and whether someone can still complete the original task. |
 | CGM-05 | Record focus, status and recovery in empty and failed states. Repeat with supported keyboard, screen reader and touch combinations. Check enlarged text and forced colours separately. |
+| CGM-06 | Record how keyboard focus enters, operates and leaves the provider frame. Check popups and any full-screen or consent controls present in the host. Repeat the location task with the embed blocked. |
 
 Use the [owning guide’s testing approach](../Charts%2C%20Graphs%20and%20Maps.md#testing-approach-and-act-scripts) for further checks. Record the build, fixture, environment, expected and observed results, and evidence for each applicable scenario.
