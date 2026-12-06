@@ -16,31 +16,31 @@ Feature: Accordion
 
   @ACCORDION-01
   Scenario: The group has at least two control–panel pairs
-    Given the host offers the applicable Accordion variant
+    Given a native or custom accordion contains at least two control–panel pairs
     When the tester follows this procedure: Inspect the document structure. Find each control and its panel.
     Then The group has at least two control–panel pairs. Each panel follows its control or enclosing heading in source order.
 
   @ACCORDION-02
   Scenario: Each input opens or closes the correct panel
-    Given the host offers the applicable Accordion variant
+    Given an accordion has one collapsed panel and another panel that can close
     When the tester follows this procedure: Tab to each header. Press Enter to open a closed panel and Space to close an open panel where closing is allowed. Repeat the allowed transitions with a mouse and touch.
     Then Each input opens or closes the correct panel. During keyboard activation, focus stays on the header.
 
   @ACCORDION-03
   Scenario: The control stays visible, looks interactive and has a label that identifies its panel
-    Given the host offers the applicable Accordion variant
+    Given an accordion contains short, distinct panel labels and can be inspected in both states
     When the tester follows this procedure: Inspect each header when open and closed, including in forced colours. Read the label and listen to its accessible name and state with a screen reader.
     Then The control stays visible, looks interactive and has a label that identifies its panel. A visible marker communicates the state. The screen reader exposes the control, its name and state.
 
   @ACCORDION-04
   Scenario: The button references the correct panel
-    Given the host offers the applicable Accordion variant
+    Given a custom accordion uses a button associated with each panel
     When the tester follows this procedure: Inspect each custom button and panel before and after activation.
     Then The button references the correct panel. `aria-expanded` is `true` when open and `false` when closed. Every affected button updates when the visible panel changes.
 
   @ACCORDION-05
   Scenario: The closed content is invisible, absent from screen reader navigation and skipped by Tab
-    Given the host offers the applicable Accordion variant
+    Given a closable panel contains both readable text and a focusable control
     When the tester follows this procedure: Start with a collapsed panel. Read past the control with a screen reader and Tab past it. Return to the control, open the panel and repeat. Close it again where allowed.
     Then The closed content is invisible, absent from screen reader navigation and skipped by Tab. Once open, it follows its control in reading order and its interactive elements are reachable. After closing, the content leaves reading and focus order again.
 
@@ -95,6 +95,8 @@ Feature: Accordion
 - [Links to a section](../Accordion.md#links-to-a-section)
 
 ## Verification and acceptance
+
+For native details, observe the expanded state exposed by the browser. Apply authored aria-expanded and button-to-panel checks to custom accordions. Test independent, exclusive and one-open-required groups separately where offered. [QA applicability and review](../qa/Review.md#contradictions-and-applicability).
 
 Test native and custom variants separately and verify state, associated content and exclusive behaviour where configured. Automated checks can collect Button state, native open state and reachable descendants. For agent-assisted review retain before and after observations. Human judgement: Can the person find a section and compare content where multiple panels can open?
 

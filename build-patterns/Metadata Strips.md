@@ -16,25 +16,25 @@ Feature: Metadata Strips
 
   @METADATA-STRIPS-01
   Scenario: Each detail is heard once with its meaning and units
-    Given the host offers the applicable Metadata Strips variant
+    Given a strip shows a publication time and a duration beside the item it describes
     When the tester follows this procedure: Read the strip in context with a screen reader. Compare the publication time and duration with the visible values.
     Then Each detail is heard once with its meaning and units. Decorative icons and separators add no extra speech.
 
   @METADATA-STRIPS-02
   Scenario: The list relationship or term–value order is clear
-    Given the host offers the applicable Metadata Strips variant
+    Given a strip uses a list or term–value pairs with visible or suppressed markers
     When the tester follows this procedure: Navigate by lists or read the term–value pairs in order. Repeat with any list markers suppressed.
     Then The list relationship or term–value order is clear. Each value can be matched to its label and the item it describes.
 
   @METADATA-STRIPS-03
   Scenario: Links are distinguishable without colour and their names identify their destinations
-    Given the host offers the applicable Metadata Strips variant
+    Given a strip contains linked metadata values and any new-tab links are labelled
     When the tester follows this procedure: Tab to any linked values. Inspect focus and link styling. Activate any link that opens a new tab.
     Then Links are distinguishable without colour and their names identify their destinations. Any new-tab behaviour is indicated in advance.
 
   @METADATA-STRIPS-04
   Scenario: Entries can wrap without clipping or overlap, and the details, links and focus remain clear
-    Given the host offers the applicable Metadata Strips variant
+    Given a strip includes a long metadata value and uses visible grouping cues
     When the tester follows this procedure: Increase text size, then narrow the viewport in a separate run. Check a long value and repeat with forced colours.
     Then Entries can wrap without clipping or overlap, and the details, links and focus remain clear.
 ```
@@ -48,6 +48,8 @@ Feature: Metadata Strips
 - [Sources](../Metadata%20Strips.md#sources) — check the scope of each technical claim.
 
 ## Verification and acceptance
+
+Use canonical name and relationship checks for linked values. Inspect dates and durations against the visible content and ask a technical tester to verify that values are identifiable in context. [QA applicability and review](../qa/Review.md#contradictions-and-applicability).
 
 Inspect metadata reading order and equivalents, wrap labels and activate any link. Automated checks can collect Metadata DOM order and link name. For agent-assisted review retain before and after observations. Human judgement: Can the person tell what time, source or duration refers to?
 

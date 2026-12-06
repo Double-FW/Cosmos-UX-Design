@@ -16,37 +16,37 @@ Feature: Information Panels
 
   @INFORMATION-PANELS-01
   Scenario: The trigger is named and collapsed initially
-    Given the host offers the applicable Information Panels variant
+    Given a non-modal information panel is closed and its trigger is in the page order
     When the tester follows this procedure: Start with the enhanced panel closed. Tab to the trigger, listen to its name and state, then open with Enter and Space in separate runs.
     Then The trigger is named and collapsed initially. Opening exposes its expanded state, moves focus to Close and makes the group name and content available.
 
   @INFORMATION-PANELS-02
   Scenario: The panel is hidden, its contents leave tab and reading order, and focus is on the opener
-    Given the host offers the applicable Information Panels variant
+    Given an open non-modal panel can be dismissed by its documented controls
     When the tester follows this procedure: Close with the Close button, Escape and the opener in separate runs.
     Then The panel is hidden, its contents leave tab and reading order, and focus is on the opener.
 
   @INFORMATION-PANELS-03
   Scenario: Focus can leave the panel and the page remains operable
-    Given the host offers the applicable Information Panels variant
+    Given the open panel has a last focusable control and the page offers an unrelated control and plain content
     When the tester follows this procedure: Open the panel, Tab past its last control, then repeat by clicking an unrelated control. Also try clicking outside on plain content.
     Then Focus can leave the panel and the page remains operable. Dismissal preserves a new focus destination or restores focus to the opener if the click leaves no usable target.
 
   @INFORMATION-PANELS-04
   Scenario: The panel and all controls remain visible and usable
-    Given the host offers the applicable Information Panels variant
+    Given an overlay variant opens near a viewport edge and contains readable text
     When the tester follows this procedure: If the panel overlays the page, test near both viewport edges. Increase text size, then narrow the viewport separately. Repeat in forced colours.
     Then The panel and all controls remain visible and usable. The title, boundary and focus indication remain clear.
 
   @INFORMATION-PANELS-05
   Scenario: It dismisses only in the intended cases; focus remains usable, and dismissal does not interrupt or lose the user's task
-    Given the host offers the applicable Information Panels variant
+    Given a native popover uses its configured light-dismiss behaviour
     When the tester follows this procedure: If implemented with the native Popover API, test its configured Escape and outside-click behaviour with keyboard, pointer and touch.
     Then It dismisses only in the intended cases; focus remains usable, and dismissal does not interrupt or lose the user's task.
 
   @INFORMATION-PANELS-06
   Scenario: The supplementary content or its working destination is available, and enhancement controls do not appear in an unusable state
-    Given the host offers the applicable Information Panels variant
+    Given the supplementary information is available through a baseline route
     When the tester follows this procedure: Block scripts and reload.
     Then The supplementary content or its working destination is available, and enhancement controls do not appear in an unusable state.
 ```
@@ -60,6 +60,8 @@ Feature: Information Panels
 - [Sources](../Information%20Panels.md#sources) — check the scope of each technical claim.
 
 ## Verification and acceptance
+
+Apply the modal suite only when the host actually uses a modal dialog. Test non-modal and native popover focus, dismissal and baseline content using their own configurations. [QA applicability and review](../qa/Review.md#contradictions-and-applicability).
 
 Test configured dismissal, reading order, normal page access and return only when needed. Automated checks can collect Visibility and focus after close routes. For agent-assisted review retain before and after observations. Human judgement: Can the person find the detail and resume their task?
 

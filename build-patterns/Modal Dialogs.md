@@ -16,67 +16,67 @@ Feature: Modal Dialogs
 
   @MODAL-DIALOGS-01
   Scenario: Before opening, the dialog is hidden visually and from assistive technology
-    Given the host offers the applicable Modal Dialogs variant
+    Given a page has a closed modal and a separate primary task
     When the page loads
     Then the dialog is absent visually and from the accessibility tree.
 
   @MODAL-DIALOGS-02
   Scenario: The trigger has a clear name and works with the keyboard
-    Given the host offers the applicable Modal Dialogs variant
+    Given a closed modal has an opener, a visible title and a defined initial focus target
     When the person opens the dialog
     Then focus moves to a useful element inside the named dialog and its role is exposed.
 
   @MODAL-DIALOGS-03
   Scenario: Tab and Shift+Tab can reach all relevant modal controls without moving focus onto the underlying page
-    Given the host offers the applicable Modal Dialogs variant
+    Given an open modal contains at least two controls and separate background actions
     When the person tabs through its controls
     Then Tab and Shift+Tab stay inside the dialog and the underlying page is unavailable to pointer and screen reader navigation.
 
   @MODAL-DIALOGS-04
   Scenario: A visible backdrop or equivalent treatment indicates that the underlying page is inactive
-    Given the host offers the applicable Modal Dialogs variant
+    Given a modal has scrollable content and a final action below the initial viewport
     When the person scrolls within the dialog
     Then the underlying page remains visibly inactive and scrolling keeps the dialog usable.
 
   @MODAL-DIALOGS-05
   Scenario: The content and controls remain usable when text is resized and at narrow widths
-    Given the host offers the applicable Modal Dialogs variant
+    Given the open modal contains long labels and several actions
     When the person enlarges the text
     Then the content and controls remain reachable at the supported text sizes and widths.
 
   @MODAL-DIALOGS-06
   Scenario: The visible close or cancel control closes the modal
-    Given the host offers the applicable Modal Dialogs variant
+    Given an open modal has its documented Escape and visible close policy
     When the person attempts dismissal
     Then the close control works and Escape and outside activation follow the declared dismissal policy.
 
   @MODAL-DIALOGS-07
   Scenario: After closing, the underlying page is usable again and focus returns to the trigger or the next logical location
-    Given the host offers the applicable Modal Dialogs variant
+    Given an open modal was launched by an identifiable control or has a documented fallback focus target
     When the dialog closes
     Then the underlying page is usable and focus returns to the trigger or the documented continuation.
 
   @MODAL-DIALOGS-08
   Scenario: With the enhancement script blocked, verify that the user can reach any essential information or action by the documented fallback
-    Given the host offers the applicable Modal Dialogs variant
+    Given the task offers a working baseline route when the modal cannot initialise
     When the person blocks scripts
     Then the essential information or action remains reachable through the fallback.
 
   @MODAL-DIALOGS-09
   Scenario: Open the dialog from a control midway through a page
-    Given the host offers the applicable Modal Dialogs variant
+    Given the caller is partway through a task and opens a decision modal
     When the person opens the dialog midway through a task
     Then focus enters the dialog and the person can identify the decision.
 
   @MODAL-DIALOGS-10
   Scenario: Check initial focus, read the heading and choices, cancel, and resume at the trigger
-    Given the host offers the applicable Modal Dialogs variant
+    Given a decision modal contains entered values and offers a cancellation route
     When the person cancels the decision
     Then the dialog closes and focus returns to the trigger with the original task available.
 
   @MODAL-DIALOGS-11
   Scenario: If a choice leads to another page, check that it is a link and opens the intended destination
-    Given the host offers the applicable Modal Dialogs variant
+    Given a modal offers distinct choices whose results can be verified in the host
     When the person activates a choice
     Then a navigation choice opens its named destination and an in-place action completes its stated operation.
 ```
@@ -96,6 +96,8 @@ Feature: Modal Dialogs
 - [Interrupting a task](../Modal%20Dialogs.md#interrupting-a-task)
 
 ## Verification and acceptance
+
+Apply stacked-dialog checks only to a host that offers a modal chain. For one modal, check initial focus, background inertness, dismissal and return. Use the rendered task to verify whether the decision and its consequence are understandable. [QA applicability and review](../qa/Review.md#contradictions-and-applicability).
 
 Verify naming, initial focus, background inertness, Escape, close and return. Use CHAIN-01 only for an existing chain. Automated checks can collect Inert state and keyboard focus boundaries. For agent-assisted review retain before and after observations. Human judgement: Can the person understand the decision, cancel or complete it, and resume?
 
