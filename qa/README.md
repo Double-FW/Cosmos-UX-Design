@@ -39,6 +39,10 @@ For canonical test IDs, standards relationships and execution methods, use the [
 
 Use the [Tooltips checklist and six ACT-style cases](../Tooltips.md#testing-approach-and-act-scripts) for hidden content, trigger descriptions, pointer and keyboard dismissal, competing triggers, touch and readable layout.
 
+## Cross-pattern journeys
+
+- [Interrupted checkout](journeys/interrupted-checkout.md) covers session expiry, basket recovery, payment status and the handoff to support together.
+
 ## W3C ACT rules
 
 The files below reproduce core rule text and examples from the licensed upstream source. Each file links to the exact W3C rule. Consult that page for formal mappings, definitions, implementation reports and runnable fixtures. The W3C material carries its [own notice and licence](w3c-act/LICENSE.md).

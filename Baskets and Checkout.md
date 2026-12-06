@@ -78,6 +78,8 @@ This fragment shows the next relevant step after delivery has been chosen. Rende
 
 ## Testing Approach and ACT Scripts
 
+Use the [interrupted checkout journey checks](qa/journeys/interrupted-checkout.md) when session expiry or a lost payment response can interrupt checkout. Cover reauthentication or guest recovery, the returned basket, payment status and access to support in one fixture.
+
 Test the supported variants. Record the method, browser and assistive technology where relevant, and compare the observed result with the expected behaviour.
 
 <span id="testing-notes"></span>
