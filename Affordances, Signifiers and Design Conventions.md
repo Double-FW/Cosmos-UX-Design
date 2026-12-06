@@ -37,24 +37,15 @@ Explain a material consequence before someone commits. For example, distinguish 
 
 Record the existing label, location, appearance and result of important controls before redesigning them. Keep useful conventions where the action stays the same. If its consequence changes, update the wording and presentation at the point of action. Give returning users a chance to review the change and recover from a mistaken action where possible.
 
-## Reference implementation
+<span id="reference-implementation"></span>
 
-### Reveal details beside a separate help destination
+## Build this pattern
 
-Use this HTML fragment where someone can read a short delivery explanation in place and visit a fuller help page. Replace the example help route with the working destination. The native disclosure exposes its state and works without JavaScript. Keep its marker visible or supply an equivalent cue that you can test.
+<span id="reveal-details-beside-a-separate-help-destination"></span>
 
-```html
-<section aria-labelledby="delivery-heading">
-  <h2 id="delivery-heading">Delivery</h2>
-  <details>
-    <summary>Delivery times for this order</summary>
-    <p>Standard delivery takes three to five working days.</p>
-  </details>
-  <p><a href="/help/delivery">View delivery and collection options</a></p>
-</section>
-```
+Use the [Disclosure build companion](build-patterns/Disclosure.md) for details that open in place, such as ‘Delivery times for this order’. Use the link guidance in the [Call to Action build companion](build-patterns/Call%20to%20Action.md) for a separate destination, such as ‘View delivery and collection options’.
 
-Before activation, one control identifies the information it reveals and the other names its destination. After activation, the disclosure keeps the person on the current page and exposes the details in place. The link opens the delivery help page through ordinary browser navigation.
+Keep the disclosure’s expanded or collapsed state visible. Before either control is activated, check that people can tell which opens details here and which takes them to the help page.
 
 ## Testing notes
 
