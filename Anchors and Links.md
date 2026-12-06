@@ -11,7 +11,6 @@ description: "Accessible web links prevent barriers for users who rely on assist
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -54,6 +53,33 @@ Adding the missing context to the link text will remove barriers for screen read
 Although the link text visually appears as only "Read more" in the context of the article entitled "Our Values," it will appear as "Read more about our values..." when a screen reader user opens the list of all links from the webpage.
 
 As a rule, you should keep the content intended for screen reader users the same as content intended for other users. Not all screen reader users are blind, and screen reader users that can see the text may be confused by hearing and seeing different content. In addition, having parallel but different content for different groups of users allows the possibility of differences in maintenance and quality to creep in: one version being localized while the other is not, or one lacking the same level of proofreading, for example.
+
+For an ordinary destination, use link text that identifies the page and set `href` to the working route.
+
+```html
+<a href="/help/delivery">Delivery and collection help</a>
+```
+
+<span id="reference-implementation"></span>
+
+### Adding anchors to headings
+
+For longer articles, encourage users to copy and share links to specific parts of the web page by adding visible clues that the heading has an anchor link.
+
+```html
+<div style="padding-left:1.5em">
+  <h3 id="fresh-idea" class="is-anchor">
+    <a href="#fresh-idea">A Fresh Idea</a>
+  </h3>
+  <p>
+    Try a new twist on a favorite drink for summer. It's cool, refreshing, and filled with delicious fruit flavors.
+  </p>
+</div>
+```
+
+> Screen reader: "heading level 3, link, A Fresh Idea"
+
+Give the heading a unique `id` and use that value in the link’s `href`. Keep the link and its keyboard focus visible. If you add a link icon as a visual cue, treat it as decorative.
 
 ### Icons in links
 
@@ -139,33 +165,6 @@ Notice that in the example HTML below, we use the "LocalBusiness" micro-data sch
 > Screen reader: "link, +44 1-2345-67890"
 
 While a web link that automatically opens a telephone application would mainly be helpful on mobile phone devices, don't try to disable the default telephone link functionality on desktop devices. Most modern desktop operating systems allow you to call via a telephone link. Desktop VoIP apps, like FaceTime, Microsoft Teams Voice, or Skype, can be configured to handle the `tel:` scheme in web links. MacOS, for example, supports making phone calls from the desktop using an iPhone.  This feature type can be beneficial for individuals with disabilities.
-
-## Reference implementation
-
-### Adding anchors to headings
-
-For longer articles, encourage users to copy and share links to specific parts of the web page by adding visible clues that the heading has an anchor link.
-
-```html
-<div style="padding-left:1.5em">
-  <h3 id="fresh-idea" class="is-anchor">
-    <a href="#fresh-idea">A Fresh Idea</a>
-  </h3>
-  <p>
-    Try a new twist on a favorite drink for summer. It's cool, refreshing, and filled with delicious fruit flavors.
-  </p>
-</div>
-```
-
-> Screen reader: "heading level 3, link, A Fresh Idea"
-
-The icon that appears on hover (or focus) is implemented as a background image to keep it out of the way of screen readers: the link symbol is a visible but only decorative way of indicating the presence of the anchor link.
-
-Replace the example route with the working destination.
-
-```html
-<a href="/help/delivery">Delivery and collection help</a>
-```
 
 ## Testing Approach and ACT Scripts
 
