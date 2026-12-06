@@ -22,6 +22,7 @@ Reusable components and service journeys that help people complete a specific ta
 - [Global Navigation](Global%20Navigation.md) — help people reach main destinations and shared services from the header.
 - [Load More](Load%20More.md) — let people request another batch of results and continue from where they stopped.
 - [Mega Menu](Mega%20Menu.md) — organise groups of navigation links in expandable panels.
+- [Numbered Pagination](Numbered%20Pagination.md) — let people open a known page of results and return without losing their query or filters.
 - [Search](Search.md) — label search by scope and make suggestions usable.
 - [Site Menus](Site%20Menus.md) — help people find pages within a site or service.
 
