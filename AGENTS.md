@@ -12,7 +12,7 @@ repository_url: "https://github.com/Double-FW/Cosmos-UX-Design"
 scope: {"path":"/","applies_to":["repository maintenance","authorised downstream design, implementation, QA and remediation"],"notice":"Documentation-first repository; confirms no downstream implementation or test execution."}
 license: "MIT"
 license_file: "LICENSE"
-guide_index: {"patterns":"README.md#design-patterns","practices":"README.md#design-practices","shared_implementation":"README.md#shared-implementation-guidance"}
+guide_index: {"about":"About Cosmos.md","patterns":"README.md#design-patterns","practices":"README.md#design-practices","shared_implementation":"README.md#shared-implementation-guidance"}
 audiences: ["design agents","engineering agents","research and service design agents","QA and remediation agents","human reviewers"]
 workflows: [{"id":"design_system","section":"build-a-ux-design-system","output":["inventory","dependency map","component contracts","adoption and verification plan"]},{"id":"design_pattern","section":"create-an-accessible-design-pattern","output":["design pattern guide","build companion","acceptance checks"]},{"id":"agent_led_delivery","section":"integrate-cosmos-into-agent-led-delivery","output":["versioned delivery record","human verification handoffs","user evidence and decisions"]},{"id":"customer_journey","section":"design-an-inclusive-customer-journey","output":["journey and state map","access and recovery routes","outcome checks"]},{"id":"targeted_qa","section":"integrate-targeted-qa","output":["test crosswalk","executable procedures","coverage and evidence record"]},{"id":"remediation","section":"plan-and-execute-remediation","output":["finding and impact","scoped fix or implementation brief","retest and disposition"]}]
 task_inputs: ["user goal","host and delivery surface","scope and variants","existing guidance and implementation","supported inputs, browsers and assistive technologies","applicable baseline","available tools and test evidence","authorised actions"]
@@ -27,6 +27,8 @@ tags: ["inclusive design","accessibility","design patterns","design practices","
 Use these instructions at the Cosmos repository root and in its subdirectories, subject to any more specific instructions. Cosmos provides design guidance for web components, cross-cutting practices and service journeys. Use it to specify and verify accessible behaviour in the host product. Follow the user's authorised scope and the host repository's instructions when working elsewhere.
 
 ## Start with the task
+
+[About Cosmos](About%20Cosmos.md) explains the method and shows how to carry a behavioural decision from the user task into a brief, Gherkin scenarios and evidence.
 
 1. Identify the person's goal, entry point, completion condition and consequences of failure. Record the host platform, variants, relevant data or states, supported input and output methods, and known browser and assistive technology combinations.
 2. Identify the requested workflow below. If the request spans several workflows, carry the same user outcome and acceptance criteria between them.

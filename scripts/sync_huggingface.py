@@ -18,6 +18,7 @@ TARGET = "GarethFW/Cosmos_UX_Design"
 VERSION = "1.0.0"
 DOCS = [
     "AGENTS.md",
+    "About Cosmos.md",
     "ARIA and Screen Reader Usability.md",
     "Accordion.md",
     "Affordances, Signifiers and Design Conventions.md",
@@ -92,6 +93,7 @@ DOCS = [
     "Visually Hidden Content.md",
 ]
 CHUNKS = [
+    "About Cosmos.md",
     "ARIA and Screen Reader Usability.md",
     "Accordion.md",
     "Affordances, Signifiers and Design Conventions.md",
