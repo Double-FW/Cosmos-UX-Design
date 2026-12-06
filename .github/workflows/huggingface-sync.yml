@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - "AGENTS.md"
+      - "About Cosmos.md"
       - "ARIA and Screen Reader Usability.md"
       - "Accordion.md"
       - "Affordances, Signifiers and Design Conventions.md"
