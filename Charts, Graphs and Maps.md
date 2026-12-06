@@ -11,8 +11,8 @@ description: Help people find, compare and act on information presented in chart
 - [Recommended markup](#recommended-markup)
 - [Recommended layout](#recommended-layout)
 - [Recommended behaviour](#recommended-behaviour)
-- [Reference implementation](#reference-implementation)
-- [Testing notes](#testing-notes)
+- [Build this pattern](#build-this-pattern)
+- [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
 ## Introduction
@@ -71,235 +71,27 @@ Use one applied set of data, filters and selections for the graphic, explanation
 
 Keep the summary, data or route usable when scripts, map tiles or other enhancements fail. See [Progressive Enhancement](Progressive%20Enhancement.md).
 
-## Reference implementation
+<span id="reference-implementation"></span>
 
-### Filtered chart with a table baseline
+## Build this pattern
 
-Copy this example into an HTML file. The table is the single source for the bars and summary. Without scripts, it shows both periods. Enhancement adds the selector and filters all three presentations together. The visual bars repeat the table, so they are hidden from assistive technology. The fixed scale is 0 to 30 bookings.
+[Build Charts, Graphs and Maps](build-patterns/Charts%2C%20Graphs%20and%20Maps.md) using the build prompt, acceptance scenarios and verification plan. Choose the variants that support the task.
 
-```html
-<!doctype html>
-<html lang="en-GB">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bookings by channel</title>
+<span id="filtered-chart-with-a-table-baseline"></span>
 
-<style>
-  .booking-chart { max-inline-size: 30rem; margin-inline: 0; }
-  .bar {
-    display: block;
-    min-block-size: 0.75rem;
-    border-block-end: 0.5rem solid currentColor;
-  }
-  th, td { padding: 0.25rem 0.5rem; text-align: start; }
-</style>
+**Filtered chart.** Keep the chart, summary and table in step. Use a consistent scale for comparable views. Use stable identifiers and distinguish missing or suppressed values from zero.
 
-<main>
-  <h1>Bookings by channel</h1>
-  <p id="period-control" hidden>
-    <label for="period">Booking period</label>
-    <select id="period">
-      <option value="spring">Spring</option>
-      <option value="summer">Summer</option>
-    </select>
-  </p>
+<span id="searchable-locations-with-cluster-controls"></span>
 
-  <p id="booking-summary" role="status"></p>
+**Searchable map.** Use the same location data for the full list, markers and cluster counts. Keep the details and actions available on the host page.
 
-  <div id="booking-chart" class="booking-chart" aria-hidden="true" hidden>
-    <p>Scale: 0 to 30 bookings</p>
-    <div id="booking-bars"></div>
-  </div>
+<span id="route-map-with-directions"></span>
 
-  <table>
-    <caption id="booking-caption">Booking counts by period and channel</caption>
-    <thead>
-      <tr>
-        <th scope="col">Period and channel</th>
-        <th scope="col">Bookings</th>
-      </tr>
-    </thead>
-    <tbody id="booking-data">
-      <tr data-period="spring"><th scope="row">Spring online</th><td>24</td></tr>
-      <tr data-period="spring"><th scope="row">Spring by phone</th><td>12</td></tr>
-      <tr data-period="summer"><th scope="row">Summer online</th><td>30</td></tr>
-      <tr data-period="summer"><th scope="row">Summer by phone</th><td>18</td></tr>
-    </tbody>
-  </table>
-</main>
+**Route map.** Keep the map and ordered directions in step. Include distances, access conditions and uncertainty where they affect the route someone can choose.
 
-<script>
-  const period = document.getElementById('period');
-  const rows = [...document.querySelectorAll('#booking-data tr')];
-  const bars = document.getElementById('booking-bars');
-  const summary = document.getElementById('booking-summary');
-  const caption = document.getElementById('booking-caption');
-  const scaleMax = 30;
+<span id="testing-notes"></span>
 
-  function showPeriod() {
-    const selected = period.selectedOptions[0].textContent;
-    const visibleRows = rows.filter(row => row.dataset.period === period.value);
-    const values = visibleRows.map(row => Number(row.cells[1].textContent));
-
-    const marks = visibleRows.map((row, i) => {
-      const mark = document.createElement('p');
-      mark.textContent = row.cells[0].textContent + ': ' + values[i];
-
-      const bar = document.createElement('span');
-      bar.className = 'bar';
-      bar.style.inlineSize = (100 * values[i] / scaleMax) + '%';
-      mark.append(bar);
-      return mark;
-    });
-
-    rows.forEach(row => { row.hidden = row.dataset.period !== period.value; });
-    bars.replaceChildren(...marks);
-    caption.textContent = 'Booking counts by channel in ' + selected;
-    summary.textContent = selected + ': ' + values[0] + ' online bookings and ' +
-      values[1] + ' phone bookings.';
-  }
-
-  period.addEventListener('change', showPeriod);
-  showPeriod();
-  document.getElementById('booking-chart').hidden = false;
-  document.getElementById('period-control').hidden = false;
-</script>
-```
-
-This fixture has two known channels in each period. In a real service, use stable identifiers and handle absent or suppressed values explicitly. Choose a scale that fits the available values, then use that same scale for views intended for comparison.
-
-### Searchable locations with cluster controls
-
-This standalone fixture represents two areas schematically. The HTML location list contains all results before enhancement. Searching by name or area updates both cluster counts and the list. Selecting a cluster narrows the list to that area. In a real map, position the clusters from the same location data and keep the list’s details and actions available on the host page.
-
-```html
-<!doctype html>
-<html lang="en-GB">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Find a library</title>
-<style>
-  .clusters { display: flex; flex-wrap: wrap; gap: 0.75rem; }
-  .clusters button { min-block-size: 2.75rem; border: 1px solid currentColor; }
-  :focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
-</style>
-<main>
-  <h1>Find a library</h1>
-  <form id="library-search" hidden>
-    <label for="library-query">Library name or area</label>
-    <input id="library-query" type="search">
-    <button type="submit">Search libraries</button>
-  </form>
-
-  <section id="library-clusters" aria-labelledby="area-heading" hidden>
-    <h2 id="area-heading">Browse by area</h2>
-    <p>Choose an area to narrow the results.</p>
-    <div class="clusters">
-      <button type="button" data-cluster="Riverside" aria-controls="libraries">
-        Riverside
-      </button>
-      <button type="button" data-cluster="Town centre" aria-controls="libraries">
-        Town centre
-      </button>
-    </div>
-    <p><button type="button" id="all-areas" aria-controls="libraries">
-      Show results from all areas
-    </button></p>
-  </section>
-
-  <h2>Library results</h2>
-  <p role="status" id="library-status"></p>
-  <ul id="libraries">
-    <li data-area="Riverside">Mill Library, Riverside. 8 Mill Road.</li>
-    <li data-area="Riverside">Quay Library, Riverside. 12 Quay Street.</li>
-    <li data-area="Town centre">Market Library, Town centre. 3 Market Street.</li>
-  </ul>
-</main>
-<script>
-  const form = document.getElementById('library-search');
-  const query = document.getElementById('library-query');
-  const clusterPanel = document.getElementById('library-clusters');
-  const clusters = [...clusterPanel.querySelectorAll('[data-cluster]')];
-  const locations = [...document.querySelectorAll('#libraries li')];
-  const status = document.getElementById('library-status');
-  let appliedQuery = '';
-  let area = '';
-
-  function locationCount(count) {
-    return count + (count === 1 ? ' location' : ' locations');
-  }
-
-  function updateResults() {
-    const matches = locations.filter(location =>
-      location.textContent.toLowerCase().includes(appliedQuery)
-    );
-
-    clusters.forEach(button => {
-      const name = button.dataset.cluster;
-      const count = matches.filter(location => location.dataset.area === name).length;
-      button.textContent = name + ': ' + locationCount(count);
-      button.disabled = count === 0;
-    });
-
-    const visible = matches.filter(location => !area || location.dataset.area === area);
-    locations.forEach(location => { location.hidden = !visible.includes(location); });
-    status.textContent = visible.length
-      ? locationCount(visible.length) + (area ? ' in ' + area + '.' : ' across all areas.')
-      : 'No matching libraries. Try a different name or area.';
-  }
-
-  form.addEventListener('submit', event => {
-    event.preventDefault();
-    appliedQuery = query.value.trim().toLowerCase();
-    area = '';
-    updateResults();
-  });
-
-  clusters.forEach(button => button.addEventListener('click', () => {
-    area = button.dataset.cluster;
-    updateResults();
-  }));
-
-  document.getElementById('all-areas').addEventListener('click', () => {
-    area = '';
-    updateResults();
-  });
-
-  updateResults();
-  form.hidden = false;
-  clusterPanel.hidden = false;
-</script>
-```
-
-### Route map with directions
-
-This HTML fragment shows a fictitious route. Insert it into a page with a suitable heading level. The graphic repeats the start, turn and destination in the directions. For a real route, include the distances, access conditions and uncertainty people need, and keep the map and directions up to date together.
-
-```html
-<section>
-  <h2>From the entrance to reception</h2>
-  <svg viewBox="0 0 360 115" width="360" height="115"
-    style="max-inline-size: 100%; block-size: auto"
-    aria-hidden="true" focusable="false">
-    <path d="M 30 80 H 190 V 32" fill="none" stroke="currentColor" stroke-width="4"/>
-    <circle cx="30" cy="80" r="5" fill="currentColor"/>
-    <circle cx="190" cy="80" r="5" fill="currentColor"/>
-    <circle cx="190" cy="32" r="5" fill="currentColor"/>
-    <g fill="currentColor" font-size="16">
-      <text x="12" y="105">Entrance</text>
-      <text x="130" y="105">Information desk</text>
-      <text x="204" y="38">Reception</text>
-    </g>
-  </svg>
-  <ol>
-    <li>Start at the main entrance.</li>
-    <li>Walk straight ahead to the information desk.</li>
-    <li>Turn left at the desk. Reception is at the end of that corridor.</li>
-  </ol>
-</section>
-```
-
-## Testing notes
+## Testing Approach and ACT Scripts
 
 Use the task identified at the start of design. Record the view, selected data, supported browser and assistive technology where relevant. Use a fixture with an outlier, a missing value or an unavailable route where it reflects the service.
 

@@ -1,0 +1,77 @@
+---
+title: "Build Charts, Graphs and Maps"
+description: "Specify and verify accessible charts, location maps and route maps in the host interface."
+---
+
+# Build Charts, Graphs and Maps
+
+## Standalone build prompt
+
+Build the views people need to understand a finding, compare values, find a place or follow a route. Confirm the task, variants, authoritative data source, supported browsers, input methods and assistive technology. Agree what people should still be able to do when scripts, map tiles, an embedded provider or location permission are unavailable.
+
+- **Charts and graphs.** Pair the graphic with its finding, units, qualifications and exact values in a labelled, structured alternative. Derive the graphic, summary, tables and any export from the same applied data and filters. Keep scales comparable across views and identify missing, estimated or suppressed values. Provide an initial table that stays readable when scripts fail.
+- **Location maps.** Provide a searchable list on the host page with the same details and actions as the map. Search by name or area. Where clustering is useful, name each cluster button with its area and result count. Selecting a cluster narrows the list to that area, and clearing the area filter keeps the search text. Derive markers, counts and links to location details from the same records. Keep manual search available when location permission is unavailable.
+- **Route maps.** Give people ordered directions alongside the map. Include the start, destination, relevant turns, landmarks, distances and access conditions. For indoor routes, include entrances and floors. Keep both views in step when conditions change and show a verified alternative when available. Give enough context for people to judge uncertainty.
+- **Shared interaction.** Use labelled native controls where possible. Keep details and actions available without hover or dragging. Preserve useful focus during updates and provide persistent feedback for loading, empty and failed states. Keep controls, focus and labels usable at narrow widths, with enlarged text and in forced colours.
+
+Record the [component semantics contract](../Component%20Semantics%20Contract.md#contract-template) for the interactive variants. Deliver the rendered interface, the contract checked against it and evidence for each applicable scenario.
+
+```gherkin
+Feature: Charts, graphs and maps support equivalent tasks through structured alternatives
+
+  @CGM-01
+  Scenario: Filter a chart and compare the results
+    Given a chart and table show data with an explicitly missing value
+    When the person changes the applied filter
+    Then the chart, summary, table and any export reflect the same filter scope and values
+    And the missing value remains distinguishable from zero
+    And the scale stays consistent where the views are intended for comparison
+
+  @CGM-02
+  Scenario: Search locations and select an area
+    Given a searchable map and list show locations grouped into named areas
+    When the person searches for a location, selects a matching cluster and then resets the area
+    Then the markers, counts and list reflect the current search and area
+    And the list offers the same location details and actions as the map
+
+  @CGM-03
+  Scenario: Follow a route when an access condition changes
+    Given a route map and ordered directions show an indoor route that uses a lift
+    When the relevant lift becomes unavailable
+    Then both views identify the affected route and access condition
+    And people can follow a verified alternative when one is available
+
+  @CGM-04
+  Scenario: Find the same information without the enhanced view
+    Given the host exposes a baseline table, location list or ordered directions
+    When scripts, map tiles, the embed or location permission are unavailable as applicable
+    Then the baseline still supports the intended value, location or route task
+    And the interface makes any remaining limitation or next action clear
+
+  @CGM-05
+  Scenario: Reach details and recover after an update
+    Given a filter or location control changes the content it presents
+    When the person operates it without hover or dragging and the update returns no results or fails
+    Then the scope, outcome and available recovery are clear
+    And focus remains on a meaningful control or result heading
+```
+
+## Retrieval pack
+
+- [Charts, Graphs and Maps guide](../Charts%2C%20Graphs%20and%20Maps.md) for variant decisions, including dense maps and indoor directions.
+- [Data Tables build companion](Data%20Tables.md) for associated table headers and values.
+- [Filter and Sort build companion](Filter%20and%20Sort.md) for applying, updating and clearing filters.
+- [Functional Alternative Text](../Functional%20Alternative%20Text.md#complex-graphics-and-inline-svg) for describing informative graphics.
+- [Design practices testing matrix](../testing-matrix/Design%20Practices.md) for applicable canonical tests and evidence.
+
+## Verification and acceptance
+
+| Scenario | Check and evidence |
+| --- | --- |
+| CGM-01 | Compare the rendered values, units and filter state across views against a fixture. Ask a tester to answer the same comparison question from the chart and the structured alternative. |
+| CGM-02 | Record the search, selected area, visible locations and cluster counts at each step. Verify keyboard and touch operation and follow a location action from the list. |
+| CGM-03 | Compare the route and directions before and after a simulated lift closure. Ask a tester to find the affected step and a usable alternative where one is available. |
+| CGM-04 | Block the applicable dependency in separate runs. Record the fallback content and whether someone can still complete the original task. |
+| CGM-05 | Record focus, status and recovery in empty and failed states. Repeat with supported keyboard, screen reader and touch combinations. Check enlarged text and forced colours separately. |
+
+Use the [owning guide’s testing approach](../Charts%2C%20Graphs%20and%20Maps.md#testing-approach-and-act-scripts) for further checks. Record the build, fixture, environment, expected and observed results, and evidence for each applicable scenario.
