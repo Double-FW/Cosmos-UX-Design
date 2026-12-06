@@ -53,6 +53,8 @@ Reusable components and service journeys that help people complete a specific ta
 - [Rating Stars](Rating%20Stars.md) — show the score and scale, or let people choose a rating.
 - [Video Controls](Video%20Controls.md) — make playback, seeking, captions and audio description operable.
 
+- [Switches and Toggle Buttons](Switches%20and%20Toggle%20Buttons.md) — help people distinguish an on or off setting, a pressed tool and a command whose action changes.
+
 #### Feedback, sharing and support
 
 - [Badge](Badge.md) — show a status, category or count alongside the item it describes.

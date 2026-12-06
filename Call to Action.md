@@ -60,6 +60,8 @@ Use the element that matches the outcome.
 - Use a link with a working `href` to take people to a new page, screen or section. Enter follows the link. Preserve ordinary link behaviour, including the option to open the destination in a new tab. See [Anchors and Links](Anchors%20and%20Links.md).
 - Use a button to perform an action, such as applying a discount or opening a dialog. Enter and Space activate a native button. Use `type="submit"` to submit a form and `type="button"` for other button actions. See [Forms](Forms.md) and [Modal Dialogs](Modal%20Dialogs.md).
 
+Use [Switches and Toggle Buttons](Switches%20and%20Toggle%20Buttons.md) for settings and pressed tools.
+
 After an action, show the result or explain what the person can do to recover. If applying a discount fails, explain why and keep the basket available. Follow [status message guidance](Dynamic%20Content.md#status-messages) for in-place feedback.
 
 <span id="reference-implementation"></span>
