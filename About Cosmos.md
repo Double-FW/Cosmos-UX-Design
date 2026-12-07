@@ -5,6 +5,8 @@ document_type: "methodology_guide"
 language: "en-GB"
 ---
 
+"Cosmos", Any complete, self-inclusive system marked by order or harmony.
+
 # About Cosmos
 
 Imagine someone wants to check when an order will arrive. They see a control labelled ‘Delivery times’. Before they use it, can they tell whether it opens details here or takes them to another page? Can they reach it with their usual input method, find the details once they open, and carry on with the order? These are design decisions, and each gives the team something concrete to build and check.
