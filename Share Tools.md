@@ -8,9 +8,9 @@ description: "Help people share a page through a service or copy its link."
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -19,11 +19,15 @@ description: "Help people share a page through a service or copy its link."
 
 Help people pass on a page using a service they choose or by copying its link. A long row of sharing controls can slow someone navigating by keyboard, and an icon alone can be hard to identify. Keep the options easy to find and easy to bypass. A selectable page link is enough if people only need the address.
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 Use a list of service links and a labelled read-only field for the address. Use a button to copy the address or open a panel.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 <span id="presentation"></span>
 
@@ -31,9 +35,9 @@ Use a list of service links and a labelled read-only field for the address. Use 
 - Put service links in a list. Name each link for the action and service, such as ‘Share by email’. Prefer visible text. If you use an icon with a text label, keep the icon out of the accessible name and tab order. See [Icons](Icons.md) and [Anchors and Links](Anchors%20and%20Links.md#groups-of-external-destinations).
 - Let the options wrap in source order. Leave space between controls and check that labels, borders and focus indicators remain distinguishable in forced colours. See [Colour, Contrast and Meaning](Colour%2C%20Contrast%20and%20Meaning.md#focus-and-icons-in-forced-colours).
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
 
-<span id="behaviour"></span>
+## Behaviour
 
 ### Bypass the tools
 

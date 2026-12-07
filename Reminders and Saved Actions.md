@@ -8,9 +8,9 @@ description: "Help people remember a future action and find it even when a remin
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -23,11 +23,15 @@ Help people save an action they intend to do later and find it again when they a
 
 Use this guide for optional reminders tied to a saved task or a meaningful future event. Use [Saving and Resuming a Task](Saving%20and%20Resuming%20a%20Task.md) for restoring work in progress. Use [Notifications and Status Messages](Notifications%20and%20Status%20Messages.md) for message delivery in the interface.
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 Use labelled controls for timing and channel. Name the saved task and provide a descriptive link back to it.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 <span id="presentation"></span>
 
@@ -36,9 +40,9 @@ Use labelled controls for timing and channel. Name the saved task and provide a 
 - Make scheduling optional. Offer a simple default time where it helps, and show the timing and delivery route before the person agrees. Use [Informed Choice and Preferences](Informed%20Choice%20and%20Preferences.md#defaults-and-preferences) for optional settings.
 - Give people a consistent route such as ‘Saved bookings’. Keep the task, its status and its management controls available through headings, descriptive labels and ordinary keyboard navigation.
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
 
-<span id="behaviour"></span>
+## Behaviour
 
 ### Save the action and schedule the reminder
 

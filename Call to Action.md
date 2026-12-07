@@ -8,9 +8,9 @@ description: "Help people find, understand and activate the next step in a journ
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -19,11 +19,15 @@ description: "Help people find, understand and activate the next step in a journ
 
 Use a call to action (CTA) when people need to spot an important next step, such as starting an application, viewing an offer or completing an order. Make it clear what will happen before they activate it. A prominent control can still be hard to find if its purpose is unclear, it appears too late in reading order or its focus indicator disappears.
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 Use a link for a destination and a button for an action. Give each a visible name that identifies what happens next.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 <span id="presentation"></span>
 
@@ -51,9 +55,9 @@ Under WCAG 2.2 [2.5.8 Target Size (Minimum)](https://w3c.github.io/wcag/understa
 
 Consider a larger design target such as 44 by 44 CSS pixels for prominent standalone actions. Leave enough room between nearby controls for people to select the intended one. See [the touch target example](Rating%20Stars.md#touch-target-size).
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
 
-<span id="behaviour"></span>
+## Behaviour
 
 Use the element that matches the outcome.
 

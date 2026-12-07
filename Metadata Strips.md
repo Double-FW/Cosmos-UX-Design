@@ -8,9 +8,9 @@ description: "Present supporting content details such as publication time, sourc
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -21,11 +21,15 @@ A metadata strip, also called a **content metadata row** or **supporting details
 
 See [Metadata](Page_Metadata.md) for document-level information such as the page title and language. See [Badge](Badge.md) for a short status, category or count that needs to stand out.
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 Use list markup to group related values. Use `time` where a machine-readable value helps and links for metadata that opens a destination.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 <span id="presentation"></span>
 
@@ -33,9 +37,9 @@ Place the details near the content they describe and use a consistent reading or
 
 Use spacing or a decorative border to separate entries. Avoid adding separator characters to the text that a screen reader reads. Let the group wrap at narrow widths and allow a long entry to wrap at high zoom or with enlarged text. Keep each label with its value in reading order.
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
 
-<span id="behaviour"></span>
+## Behaviour
 
 Most details are static. Where a value links somewhere, give the link wording that identifies its destination. Keep it distinguishable without colour, for example with an underline. If a link opens a new tab, give people advance notice. See [Anchors and Links](Anchors%20and%20Links.md#new-tabs) for new-tab behaviour and [Colour, Contrast and Meaning](Colour%2C%20Contrast%20and%20Meaning.md) for visual cues.
 

@@ -8,9 +8,9 @@ description: "Display a rating or let people choose a value on a star scale."
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -19,7 +19,9 @@ description: "Display a rating or let people choose a value on a star scale."
 
 Use a star rating when people need to read an existing rating or give one of their own. In both cases, make the value and scale clear in text. If stars are the only cue, someone who cannot see or distinguish the filled shapes may miss the score or the value they selected.
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 ### Displaying rating stars
 
@@ -40,13 +42,17 @@ Keep the visual stars next to the value. When the stars repeat the visible text,
 
 Localise the score, units and labels. Use the surrounding document’s language and direction, or declare them for the component when they differ. Use logical layout properties and test the visual sequence in right-to-left layouts. See [Page Metadata](Page_Metadata.md#declaring-a-web-page-language).
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 ### Touch target size
 
 Use 44 × 44 CSS pixels as the design target for each interactive star option, including its clickable label. This draws on [WCAG 2.1 Target Size (Level AAA)](https://www.w3.org/WAI/WCAG21/Understanding/target-size.html). Check the effective pointer area rather than the size of the star drawing. For the WCAG 2.2 minimum and spacing exceptions, use [the pointer target guidance](Call%20to%20Action.md#give-pointer-users-room-to-activate-the-action).
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
+
+## Behaviour
 
 ### Interactive star rating
 

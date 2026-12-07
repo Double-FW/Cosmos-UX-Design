@@ -10,9 +10,9 @@ Prove access, recover when a method fails and return to the authorised task. Agr
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -23,20 +23,26 @@ Help people prove they can access an account and return to the task they came to
 
 WCAG 2.2 [3.3.8 Accessible Authentication (Minimum)](https://www.w3.org/TR/WCAG22/#accessible-authentication-minimum) (Level AA) covers every step of the authentication process. If a step requires a cognitive function test such as recalling a password or solving a puzzle, it must provide a method that avoids the test, a mechanism that helps the person complete it, or meet the criterion's object-recognition or user-provided non-text content exception. Password-manager support and copy and paste can provide assistance. Prefer a usable route that avoids puzzles and forced transcription.
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 - Use a native form with visible labels and an explicit submit button. Use `autocomplete="username"` for the sign-in identifier, `current-password` for the existing password and `new-password` for a new one. Allow password managers, autofill and paste. See [HTML Form Elements](HTML%20Form%20Elements.md#input-purpose-and-autofill).
 - Mask passwords initially. If you offer visibility, use a native button labelled ‘Show password’ or ‘Hide password’ for its next action. Keep focus on the button and preserve the entered value.
 - Use one labelled text input for a one-time code. Allow the whole code to be pasted and use `autocomplete="one-time-code"`. Add `inputmode="numeric"` only for digits-only codes. A code can begin with zero, so keep it as text. Make the destination, expiry and resend options clear.
 - Use the [Forms](Forms.md#error-messages) pattern for missing fields and errors. Distinguish a field the person can correct from a sign-in failure that affects the whole form.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 Put the method, instructions and primary action in reading order. Keep recovery and ‘Try another way’ routes near the step where someone might need them. Explain what will happen before asking someone to switch to another device, open an app or follow a third-party sign-in route. On return, show the current step and what remains to do.
 
 Keep inputs, verification controls, errors and visible focus usable at high zoom and on small screens. Let controls wrap with enlarged text. Keep warnings available long enough to read and act on. See [Notifications and Status Messages](Notifications%20and%20Status%20Messages.md#persistent-inline-feedback).
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
+
+## Behaviour
 
 ### Choose accessible methods that meet the security need
 

@@ -5,6 +5,12 @@ description: "Specify and verify the Modal Dialogs pattern in the host interface
 
 # Build Modal Dialogs
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Modal Dialogs to manage focus, dismissal and return when a task requires a dialog. <span id="modal-dialog"></span>
@@ -83,9 +89,9 @@ Feature: Modal Dialogs
 
 ## Retrieval pack
 
-- [Markup](../Modal%20Dialogs.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Modal%20Dialogs.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Modal%20Dialogs.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Modal%20Dialogs.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Modal%20Dialogs.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Modal%20Dialogs.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Modal%20Dialogs.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Modal%20Dialogs.md#sources) — check the scope of each technical claim.
 

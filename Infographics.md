@@ -9,6 +9,14 @@ Use an infographic when a visual comparison helps people see a pattern, trend or
 
 Use [Charts, Graphs and Maps](Charts%2C%20Graphs%20and%20Maps.md) when people need to explore data, filter a view, find a place or follow directions.
 
+## Contents
+
+- [Presentation](#presentation)
+- [Behaviour](#behaviour)
+- [Implementation](#implementation)
+- [Checkpoints for the tester](#checkpoints-for-the-tester)
+- [Sources](#sources)
+
 ## Presentation
 
 Identify the subject, time period and units. Label axes and categories clearly and explain any scale or grouping that changes how people should interpret the values. Start with a design that works in monochrome. Add colour alongside direct labels, marker shapes, line styles or patterns. Use the same cue in the graphic and its key. Follow [Colour, Contrast and Meaning](Colour%2C%20Contrast%20and%20Meaning.md) for contrast and forced colours.

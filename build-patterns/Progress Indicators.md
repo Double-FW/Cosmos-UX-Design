@@ -5,6 +5,12 @@ description: "Specify and verify Progress Indicators in the host interface."
 
 # Build Progress Indicators
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Use progress for work that takes time, such as uploading a file. Show a measured value when the total and work done are known. Show an indeterminate state when they are unknown. A short status message can be enough for a brief wait. A list of steps in a journey has a different purpose and needs its own navigation and labels.
@@ -55,7 +61,7 @@ Feature: Progress Indicators
 
 ## Retrieval pack
 
-- [Owning guide and layout](../Progress%20Indicators.md#recommended-layout)
+- [Owning guide and layout](../Progress%20Indicators.md#layout)
 - [Relevant Cosmos checks](../Progress%20Indicators.md#testing-approach-and-act-scripts)
 - [Notifications and Status Messages](../Notifications%20and%20Status%20Messages.md)
 - [Motion and Animation](../Motion%20and%20Animation.md)

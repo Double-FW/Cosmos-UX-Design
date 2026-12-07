@@ -1,5 +1,12 @@
 # Build Disclosure
 
+## Contents
+
+- [A. Standalone build prompt](#a-standalone-build-prompt)
+- [B. Retrieval pack](#b-retrieval-pack)
+- [C. Verification plan](#c-verification-plan)
+- [D. Definition of done](#d-definition-of-done)
+
 ## A. Standalone build prompt
 
 Read optional details in place and return to the same point. Prefer native details with a first summary. Use an enhanced button when the host needs custom behaviour. Keep the panel immediately after the trigger. A named region is optional. Confirm initial openness, meaningful label and whether the panel contains a control.
@@ -60,7 +67,7 @@ Scenario IDs map to the following checks in scenario order. disclosure-state-syn
 
 | Retrieve | Question or decision |
 | --- | --- |
-| [Owning guide, recommended behaviour](../Disclosure.md#recommended-behaviour) | Which focus, feedback and recovery decisions apply to this variant? |
+| [Owning guide, behaviour](../Disclosure.md#behaviour) | Which focus, feedback and recovery decisions apply to this variant? |
 | [Original implementation](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Disclosure.md#reference-implementation) | Which details belong to the illustrative markup? The worked contract uses a paragraph. Its example cannot exercise the next-Tab requirement. Include an interactive descendant in a test fixture. The native relationship comes from containment. For the custom variant use a button, synchronise aria-expanded and hidden, and link aria-controls to the panel. Keep decorative state marks out of the name. |
 | [Contract template](../Component%20Semantics%20Contract.md#contract-template) | Which states, transitions and evidence fields must travel with the implementation? |
 | [Pinned matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/testing-matrix/Design%20Patterns.md#L17) | Which canonical IDs apply and which outcomes require the owning guide? |

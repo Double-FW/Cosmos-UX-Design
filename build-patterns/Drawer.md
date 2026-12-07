@@ -5,6 +5,12 @@ description: "Specify and verify the Drawer pattern in the host interface."
 
 # Build Drawer
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Drawer to non-modal side panels and modal drawers. Use a drawer to give people room for a short related task or supporting content at the edge of the page. Choose whether people need to use the page while the drawer is open before deciding where to place the panel or how it appears.
@@ -59,9 +65,9 @@ Feature: Drawer
 
 ## Retrieval pack
 
-- [Markup](../Drawer.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Drawer.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Drawer.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Drawer.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Drawer.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Drawer.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Drawer.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Drawer.md#sources) — check the scope of each technical claim.
 

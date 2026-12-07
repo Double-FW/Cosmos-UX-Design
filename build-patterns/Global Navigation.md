@@ -5,6 +5,12 @@ description: "Specify and verify the Global Navigation pattern in the host inter
 
 # Build Global Navigation
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Global Navigation to help people reach main destinations and shared services from the header. Use global navigation for destinations people need across a service. When the header changes at a narrow width or higher zoom, keep every destination available. A link that is visually clipped but still receives focus can leave keyboard users unable to see where they are.
@@ -65,9 +71,9 @@ Feature: Global Navigation
 
 ## Retrieval pack
 
-- [Markup](../Global%20Navigation.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Global%20Navigation.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Global%20Navigation.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Global%20Navigation.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Global%20Navigation.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Global%20Navigation.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Global%20Navigation.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Global%20Navigation.md#sources) — check the scope of each technical claim.
 

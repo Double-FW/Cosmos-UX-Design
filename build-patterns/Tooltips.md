@@ -5,6 +5,12 @@ description: "Specify and verify the Tooltips pattern in the host interface."
 
 # Build Tooltips
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Tooltips to provide brief, non-interactive supplementary information without hiding labels. A tooltip is a brief, non-interactive text description associated with a trigger. It can appear when a person points to the trigger or moves keyboard focus to it. It does not take focus and cannot contain controls, links, forms or other content that a person needs to operate.
@@ -63,10 +69,10 @@ Feature: Tooltips
     Then While its opening condition holds, the tooltip stays associated with its trigger and its text remains readable without clipping or overlap.
 
   @TOOLTIPS-09
-  Scenario: Text meets the contrast thresholds in Recommended layout
+  Scenario: Text meets the contrast thresholds in Layout
     Given a tooltip is shown in each supported theme and uses any optional animation
     When the tester follows this procedure: Measure text contrast in the default theme and other supported themes. Repeat the visual checks in forced colours and with reduced motion.
-    Then Text meets the contrast thresholds in Recommended layout. Text and any essential boundary remain distinguishable in forced colours, and the tooltip works without non-essential animation.
+    Then Text meets the contrast thresholds in Layout. Text and any essential boundary remain distinguishable in forced colours, and the tooltip works without non-essential animation.
 
   @TOOLTIPS-10
   Scenario: The control’s name and all essential task information remain available
@@ -77,9 +83,9 @@ Feature: Tooltips
 
 ## Retrieval pack
 
-- [Markup](../Tooltips.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Tooltips.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Tooltips.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Tooltips.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Tooltips.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Tooltips.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Tooltips.md#sources) — check the scope of each technical claim.
 

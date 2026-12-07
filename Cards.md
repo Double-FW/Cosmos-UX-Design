@@ -8,9 +8,9 @@ description: "Help people browse related items and use content and actions withi
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -19,11 +19,15 @@ description: "Help people browse related items and use content and actions withi
 
 Use cards when people need to scan a collection and preview, play, save or share an item without leaving the page. Put each card’s headline first in the reading order so people navigating by headings or using a screen reader can identify the item before they encounter its contents. Use [Promotional Cards](Promotional%20Cards.md) when the main purpose is to link to featured content elsewhere.
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 Group related cards in a list where useful. Give each card a meaningful heading and use separate native controls for separate actions.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 <span id="presentation"></span>
 
@@ -33,9 +37,9 @@ Put the headline before the card’s media, description and actions in source or
 
 Group optional actions after the content. Give each button an accessible name that identifies its action and item, such as ‘Share the woodland walk’. Prefer visible text, especially when the card has only a few actions. When an icon accompanies a label, keep the icon out of the accessible name.
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
 
-<span id="behaviour"></span>
+## Behaviour
 
 Use a link for navigation and a button for an action on the current page. For a reversible choice such as saving an item, use a stable button label such as ‘Save the woodland walk’ and update `aria-pressed` to communicate the current state. For an action that opens sharing options, follow [Share Tools](Share%20Tools.md).
 

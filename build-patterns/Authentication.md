@@ -1,5 +1,12 @@
 # Build Authentication
 
+## Contents
+
+- [A. Standalone build prompt](#a-standalone-build-prompt)
+- [B. Retrieval pack](#b-retrieval-pack)
+- [C. Verification plan](#c-verification-plan)
+- [D. Definition of done](#d-definition-of-done)
+
 ## A. Standalone build prompt
 
 Prove access, recover when a method fails and return to the authorised task. Agree enrolment, sign-in, additional verification, session expiry, recovery and sign-out with the identity owner. Confirm approved methods, assurance, devices, third-party returns, retained work, supported password managers and no-script route. Use fictitious accounts in tests.
@@ -90,7 +97,7 @@ Scenario IDs map to the following checks in scenario order. AUTH-P2-01 → CTL-1
 
 | Retrieve | Question or decision |
 | --- | --- |
-| [Owning guide, recommended behaviour](../Authentication.md#recommended-behaviour) | Which focus, feedback and recovery decisions apply to this variant? |
+| [Owning guide, behaviour](../Authentication.md#behaviour) | Which focus, feedback and recovery decisions apply to this variant? |
 | [Original implementation](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Authentication.md#reference-implementation) | Which details belong to the illustrative markup? The example suggests an email address and sample routes. The host owns its identifier and endpoints. Use username, current-password, new-password and one-time-code tokens for their respective purposes. Use numeric inputmode only for digits-only text codes. WCAG 2.2 SC 3.3.8 applies at each authentication step. Document the applicable alternative, assistance mechanism or specified exception. A passkey is a recommendation conditional on assurance, platform and recovery. |
 | [Contract template](../Component%20Semantics%20Contract.md#contract-template) | Which states, transitions and evidence fields must travel with the implementation? |
 | [Pinned matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/testing-matrix/Design%20Patterns.md#L38) | Which canonical IDs apply and which outcomes require the owning guide? |

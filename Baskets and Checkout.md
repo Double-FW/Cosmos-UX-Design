@@ -8,9 +8,9 @@ description: "Help people review what they intend to buy, correct it and complet
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -27,19 +27,25 @@ Help people check what they are buying, what they will pay and when they will re
 | Review and commit | A clear total, significant terms and a way to change details before placing the order. |
 | Check the outcome | A persistent record of the confirmed order or a clear way to check an uncertain payment. |
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 Use a labelled list of items, with headings when they help people navigate a long basket. Use a link to a product or another step and a button to update or remove an item. Name repeated actions for their target, such as ‘Remove Travel mug’. Give quantity controls visible labels and a way to enter the quantity without repeated clicks. Use [Forms](Forms.md) for labels, validation and recovery.
 
 Group delivery and payment choices with a `fieldset` and `legend`. Keep the price and timing with the option they describe. Use headings and a list of terms and values for the order summary. Give change links specific names, such as ‘Change delivery address’. Use appropriate autofill tokens for name, contact and address fields. Follow the [GOV.UK payment card details pattern](https://design-system.service.gov.uk/patterns/payment-card-details/) if the checkout collects card details.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 Keep the order contents and total easy to find before commitment. Show item prices, discounts, delivery and other applicable charges. If a charge depends on a later selection, mark the current amount as an estimate and explain what remains to be calculated. Put the currency, final total and any recurring amount or interval near the order action. See [Informed Choice and Preferences](Informed%20Choice%20and%20Preferences.md#show-what-the-choice-means).
 
 Show the current step on a multi-step checkout and let people return to edit. Keep the route to guest checkout visible wherever the service supports it. Keep optional extras unselected and keep the discount field, account invitations and promotions from displacing the order review. At narrow widths, let the summary and controls reflow in reading order. Check that a sticky total or footer leaves the focused control visible.
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
+
+## Behaviour
 
 ### Update the basket
 

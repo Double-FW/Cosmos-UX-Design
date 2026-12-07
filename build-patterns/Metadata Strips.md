@@ -5,6 +5,12 @@ description: "Specify and verify the Metadata Strips pattern in the host interfa
 
 # Build Metadata Strips
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Metadata Strips to show supporting details such as source, publication time and duration. A metadata strip, also called a **content metadata row** or **supporting details**, groups short facts that help people decide whether to open or use an item. For example, a reader might use the publication date to judge whether an article is still relevant, or the duration to decide whether they have time to listen. Use the strip alongside the content it describes, such as a Promotional Card.
@@ -41,9 +47,9 @@ Feature: Metadata Strips
 
 ## Retrieval pack
 
-- [Markup](../Metadata%20Strips.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Metadata%20Strips.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Metadata%20Strips.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Metadata%20Strips.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Metadata%20Strips.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Metadata%20Strips.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Metadata%20Strips.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Metadata%20Strips.md#sources) — check the scope of each technical claim.
 

@@ -5,6 +5,12 @@ description: "Specify and verify accessible charts, location maps and route maps
 
 # Build Charts, Graphs and Maps
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build the views people need to understand a finding, compare values, find a place or follow a route. Confirm the task, variants, authoritative data source, supported browsers, input methods and assistive technology. Agree what people should still be able to do when scripts, map tiles, an embedded provider or location permission are unavailable.

@@ -8,9 +8,9 @@ description: "A navigational indicator for displaying the current location withi
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -19,11 +19,15 @@ description: "A navigational indicator for displaying the current location withi
 
 A breadcrumb component provides users with a clear and intuitive way to understand the hierarchy of the content, and to navigate back to previous sections of the website. Breadcrumbs are particularly useful for large websites or web applications with a deep and complex structure. Use [Landmarks](Landmarks.md) and [Page Structure](Page_Structure.md) to place and name the breadcrumb navigation within the page. Compare it with [Global Navigation](Global%20Navigation.md) and [Site Menus](Site%20Menus.md) so the hierarchy trail complements rather than duplicates other navigation.
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 Use a named `nav` with a list of ancestor links. Mark the current page with `aria-current="page"`.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 <span id="presentation"></span>
 
@@ -37,7 +41,9 @@ There are no further requirements for this component.
 
 Between each link there should be a separator, such as a chevron or a slash. The separator should be visually distinguishable from the links.
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
+
+## Behaviour
 
 Let people follow ancestor links through ordinary browser navigation. Update the current-page marker as they move through the hierarchy.
 

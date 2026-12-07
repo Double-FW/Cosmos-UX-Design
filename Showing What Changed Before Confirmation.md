@@ -8,9 +8,9 @@ description: "Help people review material changes and confirm the details they i
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -23,11 +23,15 @@ Show people what changed when a price, destination, selected option or condition
 
 Use this guide when information changes after someone has seen or chosen it, including after returning to a draft. Use [Informed Choice and Preferences](Informed%20Choice%20and%20Preferences.md#show-what-the-choice-means) for the initial decision and [Saving and Resuming a Task](Saving%20and%20Resuming%20a%20Task.md) to restore the draft.
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 Use a heading to identify the review, text labels for previous and current values, descriptive correction links and a button that identifies the commitment.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 <span id="presentation"></span>
 
@@ -35,9 +39,9 @@ Use a heading to identify the review, text labels for previous and current value
 - Put the current value near the action that uses it. Show the earlier value alongside it when comparison helps, with plain labels such as ‘Previously shown’ and ‘Current total’. Explain the effect, such as a different amount payable or a later appointment.
 - Use visible text to identify each material change. Keep related changes together under a descriptive heading. Follow [Making Important Information Stand Out](Making%20Important%20Information%20Stand%20Out.md) for emphasis. Use a specific correction action such as ‘Change delivery option’.
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
 
-<span id="behaviour"></span>
+## Behaviour
 
 ### Decide what needs another review
 

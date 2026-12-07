@@ -8,9 +8,9 @@ description: "Let people open a known page of results and return without losing 
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -19,17 +19,23 @@ description: "Let people open a known page of results and return without losing 
 
 Use numbered pagination for a collection where people benefit from opening a specific page, sharing their place or returning to it. Use [Load More](Load%20More.md) for browsing that adds results in place. A service can provide both if the displayed routes and boundaries stay understandable.
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 Place ordinary page links in a labelled navigation landmark. Build working URLs for numbered pages and Previous and Next. Mark exactly one current page within each displayed pagination set using `aria-current="page"`. Give numeric controls enough context, such as ‘Page 3’. If a page has more than one pagination set, name landmarks so people can identify the collection each set controls.
 
 Use an ellipsis as text when it explains a gap in the numbers shown. Keep it out of the Tab order. When the omitted range matters, give people the relevant information in words.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 Place pagination where it follows naturally from the results. Distinguish the current page and keyboard focus from one another through visible cues. At narrow widths, show fewer numbers and retain available Previous and Next links and a current-page indicator. Keep targets operable with touch and leave enough room for longer or translated labels.
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
+
+## Behaviour
 
 Give each page its own route. Preserve the query, applied filters and sort order across links. When a change produces a different result set, use the first page of that selection and make the result scope clear. Omit Previous on the first page and Next on the last page. If the person opens a page that no longer exists, explain what changed and give them a working route.
 

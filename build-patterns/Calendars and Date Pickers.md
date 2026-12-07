@@ -5,6 +5,12 @@ description: "Specify and verify the Calendars and Date Pickers pattern in the h
 
 # Build Calendars and Date Pickers
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Calendars and Date Pickers to date entry, calendar selection and availability. Choose a date input based on what the person knows. Someone entering their date of birth should be able to type it directly. Someone booking an appointment may need to compare dates, see availability and understand which dates are unavailable.
@@ -53,9 +59,9 @@ Feature: Calendars and Date Pickers
 
 ## Retrieval pack
 
-- [Markup](../Calendars%20and%20Date%20Pickers.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Calendars%20and%20Date%20Pickers.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Calendars%20and%20Date%20Pickers.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Calendars%20and%20Date%20Pickers.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Calendars%20and%20Date%20Pickers.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Calendars%20and%20Date%20Pickers.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Calendars%20and%20Date%20Pickers.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Calendars%20and%20Date%20Pickers.md#sources) — check the scope of each technical claim.
 

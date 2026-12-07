@@ -9,6 +9,16 @@ Give each web page a title that helps people recognise it when switching browser
 
 This guide covers information declared on the HTML document. Use [Metadata Strips](Metadata%20Strips.md) for supporting details shown alongside an item, such as its duration or publication date.
 
+## Contents
+
+- [Guidance](#guidance)
+  - [Declaring a web page language](#declaring-a-web-page-language)
+  - [Make titles specific enough to be distinct](#make-titles-specific-enough-to-be-distinct)
+  - [Don't disable pinch and spread to zoom](#dont-disable-pinch-and-spread-to-zoom)
+- [Implementation](#implementation)
+- [Checks](#checks)
+- [Sources](#sources)
+
 ## Guidance
 
 ### Declaring a web page language

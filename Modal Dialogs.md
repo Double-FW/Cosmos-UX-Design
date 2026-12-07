@@ -8,9 +8,9 @@ description: "A guide to making accessible modal dialogs."
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -21,7 +21,9 @@ description: "A guide to making accessible modal dialogs."
 
 Use a modal dialog when the user needs to address a specific task or message before returning to the page. Prefer inline content or a dedicated page when people can continue their work without interruption. Avoid opening a modal automatically unless the interruption is necessary. For a non-modal contextual panel, see [Information Panels](Information%20Panels.md); for supplementary content revealed in place, see [Disclosure](Disclosure.md).
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 ### Roles and accessible names
 
@@ -34,11 +36,15 @@ Use a modal dialog when the user needs to address a specific task or message bef
 
 Use the [W3C ARIA Authoring Practices Guide for modal dialogs](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/) if the native element cannot meet the supported environment or interaction requirements. A custom modal needs an appropriate role, an accessible name and `aria-modal="true"`. Implement initial focus, background inactivity, keyboard containment, dismissal and focus return. Markup alone cannot make the background inactive. Check both keyboard navigation and screen reader browse mode.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 Keep the dialog title and dismissal controls easy to find. Let content reflow and check that fixed actions leave focused controls visible.
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
+
+## Behaviour
 
 ### Managing focus
 

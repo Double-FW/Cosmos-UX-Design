@@ -8,9 +8,9 @@ description: "Help people find content through site-wide or collection search."
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -21,11 +21,15 @@ Help people find a page or explore a set of results by entering a query. State w
 
 This guide covers query entry and linked suggestions. Use [Page Structure](Page_Structure.md#search) for the search landmark in the page outline, [ARIA and Screen Reader Usability](ARIA%20and%20Screen%20Reader%20Usability.md) for cross-cutting semantic choices, and [Visually Hidden Content](Visually%20Hidden%20Content.md) when considering hidden field labels or suggestion states. Use [Filter and Sort](Filter%20and%20Sort.md) to help people refine the results from a submitted query.
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 Use the native `<search>` element for a search or filtering interface; it provides search landmark semantics without a redundant `role="search"`. Give the landmark a clear accessible name when its purpose is not clear from its heading or context, and give the query field its own associated label. Use an explicit submit button. Use `role="search"` on another suitable container only when the native element is unavailable in the host environment.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 <span id="presentation"></span>
 
@@ -33,9 +37,9 @@ Use consistent controls for site-wide and local search. Name the scope in the vi
 
 Place suggestions below the search controls in the visual layout and document order. Use a list of links with descriptive names. Where you offer several kinds of suggestion, give each list a heading that identifies what it contains. Keep the links and headings readable at narrow widths and enlarged text sizes. Let the form controls wrap as space runs out and keep the [keyboard focus indicator](Focus.md#focus-indication) visible.
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
 
-<span id="behaviour"></span>
+## Behaviour
 
 ### Open and close search
 

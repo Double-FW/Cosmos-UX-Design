@@ -8,9 +8,9 @@ description: "A navigation component used to display a large amount of content a
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -19,11 +19,15 @@ description: "A navigation component used to display a large amount of content a
 
 Use a mega menu when people need to browse several groups of destinations from a site’s main navigation. A panel can show multiple groups at once, provided people can follow their order with a keyboard or screen reader. For a simpler site hierarchy, see [Site Menus](Site%20Menus.md).
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 Use a named navigation landmark with links for destinations and buttons for disclosure panels. Put the controlled links after their trigger in source order.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 <span id="presentation"></span>
 
@@ -37,7 +41,9 @@ Show which panel is open through a visible cue such as a changed marker. Disting
 
 For a multi-column panel, group related links under descriptive labels and arrange the columns in the same sequence as the content and focus order. Stack the groups as space narrows or text grows. Check that the open panel, its trigger and its links remain usable at zoom. Make the panel boundary, state marker and focus indicator clear in forced colours. See [Layout](Layout.md#visual-order-versus-tab-order) and [Focus](Focus.md#focus-indication).
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
+
+## Behaviour
 
 ### Behaviour
 

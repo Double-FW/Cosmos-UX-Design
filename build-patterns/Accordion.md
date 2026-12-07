@@ -5,6 +5,12 @@ description: "Specify and verify the Accordion pattern in the host interface."
 
 # Build Accordion
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Accordion to let people expand and scan related sections. Use an accordion to help people scan two or more related sections and open the ones they need. Collapsing sections can reduce scrolling, but it can also hide information people need to finish a task. Keep essential instructions visible. Use a single Disclosure for one section. For cross-cutting guidance on hidden states, focus and accessibility-tree exposure, see Visually Hidden Content and ARIA and Screen Reader Usability.
@@ -83,9 +89,9 @@ Feature: Accordion
 
 ## Retrieval pack
 
-- [Markup](../Accordion.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Accordion.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Accordion.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Accordion.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Accordion.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Accordion.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Accordion.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Accordion.md#sources) — check the scope of each technical claim.
 

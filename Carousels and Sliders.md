@@ -8,9 +8,9 @@ description: "Help people browse slides or scrolling content and distinguish tho
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -29,11 +29,15 @@ Use a carousel when people benefit from browsing a short sequence of related con
 
 Prefer one carousel in a view, and use a list, grid or visible section for other collections. Each additional carousel adds its own controls, hidden content and state to keep track of. Multiple moving sequences can also compete for attention while someone is reading or acting elsewhere. If several carousels remain, give them distinct names, keep them independent and test the whole page with keyboard and screen reader navigation. See [Making Important Information Stand Out](Making%20Important%20Information%20Stand%20Out.md).
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 Name the carousel and its slides. Use native buttons to move through slides and a labelled range input to choose a value.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 <span id="presentation"></span>
 
@@ -43,9 +47,9 @@ Show position in readable text, such as ‘Slide 2 of 5’ or ‘Items 4–6 of 
 
 Keep the controls, titles and focus visible in [forced colours](Colour%2C%20Contrast%20and%20Meaning.md#focus-and-icons-in-forced-colours) and as text grows. At narrow widths, show fewer items or use a vertical list where it makes the content easier to browse. Avoid clipping text and focus indicators. See [Focus](Focus.md#focus-indication) and [Layout](Layout.md#visual-order-versus-tab-order).
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
 
-<span id="behaviour"></span>
+## Behaviour
 
 ### Paged carousel
 

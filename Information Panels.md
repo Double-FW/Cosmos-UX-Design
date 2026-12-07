@@ -8,9 +8,9 @@ description: "Let people open and dismiss supplementary information without leav
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -19,7 +19,9 @@ description: "Let people open and dismiss supplementary information without leav
 
 Use a non-modal information panel for short, contextual content people can choose to open, such as delivery details or [sharing tools](Share%20Tools.md). Keep essential instructions available in the main content. Use [Disclosure](Disclosure.md) when supplementary information can expand in place and focus can stay on its trigger. Use [Modal Dialogs](Modal%20Dialogs.md) when the underlying page needs to be inactive.
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 Use native buttons for the opener and Close action. Name the panel where that helps orientation.
 
@@ -27,7 +29,9 @@ Use native buttons for the opener and Close action. Name the panel where that he
 
 For a web panel that needs to appear above other page content, consider the native [Popover API](https://html.spec.whatwg.org/multipage/popover.html). Use `popover="auto"` only when closing other auto popovers, light dismissal (clicking outside) and close requests are suitable; `popover="manual"` requires the interface to manage dismissal explicitly. Keep a visible Close control when people need a clear exit. The API manages popover visibility and top-layer presentation, but it does not make a panel modal or supply its accessible name, content semantics or all focus behaviour. Choose those from the interaction: simple content may leave focus on its trigger, while interactive content must remain reachable and operable. Keep the popover near its trigger in DOM order and verify the supported browser and assistive technology combinations.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 <span id="presentation"></span>
 
@@ -35,9 +39,9 @@ Give the trigger a label that identifies the information, such as ‘Delivery de
 
 Place the panel near its trigger and keep it within the visible area. Align it towards the available space if the trigger is near an edge. If an overlay would clip or obscure content at narrow widths or high zoom, show the panel in flow. Check that neighbouring content cannot cover its controls. A pointer arrow can reinforce the association. Keep the association understandable if the arrow is absent, and check the panel boundary and focus indicator in forced colours.
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
 
-<span id="behaviour"></span>
+## Behaviour
 
 On opening, reveal the panel, update the expanded state and move focus to its Close button. Keep the rest of the page available. Let people navigate the panel’s contents with the usual keyboard commands and Tab onward to the next destination.
 

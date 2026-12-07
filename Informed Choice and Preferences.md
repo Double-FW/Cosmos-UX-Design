@@ -7,6 +7,15 @@ description: Help people understand the terms, compare options and control their
 
 Give people the information and controls they need before they commit, then make it easy to review or change their choice. A well-labelled button can still lead to a poor decision if the cost appears later or an optional extra is selected by default.
 
+## Contents
+
+- [Show what the choice means](#show-what-the-choice-means)
+- [Make choices comparable](#make-choices-comparable)
+- [Ask only for what the task needs](#ask-only-for-what-the-task-needs)
+- [Defaults and preferences](#defaults-and-preferences)
+- [Worked example](#worked-example)
+- [Checkpoints for the tester](#checkpoints-for-the-tester)
+
 ## Show what the choice means
 
 Put the total charge, any recurring amount and interval, significant conditions and what happens next near the decision. If a total depends on an outstanding choice, explain what is included and update the total before the person commits. Make genuine deadlines and availability specific and keep them consistent with the service’s information. Let people review and amend their choices before a consequential submission. See [Call to Action](Call%20to%20Action.md) and [Forms](Forms.md).

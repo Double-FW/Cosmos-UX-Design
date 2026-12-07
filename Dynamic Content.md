@@ -13,6 +13,16 @@ Dynamic content appears or is updated due to user interaction, timing, or in res
 
 Dynamic content must be able to be perceived and operated upon by all users, including those who rely on assistive technologies. Use [ARIA and Screen Reader Usability](ARIA%20and%20Screen%20Reader%20Usability.md) to decide whether a semantic state or announcement is needed, and [Visually Hidden Content](Visually%20Hidden%20Content.md) when content changes visibility or focus availability.
 
+## Contents
+
+- [Accessibility notes for the designer](#accessibility-notes-for-the-designer)
+  - [Maintaining focus](#maintaining-focus)
+  - [Status messages](#status-messages)
+- [Accessibility notes for the developer](#accessibility-notes-for-the-developer)
+  - [Announcing status updates](#announcing-status-updates)
+- [Accessibility notes for the tester](#accessibility-notes-for-the-tester)
+- [Sources](#sources)
+
 ## Accessibility notes for the designer
 
 ### Changing context (versus changing content)

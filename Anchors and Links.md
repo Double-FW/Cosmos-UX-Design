@@ -8,9 +8,9 @@ description: "Accessible web links prevent barriers for users who rely on assist
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
@@ -20,7 +20,9 @@ Help people identify destinations and open them using the browser or assistive t
 
 The image or media filenames in these examples stand for assets supplied by the implementing project. For guidance on supplementary link text hidden visually, and its effect on speech input, see [Visually Hidden Content](Visually%20Hidden%20Content.md#use-visually-hidden-text-carefully).
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 ### Link content
 
@@ -103,11 +105,15 @@ Follow Us
 
 For a list of external links, use a descriptive heading and ordinary list markup. Explain a shared destination convention once where users will encounter it. If one link behaves differently, explain that behaviour on the link. Keep decorative icons out of the accessible name when adjacent text already explains them.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 Give links a visual cue that people can recognise without relying on colour alone. Keep keyboard focus visible.
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
+
+## Behaviour
 
 ### Translation services
 

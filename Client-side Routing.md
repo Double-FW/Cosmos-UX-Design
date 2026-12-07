@@ -7,6 +7,17 @@ description: Help people move between views and identify where they have arrived
 
 When someone follows a link in a single-page application, the router can replace the current view without loading a new document. If the old view disappears while focus is inside it, a keyboard user can lose their place. If the new view appears without an announcement, someone using a screen reader may miss the change. Give each route a real destination and manage its title, current navigation state and focus together.
 
+## Contents
+
+- [Presentation](#presentation)
+- [Behaviour](#behaviour)
+  - [First load and route changes](#first-load-and-route-changes)
+  - [Awaiting content](#awaiting-content)
+  - [Back and Forward](#back-and-forward)
+- [Implementation](#implementation)
+- [Checkpoints for the Tester](#checkpoints-for-the-tester)
+- [Sources](#sources)
+
 ## Presentation
 
 Keep shared navigation in a consistent place and render the content for the active screen in [the main landmark](Page_Structure.md#the-main-landmark). Place a skip link before repeated navigation so it is the first interactive element. Give each view a descriptive `h1`. Keep inactive views out of the reading and tab order if the router retains them in the document.

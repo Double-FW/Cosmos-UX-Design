@@ -5,6 +5,12 @@ description: "Specify and verify the Cards pattern in the host interface."
 
 # Build Cards
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Cards to group related content and actions into items people can browse. Use cards when people need to scan a collection and preview, play, save or share an item without leaving the page. Put each card’s headline first in the reading order so people navigating by headings or using a screen reader can identify the item before they encounter its contents. Use Promotional Cards when the main purpose is to link to featured content elsewhere.
@@ -65,9 +71,9 @@ Feature: Cards
 
 ## Retrieval pack
 
-- [Markup](../Cards.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Cards.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Cards.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Cards.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Cards.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Cards.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Cards.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Cards.md#sources) — check the scope of each technical claim.
 

@@ -8,9 +8,9 @@ description: Provide brief, non-interactive supplementary information without hi
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Accessibility Requirements](#accessibility-requirements)
@@ -25,7 +25,9 @@ Use it only for supplemental information. Do not use a tooltip as the only label
 
 Use a different pattern when people need to interact with the content or deliberately open and close it. For example, use an [Information Panel](Information%20Panels.md) or [Disclosure](Disclosure.md) for supplementary content that needs an explicit action, and a [Modal Dialog](Modal%20Dialogs.md) when the task requires a modal interaction. Keep essential help available in the page or through a touch-accessible control. A tooltip alone is not a reliable touch interface.
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 - Use a native, keyboard-focusable trigger, such as a button or link, when the tooltip is revealed on focus. Do not make a non-interactive `div` or `span` behave like a trigger unless the host design has a defined, operable pattern for it.
 - Give the trigger its own accessible name independently of the tooltip. Keep visible wording in that name where a visible label exists; see [Labels](Labels.md).
@@ -34,7 +36,9 @@ Use a different pattern when people need to interact with the content or deliber
 - Do not rely on the HTML `title` attribute as the only way to convey information. Browser and assistive technology behaviour varies, and a title-only message may not be available in the ways the task requires.
 - Verify the relationship and announcement with the actual browser and assistive technology combinations supported by the product. The APG tooltip pattern is marked as work in progress and does not have task force consensus; treat it as implementation guidance, not a normative requirement.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 - Place the tooltip close to its trigger so their relationship is clear, while keeping the text legible and avoiding the content it describes.
 - Define placement rules for responsive layouts, zoom and text enlargement. Reposition when necessary so the tooltip remains on screen and is not clipped or obscured by containers.
@@ -42,7 +46,9 @@ Use a different pattern when people need to interact with the content or deliber
 - Set readable text size, line spacing, foreground and background colours. Meet [WCAG 2.2 SC 1.4.3 Contrast (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html): text contrast is at least 4.5:1, or 3:1 for large text as defined by the criterion. Check the tooltip in every supported theme and in forced-colours display modes. Ensure the content and any essential visual boundary remain distinguishable.
 - Keep any appearance or dismissal transition brief. Honour reduced-motion preferences by removing or reducing non-essential movement; the tooltip must work without animation.
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
+
+## Behaviour
 
 1. Keep the tooltip closed until the person points to or focuses its trigger. Do not open it automatically or use a timer to make it disappear.
 2. Show it on keyboard focus as well as pointer hover. Showing it must not move focus from the trigger.
@@ -92,7 +98,7 @@ Run the checklist on a page with two tooltip triggers, a focusable control befor
 | Keep focus on the first trigger while hovering the second. Repeat by hovering the first trigger and using the keyboard to focus the second. | When the second tooltip opens, it replaces the first. Keyboard focus remains where the person put it. |
 | On a touchscreen, tap a trigger with a primary action. If the product also shows a tooltip on touch, open it and tap outside, then repeat by activating another element. Test voice activation where supported. | The primary action works without an extra tap or gesture. Any touch tooltip closes on outside tap or activation of another element. Supplemental information that matters has a usable route. |
 | Open a tooltip and check it after scrolling, zooming, resizing and rotating the supported viewport. Check enlarged text and line spacing separately. | While its opening condition holds, the tooltip stays associated with its trigger and its text remains readable without clipping or overlap. |
-| Measure text contrast in the default theme and other supported themes. Repeat the visual checks in forced colours and with reduced motion. | Text meets the contrast thresholds in [Recommended layout](#recommended-layout). Text and any essential boundary remain distinguishable in forced colours, and the tooltip works without non-essential animation. |
+| Measure text contrast in the default theme and other supported themes. Repeat the visual checks in forced colours and with reduced motion. | Text meets the contrast thresholds in [Layout](#layout). Text and any essential boundary remain distinguishable in forced colours, and the tooltip works without non-essential animation. |
 | Disable scripts or the enhancement where feasible. | The control’s name and all essential task information remain available. |
 
 Use the [A11yQuest tooltip test summary](https://a11yquest.com/pro/guides/patterns/tooltip/#test-summary) to trace these checks to the supplied pattern guide.

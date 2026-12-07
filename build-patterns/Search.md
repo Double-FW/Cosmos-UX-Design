@@ -5,6 +5,12 @@ description: "Specify and verify the Search pattern in the host interface."
 
 # Build Search
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Search to label search by scope and make linked suggestions usable. Use this companion for suggestions that open destinations. Help people find a page or explore a set of results by entering a query. State what the search covers before someone types. Keep the form usable without suggestions so people can still search when suggestions are unavailable.
@@ -71,9 +77,9 @@ Feature: Search
 
 ## Retrieval pack
 
-- [Markup](../Search.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Search.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Search.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Search.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Search.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Search.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Search.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Search.md#sources) — check the scope of each technical claim.
 

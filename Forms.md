@@ -5,6 +5,18 @@ description: Help people enter information, correct errors and submit a web form
 
 # Forms
 
+## Contents
+
+- [Summary](#summary)
+- [Purpose](#purpose)
+- [Form markup](#form-markup)
+- [Further Advice](#further-advice)
+  - [Validation](#validation)
+  - [Error messages](#error-messages)
+- [Correcting a field](#correcting-a-field)
+- [Checks](#checks)
+- [Sources](#sources)
+
 ## Summary
 
 Help people understand what to enter, review their answers and recover when something goes wrong. A label that disappears while someone types makes it harder to check an answer. An error that clears the original entry can make the person start over.

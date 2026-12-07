@@ -13,19 +13,34 @@ Help people tell what they can do, how to do it and what will happen. A control 
 | **Signifier** | A cue that helps someone recognise the action or state. The visible label, disclosure marker and expanded state can each convey part of that meaning. |
 | **Design convention** | A learned expectation about how something works. A link leads to a destination, while a disclosure opens and closes content in place. Familiar behaviour lets people reuse what they have learned. |
 
-## Recommended markup
+## Contents
+
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
+- [Build this pattern](#build-this-pattern)
+- [Testing notes](#testing-notes)
+- [Sources](#sources)
+
+<span id="recommended-markup"></span>
+
+## Markup
 
 - Start with the action. Use an anchor with an `href` for a destination, a native button for an action and a native disclosure for simple content that opens in place. Follow [Anchors and Links](Anchors%20and%20Links.md#link-content), [Call to Action](Call%20to%20Action.md#make-links-and-buttons-recognisable) and [Disclosure](Disclosure.md).
 - Use visible text that says what the person can do or where they will go. Keep that wording in the accessible name so people can identify and operate the control through speech input. Give repeated actions enough context to make sense in a list of links or controls. See [Labels](Labels.md).
 - Expose the state that matters, such as expanded, selected or unavailable. Keep it consistent with the visible cue and actual behaviour. Prefer native semantics and keep decorative icons out of the accessible name when the text already conveys their meaning. See [Icons](Icons.md#icons-and-accessible-names).
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 Put the cue with the thing it describes. Place an expand marker beside the label and its content next in reading order. Place conditions such as cost or eligibility close to the action that uses them. Add visible wording when colour, shape, position or an unfamiliar icon would otherwise carry the meaning alone.
 
 Give equivalent controls a consistent treatment throughout the service. Distinguish actions, destinations and status text where their functions differ. Keep the focus indicator distinct from hover, selection and the current item. Check the cues at narrow widths, with text enlarged and in forced colours. See [Focus](Focus.md#focus-indication).
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
+
+## Behaviour
 
 ### Match the result to the cue
 

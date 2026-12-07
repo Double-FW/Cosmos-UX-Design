@@ -8,9 +8,9 @@ description: "Let people reveal long content and resume reading at the point whe
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -19,13 +19,17 @@ description: "Let people reveal long content and resume reading at the point whe
 
 Use an expandable preview when a short opening section helps people decide whether to read the rest of a long article. Place the preview in the [main landmark](Page_Structure.md#the-main-landmark) so people can reach it using the page’s skip link. Keep essential instructions visible. Use [Disclosure](Disclosure.md) for supplementary information within a section, or [Load More](Load%20More.md) when the service fetches additional results on demand.
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 ### Reading across the preview boundary
 
 Place the preview within the main content so readers can reach it using the page’s skip link. In the collapsed state, start on the last available link or control in the preview and press Tab. Focus should reach Show more without entering the clipped content. Activate it and check that the continuation marker is visible when it receives focus and identifies where to resume reading. With scripts blocked, read past the same point and check that the rest of the content is already available.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 <span id="presentation"></span>
 
@@ -33,9 +37,9 @@ End the preview at a complete paragraph, list item or section. Keep the expansio
 
 When expanded, place a short continuation marker, such as ‘Continue reading’, immediately before the newly revealed content. Keep the collapse control after the revealed content. Use a visible focus indicator on the marker so keyboard users can see where reading resumes.
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
 
-<span id="behaviour"></span>
+## Behaviour
 
 Start with the full content available. Once the enhancement is ready, hide the remainder visually and remove it from screen reader navigation and keyboard focus order. Keep all three states in sync.
 

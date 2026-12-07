@@ -5,6 +5,12 @@ description: "Specify and verify the Load More pattern in the host interface."
 
 # Build Load More
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Load More to let people request another batch of results and continue from where they stopped. Use Load More when people are exploring a list and want to request more results without leaving the page. Automatic loading can move the reading position or make it hard to reach the content after the results. Give people a button to request each batch and provide working pagination as the baseline.
@@ -53,9 +59,9 @@ Feature: Load More
 
 ## Retrieval pack
 
-- [Markup](../Load%20More.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Load%20More.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Load%20More.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Load%20More.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Load%20More.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Load%20More.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Load%20More.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Load%20More.md#sources) — check the scope of each technical claim.
 

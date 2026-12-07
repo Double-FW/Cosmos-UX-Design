@@ -8,9 +8,9 @@ description: "Help people find, correct and resubmit form errors without losing 
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -19,17 +19,23 @@ description: "Help people find, correct and resubmit form errors without losing 
 
 Use this pattern after an unsuccessful form submission. Help people find what needs attention, return to the affected fields, correct their answers and try again. Treat a temporary service failure separately from an invalid answer. Use [Forms](Forms.md) and [HTML Form Elements](HTML%20Form%20Elements.md) for individual controls.
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 Give the error summary a heading and list the errors as links to the controls or the appropriate first field in a group. Match the wording beside the field and in the summary. Keep field hints available and associate the inline error with the input. Only set `aria-invalid="true"` while the field is invalid.
 
 Make a summary that receives programmatic focus a suitable focus destination, for example with `tabindex="-1"`. When focus moves there, use its heading and content to communicate the problem. An error that appears while focus remains elsewhere needs an appropriate announcement. Choose the method for each event and avoid duplicate announcements.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 Put the summary near the beginning of the form and the inline error next to the field. Keep both discoverable through headings or normal reading order. Give errors a textual cue and keep labels, hints and valid entries visible when help or errors wrap. Keep the target field and its focus visible after following a summary link.
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
+
+## Behaviour
 
 On an unsuccessful submit, show all detected errors the person can act on and take them to a useful starting point. For the summary-focus variant, move focus to the summary once after submitting on the same page or on the server-rendered error response when enhancement is available. With scripts blocked, make the page and error summary understandable in reading order and keep the field links working.
 

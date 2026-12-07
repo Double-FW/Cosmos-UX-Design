@@ -5,6 +5,12 @@ description: "Specify and verify the Data Tables pattern in the host interface."
 
 # Build Data Tables
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Data Tables to keep headers and values associated when people compare or sort data. Use a data table when people need to compare values or look up information by row and column. A value can be hard to interpret if its header is missing or if the layout moves the value under a different header at a narrow width. Preserve the relationships in the markup and on screen.
@@ -65,9 +71,9 @@ Feature: Data Tables
 
 ## Retrieval pack
 
-- [Markup](../Data%20Tables.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Data%20Tables.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Data%20Tables.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Data%20Tables.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Data%20Tables.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Data%20Tables.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Data%20Tables.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Data%20Tables.md#sources) — check the scope of each technical claim.
 

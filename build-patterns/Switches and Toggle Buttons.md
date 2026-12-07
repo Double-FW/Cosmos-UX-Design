@@ -5,6 +5,12 @@ description: "Specify and verify Switches and Toggle Buttons in the host interfa
 
 # Build Switches and Toggle Buttons
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Use a switch when someone is turning a setting on or off, such as email notifications. Use a toggle button when the pressed state matters, such as a Bold tool. Use a checkbox when people select options for a later submission, and an ordinary action button when its name describes the next action, such as Play or Pause. Use a choice group for settings with more than two options.
@@ -57,7 +63,7 @@ Feature: Switches and Toggle Buttons
 
 ## Retrieval pack
 
-- [Owning guide and layout](../Switches%20and%20Toggle%20Buttons.md#recommended-layout)
+- [Owning guide and layout](../Switches%20and%20Toggle%20Buttons.md#layout)
 - [Relevant Cosmos checks](../Switches%20and%20Toggle%20Buttons.md#testing-approach-and-act-scripts)
 - [Call to Action](../Call%20to%20Action.md)
 - [Colour, Contrast and Meaning](../Colour%2C%20Contrast%20and%20Meaning.md)

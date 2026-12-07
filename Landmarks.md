@@ -7,6 +7,13 @@ description: Help people find and move between the main areas of a web page.
 
 Landmarks let people using assistive technology find the main content, navigation and other important areas without reading the page from the start. Use a small set of meaningful landmarks so the list gives people a useful overview. A [survey of screen reader users](https://webaim.org/projects/screenreadersurvey9/#landmarks) describes how people use landmark navigation.
 
+## Contents
+
+- [Guidance](#guidance)
+- [Implementation](#implementation)
+- [Checks](#checks)
+- [Sources](#sources)
+
 ## Guidance
 
 Use native HTML elements for the page’s main areas. Check the role the browser exposes, because some roles depend on where the element is used.

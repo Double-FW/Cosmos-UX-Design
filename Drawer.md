@@ -8,9 +8,9 @@ description: "Help people use a panel at the edge of a page while keeping or pau
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -28,11 +28,15 @@ Use a drawer to give people room for a short related task or supporting content 
 
 Use the owning guide for the drawer’s content. For example, follow [Global Navigation](Global%20Navigation.md#more-destinations) for navigation links, [Filter and Sort](Filter%20and%20Sort.md) for applying filters and [Notifications and Status Messages](Notifications%20and%20Status%20Messages.md#notification-centre) for reviewable notifications.
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 Use a disclosure for an in-flow drawer and a named dialog for a modal drawer.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 <span id="presentation"></span>
 
@@ -42,9 +46,9 @@ Keep the title, controls and current focus visible at narrow widths and high zoo
 
 Do not rely on a shadow or background colour alone to show the drawer’s boundary. Check the boundary, labels and focus indicator in [forced colours](Colour%2C%20Contrast%20and%20Meaning.md#focus-and-icons-in-forced-colours). Use logical positioning so the layout works in right-to-left languages. Keep all content available when text grows and check [reflow](Typography.md#responsiveness) separately.
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
 
-<span id="behaviour"></span>
+## Behaviour
 
 ### Non-modal drawer
 

@@ -5,6 +5,19 @@ description: Presenting and managing focus in an accessible way.
 
 # Focus
 
+## Contents
+
+- [Keyboard navigation](#keyboard-navigation)
+- [Tab order](#tab-order)
+  - [Keyboard traps](#keyboard-traps)
+- [Focus indication](#focus-indication)
+- [Visible when focused](#visible-when-focused)
+- [Not showing focus](#not-showing-focus)
+- [Consider High Contrast Mode](#consider-high-contrast-mode)
+- [Checkpoints for the Tester](#checkpoints-for-the-tester)
+- [Keyboard activation and exit](#keyboard-activation-and-exit)
+- [Sources](#sources)
+
 ## Keyboard navigation
 
 Some users find navigating and interacting with a webpage via a keyboard easier than operating a mouse to control an onscreen pointer. Very experienced users, for example, may find keyboard navigation more efficient than a mouse, but for people with motor-control disabilities, such as hand tremors, joint injury or disease, or limb differences, using a mouse may be difficult or impossible.

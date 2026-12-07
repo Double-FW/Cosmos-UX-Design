@@ -8,9 +8,9 @@ description: "Help people narrow a set of results and choose the order they appe
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -19,11 +19,15 @@ description: "Help people narrow a set of results and choose the order they appe
 
 Use filters to help people narrow results to what matters to them. Use sorting to change the order of those results. Show the current choices and make it clear which results they affect, including when some choices move behind an overflow control.
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 Use links when choices navigate and labelled form controls when people need to apply several choices together.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 <span id="presentation"></span>
 
@@ -31,9 +35,9 @@ Use distinct labels such as ‘Filter by content type’ and ‘Sort by’. Keep
 
 Let choices wrap where there is space. If the baseline uses a horizontal strip, let it scroll and make the overflow apparent. Check that keyboard users can reach every link and that focused links scroll into view. Keep the visible focus indicator and current selection distinguishable in forced colours.
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
 
-<span id="behaviour"></span>
+## Behaviour
 
 ### Choosing and applying options
 

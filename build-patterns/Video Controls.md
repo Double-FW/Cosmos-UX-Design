@@ -5,6 +5,12 @@ description: "Specify and verify the Video Controls pattern in the host interfac
 
 # Build Video Controls
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Video Controls to make playback, seeking, captions and audio description operable. Help people start, pause and seek through a video, control its sound and reach the available access services. Start with native browser controls. If you build a custom player, keep its most-used actions easy to find and preserve access when the enhancement fails. Use Accessible Interactive Media Control for broader media interaction and input guidance.
@@ -71,9 +77,9 @@ Feature: Video Controls
 
 ## Retrieval pack
 
-- [Markup](../Video%20Controls.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Video%20Controls.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Video%20Controls.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Video%20Controls.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Video%20Controls.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Video%20Controls.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Video%20Controls.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Video%20Controls.md#sources) — check the scope of each technical claim.
 

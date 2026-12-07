@@ -5,6 +5,12 @@ description: "Specify and verify the Support, Escalation and Handoffs pattern in
 
 # Build Support, Escalation and Handoffs
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Support, Escalation and Handoffs to help people reach support and understand who owns the next step. Give people a way to ask for help without repeating the barrier that stopped them. A link to support is only the first step. Check whether the person can reach a usable channel, explain the problem and get a response.
@@ -35,9 +41,9 @@ Feature: Support, Escalation and Handoffs
 
 ## Retrieval pack
 
-- [Markup](../Support%2C%20Escalation%20and%20Handoffs.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Support%2C%20Escalation%20and%20Handoffs.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Support%2C%20Escalation%20and%20Handoffs.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Support%2C%20Escalation%20and%20Handoffs.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Support%2C%20Escalation%20and%20Handoffs.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Support%2C%20Escalation%20and%20Handoffs.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Support%2C%20Escalation%20and%20Handoffs.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Support%2C%20Escalation%20and%20Handoffs.md#sources) — check the scope of each technical claim.
 
