@@ -5,9 +5,11 @@ document_type: "methodology_guide"
 language: "en-GB"
 ---
 
-"Cosmos", Any complete, self-inclusive system marked by order or harmony.
-
 # About Cosmos
+
+**Cosmos** (noun) can mean any complete, self-inclusive system marked by order or harmony. [Dictionary.com](https://www.dictionary.com/browse/cosmos) · [Merriam-Webster](https://www.merriam-webster.com/dictionary/cosmos)
+
+That dictionary meaning gives this repository its name and purpose. Cosmos aims to establish order and harmony in both design systems and the user experiences they support. In a design system, that means giving teams a shared understanding of how patterns behave and fit together. For the people using the product, it means being able to predict what an action will do, find the next step and recover when something changes, using the ways of interacting that work for them.
 
 Imagine someone wants to check when an order will arrive. They see a control labelled ‘Delivery times’. Before they use it, can they tell whether it opens details here or takes them to another page? Can they reach it with their usual input method, find the details once they open, and carry on with the order? These are design decisions, and each gives the team something concrete to build and check.
 
