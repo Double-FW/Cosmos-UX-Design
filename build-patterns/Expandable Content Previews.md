@@ -5,6 +5,12 @@ description: "Specify and verify the Expandable Content Previews pattern in the 
 
 # Build Expandable Content Previews
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Expandable Content Previews to let people reveal more content and resume reading where the preview ended. Use an expandable preview when a short opening section helps people decide whether to read the rest of a long article. Place the preview in the main landmark so people can reach it using the page’s skip link. Keep essential instructions visible. Use Disclosure for supplementary information within a section, or Load More when the service fetches additional results on demand.
@@ -47,9 +53,9 @@ Feature: Expandable Content Previews
 
 ## Retrieval pack
 
-- [Markup](../Expandable%20Content%20Previews.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Expandable%20Content%20Previews.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Expandable%20Content%20Previews.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Expandable%20Content%20Previews.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Expandable%20Content%20Previews.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Expandable%20Content%20Previews.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Expandable%20Content%20Previews.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Expandable%20Content%20Previews.md#sources) — check the scope of each technical claim.
 

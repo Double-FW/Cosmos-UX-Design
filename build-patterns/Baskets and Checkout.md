@@ -5,6 +5,12 @@ description: "Specify and verify the Baskets and Checkout pattern in the host in
 
 # Build Baskets and Checkout
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Baskets and Checkout to basket editing, order review, payment and recovery. Help people check what they are buying, what they will pay and when they will receive it. Someone may need to change quantities, compare delivery options or recover after a payment interruption. Keep their choices available and show the next action at each stage.
@@ -47,9 +53,9 @@ Feature: Baskets and Checkout
 
 ## Retrieval pack
 
-- [Markup](../Baskets%20and%20Checkout.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Baskets%20and%20Checkout.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Baskets%20and%20Checkout.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Baskets%20and%20Checkout.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Baskets%20and%20Checkout.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Baskets%20and%20Checkout.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Baskets%20and%20Checkout.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Baskets%20and%20Checkout.md#sources) — check the scope of each technical claim.
 

@@ -8,9 +8,9 @@ description: "Help people reach support, know who owns the next step and recover
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -19,17 +19,23 @@ description: "Help people reach support, know who owns the next step and recover
 
 Give people a way to ask for help without repeating the barrier that stopped them. A link to support is only the first step. Check whether the person can reach a usable channel, explain the problem and get a response.
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 Use descriptive links for support destinations and labelled buttons for in-place actions. Put the request reference and next step in text.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 ### Make support findable and usable
 
 Provide a clear support entry in a consistent place and a relevant link where a task can fail. Explain what each channel can help with, what information is needed and when people can expect a response. Where a usual channel is inaccessible or unavailable, provide an alternative people can use for the same issue. For example, provide a written route for someone who cannot use a phone. See [Global Navigation](Global%20Navigation.md) and [Forms](Forms.md).
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
+
+## Behaviour
 
 ### Carry the task across a handoff
 

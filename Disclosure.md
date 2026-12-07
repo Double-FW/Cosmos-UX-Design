@@ -10,9 +10,9 @@ Read optional details in place and return to the same point. Prefer native detai
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -23,7 +23,9 @@ Read optional details in place and return to the same point. Prefer native detai
 
 Use a disclosure when people can choose whether to read supplementary information in place. Give the control a label that identifies the content it reveals. Keep focus on the control when it opens or closes the panel. For grouped expandable sections, see [Accordion](Accordion.md); for switching among related panels, compare [Tabs](Tabs.md). For focus and announcements when content changes, see [Dynamic Content](Dynamic%20Content.md) and [Keyboard Navigation](Keyboard%20Navigation.md). For cross-cutting guidance on hidden states, focus and accessibility-tree exposure, see [Visually Hidden Content](Visually%20Hidden%20Content.md) and [ARIA and Screen Reader Usability](ARIA%20and%20Screen%20Reader%20Usability.md).
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 ### Native HTML
 
@@ -33,13 +35,17 @@ Use native `details` with `summary` as its first child. Give the summary a label
 
 Use a native `button type="button"` when the host needs custom behaviour. Associate the button with its panel and synchronise `aria-expanded` with whether the panel is visible. Make the content available until the enhanced control works.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 <span id="presentation"></span>
 
 Keep the control visible in both states. Provide a visible expanded or collapsed indicator, such as the native marker or an icon whose shape changes with the state. Keep the panel next in source order so users reach the revealed content predictably.
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
+
+## Behaviour
 
 Keep focus on the disclosure control when it opens or closes. After opening, let the next Tab reach the first interactive item in the panel if there is one.
 

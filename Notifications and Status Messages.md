@@ -8,9 +8,9 @@ description: "Give people feedback they can read at their own pace, act on and f
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -31,17 +31,23 @@ Use [Making Important Information Stand Out](Making%20Important%20Information%20
 
 A live region is an announcement mechanism. Pair it with visible inline feedback or a persistent record where people need to read the message again.
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 Use [Progress Indicators](Progress%20Indicators.md) when people need the measure or stage of a running task.
 
 Keep feedback available in text. Use a status region for routine announcements where appropriate, and native links or buttons for recovery.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 Put task feedback where someone is working and keep recovery actions close to the message they address.
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
+
+## Behaviour
 
 ### Why avoid toasts
 

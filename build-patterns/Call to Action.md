@@ -5,6 +5,12 @@ description: "Specify and verify the Call to Action pattern in the host interfac
 
 # Build Call to Action
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Call to Action to help people recognise and use the next step in a journey. Use a call to action (CTA) when people need to spot an important next step, such as starting an application, viewing an offer or completing an order. Make it clear what will happen before they activate it. A prominent control can still be hard to find if its purpose is unclear, it appears too late in reading order or its focus indicator disappears.
@@ -47,9 +53,9 @@ Feature: Call to Action
 
 ## Retrieval pack
 
-- [Markup](../Call%20to%20Action.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Call%20to%20Action.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Call%20to%20Action.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Call%20to%20Action.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Call%20to%20Action.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Call%20to%20Action.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Call%20to%20Action.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Call%20to%20Action.md#sources) — check the scope of each technical claim.
 

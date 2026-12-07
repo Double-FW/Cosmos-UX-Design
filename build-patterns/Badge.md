@@ -5,6 +5,12 @@ description: "Specify and verify the Badge pattern in the host interface."
 
 # Build Badge
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Badge to show a status, category or count alongside the item it describes. Use a badge to help people identify a status, category or count at a glance. Place it with the item it describes so the relationship also makes sense when someone reads the page with a screen reader. Use a link or button when the person needs to act, such as applying a filter.
@@ -65,9 +71,9 @@ Feature: Badge
 
 ## Retrieval pack
 
-- [Markup](../Badge.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Badge.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Badge.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Badge.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Badge.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Badge.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Badge.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Badge.md#sources) — check the scope of each technical claim.
 

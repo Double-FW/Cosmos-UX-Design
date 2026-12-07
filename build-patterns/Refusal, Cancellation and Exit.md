@@ -5,6 +5,12 @@ description: "Specify and verify the Refusal, Cancellation and Exit pattern in t
 
 # Build Refusal, Cancellation and Exit
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Refusal, Cancellation and Exit to let people decline an offer, leave a task or cancel a service. Give people a way to decline an optional invitation, leave an unfinished task and cancel an ongoing service. Use wording that distinguishes these outcomes. ‘Leave application’ can mean saving a draft, while ‘Cancel subscription’ changes an ongoing arrangement.
@@ -35,9 +41,9 @@ Feature: Refusal, Cancellation and Exit
 
 ## Retrieval pack
 
-- [Markup](../Refusal%2C%20Cancellation%20and%20Exit.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Refusal%2C%20Cancellation%20and%20Exit.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Refusal%2C%20Cancellation%20and%20Exit.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Refusal%2C%20Cancellation%20and%20Exit.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Refusal%2C%20Cancellation%20and%20Exit.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Refusal%2C%20Cancellation%20and%20Exit.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Refusal%2C%20Cancellation%20and%20Exit.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Refusal%2C%20Cancellation%20and%20Exit.md#sources) — check the scope of each technical claim.
 

@@ -7,6 +7,18 @@ description: Choose colour combinations that people can read and use, including 
 
 Use colour to help people find links, recognise states and compare information. Give them another way to understand the same information when they cannot distinguish the colours or when their device replaces them. Check that text and controls remain legible against the backgrounds people see.
 
+## Contents
+
+- [Guidance](#guidance)
+  - [Contrast](#contrast)
+  - [Palette and tokens](#palette-and-tokens)
+  - [User colour and contrast preferences](#user-colour-and-contrast-preferences)
+- [Implementation](#implementation)
+  - [Choosing a theme](#choosing-a-theme)
+  - [Focus and icons in forced colours](#focus-and-icons-in-forced-colours)
+- [Checks](#checks)
+- [Sources](#sources)
+
 ## Guidance
 
 ### Use of colour

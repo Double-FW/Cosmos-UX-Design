@@ -5,6 +5,12 @@ description: "Specify and verify the Rating Stars pattern in the host interface.
 
 # Build Rating Stars
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Rating Stars to show the score and scale, or let people choose a rating. Use a star rating when people need to read an existing rating or give one of their own. In both cases, make the value and scale clear in text. If stars are the only cue, someone who cannot see or distinguish the filled shapes may miss the score or the value they selected.
@@ -53,9 +59,9 @@ Feature: Rating Stars
 
 ## Retrieval pack
 
-- [Markup](../Rating%20Stars.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Rating%20Stars.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Rating%20Stars.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Rating%20Stars.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Rating%20Stars.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Rating%20Stars.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Rating%20Stars.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Rating%20Stars.md#sources) — check the scope of each technical claim.
 

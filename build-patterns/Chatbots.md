@@ -5,6 +5,12 @@ description: "Specify and verify the Chatbots pattern in the host interface."
 
 # Build Chatbots
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Chatbots to conversation, announcements and alternative support. Use a chatbot to help people complete a defined task or find support. Tell people they are using an automated service, what it can help with and how to get help another way. Keep the alternative available before and during chat. Someone who cannot use the conversation, or whose question is outside its scope, still needs a route to complete the task. See Support, Escalation and Handoffs.
@@ -53,9 +59,9 @@ Feature: Chatbots
 
 ## Retrieval pack
 
-- [Markup](../Chatbots.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Chatbots.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Chatbots.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Chatbots.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Chatbots.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Chatbots.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Chatbots.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Chatbots.md#sources) — check the scope of each technical claim.
 

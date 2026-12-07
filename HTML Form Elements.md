@@ -15,6 +15,18 @@ Several basic HTML form input elements are used to collect information from user
 
 There are a few rules to using each of these elements that will help ensure they are accessible to all users.
 
+## Contents
+
+- [Visible labels](#visible-labels)
+- [Accessible names](#accessible-names)
+- [Grouping related form elements](#grouping-related-form-elements)
+- [Instructions and error messages](#instructions-and-error-messages)
+- [Input purpose and autofill](#input-purpose-and-autofill)
+- [HTML5 input types](#html5-input-types)
+- [Buttons](#buttons)
+- [Checkpoints for the Tester](#checkpoints-for-the-tester)
+- [Sources](#sources)
+
 ## Visible labels
 
 Use a persistent visible label for editable fields. This label should be clearly associated with its form element by its position; it should be obvious which label belongs to which form input element. For pages presented in a left-to-right language, the label should be positioned above or to the left of its form element; the exception to this rule is the checkbox and radio button elements, for which the convention is for the visible label to be positioned to the right of the form element.

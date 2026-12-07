@@ -8,9 +8,9 @@ description: "Help people request another batch of results and continue from whe
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -21,11 +21,15 @@ Use Load More when people are exploring a list and want to request more results 
 
 Use [Expandable Content Previews](Expandable%20Content%20Previews.md) when the button reveals content already on the page.
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 Use links for pagination and a button to request another batch in place. Keep result groups in source order.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 <span id="presentation"></span>
 
@@ -33,9 +37,9 @@ Put the initial results in the main content. Use list items for results and use 
 
 Place the Load more button and loading feedback after the results. Make each new batch recognisable. For example, place a visible ‘Results 11 to 20’ heading immediately before the new list. Keep the range marker outside the result items so that a list’s item count reflects the results it contains. Give the marker a visible focus indicator when it receives focus. See [Focus](Focus.md#focus-indication).
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
 
-<span id="behaviour"></span>
+## Behaviour
 
 ### Pagination
 

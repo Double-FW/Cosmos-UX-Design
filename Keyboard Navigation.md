@@ -7,6 +7,15 @@ description: Help people complete tasks using a keyboard or equivalent input.
 
 Make it possible to find, operate and leave each part of a web journey using a keyboard interface. People may use a physical keyboard, a switch device or a screen reader that provides its own navigation commands. Test complete tasks so you can see what happens when people move between controls, open a panel or continue after an error.
 
+## Contents
+
+- [Guidance](#guidance)
+  - [Reach and operate each function](#reach-and-operate-each-function)
+  - [Continue after a change](#continue-after-a-change)
+  - [Shortcut keys](#shortcut-keys)
+- [Checks](#checks)
+- [Sources](#sources)
+
 ## Guidance
 
 ### Reach and operate each function

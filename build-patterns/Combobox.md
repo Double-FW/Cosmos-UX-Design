@@ -5,6 +5,12 @@ description: "Specify and verify Combobox in the host interface."
 
 # Build Combobox
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Use an editable combobox when people type to find a value and choose it from suggestions. Decide whether they can keep free text or must choose a supplied value. If people can scan a short, fixed list, start with a native select. When suggestions lead directly to other pages, use ordinary links and follow [Search](../Search.md#use-suggestions-or-submit-a-query).
@@ -57,7 +63,7 @@ Feature: Combobox
 
 ## Retrieval pack
 
-- [Owning guide and layout](../Combobox.md#recommended-layout)
+- [Owning guide and layout](../Combobox.md#layout)
 - [Relevant Cosmos checks](../Combobox.md#testing-approach-and-act-scripts)
 - [Search linked suggestions](../Search.md#use-suggestions-or-submit-a-query)
 - [Forms error messages](../Forms.md#error-messages)

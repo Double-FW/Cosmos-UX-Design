@@ -5,6 +5,12 @@ description: "Specify and verify the Drag and Drop pattern in the host interface
 
 # Build Drag and Drop
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Drag and Drop to accessible moves, reordering and alternatives to dragging. Offer drag and drop when direct manipulation helps people move or arrange items. Give people another way to achieve the same result. Someone using a touchscreen, a pointer with limited precision or a screen reader may be unable to hold an item and move it accurately.
@@ -53,9 +59,9 @@ Feature: Drag and Drop
 
 ## Retrieval pack
 
-- [Markup](../Drag%20and%20Drop.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Drag%20and%20Drop.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Drag%20and%20Drop.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Drag%20and%20Drop.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Drag%20and%20Drop.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Drag%20and%20Drop.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Drag%20and%20Drop.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Drag%20and%20Drop.md#sources) — check the scope of each technical claim.
 

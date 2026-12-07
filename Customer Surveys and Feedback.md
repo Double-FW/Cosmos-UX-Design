@@ -8,9 +8,9 @@ description: "Help every customer give feedback, including people who cannot sta
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -26,19 +26,25 @@ Give customers a way to tell you what worked, where they got stuck and what woul
 | Describe a barrier or suggest a change | Provide an open comment field and a separate route to report an accessibility problem if the service offers one. |
 | Get help, make a complaint or request a reply | Provide a labelled route that explains what happens next. See [Support, Escalation and Handoffs](Support%2C%20Escalation%20and%20Handoffs.md). |
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 Use an ordinary link for a separate feedback page. Give the form a descriptive heading. Use native radio buttons with a `fieldset` and `legend` for a single rating, checkboxes for a genuine multiple choice and a labelled textarea for comments. Use visible words to explain each rating. If a rating uses stars, follow [Rating Stars](Rating%20Stars.md) and keep its scale and meaning available in text.
 
 Make optional questions identifiable. Where a question allows ‘Not applicable’ or ‘Prefer not to say’, use wording that reflects the intended meaning and treat those responses separately from a rating. Associate hints and errors with their fields. Use the [form grouping guidance](HTML%20Form%20Elements.md#grouping-related-form-elements) and [Forms](Forms.md#error-messages) for validation and recovery.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 Keep the invitation easy to find without covering task content or competing with its main action. Place a persistent link in a consistent location, such as near the footer. At an endpoint, put the person’s result, reference and next steps before the invitation.
 
 Put the question before its options. Let long labels wrap and keep focus visible. Prefer stacked choices when space is limited. Break up longer surveys by topic and make it clear how far someone has progressed where that helps them decide whether to continue. Keep any ‘Skip’ or ‘No thanks’ action easy to find.
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
+
+## Behaviour
 
 ### Invite without blocking the task
 

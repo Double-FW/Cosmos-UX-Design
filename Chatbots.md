@@ -8,9 +8,9 @@ description: "Help people start, read and control a text conversation and reach 
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -19,20 +19,26 @@ description: "Help people start, read and control a text conversation and reach 
 
 Use a chatbot to help people complete a defined task or find support. Tell people they are using an automated service, what it can help with and how to get help another way. Keep the alternative available before and during chat. Someone who cannot use the conversation, or whose question is outside its scope, still needs a route to complete the task. See [Support, Escalation and Handoffs](Support%2C%20Escalation%20and%20Handoffs.md).
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 - Use a native button to reveal a chat panel, with its expanded state and relationship to the panel exposed. Use a link to open a separate chat page. Give the panel a visible heading. Follow [Disclosure](Disclosure.md#custom-html) for an in-page non-modal panel or [Modal Dialogs](Modal%20Dialogs.md) if opening chat makes the page inactive.
 - Present messages in chronological source order under a conversation heading. Identify the sender in text and distinguish messages from status updates. Keep links and controls in replies operable through native semantics, with names that identify their purpose.
 - Give the message field a persistent visible label. Use a textarea and an explicit Send button. Let Enter insert a new line in the textarea. Keep optional shortcuts discoverable and compatible with text composition and assistive technology. See [Forms](Forms.md).
 - Choose one announcement route for each event. A named `role="log"` can announce newly appended messages in a short sequential chat. For long or streamed replies, consider an ordinary transcript with a separate polite status and a way to reach the latest reply. Follow [Notifications and Status Messages](Notifications%20and%20Status%20Messages.md#persistent-inline-feedback).
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 Keep the conversation, composer, close control and alternative support route easy to find. Put a link to the latest reply near the composer when navigating the history would take time. Provide a route back to the composer when the transcript is long. Keep keyboard and visual order predictable.
 
 At narrow widths and high zoom, use an in-flow layout or a dedicated page if a floating panel would cover focused controls or essential content. Check sticky composers, the on-screen keyboard, visible focus, wrapping of long links and forced colours. If a transcript scrolls separately, keep its beginning and end reachable with the keyboard. See [Layout](Layout.md#visual-order-versus-tab-order) and [Focus](Focus.md#focus-indication).
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
+
+## Behaviour
 
 ### Open, read and close
 

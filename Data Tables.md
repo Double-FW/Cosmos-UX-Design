@@ -8,9 +8,9 @@ description: "Help people compare values across rows and columns, including when
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -19,11 +19,15 @@ description: "Help people compare values across rows and columns, including when
 
 Use a data table when people need to compare values or look up information by row and column. A value can be hard to interpret if its header is missing or if the layout moves the value under a different header at a narrow width. Preserve the relationships in the markup and on screen.
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 Use a table with a caption and associated headers. Where sorting is offered, use native buttons for the sort controls.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 <span id="presentation"></span>
 
@@ -33,9 +37,9 @@ Keep each value aligned with its own row and column headers. Text can wrap insid
 
 Make overflow discoverable. Keep the scrollbar available where the system displays it and provide a cue such as ‘Scroll to see more columns’ when the table overflows. A shadow can supplement the cue. Check whether it remains visible in forced colours and whether it clears when the user reaches the end.
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
 
-<span id="behaviour"></span>
+## Behaviour
 
 ### Scrolling and sticky headers
 

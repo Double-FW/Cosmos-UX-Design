@@ -8,9 +8,9 @@ description: "Help people find pages within the current site or service."
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -19,11 +19,15 @@ description: "Help people find pages within the current site or service."
 
 Use a site menu to help people find pages within the current site or service and see where they are in its hierarchy. Use [Global Navigation](Global%20Navigation.md) for destinations and actions shared across the wider service. Use [Mega Menu](Mega%20Menu.md) when one top-level destination needs a panel with several groups of links.
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 Use a named `nav` with nested lists. Give a parent destination and its submenu toggle separate controls when both are available.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 <span id="presentation"></span>
 
@@ -35,9 +39,9 @@ Place the disclosed links beneath or beside their parent in the visual layout. K
 
 Give hover and keyboard focus comparable prominence. Make keyboard focus distinct from the current-page and expanded-state indicators, including in [forced colours](Colour%2C%20Contrast%20and%20Meaning.md#focus-and-icons-in-forced-colours). Use a visible indicator such as an underline for the current page, and use a separate outline for focus. If you use a decorative SVG on the toggle, hide it from assistive technology and keep it out of the tab order. See [Icons](Icons.md).
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
 
-<span id="behaviour"></span>
+## Behaviour
 
 ### Open and close a submenu
 

@@ -5,6 +5,12 @@ description: "Specify and verify the Comments pattern in the host interface."
 
 # Build Comments
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Comments to help people read, navigate and contribute to a discussion. Help people find the discussion, follow replies and post their own contribution. Repeated headings can make comments hard to distinguish in a screen reader’s headings list. Replacing a sorted list or hiding a focused control can also make someone using a keyboard lose their place.
@@ -59,9 +65,9 @@ Feature: Comments
 
 ## Retrieval pack
 
-- [Markup](../Comments.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Comments.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Comments.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Comments.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Comments.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Comments.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Comments.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Comments.md#sources) — check the scope of each technical claim.
 

@@ -8,9 +8,9 @@ description: Help people find, compare and act on information presented in chart
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -26,7 +26,9 @@ Start with what someone needs to find out or do. Use a chart to show a pattern, 
 | Find a place or follow a route | Searchable locations or ordered directions, with the same relevant destinations, route options, landmarks and constraints as the map. |
 | Explore a boundary or spatial relationship | A way to answer the relevant spatial question, such as which places fall inside an area or connect along a route. Include the boundary rule and uncertainty where these affect the decision. |
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 - Give the graphic a descriptive heading or caption. Name the measure, place, time period and units where they affect interpretation. Explain missing, suppressed, estimated or provisional values in text.
 - For an informative image, use a short text alternative that identifies it and place the explanation or structured data nearby. Use [Functional Alternative Text](Functional%20Alternative%20Text.md#complex-graphics-and-inline-svg) for the graphic and [Infographics](Infographics.md) for editorial visuals. When adjacent content already gives the same information, mark the redundant graphic as decorative and keep its surrounding text available.
@@ -39,7 +41,9 @@ Treat a static SVG as a single named image when people need to identify the grap
 
 Canvas draws the visual display. Provide its labels, values and relationships through HTML that people can navigate independently. Put filters, legends that change the view, and drill-down actions in native controls where practical. Keep data points out of the Tab sequence when they only represent values. Test the actual output of any chart library and version you plan to use.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 Put the title, context and key finding where people encounter them with the graphic. Keep the table, directions or link to further detail close by, with a descriptive label. Place filters before the results they change. Let supporting content reflow around any chart or map that needs space to preserve its meaning.
 
@@ -47,7 +51,9 @@ Use direct labels, line styles, marker shapes or patterns so people can identify
 
 Start quantitative bar axes at zero so differences in length represent differences in value. If a different baseline is necessary, explain it clearly and consider whether another chart would show the comparison more honestly. In a line chart, show gaps for missing observations and explain them. Use a distinct style and label for any estimate that bridges a gap.
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
+
+## Behaviour
 
 ### Let people explore and act
 

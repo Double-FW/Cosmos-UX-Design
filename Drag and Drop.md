@@ -8,9 +8,9 @@ description: "Help people move, reorder or drop items with controls they can use
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -28,7 +28,9 @@ Offer drag and drop when direct manipulation helps people move or arrange items.
 
 WCAG 2.2 [2.5.7 Dragging Movements](https://www.w3.org/TR/WCAG22/#dragging-movements) (Level AA) requires functionality that uses dragging to be achievable with a single pointer without dragging, except when dragging is essential or when the functionality is determined by the user agent and the author has left it unchanged. Check [2.1.1 Keyboard](https://www.w3.org/TR/WCAG22/#keyboard) (Level A) separately. A button can support both routes.
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 Use an ordered list for a sequence and give each group a descriptive heading. Use native buttons for relative moves and a labelled select or other standard form control for named destinations. Name each action for its item, such as ‘Move Accessibility review up’. Keep the visible action words in the accessible name.
 
@@ -36,13 +38,17 @@ Keep the document order in step with the visual order after a move. Move the ite
 
 Keep a visible status region available for brief outcomes such as ‘Accessibility review moved to position 1 of 3’. Announce the result once after the change is accepted. See [Notifications and Status Messages](Notifications%20and%20Status%20Messages.md#persistent-inline-feedback).
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 Put move controls with the item or in an obvious action menu. Give the controls enough space to be operated by touch. Keep them available without hover and at narrow widths. See [Call to Action](Call%20to%20Action.md#give-pointer-users-room-to-activate-the-action).
 
 Use text, a border or an insertion line to show where an item will go. Distinguish the proposed destination from keyboard focus and committed selection. Check those cues in forced colours and at high zoom. Keep scrolling and page zoom usable and avoid motion that obscures the result.
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
+
+## Behaviour
 
 ### Move or reorder
 

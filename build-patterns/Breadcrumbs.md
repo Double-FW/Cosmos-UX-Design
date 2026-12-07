@@ -5,6 +5,12 @@ description: "Specify and verify the Breadcrumbs pattern in the host interface."
 
 # Build Breadcrumbs
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Breadcrumbs to show where the current page sits in the site hierarchy. A breadcrumb component provides users with a clear and intuitive way to understand the hierarchy of the content, and to navigate back to previous sections of the website. Breadcrumbs are particularly useful for large websites or web applications with a deep and complex structure. Use Landmarks and Page Structure to place and name the breadcrumb navigation within the page. Compare it with Global Navigation and Site Menus so the hierarchy trail complements rather than duplicates other navigation.
@@ -53,9 +59,9 @@ Feature: Breadcrumbs
 
 ## Retrieval pack
 
-- [Markup](../Breadcrumbs.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Breadcrumbs.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Breadcrumbs.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Breadcrumbs.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Breadcrumbs.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Breadcrumbs.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Breadcrumbs.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Breadcrumbs.md#sources) — check the scope of each technical claim.
 

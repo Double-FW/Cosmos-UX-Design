@@ -8,9 +8,9 @@ description: "Help people decide whether to explore featured content, play a pre
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -28,7 +28,9 @@ Use a promotional card (promo) to help people decide whether to explore featured
 | Perform an action within the card | Use a button, such as ‘Apply discount’. Use the [Cards](Cards.md) structure for in-place functionality and follow [Call to Action](Call%20to%20Action.md) for the label, prominence and feedback. |
 | Play a video and follow a call to action | Give the player and CTA separate controls, such as Play and ‘Book a guided walk’. Follow [Cards](Cards.md) for structure and [Video Controls](Video%20Controls.md) for playback. Make it clear whether watching is optional. |
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 ### Structure
 
@@ -40,11 +42,15 @@ An optional image may come before the headline in source order. Give a decorativ
 
 A media indicator may accompany the image before the headline. Hide the indicator from assistive technology with `aria-hidden="true"` and include its meaning in the headline link after the headline text, for example ‘Coastal walks, video, four minutes’. Include the duration when the indicator gives one.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 Keep the headline and primary action easy to identify. Let image and text stack in reading order as space narrows.
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
+
+## Behaviour
 
 Let people choose when to start playback. A card with both a player and a CTA should let people operate each independently.
 

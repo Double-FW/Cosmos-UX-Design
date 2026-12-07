@@ -7,6 +7,17 @@ description: Help people notice and act on material changes without competing vi
 
 Help people notice what matters for their current task and find it again when they need to act. When several banners, badges or announcements compete for attention, someone may miss a change or lose their place in the task.
 
+## Contents
+
+- [Scope](#scope)
+- [Guidance](#guidance)
+  - [Decide what matters now](#decide-what-matters-now)
+  - [Choose what needs announcing](#choose-what-needs-announcing)
+- [Implementation](#implementation)
+  - [Example: a collection slot is no longer available](#example-a-collection-slot-is-no-longer-available)
+- [Checks](#checks)
+- [Sources](#sources)
+
 ## Scope
 
 Use this guide when choosing what to emphasise across a page or app view. Use [Notifications and Status Messages](Notifications%20and%20Status%20Messages.md) to choose and implement the message pattern. Use [Forms](Forms.md#error-messages) for validation and field errors.

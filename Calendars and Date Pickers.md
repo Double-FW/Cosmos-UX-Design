@@ -8,9 +8,9 @@ description: "Help people enter known dates, find available dates and review the
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -26,7 +26,9 @@ Choose a date input based on what the person knows. Someone entering their date 
 | Compare many dates or choose by weekday | Consider a calendar picker alongside an entry or availability-list route that supports the same task. |
 | Read upcoming events | Use a chronological agenda. If you also show a calendar, keep both views in sync and make event details reachable from either. |
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 Use a visible label and associate any format hint with the input. For separate fields, group them in a `fieldset` with a `legend` that names the date. Label Day, Month and Year individually. Put them in the order expected for the service language and show an example. Use `autocomplete="bday-day"`, `bday-month` and `bday-year` when asking for the person's own date of birth. See [HTML Form Elements](HTML%20Form%20Elements.md#grouping-related-form-elements).
 
@@ -34,13 +36,17 @@ If using `input type="date"`, test the browser's entry and picker behaviour in t
 
 Name the start and end fields for a range, such as ‘Check-in date’ and ‘Check-out date’. Explain whether endpoints are inclusive where that affects the task. For a custom calendar dialog, use a named trigger and dialog. Implement the full [W3C date picker keyboard and grid pattern](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/examples/datepicker-dialog/) if using its grid model. Follow [Modal Dialogs](Modal%20Dialogs.md) for entry, dismissal and focus return.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 Put the format example, limits and availability information near the date control. If there is a calendar button, keep it next to the field it opens and give it a name that identifies the field. Keep the month and year visible above the grid. Give abbreviated weekday headings a full-name equivalent.
 
 Distinguish today, the selected date, availability and keyboard focus. A person should be able to tell these states apart in text or through their exposed semantics, and visually without colour alone. Let date fields and controls wrap at narrow widths. Keep focus visible in forced colours and when a picker opens at high zoom. Where a month grid becomes cramped, keep the date entry or list route available. See [Focus](Focus.md#focus-indication).
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
+
+## Behaviour
 
 ### Enter and validate a date
 

@@ -5,6 +5,12 @@ description: "Specify and verify the Notifications and Status Messages pattern i
 
 # Build Notifications and Status Messages
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Notifications and Status Messages to make updates noticeable, actionable and available to revisit. Keep important feedback where people can find it. Someone may miss a short-lived toast while reading another part of the page, using magnification or listening to a screen reader. Put feedback about the current task near that task. Give people a notification centre for updates they may need to review later.
@@ -59,9 +65,9 @@ Feature: Notifications and Status Messages
 
 ## Retrieval pack
 
-- [Markup](../Notifications%20and%20Status%20Messages.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Notifications%20and%20Status%20Messages.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Notifications%20and%20Status%20Messages.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Notifications%20and%20Status%20Messages.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Notifications%20and%20Status%20Messages.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Notifications%20and%20Status%20Messages.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Notifications%20and%20Status%20Messages.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Notifications%20and%20Status%20Messages.md#sources) — check the scope of each technical claim.
 

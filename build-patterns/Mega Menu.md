@@ -5,6 +5,12 @@ description: "Specify and verify the Mega Menu pattern in the host interface."
 
 # Build Mega Menu
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Mega Menu to organise groups of navigation links in expandable panels. Use a mega menu when people need to browse several groups of destinations from a site’s main navigation. A panel can show multiple groups at once, provided people can follow their order with a keyboard or screen reader. For a simpler site hierarchy, see Site Menus.
@@ -53,9 +59,9 @@ Feature: Mega Menu
 
 ## Retrieval pack
 
-- [Markup](../Mega%20Menu.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Mega%20Menu.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Mega%20Menu.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Mega%20Menu.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Mega%20Menu.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Mega%20Menu.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Mega%20Menu.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Mega%20Menu.md#sources) — check the scope of each technical claim.
 

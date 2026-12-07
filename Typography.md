@@ -7,6 +7,22 @@ description: Communicate with type in ways that do not create barriers for peopl
 
 The legibility of every web component that includes text is affected by the design and implementation of web typography. Users may be excluded from content based on how typographic features are implemented. Apply type choices alongside [Colour, Contrast and Meaning](Colour%2C%20Contrast%20and%20Meaning.md) and [Layout](Layout.md). For viewport setup and zoom behaviour, see [Page Metadata](Page_Metadata.md). 
 
+## Contents
+
+- [Typeface](#typeface)
+- [Line length](#line-length)
+- [Font size](#font-size)
+- [Responsiveness](#responsiveness)
+- [Font weight](#font-weight)
+- [Spacing](#spacing)
+- [Alignment and justification](#alignment-and-justification)
+- [Hyphenation](#hyphenation)
+- [Language direction](#language-direction)
+- [Text styling](#text-styling)
+- [Text contrast](#text-contrast)
+- [Checkpoints for the Tester](#checkpoints-for-the-tester)
+- [Sources](#sources)
+
 ## Typeface
 
 When choosing a typeface to use with body text, select a typeface that emphasizes clarity and legibility. Using a decorative or stylized typeface should be limited to the display of a logotype or a text-based decoration.

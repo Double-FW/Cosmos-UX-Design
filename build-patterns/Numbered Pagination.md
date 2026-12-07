@@ -5,6 +5,12 @@ description: "Specify and verify Numbered Pagination in the host interface."
 
 # Build Numbered Pagination
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Use numbered pagination for a collection where people benefit from opening a specific page, sharing their place or returning to it. Use [Load More](../Load%20More.md) for browsing that adds results in place. A service can provide both if the displayed routes and boundaries stay understandable.
@@ -55,11 +61,11 @@ Feature: Numbered Pagination
 
 ## Retrieval pack
 
-- [Owning guide and layout](../Numbered%20Pagination.md#recommended-layout)
+- [Owning guide and layout](../Numbered%20Pagination.md#layout)
 - [Relevant Cosmos checks](../Numbered%20Pagination.md#testing-approach-and-act-scripts)
 - [Filter and Sort](../Filter%20and%20Sort.md)
 - [Client-side Routing history](../Client-side%20Routing.md#back-and-forward)
-- [Load More baseline pagination](../Load%20More.md#recommended-behaviour)
+- [Load More baseline pagination](../Load%20More.md#behaviour)
 
 ## Verification and acceptance
 

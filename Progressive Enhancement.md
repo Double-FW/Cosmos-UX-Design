@@ -7,6 +7,14 @@ description: Keep essential content and actions usable when an enhancement is un
 
 Keep the main task usable when a script, stylesheet or other resource loads late or fails. For example, people should still be able to find the next page of results if the Load more button cannot initialise. Start by identifying what people need to read, do and recover from.
 
+## Contents
+
+- [Purpose](#purpose)
+- [Implementation](#implementation)
+- [Checks](#checks)
+- [Additional Testing Methods and Strategies](#additional-testing-methods-and-strategies)
+- [Sources](#sources)
+
 ## Purpose
 
 People may use an older browser, a restricted device or an unreliable connection. The baseline is the content and behaviour available before optional enhancements run. Define which tasks the baseline supports and how people can continue if an enhancement is interrupted.

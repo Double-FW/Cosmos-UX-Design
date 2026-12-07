@@ -5,6 +5,12 @@ description: "Specify and verify Form Error Recovery in the host interface."
 
 # Build Form Error Recovery
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Use this pattern after an unsuccessful form submission. Help people find what needs attention, return to the affected fields, correct their answers and try again. Treat a temporary service failure separately from an invalid answer. Use [Forms](../Forms.md) and [HTML Form Elements](../HTML%20Form%20Elements.md) for individual controls.
@@ -57,7 +63,7 @@ Feature: Form Error Recovery
 
 ## Retrieval pack
 
-- [Owning guide and layout](../Form%20Error%20Recovery.md#recommended-layout)
+- [Owning guide and layout](../Form%20Error%20Recovery.md#layout)
 - [Relevant Cosmos checks](../Form%20Error%20Recovery.md#testing-approach-and-act-scripts)
 - [Forms field validation](../Forms.md#validation)
 - [Persistent status feedback](../Notifications%20and%20Status%20Messages.md#persistent-inline-feedback)

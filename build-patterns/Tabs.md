@@ -1,5 +1,12 @@
 # Build Tabs
 
+## Contents
+
+- [A. Standalone build prompt](#a-standalone-build-prompt)
+- [B. Retrieval pack](#b-retrieval-pack)
+- [C. Verification plan](#c-verification-plan)
+- [D. Definition of done](#d-definition-of-done)
+
 ## A. Standalone build prompt
 
 Choose a related section and read its content. For a new set assume horizontal manual activation. Confirm orientation, activation policy, fragment and history policy, first meaningful panel content and any maintained legacy keyboard model. Use ordinary links to headed sections until enhancement succeeds. Four or five labels is a design heuristic.
@@ -74,7 +81,7 @@ Scenario IDs map to the following checks in scenario order. TABS-P2-01 → CTL-1
 
 | Retrieve | Question or decision |
 | --- | --- |
-| [Owning guide, recommended behaviour](../Tabs.md#recommended-behaviour) | Which focus, feedback and recovery decisions apply to this variant? |
+| [Owning guide, behaviour](../Tabs.md#behaviour) | Which focus, feedback and recovery decisions apply to this variant? |
 | [Original implementation](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Tabs.md#reference-implementation) | Which details belong to the illustrative markup? The supplied focus procedure expects focus in the panel. Applying it to standard tabs would make arrow exploration stop after activation. Use that procedure only for the existing panel-focus model. Standard horizontal tabs use Left and Right, vertical tabs Up and Down. Home and End are optional. Automatic activation needs confirmation with actual panel latency. |
 | [Contract template](../Component%20Semantics%20Contract.md#contract-template) | Which states, transitions and evidence fields must travel with the implementation? |
 | [Pinned matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/testing-matrix/Design%20Patterns.md#L21) | Which canonical IDs apply and which outcomes require the owning guide? |

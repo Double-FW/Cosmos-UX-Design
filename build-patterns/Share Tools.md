@@ -5,6 +5,12 @@ description: "Specify and verify the Share Tools pattern in the host interface."
 
 # Build Share Tools
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Share Tools to let people share a page or copy its link. Help people pass on a page using a service they choose or by copying its link. A long row of sharing controls can slow someone navigating by keyboard, and an icon alone can be hard to identify. Keep the options easy to find and easy to bypass. A selectable page link is enough if people only need the address.
@@ -59,9 +65,9 @@ Feature: Share Tools
 
 ## Retrieval pack
 
-- [Markup](../Share%20Tools.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Share%20Tools.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Share%20Tools.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Share%20Tools.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Share%20Tools.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Share%20Tools.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Share%20Tools.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Share%20Tools.md#sources) — check the scope of each technical claim.
 

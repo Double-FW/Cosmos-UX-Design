@@ -7,6 +7,17 @@ description: Design and review how people using screen readers find, complete an
 
 Review a whole task from entry to completion and recovery. Someone may use a heading list, jump to a control or return after an interruption. Give them enough context to understand the current step, compare choices and correct a problem without reconstructing earlier screens.
 
+## Contents
+
+- [Scope](#scope)
+- [Guidance](#guidance)
+  - [Make the task easy to find and revisit](#make-the-task-easy-to-find-and-revisit)
+  - [Specify reading order, focus and feedback together](#specify-reading-order-focus-and-feedback-together)
+- [Implementation](#implementation)
+  - [Example: choose and review a delivery method](#example-choose-and-review-a-delivery-method)
+- [Checkpoints for the tester](#checkpoints-for-the-tester)
+- [Sources](#sources)
+
 ## Scope
 
 Use this guide to annotate designs, review a semantic prototype and test a journey with a screen reader. Apply the [ARIA and Screen Reader Usability](ARIA%20and%20Screen%20Reader%20Usability.md) guide for cross-cutting semantics and ARIA decisions, [Visually Hidden Content](Visually%20Hidden%20Content.md) for visibility and focus states, and the owning Cosmos guides for the components and behaviours involved.

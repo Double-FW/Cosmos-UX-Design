@@ -5,6 +5,12 @@ description: "Specify and verify the Site Menus pattern in the host interface."
 
 # Build Site Menus
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Site Menus to help people find pages within a site or service. Use a site menu to help people find pages within the current site or service and see where they are in its hierarchy. Use Global Navigation for destinations and actions shared across the wider service. Use Mega Menu when one top-level destination needs a panel with several groups of links.
@@ -59,9 +65,9 @@ Feature: Site Menus
 
 ## Retrieval pack
 
-- [Markup](../Site%20Menus.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Site%20Menus.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Site%20Menus.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Site%20Menus.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Site%20Menus.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Site%20Menus.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Site%20Menus.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Site%20Menus.md#sources) — check the scope of each technical claim.
 

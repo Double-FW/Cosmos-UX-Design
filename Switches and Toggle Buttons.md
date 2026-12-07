@@ -8,9 +8,9 @@ description: "Help people distinguish an on or off setting, a pressed tool and a
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -19,17 +19,23 @@ description: "Help people distinguish an on or off setting, a pressed tool and a
 
 Use a switch when someone is turning a setting on or off, such as email notifications. Use a toggle button when the pressed state matters, such as a Bold tool. Use a checkbox when people select options for a later submission, and an ordinary action button when its name describes the next action, such as Play or Pause. Use a choice group for settings with more than two options.
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 Use a visible name that stays stable for a switch or toggle button. A switch can use a native checkbox with switch semantics and its native checked state, or a button with `role="switch"` and an explicit `aria-checked` state. A toggle button uses a native button with `aria-pressed`. For a changing action such as Play or Pause, set the ordinary button name to its current action and leave off the pressed state.
 
 Use `type="button"` for a button that should not submit a form. Keep any pending or failure message associated with the action or setting. Keep a visible indication aligned with the state exposed to assistive technology.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 Show the control near its label and related explanation. Distinguish the current state and keyboard focus in every supported theme, including forced colours. Use a visible state cue in addition to colour. Keep whole labels usable at narrow widths when they wrap. For a group of related settings, give the group a meaningful heading or legend.
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
+
+## Behaviour
 
 Use native button activation with Enter and Space, or Space for a native checkbox-based switch. Click and tap produce the same result. Keep focus on the control across state changes. Synchronise visual and exposed states with what the host actually applies.
 

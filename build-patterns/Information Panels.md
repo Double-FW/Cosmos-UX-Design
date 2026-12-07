@@ -5,6 +5,12 @@ description: "Specify and verify the Information Panels pattern in the host inte
 
 # Build Information Panels
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Information Panels to open and dismiss supplementary information without leaving the task. Use a non-modal information panel for short, contextual content people can choose to open, such as delivery details or sharing tools. Keep essential instructions available in the main content. Use Disclosure when supplementary information can expand in place and focus can stay on its trigger. Use Modal Dialogs when the underlying page needs to be inactive.
@@ -53,9 +59,9 @@ Feature: Information Panels
 
 ## Retrieval pack
 
-- [Markup](../Information%20Panels.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Information%20Panels.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Information%20Panels.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Information%20Panels.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Information%20Panels.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Information%20Panels.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Information%20Panels.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Information%20Panels.md#sources) — check the scope of each technical claim.
 

@@ -5,6 +5,12 @@ description: "Specify and verify the Reminders and Saved Actions pattern in the 
 
 # Build Reminders and Saved Actions
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Reminders and Saved Actions to optional reminders and a reliable route back. Help people save an action they intend to do later and find it again when they are ready. Someone may miss a reminder because their device suppresses it, their contact details change or delivery fails. Give them a stable route to the action inside the service.
@@ -53,9 +59,9 @@ Feature: Reminders and Saved Actions
 
 ## Retrieval pack
 
-- [Markup](../Reminders%20and%20Saved%20Actions.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Reminders%20and%20Saved%20Actions.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Reminders%20and%20Saved%20Actions.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Reminders%20and%20Saved%20Actions.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Reminders%20and%20Saved%20Actions.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Reminders%20and%20Saved%20Actions.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Reminders%20and%20Saved%20Actions.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Reminders%20and%20Saved%20Actions.md#sources) — check the scope of each technical claim.
 

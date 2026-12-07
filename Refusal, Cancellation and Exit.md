@@ -8,9 +8,9 @@ description: "Help people decline optional choices, leave a task or cancel an on
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -21,15 +21,21 @@ Give people a way to decline an optional invitation, leave an unfinished task an
 
 Follow [Saving and Resuming a Task](Saving%20and%20Resuming%20a%20Task.md) for draft states, resumption and recovery after an interruption.
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 Use links for exit destinations and buttons for actions such as confirming cancellation. Name each action so the person can tell what it affects.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 Keep exit and cancellation routes visible near the task controls. Put any explanation of lost work or access near the action.
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
+
+## Behaviour
 
 ### Show the route and the result
 

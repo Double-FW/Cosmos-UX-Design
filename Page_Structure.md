@@ -7,6 +7,18 @@ description: Organising a webpage to prevent barriers for users who scan and nav
 
 Assemble a page so people can identify it, find its main content and bypass repeated navigation. Use this guide for the document title, page layout in HTML, search landmarks and skip-link markup. For cross-cutting ARIA choices, see [ARIA and Screen Reader Usability](ARIA%20and%20Screen%20Reader%20Usability.md); for hidden content and skip-link visibility, see [Visually Hidden Content](Visually%20Hidden%20Content.md). For detailed guidance and checks on section labels and landmark roles, see [Headings](Headings.md) and [Landmarks](Landmarks.md).
 
+## Contents
+
+- [Document title](#document-title)
+- [Headings](#headings)
+- [Landmarks](#landmarks)
+- [Search](#search)
+- [The main landmark](#the-main-landmark)
+- [Section](#section)
+- [Footer](#footer)
+- [Supplied QA scripts](#supplied-qa-scripts)
+- [Sources](#sources)
+
 ## Document title
 
 Give every page a unique, concise title that identifies its topic and, where useful, its service or site. Keep the wording consistent with the visible page heading where possible. Browsers and assistive technologies may announce the title when a page loads or navigation changes, and people can retrieve it later; do not assume it is always the first or only information announced.

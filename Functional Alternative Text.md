@@ -7,6 +7,16 @@ description: Convey the information or purpose of an image in the context where 
 
 Help people understand the page and operate its controls when they cannot see an image or it fails to load. Choose the alternative by asking what the image contributes in that context. The same photograph may need a description in a gallery and an empty alternative beside text that already supplies its meaning.
 
+## Contents
+
+- [Guidance](#guidance)
+- [Implementation](#implementation)
+  - [Decorative and informative images](#decorative-and-informative-images)
+  - [Images in controls](#images-in-controls)
+  - [Complex graphics and inline SVG](#complex-graphics-and-inline-svg)
+- [Checks](#checks)
+- [Sources](#sources)
+
 ## Guidance
 
 | What the image contributes | What to provide |

@@ -7,6 +7,19 @@ description: When used judiciously, icons can improve usability and accessibilit
 
 Icons are an effective tool to emphasize and clarify your content. Used judiciously they can improve usability and accessibility for those with reading difficulties, visual impairments, neuro-cognitive differences or people who may not be adept with the language. However these benefits must be delivered in such a way so as to avoid creating barriers for blind users and others who rely upon screen reader (or braille display) devices. For the use of ARIA with decorative graphics and accessible names, see [ARIA and Screen Reader Usability](ARIA%20and%20Screen%20Reader%20Usability.md) and [Visually Hidden Content](Visually%20Hidden%20Content.md).
 
+## Contents
+
+- [Use the SVG format](#use-the-svg-format)
+- [Managing SVG icons](#managing-svg-icons)
+- [Icons and accessible names](#icons-and-accessible-names)
+- [Providing text equivalents](#providing-text-equivalents)
+- [Using hidden text](#using-hidden-text)
+- [Icons in buttons](#icons-in-buttons)
+- [Spinner icon](#spinner-icon)
+- [Checking icon states](#checking-icon-states)
+- [Supplied QA scripts](#supplied-qa-scripts)
+- [Sources](#sources)
+
 ## Use the SVG format
 
 The options for which format to use when including icons really comes down to either an icon font or using SVG graphics. Other possibilities, like using rasterized images, are always a worse option since they are less flexible and do not scale without looking janky. Both SVGs and icon fonts allow for sharp scaling but of the two there are more downsides to using icon fonts.

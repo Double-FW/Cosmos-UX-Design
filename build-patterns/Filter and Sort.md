@@ -5,6 +5,12 @@ description: "Specify and verify the Filter and Sort pattern in the host interfa
 
 # Build Filter and Sort
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Filter and Sort to help people narrow results and change their order. Use filters to help people narrow results to what matters to them. Use sorting to change the order of those results. Show the current choices and make it clear which results they affect, including when some choices move behind an overflow control.
@@ -53,9 +59,9 @@ Feature: Filter and Sort
 
 ## Retrieval pack
 
-- [Markup](../Filter%20and%20Sort.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Filter%20and%20Sort.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Filter%20and%20Sort.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Filter%20and%20Sort.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Filter%20and%20Sort.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Filter%20and%20Sort.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Filter%20and%20Sort.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Filter%20and%20Sort.md#sources) — check the scope of each technical claim.
 

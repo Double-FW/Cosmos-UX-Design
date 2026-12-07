@@ -8,9 +8,9 @@ description: "Help people pause a task, recover their work and find the next act
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -25,11 +25,15 @@ Use this guide for unfinished tasks such as applications, bookings and multi-ste
 
 Use [Reminders and Saved Actions](Reminders%20and%20Saved%20Actions.md) when people want an optional cue to return to a saved task.
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 Use a labelled save button and a descriptive return link. Keep the saved state and next step available in text.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 <span id="presentation"></span>
 
@@ -37,9 +41,9 @@ Use a labelled save button and a descriptive return link. Keep the saved state a
 - Show the save state near the task. Distinguish changes still being edited, a save in progress and a confirmed save. If a draft is stored only on this device, say so where it affects how someone can return. Keep the save result easy to find after any announcement.
 - On return, show the task name, a short summary of progress, anything that changed and the next action. Let people review and edit saved answers. Give them a stable route to continue, such as a draft list in their account if the service offers one.
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
 
-<span id="behaviour"></span>
+## Behaviour
 
 ### Save and leave
 

@@ -5,6 +5,12 @@ description: "Specify and verify the Showing What Changed Before Confirmation pa
 
 # Build Showing What Changed Before Confirmation
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Showing What Changed Before Confirmation to review changed details before committing. Show people what changed when a price, destination, selected option or condition changes before they commit. Put the current detail and its consequence together so the person can decide whether to continue without remembering an earlier screen.
@@ -47,9 +53,9 @@ Feature: Showing What Changed Before Confirmation
 
 ## Retrieval pack
 
-- [Markup](../Showing%20What%20Changed%20Before%20Confirmation.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Showing%20What%20Changed%20Before%20Confirmation.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Showing%20What%20Changed%20Before%20Confirmation.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Showing%20What%20Changed%20Before%20Confirmation.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Showing%20What%20Changed%20Before%20Confirmation.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Showing%20What%20Changed%20Before%20Confirmation.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Showing%20What%20Changed%20Before%20Confirmation.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Showing%20What%20Changed%20Before%20Confirmation.md#sources) — check the scope of each technical claim.
 

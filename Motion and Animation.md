@@ -7,6 +7,15 @@ description: Use motion deliberately and let people read and operate the interfa
 
 Use motion when it helps people understand a change. Large movements, parallax scrolling and repeated effects can make content hard to read or use. Start with a usable still presentation. Keep instructions, changes of state and progress understandable through text or other cues that do not depend on movement.
 
+## Contents
+
+- [Reduced motion preferences](#reduced-motion-preferences)
+- [Autoplay](#autoplay)
+- [Looping](#looping)
+- [Blinking and flashing](#blinking-and-flashing)
+- [Checkpoints for the Tester](#checkpoints-for-the-tester)
+- [Sources](#sources)
+
 ## Reduced motion preferences
 
 Respect the device or browser’s `prefers-reduced-motion` setting. Replace non-essential movement with an immediate change or a still image. For example, show a panel in its final position and keep its focus target available immediately. Keep the interface functional when the preference is unavailable.

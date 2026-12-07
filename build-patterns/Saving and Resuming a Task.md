@@ -5,6 +5,12 @@ description: "Specify and verify the Saving and Resuming a Task pattern in the h
 
 # Build Saving and Resuming a Task
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Saving and Resuming a Task to draft feedback, return routes and recovery. Let people pause a task they cannot complete in one sitting and return to the right place. Show what has been saved and what remains to do. After an interruption, someone may remember their goal while needing a reminder of their last step, decisions or next action.
@@ -47,9 +53,9 @@ Feature: Saving and Resuming a Task
 
 ## Retrieval pack
 
-- [Markup](../Saving%20and%20Resuming%20a%20Task.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Saving%20and%20Resuming%20a%20Task.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Saving%20and%20Resuming%20a%20Task.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Saving%20and%20Resuming%20a%20Task.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Saving%20and%20Resuming%20a%20Task.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Saving%20and%20Resuming%20a%20Task.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Saving%20and%20Resuming%20a%20Task.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Saving%20and%20Resuming%20a%20Task.md#sources) — check the scope of each technical claim.
 

@@ -5,6 +5,12 @@ description: "Specify and verify the Promotional Cards pattern in the host inter
 
 # Build Promotional Cards
 
+## Contents
+
+- [Standalone build prompt](#standalone-build-prompt)
+- [Retrieval pack](#retrieval-pack)
+- [Verification and acceptance](#verification-and-acceptance)
+
 ## Standalone build prompt
 
 Build Promotional Cards to present featured content, a preview or a clear next action. Use a promotional card (promo) to help people decide whether to explore featured content, play a preview or take an action. Give the card one clear primary next step. If it also offers playback or a secondary action, make the choices easy to tell apart.
@@ -77,9 +83,9 @@ Feature: Promotional Cards
 
 ## Retrieval pack
 
-- [Markup](../Promotional%20Cards.md#recommended-markup) — which structure and relationships does the variant need?
-- [Layout](../Promotional%20Cards.md#recommended-layout) — which visual states and reading order need to survive display changes?
-- [Behaviour](../Promotional%20Cards.md#recommended-behaviour) — which transitions apply to this host?
+- [Markup](../Promotional%20Cards.md#markup) — which structure and relationships does the variant need?
+- [Layout](../Promotional%20Cards.md#layout) — which visual states and reading order need to survive display changes?
+- [Behaviour](../Promotional%20Cards.md#behaviour) — which transitions apply to this host?
 - [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Promotional%20Cards.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Promotional%20Cards.md#sources) — check the scope of each technical claim.
 

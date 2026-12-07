@@ -10,9 +10,9 @@ Choose a related section and read its content. For a new set assume horizontal m
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -21,11 +21,15 @@ Choose a related section and read its content. For a new set assume horizontal m
 
 Use tabs when people need to choose one of a few related sections in the same view. Keep labels short and make each panel useful on its own. Use four or five tabs as a design heuristic. If labels need more space or people need to compare sections or complete one task across them, consider [Accordion](Accordion.md) or visible sections with in-page links. For guidance on hidden panel states, focus and accessibility-tree exposure, see [Visually Hidden Content](Visually%20Hidden%20Content.md).
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 Use a named tablist, associated tabs and labelled panels after enhancement. Keep the baseline links and sections usable when scripts are blocked.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 <span id="presentation"></span>
 
@@ -35,9 +39,9 @@ Place the panel immediately after the tab list in source order. Show which tab i
 
 Keep the full labels readable at narrow widths and when people enlarge text. If the labels cannot fit in a horizontal row, consider vertical tabs or use an accordion or in-page navigation. If tabs become vertical, update their orientation and keyboard commands together. Avoid layouts that look like a series of disclosures but still behave like horizontal tabs.
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
 
-<span id="behaviour"></span>
+## Behaviour
 
 ### Standard tabs
 

@@ -8,9 +8,9 @@ description: "Help people read, navigate and take part in a discussion."
 ## Contents
 
 - [Introduction](#introduction)
-- [Recommended markup](#recommended-markup)
-- [Recommended layout](#recommended-layout)
-- [Recommended behaviour](#recommended-behaviour)
+- [Markup](#markup)
+- [Layout](#layout)
+- [Behaviour](#behaviour)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -19,11 +19,15 @@ description: "Help people read, navigate and take part in a discussion."
 
 Help people find the discussion, follow replies and post their own contribution. Repeated headings can make comments hard to distinguish in a screen reader’s headings list. Replacing a sorted list or hiding a focused control can also make someone using a keyboard lose their place.
 
-## Recommended markup
+<span id="recommended-markup"></span>
+
+## Markup
 
 Give the discussion and replies a meaningful structure. Label the reply field and identify which comment a reply action belongs to.
 
-## Recommended layout
+<span id="recommended-layout"></span>
+
+## Layout
 
 <span id="presentation"></span>
 
@@ -35,9 +39,9 @@ Use a list for the stream and nest replies within their parent’s list item. Gi
 
 Prefer visible action labels. If you need an overflow control, place it after the comment’s other actions and label it for the relevant comment, such as ‘More actions for Comment 12’. Use a border or other visible cue to distinguish replies when colours are overridden. Preserve the list structure and keep deep threads readable at narrow widths. If you limit nesting, explain where people can continue the discussion.
 
-## Recommended behaviour
+<span id="recommended-behaviour"></span>
 
-<span id="behaviour"></span>
+## Behaviour
 
 ### Posting and replying
 
