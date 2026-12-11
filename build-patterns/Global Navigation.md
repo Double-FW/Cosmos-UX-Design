@@ -23,49 +23,49 @@ Feature: Global Navigation
   @GLOBAL-NAVIGATION-01
   Scenario: The skip link reaches the main content
     Given a page starts with a skip link before a repeated header
-    When Tab from the beginning of the page and activate the skip link. Then navigate by landmarks with a screen reader.
+    When the tester follows this procedure: Tab from the beginning of the page and activate the skip link. Then navigate by landmarks with a screen reader.
     Then The skip link reaches the main content. The page header and global navigation can be identified and distinguished from other regions.
 
   @GLOBAL-NAVIGATION-02
   Scenario: Each destination or action has a clear name
     Given the header offers sign-in and account variants and may expose an unread notification count
-    When Check Home, Search and the signed-in and signed-out account variants. Where notifications show a count, read the link or control with a screen reader.
+    When the tester follows this procedure: Check Home, Search and the signed-in and signed-out account variants. Where notifications show a count, read the link or control with a screen reader.
     Then Each destination or action has a clear name. The count includes what it counts. Icon-only presentations retain their accessible names.
 
   @GLOBAL-NAVIGATION-03
   Scenario: The expanded state is available
     Given the enhanced narrow header has a closed More drawer with at least two destinations
-    When At a narrow width, open More with Enter and Space in separate runs. Tab and Shift+Tab through its links. Repeat with a pointer if the drawer uses separate focus handling.
+    When the tester follows this procedure: At a narrow width, open More with Enter and Space in separate runs. Tab and Shift+Tab through its links. Repeat with a pointer if the drawer uses separate focus handling.
     Then The expanded state is available. Focus follows the documented variant. Links are available once and in order. A distinct navigation drawer is identifiable by its landmark name. A drawer that moves focus opens and closes without animation when operated by keyboard.
 
   @GLOBAL-NAVIGATION-04
   Scenario: Explicit dismissal restores focus when the focused item would be hidden
     Given the non-modal drawer is open and focus is on an internal link
-    When Dismiss the drawer from inside it, then reopen it and Tab onward.
+    When the tester follows this procedure: Dismiss the drawer from inside it, then reopen it and Tab onward.
     Then Explicit dismissal restores focus when the focused item would be hidden. Tabbing onward reaches the intended destination. Hidden links are skipped.
 
   @GLOBAL-NAVIGATION-05
   Scenario: The baseline destinations still work through ordinary links
     Given the header exposes ordinary destinations through its baseline markup
-    When Block scripts and reload. Use the keyboard to follow each type of destination. Where switch access is supported, repeat a representative navigation task using switches.
+    When the tester follows this procedure: Block scripts and reload. Use the keyboard to follow each type of destination. Where switch access is supported, repeat a representative navigation task using switches.
     Then The baseline destinations still work through ordinary links.
 
   @GLOBAL-NAVIGATION-06
   Scenario: Destinations remain reachable, focused links stay usable and the empty priority list adds no announcement
     Given a priority navigation link is focused at a width where some items fit
-    When Increase text size up to 200%. In a separate run, test page zoom up to 400%. Resize while a priority link has focus and include a layout with no priority items visible.
+    When the tester follows this procedure: Increase text size up to 200%. In a separate run, test page zoom up to 400%. Resize while a priority link has focus and include a layout with no priority items visible.
     Then Destinations remain reachable, focused links stay usable and the empty priority list adds no announcement.
 
   @GLOBAL-NAVIGATION-07
   Scenario: The header, focus and controls remain distinguishable
     Given the header uses styled focus indicators and may animate state changes
-    When Apply reduced motion, forced colours and supported user font and colour overrides.
+    When the tester follows this procedure: Apply reduced motion, forced colours and supported user font and colour overrides.
     Then The header, focus and controls remain distinguishable. Opening the panel remains usable without motion.
 
   @GLOBAL-NAVIGATION-08
   Scenario: For the enhanced header’s design target, aim for 44 × 44 CSS pixels
     Given the enhanced header contains adjacent targets and branded text or state cues
-    When Measure target sizes and contrast in the enhanced header.
+    When the tester follows this procedure: Measure target sizes and contrast in the enhanced header.
     Then For the enhanced header’s design target, aim for 44 × 44 CSS pixels. Apply the text and meaningful non-text contrast criteria in the colour guide.
 ```
 
