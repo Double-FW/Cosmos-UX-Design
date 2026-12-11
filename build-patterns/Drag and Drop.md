@@ -23,37 +23,46 @@ Feature: Drag and Drop
   @DRAG-AND-DROP-01
   Scenario: Every movement, destination and position is available without dragging
     Given an ordered collection offers move controls as well as any pointer dragging
-    When the tester follows this procedure: Move one item twice using a mouse click, then repeat on touch using taps. Compare with dragging if offered.
+    When Move one item twice using a mouse click, then repeat on touch using taps. Compare with dragging if offered.
     Then Every movement, destination and position is available without dragging. Each route leaves the same result.
 
   @DRAG-AND-DROP-02
-  Scenario: Focus stays on a useful control
-    Given a reorderable list has a focused move control and known first and last positions
-    When the tester follows this procedure: Tab to the item’s move control. Use Enter, then Space on a separate run. Move to each boundary and attempt another move.
-    Then Focus stays on a useful control. Unavailable actions are exposed and do nothing. Visual and reading order agree after each move.
+  Scenario Outline: Move an item up and continue from its control
+    Given Accessibility review is third in a four-item list
+    And focus is on the Move Accessibility review up button
+    When the person presses <key>
+    Then Accessibility review is second in the visual and document order
+    And focus remains on that item's Move up button
+    And a visible status identifies the item and its new position of 2 of 4
+    And the status update is available to assistive technology
+
+    Examples:
+      | key   |
+      | Enter |
+      | Space |
 
   @DRAG-AND-DROP-03
   Scenario: The item, action, destination and position are understandable
     Given a move can change an item’s position or group and the destination can be identified
-    When the tester follows this procedure: Use a supported screen reader to find a move control, move the item and navigate the resulting list. Move to an empty group where supported.
+    When Use a supported screen reader to find a move control, move the item and navigate the resulting list. Move to an empty group where supported.
     Then The item, action, destination and position are understandable. One concise result is announced where needed. The new order remains available to read.
 
   @DRAG-AND-DROP-04
   Scenario: An abandoned move leaves the accepted order intact
     Given the movement fixture can reject a drop or cancel a keyboard move before saving
-    When the tester follows this procedure: Start a drag and release outside a valid destination. Repeat with any keyboard pickup and cancel controls. Simulate a failed save where applicable.
+    When Start a drag and release outside a valid destination. Repeat with any keyboard pickup and cancel controls. Simulate a failed save where applicable.
     Then An abandoned move leaves the accepted order intact. An unsuccessful save explains the outcome and the recovery route.
 
   @DRAG-AND-DROP-05
   Scenario: Move actions and focus remain visible
     Given the move controls remain available in layout alternatives and a baseline route exists
-    When the tester follows this procedure: Enlarge text, then test narrow width and forced colours separately. Block scripts in another run.
+    When Enlarge text, then test narrow width and forced colours separately. Block scripts in another run.
     Then Move actions and focus remain visible. The content stays available and essential editing has a working fallback.
 
   @DRAG-AND-DROP-06
   Scenario: The chooser reaches the same outcome as dropping
     Given the upload variant offers a file picker and can reject an unsupported file
-    When the tester follows this procedure: For file upload, choose a file without dropping it. Repeat with an invalid file and remove it.
+    When For file upload, choose a file without dropping it. Repeat with an invalid file and remove it.
     Then The chooser reaches the same outcome as dropping. File restrictions, errors and removal are usable without a gesture.
 ```
 

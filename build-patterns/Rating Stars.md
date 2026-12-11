@@ -23,37 +23,37 @@ Feature: Rating Stars
   @RATING-STARS-01
   Scenario: The current score and maximum are understandable in text
     Given a read-only scale includes a fractional rating and an unrated item
-    When the tester follows this procedure: Read a published rating with a screen reader and compare it with the graphic. Include a fractional rating and an unrated item.
+    When Read a published rating with a screen reader and compare it with the graphic. Include a fractional rating and an unrated item.
     Then The current score and maximum are understandable in text. Decorative stars add no speech, and an unrated item does not appear to have received a low score.
 
   @RATING-STARS-02
   Scenario: The question, scale, focused option and checked state are available
     Given an interactive rating uses a named native radio group
-    When the tester follows this procedure: Tab into the group, move with the arrow keys, select with Space and Tab onward. Read the group with a screen reader.
+    When Tab into the group, move with the arrow keys, select with Space and Tab onward. Read the group with a screen reader.
     Then The question, scale, focused option and checked state are available. Focus stays visible. Selection can change before submission and Tab can leave the group.
 
   @RATING-STARS-03
   Scenario: Each option is independently operable and its target meets the documented size
     Given an interactive group offers adjacent ratings with visible labels
-    When the tester follows this procedure: Use a pointer or touch to select adjacent values. Measure the clickable labels.
+    When Use a pointer or touch to select adjacent values. Measure the clickable labels.
     Then Each option is independently operable and its target meets the documented size.
 
   @RATING-STARS-04
   Scenario: The selected value stays identifiable throughout
     Given a rating can be selected before submission and uses a visible focus and selection treatment
-    When the tester follows this procedure: Change themes and enable forced colours separately. Select a value, Tab to the submit button and Shift+Tab back to the group.
+    When Change themes and enable forced colours separately. Select a value, Tab to the submit button and Shift+Tab back to the group.
     Then The selected value stays identifiable throughout. The focus indicator identifies the focused control separately, without depending on colour alone.
 
   @RATING-STARS-05
   Scenario: The display stays readable and the form remains usable
     Given a baseline rating form can submit or validate without enhancement
-    When the tester follows this procedure: Block scripts, then test with CSS disabled separately. Submit no rating, then select and submit a value.
+    When Block scripts, then test with CSS disabled separately. Submit no rating, then select and submit a value.
     Then The display stays readable and the form remains usable. For the required example, a missing value can be corrected. The submitted value and confirmation agree.
 
   @RATING-STARS-06
   Scenario: Labels stay legible, groups can wrap and reading, visual and focus order remain meaningful
     Given a rating fixture has meaningful labels and supports the locale’s text direction
-    When the tester follows this procedure: Increase text size to 200%, then test a narrow width and a right-to-left locale separately.
+    When Increase text size to 200%, then test a narrow width and a right-to-left locale separately.
     Then Labels stay legible, groups can wrap and reading, visual and focus order remain meaningful.
 ```
 

@@ -23,25 +23,25 @@ Feature: Data Tables
   @DATA-TABLES-01
   Scenario: A descriptive caption identifies the native table
     Given a native data table has a caption and related values across rows and columns
-    When the tester follows this procedure: Inspect the markup. Navigate directly to the table with a screen reader. Move across a row and down a column.
+    When Inspect the markup. Navigate directly to the table with a screen reader. Move across a row and down a column.
     Then A descriptive caption identifies the native table. Data has row headers, column headers or both as appropriate. Native header cells use `th`. The correct headers are available for each value as the user navigates.
 
   @DATA-TABLES-02
   Scenario: A table is exposed as data when its cell relationships are meaningful to the task
     Given the fixture contains a genuine data table and a legacy layout table
-    When the tester follows this procedure: Manually review the content and task supported by each `<table>`. Decide whether people need relationships across rows or columns to interpret or compare its values. Inspect the role exposed in the accessibility tree and the table’s reading order. Do not infer purpose from row, column or cell counts; width; borders or coloured rows; nested tables; embedded content; or the presence of `<caption>`, `<thead>`, `<tfoot>` or `<colgroup>` alone.
+    When Manually review the content and task supported by each `<table>`. Decide whether people need relationships across rows or columns to interpret or compare its values. Inspect the role exposed in the accessibility tree and the table’s reading order. Do not infer purpose from row, column or cell counts; width; borders or coloured rows; nested tables; embedded content; or the presence of `<caption>`, `<thead>`, `<tfoot>` or `<colgroup>` alone.
     Then A table is exposed as data when its cell relationships are meaningful to the task. If it is used only to position content, CSS layout is preferred. If a legacy layout table remains, its semantics do not create misleading table navigation and its content order remains meaningful. If purpose and exposed semantics disagree or remain unclear, record the issue for review; do not add legacy heuristic markers to force a classification.
 
   @DATA-TABLES-03
   Scenario: The container exposes the table role
     Given a custom non-editable table represents the same relationships as a native data table
-    When the tester follows this procedure: For a custom table, inspect the accessibility tree and repeat the cell navigation.
+    When For a custom table, inspect the accessibility tree and repeat the cell navigation.
     Then The container exposes the table role. Rows expose the row role and their children expose columnheader, rowheader or cell roles as applicable. Each value has the right header context.
 
   @DATA-TABLES-04
   Scenario: Column headers stay above their data and row headers stay beside their data
     Given a table with distinct row and column labels overflows its region at a narrow width
-    When the tester follows this procedure: Narrow the viewport and inspect corresponding headers and cells before and after scrolling within the table.
+    When Narrow the viewport and inspect corresponding headers and cells before and after scrolling within the table.
     Then Column headers stay above their data and row headers stay beside their data. No cell wraps into another row or column. Any necessary two-dimensional scrolling stays within the table area and the surrounding page reflows.
 
   @DATA-TABLES-05
