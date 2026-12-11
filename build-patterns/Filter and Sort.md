@@ -21,16 +21,21 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Filter and Sort
 
   @FILTER-AND-SORT-01
-  Scenario: Only the intended criteria change
-    Given a submitted query has at least two sort orders and a filter with matching items
-    When Start from a results URL with a query. Apply a filter, change the sort order and then change the filter again.
-    Then Only the intended criteria change. The results, current indicators and URL agree for navigation-based controls. The other choices and search query remain in effect.
+  Scenario: Retain the query and other choices
+    Given a results page has a submitted query, a filter and at least two sort orders
+    When the person applies a filter and then changes the sort order
+    Then the results and current indicators reflect both choices and the query remains in effect
+    When the person changes the filter again
+    Then the selected sort and query remain in effect
+    And navigation-based controls produce a URL that agrees with the displayed results
 
   @FILTER-AND-SORT-02
-  Scenario: Labels and selection states are available
-    Given the filter form offers a native radio group or checkboxes
-    When In a form, change a radio or checkbox with the keyboard, then apply the choices.
-    Then Labels and selection states are available. Where applying opens a new view, the explicit Apply action initiates navigation.
+  Scenario: Choose and apply form filters
+    Given a filter form has labelled radio buttons or checkboxes and an Apply button
+    When the person changes a selection with the keyboard
+    Then the control exposes its label and selected state without opening a new view
+    When the person activates Apply
+    Then the selected choices are applied and any intended navigation occurs
 
   @FILTER-AND-SORT-03
   Scenario: Focus stays on the trigger when it opens
@@ -49,16 +54,19 @@ Feature: Filter and Sort
     Then The focused link stays usable, the current choice remains identifiable and the overflow control stays visible.
 
   @FILTER-AND-SORT-05
-  Scenario: Every choice in the baseline can still be reached and applied
-    Given the service offers working baseline filter and sort routes
-    When Block scripts and reload, then apply a filter and sort.
-    Then Every choice in the baseline can still be reached and applied. A horizontal baseline brings focused links into view.
+  Scenario: Use the baseline choices
+    Given the service provides baseline filter and sort routes
+    When the person opens results with scripts blocked and applies a filter and sort order
+    Then the available baseline choices can be reached and applied
+    And a focused link in a horizontal strip is brought into view
 
   @FILTER-AND-SORT-06
-  Scenario: The results state is clear, any waiting message is available where needed, and the person can revise or clear the choices
-    Given an applied filter can produce zero results and an in-place update can be delayed
-    When Apply a filter that produces no matches. Where results update in place, repeat with a screen reader and a slow response.
-    Then The results state is clear, any waiting message is available where needed, and the person can revise or clear the choices. In-place updates leave focus usable.
+  Scenario: Recover from no matching results
+    Given an in-place filter update can be delayed and a choice can produce no matches
+    When the person applies that filter
+    Then a waiting message is available where needed without moving focus
+    When the update finishes with no matches
+    Then the result is clear and the person can revise or clear the filter
 ```
 
 ## Retrieval pack

@@ -21,22 +21,28 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Site Menus
 
   @SITE-MENUS-01
-  Scenario: The site navigation has a distinct name and the child links are nested under the correct parent
-    Given multiple navigation landmarks include a site menu with grouped links
-    When Use a screen reader to list the navigation landmarks and browse the site menu’s lists.
-    Then The site navigation has a distinct name and the child links are nested under the correct parent. The parent link and submenu button have distinct purposes.
+  Scenario: Find the site menu and its groups
+    Given a page has several navigation landmarks and a site menu with nested destinations
+    When the person navigates by landmark and reads the menu
+    Then the site navigation has a distinct name and child links are grouped under the correct parent
+    And each parent link and submenu button has a distinct purpose
 
   @SITE-MENUS-02
-  Scenario: Focus stays on the button on opening
-    Given an enhanced submenu is collapsed and an item follows its links in the page order
-    When Start with a collapsed submenu. Open with Enter and then Space in separate runs. Tab through its links and onward.
-    Then Focus stays on the button on opening. The state changes and the first child link is next. Focus continues through the menu and into the page.
+  Scenario: Open and navigate a submenu
+    Given an enhanced submenu is collapsed and another item follows its links
+    When the person focuses its button and presses Enter or Space
+    Then the button exposes the expanded state and focus stays on it
+    When the person presses Tab
+    Then focus reaches the first child link and can continue through the links and onward into the page
 
   @SITE-MENUS-03
-  Scenario: Focus returns to the controlling button after Escape
-    Given a submenu is open and one child link has focus
-    When From a child link, press Escape. Reopen and close with the button.
-    Then Focus returns to the controlling button after Escape. Closing updates the state and removes the links from keyboard and screen reader navigation.
+  Scenario: Close an open submenu
+    Given a submenu is open and a child link has keyboard focus
+    When the person presses Escape
+    Then the submenu closes and focus returns to its button
+    And the button exposes the collapsed state and the child links leave keyboard and screen reader navigation
+    When the person reopens the submenu and activates its button to close it
+    Then the state and hidden links update again
 
   @SITE-MENUS-04
   Scenario: The current destination is indicated visually and programmatically
@@ -57,10 +63,12 @@ Feature: Site Menus
     Then Current page, keyboard focus and expanded state are distinguishable.
 
   @SITE-MENUS-07
-  Scenario: With scripts blocked, the destination links work and disclosure buttons remain hidden
-    Given the site exposes primary and nested destinations in its baseline markup
-    When Block scripts and reload. In a separate run, restore scripts and disable CSS.
-    Then With scripts blocked, the destination links work and disclosure buttons remain hidden. With CSS disabled, the nesting and disclosure behaviour remain available.
+  Scenario: Reach site destinations without scripts
+    Given the site has baseline links to its primary and nested destinations
+    When the person opens the page with scripts blocked
+    Then those links work and unavailable disclosure buttons are hidden
+    When the enhancement runs without CSS
+    Then the menu nesting and working disclosure controls remain available
 ```
 
 ## Retrieval pack

@@ -21,22 +21,23 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Cards
 
   @CARDS-01
-  Scenario: A descriptive collection heading precedes a `ul`
-    Given a grouped collection has at least two cards with headings and list relationships where appropriate
-    When Inspect the collection structure. Navigate by headings and list items with a screen reader.
-    Then A descriptive collection heading precedes a `ul`. Each peer card is a `li`. Card headings share a level one below the collection heading.
+  Scenario: Browse a collection of peer cards
+    Given a collection contains at least two related cards
+    When the person navigates its headings and list items
+    Then a descriptive collection heading precedes the unordered list
+    And each card is a list item with a heading one level below the collection heading
 
   @CARDS-02
-  Scenario: Each card has a headline marked up as a heading
-    Given a link-led card and a card with independent actions appear in the collection
-    When Inspect the markup and read from the start of each card with a screen reader.
-    Then Each card has a headline marked up as a heading. It is the first text encountered in the card, including text alternatives for media.
+  Scenario: Identify a card before its content
+    Given a collection includes a link-led card and a card with separate actions
+    When the person reads from the start of either card
+    Then its headline is marked up as a heading and precedes the media, description and actions in reading order
 
   @CARDS-03
-  Scenario: The alternative conveys the relevant information from the image without just repeating the headline
-    Given a card has an informative image whose content contributes to its purpose
-    When Read the alternative text of an image that is central to the card. Compare it with the image and headline.
-    Then The alternative conveys the relevant information from the image without just repeating the headline.
+  Scenario: Understand an informative card image
+    Given a card has an image that contributes information needed for its purpose
+    When the person encounters its text alternative
+    Then the alternative conveys the relevant information and adds to the headline instead of repeating it
 
   @CARDS-04
   Scenario: the label identifies its card and the panel follows its trigger

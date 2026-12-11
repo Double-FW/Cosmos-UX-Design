@@ -21,10 +21,12 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Data Tables
 
   @DATA-TABLES-01
-  Scenario: A descriptive caption identifies the native table
-    Given a native data table has a caption and related values across rows and columns
-    When Inspect the markup. Navigate directly to the table with a screen reader. Move across a row and down a column.
-    Then A descriptive caption identifies the native table. Data has row headers, column headers or both as appropriate. Native header cells use `th`. The correct headers are available for each value as the user navigates.
+  Scenario: Read a native data table
+    Given a native data table has related values across rows and columns
+    When the person reaches it and navigates across a row or down a column with a screen reader
+    Then a descriptive caption identifies the table
+    And appropriate row and column headers are available for each value
+    And native header cells use th markup
 
   @DATA-TABLES-02
   Scenario: A table is exposed as data when its cell relationships are meaningful to the task
@@ -33,16 +35,19 @@ Feature: Data Tables
     Then A table is exposed as data when its cell relationships are meaningful to the task. If it is used only to position content, CSS layout is preferred. If a legacy layout table remains, its semantics do not create misleading table navigation and its content order remains meaningful. If purpose and exposed semantics disagree or remain unclear, record the issue for review; do not add legacy heuristic markers to force a classification.
 
   @DATA-TABLES-03
-  Scenario: The container exposes the table role
-    Given a custom non-editable table represents the same relationships as a native data table
-    When For a custom table, inspect the accessibility tree and repeat the cell navigation.
-    Then The container exposes the table role. Rows expose the row role and their children expose columnheader, rowheader or cell roles as applicable. Each value has the right header context.
+  Scenario: Navigate a custom data table
+    Given a custom non-editable table represents meaningful row and column relationships
+    When the person navigates its cells with assistive technology
+    Then the container exposes the table role, rows expose the row role and children expose appropriate cell or header roles
+    And each value has the correct header context
 
   @DATA-TABLES-04
-  Scenario: Column headers stay above their data and row headers stay beside their data
-    Given a table with distinct row and column labels overflows its region at a narrow width
-    When Narrow the viewport and inspect corresponding headers and cells before and after scrolling within the table.
-    Then Column headers stay above their data and row headers stay beside their data. No cell wraps into another row or column. Any necessary two-dimensional scrolling stays within the table area and the surrounding page reflows.
+  Scenario: Read an overflowing table
+    Given a table with distinct row and column labels overflows at a narrow width
+    When the person scrolls within the table to read its values
+    Then column headers remain above their data and row headers beside their data
+    And cells do not wrap into another row or column
+    And necessary two-dimensional scrolling stays within the table area while the surrounding page reflows
 
   @DATA-TABLES-05
   Scenario: the overflow cue and focus are visible, every cell can be brought into view and focus can leave

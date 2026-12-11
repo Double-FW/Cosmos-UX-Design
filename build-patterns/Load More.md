@@ -21,16 +21,18 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Load More
 
   @LOAD-MORE-01
-  Scenario: The URLs load the expected results and retain the query, filters and sort
-    Given a paged fallback provides links through the first, middle and final results
-    When Block scripts and follow the pagination links with the keyboard. Check the first, intermediate and final page where available.
-    Then The URLs load the expected results and retain the query, filters and sort. The current page is identifiable. Unavailable links are absent and the skip link can reach the main content.
+  Scenario: Navigate paged results without scripts
+    Given a results set has working page links and an active query, filter and sort order
+    When the person follows a page link with scripts blocked
+    Then the requested results load with the same query, filter and sort order
+    And the current page is identifiable, unavailable previous or next links are absent, and the skip link reaches main content
 
   @LOAD-MORE-02
-  Scenario: The loading message is visible and available to assistive technology
-    Given a focused Load more button can request another batch and the response can be delayed
-    When Activate Load more with the keyboard. Delay the response and try activating it again.
-    Then The loading message is visible and available to assistive technology. The first batch remains usable and only one request appends the next batch.
+  Scenario: Wait for another batch
+    Given a results list has a focused Load more button and its next response is delayed
+    When the person activates the button and tries to activate it again while the request is pending
+    Then a loading message is visible and available to assistive technology
+    And the earlier results remain usable and the same batch is requested only once
 
   @LOAD-MORE-03
   Scenario: The new results follow the earlier ones
@@ -47,16 +49,21 @@ Feature: Load More
     And the new result range is announced without interrupting the current action.
 
   @LOAD-MORE-04
-  Scenario: Earlier results remain available after failure
-    Given the results fixture can fail a batch request and replace its query when filters or sorting change
-    When Force a failed response, then retry or follow the fallback link. If filters or sort are available, change them while a request is pending.
-    Then Earlier results remain available after failure. Retry loads the intended batch once. An earlier response cannot add results to a newer selection.
+  Scenario: Recover from a failed batch and discard a stale response
+    Given a request for more results can fail and the page offers retry or a fallback link
+    When the request fails
+    Then earlier results remain available and the person can retry or follow the fallback
+    When the person retries successfully
+    Then the intended batch is added once
+    When a filter or sort choice changes while another batch is pending
+    Then a response for the earlier selection cannot add results to the new selection
 
   @LOAD-MORE-05
-  Scenario: The interface communicates that there are no more results
-    Given the service can return its final batch or an empty batch
-    When Load the final batch. Repeat with a response that returns no further items.
-    Then The interface communicates that there are no more results. Focus remains usable and the person can reach content after the results.
+  Scenario: Reach the end of the results
+    Given the person can request another batch of results
+    When the final batch arrives or the response contains no further items
+    Then the interface communicates that there are no more results
+    And focus remains usable and the person can reach content after the results
 
   @LOAD-MORE-06
   Scenario: Pagination and feedback remain usable
@@ -90,5 +97,7 @@ Append, fail, retry and exhaust results and check count, focus and continuation.
 - `LOAD-MORE-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Load%20More.md#L103)
 - `LOAD-MORE-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Load%20More.md#L104)
 - `LOAD-MORE-06` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Load%20More.md#L105)
+
+- `LOAD-MORE-07` · Delay the next batch, move focus to another control, then complete the response. Check that focus stays there and the result range is announced.
 
 Use the [manual and ACT procedures](../Load%20More.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.
