@@ -23,19 +23,19 @@ Feature: Cards
   @CARDS-01
   Scenario: A descriptive collection heading precedes a `ul`
     Given a grouped collection has at least two cards with headings and list relationships where appropriate
-    When the tester follows this procedure: Inspect the collection structure. Navigate by headings and list items with a screen reader.
+    When Inspect the collection structure. Navigate by headings and list items with a screen reader.
     Then A descriptive collection heading precedes a `ul`. Each peer card is a `li`. Card headings share a level one below the collection heading.
 
   @CARDS-02
   Scenario: Each card has a headline marked up as a heading
     Given a link-led card and a card with independent actions appear in the collection
-    When the tester follows this procedure: Inspect the markup and read from the start of each card with a screen reader.
+    When Inspect the markup and read from the start of each card with a screen reader.
     Then Each card has a headline marked up as a heading. It is the first text encountered in the card, including text alternatives for media.
 
   @CARDS-03
   Scenario: The alternative conveys the relevant information from the image without just repeating the headline
     Given a card has an informative image whose content contributes to its purpose
-    When the tester follows this procedure: Read the alternative text of an image that is central to the card. Compare it with the image and headline.
+    When Read the alternative text of an image that is central to the card. Compare it with the image and headline.
     Then The alternative conveys the relevant information from the image without just repeating the headline.
 
   @CARDS-04
