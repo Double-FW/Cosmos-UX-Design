@@ -90,5 +90,6 @@ Use the [supplied Toggle Button suite](../qa/supplied/toggle-button.md) with the
 | SWITCH-TOGGLE-03 | Browser and screen reader. Record the two names and media state. |
 | SWITCH-TOGGLE-04 | Controlled fixture and human review. Capture pending, failed and confirmed states. |
 | SWITCH-TOGGLE-05 | Human technical review. Record the observed cues and whether activation remains possible. |
+| SWITCH-TOGGLE-06 | Touch and screen reader. Turn off a saved setting, check its exposed and visible state, then reload and record the stored result. |
 
 For each applicable scenario record the host build, fixture, expected and observed outcome, and evidence. Record exclusions and incomplete checks with a reason.
