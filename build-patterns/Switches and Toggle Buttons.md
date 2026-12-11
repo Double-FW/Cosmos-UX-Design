@@ -32,9 +32,19 @@ Feature: Switches and Toggle Buttons
 
   @SWITCH-TOGGLE-01
   Scenario: Toggle a persistent setting
-    Given a named email notification switch starts off and the service can save a preference
-    When the person turns it on by keyboard and turns it off by touch in separate runs, then reloads after saving
-    Then the name stays stable, the visual and checked states agree and the confirmed setting survives reload
+    Given a named email notification switch starts off and has keyboard focus
+    When the person presses Space and the service confirms the change
+    Then the switch remains focused, its name stays the same and its visible and exposed states show on
+    When the person reloads the page
+    Then the switch still shows the confirmed on state
+
+  @SWITCH-TOGGLE-06
+  Scenario: Turn off a saved setting by touch
+    Given the email notification switch is on and its state has been saved
+    When the person taps the switch and the service confirms the change
+    Then its visible and exposed states show off and the name stays the same
+    When the person reloads the page
+    Then the switch still shows the confirmed off state
 
   @SWITCH-TOGGLE-02
   Scenario: Operate a pressed tool
