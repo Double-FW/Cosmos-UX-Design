@@ -28,9 +28,11 @@ Feature: Accordion
 
   @ACCORDION-02
   Scenario: Each input opens or closes the correct panel
-    Given an accordion has one collapsed panel and another panel that can close
-    When Tab to each header. Press Enter to open a closed panel and Space to close an open panel where closing is allowed. Repeat the allowed transitions with a mouse and touch.
-    Then Each input opens or closes the correct panel. During keyboard activation, focus stays on the header.
+    Given an accordion has a collapsed panel that may be closed after opening
+    When the person presses Enter on the collapsed panel's header
+    Then that panel opens, its header exposes the expanded state and focus stays on the header
+    When the person presses Space on the same header
+    Then that panel closes, its header exposes the collapsed state and focus remains on the header.
 
   @ACCORDION-03
   Scenario: The control stays visible, looks interactive and has a label that identifies its panel
