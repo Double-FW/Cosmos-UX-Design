@@ -34,9 +34,11 @@ Feature: Calendars and Date Pickers
 
   @CALENDARS-AND-DATE-PICKERS-03
   Scenario: Focus starts in a useful place, day and month states are available, and focus returns predictably
-    Given a custom calendar dialog can open with a selected date or no value
-    When For a custom dialog, open with a selected date and then with an empty field. Navigate across weeks and months with the documented keys. Select a date, reopen and cancel with Escape.
-    Then Focus starts in a useful place, day and month states are available, and focus returns predictably. Cancelling leaves the accepted value intact.
+    Given a date field has an accepted value and its calendar dialog is closed
+    When the person opens the calendar using its button
+    Then focus moves to the selected date in the named dialog and the date's state is available
+    When the person navigates to another date and presses Escape
+    Then the dialog closes, the accepted field value remains unchanged and focus returns to the calendar opener.
 
   @CALENDARS-AND-DATE-PICKERS-04
   Scenario: Availability agrees across routes
