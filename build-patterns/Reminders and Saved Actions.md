@@ -21,40 +21,50 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Reminders and Saved Actions
 
   @REMINDERS-AND-SAVED-ACTIONS-01
-  Scenario: Both routes expose the task, next action and any deadline, and let the person continue
-    Given the service offers a saved list and supports optional future reminders
-    When Save without a reminder. Return through the service’s saved list. Repeat after scheduling a reminder and missing it.
-    Then Both routes expose the task, next action and any deadline, and let the person continue.
+  Scenario: Return to a saved task without relying on a reminder
+    Given the service has a saved list and optional reminders
+    When the person saves a task and returns through a reminder or the saved list
+    Then the task, next action and any deadline are clear and the person can continue
+    And the saved list remains available if a scheduled reminder is missed
 
   @REMINDERS-AND-SAVED-ACTIONS-02
-  Scenario: Labels are clear and timing, channel, result and expiry are distinguishable
-    Given a saved action allows a reminder to be scheduled, changed and cancelled
-    When Use keyboard and a supported screen reader to schedule, change and cancel a reminder. Try snooze if available.
-    Then Labels are clear and timing, channel, result and expiry are distinguishable. Cancelling a reminder leaves the saved task intact.
+  Scenario: Manage a reminder
+    Given a saved task offers a reminder that can be scheduled, changed and cancelled
+    When the person uses the controls with keyboard and a screen reader
+    Then labels distinguish the timing, channel, outcome and expiry
+    When the person cancels the reminder
+    Then the saved task remains intact
+    And snooze can be used where offered
 
   @REMINDERS-AND-SAVED-ACTIONS-03
-  Scenario: Feedback identifies the failed operation
-    Given the fixture can fail save, scheduling or delivery independently
-    When Fail saving, scheduling and delivery in separate runs. Retry a queued request.
-    Then Feedback identifies the failed operation. A saved task remains available when scheduling or delivery fails. A retry does not create a duplicate reminder.
+  Scenario: Recover when saving or reminding fails
+    Given saving a task, scheduling a reminder and delivering it can fail independently
+    When one of those operations fails
+    Then feedback identifies the failed operation and an available next step
+    And an already saved task remains available when scheduling or delivery fails
+    When the person retries a queued request
+    Then the retry does not create a duplicate reminder
 
   @REMINDERS-AND-SAVED-ACTIONS-04
-  Scenario: The displayed time matches the scheduling rule
-    Given an action has a deadline and a pending reminder with a known local time
-    When Change the deadline or cross a supported time-zone or daylight-saving boundary. Complete or delete the task before a queued reminder is due.
-    Then The displayed time matches the scheduling rule. Obsolete reminders are suppressed.
+  Scenario: Update a reminder when its context changes
+    Given a task has a deadline and a pending reminder with a known local time
+    When the deadline or a supported time-zone or daylight-saving boundary changes
+    Then the displayed time follows the stated scheduling rule
+    When the task is completed or deleted before the queued reminder is due
+    Then the obsolete reminder is suppressed
 
   @REMINDERS-AND-SAVED-ACTIONS-05
-  Scenario: The current state is clear
-    Given an old reminder can be followed after sign-out, completion or expiry
-    When Follow an old reminder after expiry, completion or sign-out. Check previews on a shared or locked device.
-    Then The current state is clear. Private task details remain protected, and any account check occurs before those details are shown.
+  Scenario: Follow an old reminder safely
+    Given a reminder is followed after sign-out, task completion or expiry
+    When the person opens the reminder
+    Then the current task state is clear
+    And private details remain protected and any required account check happens before they are shown
 
   @REMINDERS-AND-SAVED-ACTIONS-06
-  Scenario: Record whether they can find the task, identify the next action and complete or decline it
-    Given an approved representative task lets the participant return by a reminder or the saved list
-    When In a representative task study, ask someone to save an action and return after a delay, once with a reminder and once through the saved list.
-    Then Record whether they can find the task, identify the next action and complete or decline it. Record delivery separately from notice and completion.
+  Scenario: Return to an action after a delay
+    Given a person has saved an action and may return by reminder or the saved list
+    When the person returns after a delay
+    Then the task and next action are identifiable and the person can complete or decline it
 ```
 
 ## Retrieval pack
@@ -71,6 +81,8 @@ Feature: Reminders and Saved Actions
 - [Let people manage or stop reminders](../Reminders%20and%20Saved%20Actions.md#let-people-manage-or-stop-reminders)
 
 ## Verification and acceptance
+
+For `REMINDERS-AND-SAVED-ACTIONS-06`, ask participants in an approved representative task to return after a delay by reminder and by saved list. Record whether they find the task, identify the next action and complete or decline it. Record reminder delivery separately from notice and task completion.
 
 Treat saving and sending a reminder as separate events. Simulate time, permission and delivery changes in the test environment. Use participant observation for the delayed return task separately from delivery logs. [QA applicability and review](../qa/Review.md#contradictions-and-applicability).
 

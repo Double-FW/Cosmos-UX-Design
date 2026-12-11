@@ -21,34 +21,43 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Showing What Changed Before Confirmation
 
   @SHOWING-WHAT-CHANGED-BEFORE-CONFIRMATION-01
-  Scenario: Both paths prevent commitment to unseen values
-    Given a consequential review can change before or during submission
-    When Review a booking or order. Change a material value before activation, then repeat with the change occurring after activation and before acceptance.
-    Then Both paths prevent commitment to unseen values. The review identifies the affected item, current values, consequence and next action.
+  Scenario: Review a material change before commitment
+    Given a person is reviewing a booking or order before a consequential confirmation
+    When a material value changes before they activate the confirmation or before the service accepts it
+    Then the service prevents commitment to unseen values
+    And the review identifies the affected item, current values, consequence and next action
 
   @SHOWING-WHAT-CHANGED-BEFORE-CONFIRMATION-02
-  Scenario: The affected entity can be identified without recalling an earlier view
-    Given two similar destinations differ in a detail that affects the choice
-    When Compare two similar recipients or destinations. Change one distinguishing detail after review.
-    Then The affected entity can be identified without recalling an earlier view. The change is clear in text and the correction action goes to the right place.
+  Scenario: Identify the affected destination
+    Given two similar recipients or destinations differ in a detail that affects the choice
+    When a distinguishing detail changes after review
+    Then the person can identify the affected destination without recalling an earlier view
+    And the change is clear in text and the correction action leads to the right place
 
   @SHOWING-WHAT-CHANGED-BEFORE-CONFIRMATION-03
-  Scenario: Focus stays usable or reaches the review heading as appropriate
-    Given the fixture supports both in-place updates and a separate revised review view
-    When Use keyboard and a supported screen reader to review an in-place change and a change that opens a new review view. Go back to edit.
-    Then Focus stays usable or reaches the review heading as appropriate. The change can be reread without competing announcements. Valid selections and answers remain available.
+  Scenario: Return to a revised review and edit
+    Given the service can present a change in place or in a separate revised review view
+    When a material change is presented
+    Then focus remains usable for an in-place update or reaches the review heading in the new view
+    And the change can be reread without competing announcements
+    When the person returns to edit
+    Then valid selections and answers remain available
 
   @SHOWING-WHAT-CHANGED-BEFORE-CONFIRMATION-04
-  Scenario: The routine update does not force another decision
-    Given a review contains a routine editable detail and a material selected option
-    When Change a routine detail that leaves the decision intact, then remove a selected option.
-    Then The routine update does not force another decision. The unavailable option is explained and the person can choose a valid replacement.
+  Scenario: Respond proportionately to a change
+    Given a review contains a routine editable detail and a selected option
+    When the routine detail changes without changing the decision
+    Then the person is not forced to make the decision again
+    When the selected option becomes unavailable
+    Then the service explains the change and lets the person choose a valid replacement
 
   @SHOWING-WHAT-CHANGED-BEFORE-CONFIRMATION-05
-  Scenario: The accepted outcome matches the reviewed values
-    Given a revised review can be accepted and the response can delay or report another material change
-    When Accept an updated review, then repeat with a delayed response, a retry and a further material change.
-    Then The accepted outcome matches the reviewed values. A retry does not duplicate the action. A further material change requires another review before commitment.
+  Scenario: Accept the reviewed values only once
+    Given a person has reviewed a material change and the confirmation response may be delayed
+    When they accept the revised review and the service confirms it
+    Then the outcome matches the reviewed values and a retry does not duplicate the action
+    When another material change occurs before commitment
+    Then the person must review it before committing
 ```
 
 ## Retrieval pack

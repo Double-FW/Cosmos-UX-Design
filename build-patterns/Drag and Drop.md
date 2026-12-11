@@ -21,10 +21,11 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Drag and Drop
 
   @DRAG-AND-DROP-01
-  Scenario: Every movement, destination and position is available without dragging
-    Given an ordered collection offers move controls as well as any pointer dragging
-    When Move one item twice using a mouse click, then repeat on touch using taps. Compare with dragging if offered.
-    Then Every movement, destination and position is available without dragging. Each route leaves the same result.
+  Scenario: Move an item without dragging
+    Given an ordered collection offers move controls as an alternative to pointer dragging
+    When the person moves an item twice using clicks or taps on those controls
+    Then every supported destination and position is available without dragging
+    And the resulting order matches the equivalent drag operation
 
   @DRAG-AND-DROP-02
   Scenario Outline: Move an item up and continue from its control
@@ -42,16 +43,19 @@ Feature: Drag and Drop
       | Space |
 
   @DRAG-AND-DROP-03
-  Scenario: The item, action, destination and position are understandable
-    Given a move can change an item’s position or group and the destination can be identified
-    When Use a supported screen reader to find a move control, move the item and navigate the resulting list. Move to an empty group where supported.
-    Then The item, action, destination and position are understandable. One concise result is announced where needed. The new order remains available to read.
+  Scenario: Understand a move and its result
+    Given an item can move to another position or group, including an empty group where supported
+    When the person finds and activates its move control
+    Then the control identifies the item and action and the destination is understandable
+    And the resulting position is available in the list and announced concisely where needed
 
   @DRAG-AND-DROP-04
-  Scenario: An abandoned move leaves the accepted order intact
-    Given the movement fixture can reject a drop or cancel a keyboard move before saving
-    When Start a drag and release outside a valid destination. Repeat with any keyboard pickup and cancel controls. Simulate a failed save where applicable.
-    Then An abandoned move leaves the accepted order intact. An unsuccessful save explains the outcome and the recovery route.
+  Scenario: Cancel or recover from a move
+    Given an item has an accepted position and a move can be cancelled or fail to save
+    When the person drops it outside a valid destination or cancels a supported keyboard move
+    Then the accepted order remains intact
+    When saving a move fails
+    Then feedback explains the outcome and how to recover
 
   @DRAG-AND-DROP-05
   Scenario: Move actions and focus remain visible
@@ -60,10 +64,12 @@ Feature: Drag and Drop
     Then Move actions and focus remain visible. The content stays available and essential editing has a working fallback.
 
   @DRAG-AND-DROP-06
-  Scenario: The chooser reaches the same outcome as dropping
-    Given the upload variant offers a file picker and can reject an unsupported file
-    When For file upload, choose a file without dropping it. Repeat with an invalid file and remove it.
-    Then The chooser reaches the same outcome as dropping. File restrictions, errors and removal are usable without a gesture.
+  Scenario: Choose a file without dropping it
+    Given an upload offers both a file picker and drag and drop and states its file restrictions
+    When the person chooses a supported file using the picker
+    Then the upload reaches the same outcome as dropping that file
+    When the person chooses an unsupported file
+    Then the error and a way to remove the file are usable without a dragging gesture
 ```
 
 ## Retrieval pack

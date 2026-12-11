@@ -21,22 +21,29 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Baskets and Checkout
 
   @BASKETS-AND-CHECKOUT-01
-  Scenario: Each action identifies its item
-    Given a basket contains two distinct items and their quantities can change
-    When the tester follows this procedure: Add two items. Use keyboard and a supported screen reader to identify and edit each quantity. Remove the focused item, then remove the last item.
-    Then Each action identifies its item. Totals reflect accepted changes. Focus stays usable and the empty basket gives a next step.
+  Scenario: Edit and remove basket items
+    Given a basket contains two named items with editable quantities
+    When the person changes the quantity of one item
+    Then the control identifies that item and the accepted quantity and total update together
+    When the person removes the focused item
+    Then focus moves to a usable remaining item or action
+    When the person removes the last item
+    Then the empty basket is identified and offers a next step
 
   @BASKETS-AND-CHECKOUT-02
-  Scenario: The basket stays intact after the discount error
-    Given order review can return a discount failure or detect a delivery or availability change
-    When the tester follows this procedure: Try a discount that fails. Then change delivery or make an item unavailable between review and payment.
-    Then The basket stays intact after the discount error. Material changes are explained and the person can review the current order before committing.
+  Scenario: Review a discount error and a changed order
+    Given a basket has items and the person is reviewing the order
+    When a requested discount fails
+    Then the basket and valid entries remain available and the failure is explained
+    When delivery or item availability changes before commitment
+    Then the material change is identified and the person can review the current order before committing
 
   @BASKETS-AND-CHECKOUT-03
-  Scenario: The guest route is findable
-    Given the service offers a guest route and a review view with change links
-    When the tester follows this procedure: Complete guest checkout where offered. Use Back and the review page’s change links to edit an address or delivery choice.
-    Then The guest route is findable. Valid details remain available and the person can return to review without re-entering them unnecessarily.
+  Scenario: Edit a guest checkout and return to review
+    Given the service offers guest checkout and a review page with change links
+    When the person chooses the guest route and edits the address or delivery choice using Back or a change link
+    Then valid details remain available
+    And the person can return to the review without unnecessarily re-entering them
 
   @BASKETS-AND-CHECKOUT-04
   Scenario: Payment outcomes are distinguishable
@@ -53,10 +60,12 @@ Feature: Baskets and Checkout
     And the service checks the existing attempt before offering another payment
 
   @BASKETS-AND-CHECKOUT-05
-  Scenario: Item actions, summary and focus remain visible
-    Given the full basket and checkout can be tested at narrow widths and without enhancement
-    When the tester follows this procedure: Enlarge text, then test narrow width, forced colours and blocked scripts in separate runs.
-    Then Item actions, summary and focus remain visible. The baseline basket and checkout routes work, or the service offers a working alternative.
+  Scenario: Use checkout in different layouts or without enhancement
+    Given the basket and checkout have a baseline route or working alternative
+    When the person enlarges text, narrows the viewport or uses forced colours
+    Then item actions, the order summary and keyboard focus remain visible and usable
+    When scripts are unavailable
+    Then the baseline basket and checkout routes work or the person can use the stated alternative
 ```
 
 ## Retrieval pack

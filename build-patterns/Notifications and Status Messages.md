@@ -29,40 +29,52 @@ Feature: Notifications and Status Messages
     And the confirmation remains available to read while relevant.
 
   @NOTIFICATIONS-AND-STATUS-MESSAGES-02
-  Scenario: Errors are associated with the relevant fields or task
-    Given a form can return several field errors and the service can fail a separate request
-    When Trigger several field errors and a separate failed request. Follow the recovery instructions.
-    Then Errors are associated with the relevant fields or task. The feedback identifies what to correct or how to retry, and the draft remains available.
+  Scenario: Correct an error or retry a failed request
+    Given a form can return field errors and a separate request can fail
+    When the person submits invalid answers
+    Then errors are associated with the relevant fields and identify what to correct
+    When a separate request fails
+    Then task feedback explains how to retry and any recoverable draft remains available
 
   @NOTIFICATIONS-AND-STATUS-MESSAGES-03
-  Scenario: The update leaves the current task usable
-    Given a signed-in person can receive an unread item while using another page
-    When Receive a background update while working elsewhere. Open Notifications with the keyboard and read the entries.
-    Then The update leaves the current task usable. The centre has a clear name and the relevant entry has understandable content and actions.
+  Scenario: Read a background notification
+    Given a signed-in person is using another page and a background update arrives
+    When the person continues their task and later opens Notifications
+    Then the current task remains usable
+    And the named notification centre provides the relevant entry with understandable content and actions
 
   @NOTIFICATIONS-AND-STATUS-MESSAGES-04
-  Scenario: Read state and counts agree
-    Given the notification centre has an unread item and can be emptied or fail to load
-    When Mark an entry as read, clear an entry if supported, then reopen the centre. Test the empty and failed-loading states.
-    Then Read state and counts agree. A read entry remains available according to the retention policy. Clearing leaves a logical focus position and failure has a recovery path.
+  Scenario: Mark and clear a notification
+    Given a notification centre contains an unread entry
+    When the person marks it as read and reopens the centre
+    Then its read state and the unread count agree and the entry remains available under the retention policy
+    When the person clears an entry where supported
+    Then focus moves to a logical position
+    And an empty or failed-loading state is clear and a failure has a recovery path
 
   @NOTIFICATIONS-AND-STATUS-MESSAGES-05
-  Scenario: The modal identifies the decision, keeps the background inactive and can be dismissed
-    Given an urgent feedback variant opens a modal with documented actions
-    When Test any modal used for urgent feedback. Open it, read its choices and dismiss it with the keyboard.
-    Then The modal identifies the decision, keeps the background inactive and can be dismissed. Focus returns to the opener or the next logical place.
+  Scenario: Respond to urgent feedback in a modal
+    Given an urgent decision is presented in a modal dialog
+    When the person opens it and reads its choices
+    Then the decision is identified and the underlying page is inactive
+    When the person dismisses it using the keyboard
+    Then focus returns to the opener or another logical location
 
   @NOTIFICATIONS-AND-STATUS-MESSAGES-06
-  Scenario: The same information can still be found
-    Given the host uses a temporary toast alongside any persistent source of information
-    When Review any remaining toast while magnified and with a screen reader. Let it disappear.
-    Then The same information can still be found. Any action or material condition is available in a persistent place.
+  Scenario: Find information after a temporary toast
+    Given a temporary toast reports information and a persistent source is available
+    When the toast disappears before the person finishes reading it
+    Then the same information, material conditions and any action remain available in a persistent place
 
   @NOTIFICATIONS-AND-STATUS-MESSAGES-07
-  Scenario: The report adds one unread entry
-    Given a background task can finish and the unread entry can be marked read or rejected
-    When Follow the worked example from a background completion to marking the notice as read. Repeat with scripts blocked and simulate a failed read update separately.
-    Then The report adds one unread entry. With scripts blocked, the updated count and entry are available on the next page load. The centre opens from a working link. A successful read update decreases the count without removing the report entry. A failed update leaves the count and read state consistent and gives the person a way to retry.
+  Scenario: Read a completed report notification
+    Given a background report can finish and its notification can be marked read
+    When the report completes
+    Then one unread entry is added and its count is updated
+    When the person opens the centre and marks the entry as read
+    Then a successful update reduces the count without removing the report entry
+    And a failed update leaves count and read state consistent and offers retry
+    And without scripts the entry and updated count are available on the next page load through a working link
 ```
 
 ## Retrieval pack

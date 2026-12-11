@@ -21,22 +21,27 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Refusal, Cancellation and Exit
 
   @REFUSAL-CANCELLATION-AND-EXIT-01
-  Scenario: The cancellation route is findable and operable
-    Given the service has a manage view, a cancellation route and a known sign-up route
-    When Start where a customer manages the service and follow the cancellation route by keyboard and screen reader. Compare it with the route for starting the service.
-    Then The cancellation route is findable and operable. Any additional effort has a clear purpose and a usable route through it.
+  Scenario: Find and use cancellation
+    Given a customer can manage an existing service
+    When the person follows the cancellation route using a keyboard or screen reader
+    Then the route is findable and operable
+    And any additional effort has a clear purpose and a usable route through it
 
   @REFUSAL-CANCELLATION-AND-EXIT-02
-  Scenario: The refusal stays in effect while applicable
-    Given an optional offer can be declined and the journey may open a confirmation dialog
-    When Decline an optional offer, revisit the task, and cancel or go back from any confirmation dialog.
-    Then The refusal stays in effect while applicable. Going back preserves the task state and restores focus to a usable location.
+  Scenario: Respect refusal and return to the task
+    Given an optional offer can be declined and the journey may show a confirmation dialog
+    When the person declines the offer and returns to the task
+    Then the refusal stays in effect while it applies
+    When the person cancels or goes back from a confirmation dialog
+    Then the task state is preserved and focus returns to a usable location
 
   @REFUSAL-CANCELLATION-AND-EXIT-03
-  Scenario: The result and effective date are clear when confirmed
+  Scenario: Understand the outcome of cancellation
     Given a cancellation request can succeed, remain pending or fail
-    When Complete cancellation, then test a failed or pending request.
-    Then The result and effective date are clear when confirmed. A failure or pending request is distinguishable and provides the next step.
+    When the service confirms cancellation
+    Then the result and effective date are clear and confirmation remains available to revisit
+    When the request fails or remains pending
+    Then that state is distinguishable from success and the next step is available
 ```
 
 ## Retrieval pack
