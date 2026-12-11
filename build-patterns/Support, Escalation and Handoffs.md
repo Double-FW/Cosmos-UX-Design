@@ -23,19 +23,19 @@ Feature: Support, Escalation and Handoffs
   @SUPPORT-ESCALATION-AND-HANDOFFS-01
   Scenario: An accessible route can handle the same problem
     Given a representative task fails and its normal support channel can be unavailable
-    When the tester follows this procedure: Start from a failed task and try to reach support with the available keyboard and screen reader routes. Repeat with the usual channel unavailable.
+    When Start from a failed task and try to reach support with the available keyboard and screen reader routes. Repeat with the usual channel unavailable.
     Then An accessible route can handle the same problem. The person can find any requirements and know what to expect.
 
   @SUPPORT-ESCALATION-AND-HANDOFFS-02
   Scenario: The person knows who owns the next step and can use an existing reference
     Given a support request can pass between two teams or channels with an existing reference
-    When the tester follows this procedure: Follow a request across a team or channel transfer.
+    When Follow a request across a team or channel transfer.
     Then The person knows who owns the next step and can use an existing reference. Relevant information carries forward where appropriate.
 
   @SUPPORT-ESCALATION-AND-HANDOFFS-03
   Scenario: The original request remains available
     Given the transfer can fail or exceed the stated response time
-    When the tester follows this procedure: Simulate a failed transfer or no response within the stated time. Follow the retry or escalation route.
+    When Simulate a failed transfer or no response within the stated time. Follow the retry or escalation route.
     Then The original request remains available. The person can tell who to contact and can continue without starting the original task again.
 ```
 

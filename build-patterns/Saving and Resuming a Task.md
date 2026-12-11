@@ -23,32 +23,33 @@ Feature: Saving and Resuming a Task
   @SAVING-AND-RESUMING-A-TASK-01
   Scenario: The save confirmation reflects the storage outcome
     Given a draft has editable answers and offers Save and leave
-    When the tester follows this procedure: Enter several answers, select ‘Save and leave’, then return through the advertised route. Where cross-device access is supported, repeat on another device.
+    When Enter several answers, select ‘Save and leave’, then return through the advertised route. Where cross-device access is supported, repeat on another device.
     Then The save confirmation reflects the storage outcome. The right task, valid answers and next action are available through each advertised route.
 
   @SAVING-AND-RESUMING-A-TASK-02
   Scenario: While the save is pending or has failed, the interface does not claim success or leave unexpectedly
     Given the save service can delay or fail while answers remain editable
-    When the tester follows this procedure: Delay or fail a save, try leaving, then retry. Separately, trigger several autosaves while editing with a screen reader.
+    When Delay or fail a save, try leaving, then retry. Separately, trigger several autosaves while editing with a screen reader.
     Then While the save is pending or has failed, the interface does not claim success or leave unexpectedly. Retained input is usable for retry. Autosave does not move focus or trigger repeated announcements.
 
   @SAVING-AND-RESUMING-A-TASK-03
   Scenario: A valid draft reopens in context after sign-in
     Given an expired session has a return route and the fixture can return a valid or unavailable draft
-    When the tester follows this procedure: Start from an expired session, follow the return route and sign in again. In a separate run use an expired or unavailable draft.
+    When Start from an expired session, follow the return route and sign in again. In a separate run use an expired or unavailable draft.
     Then A valid draft reopens in context after sign-in. An unavailable draft gets a clear explanation and a route to recover, start again or get help where available.
 
   @SAVING-AND-RESUMING-A-TASK-04
   Scenario: Other valid work survives
     Given a saved draft contains a choice that can become unavailable and can be edited from two sessions
-    When the tester follows this procedure: Resume with an unavailable choice, then repeat after changing the same draft in a second tab or device.
+    When Resume with an unavailable choice, then repeat after changing the same draft in a second tab or device.
     Then Other valid work survives. The invalid choice has a clear correction route, and conflicting updates do not silently replace newer work.
 
   @SAVING-AND-RESUMING-A-TASK-05
   Scenario: Record whether they recognise the task, understand what was retained or changed and can resume or recover
     Given an approved task study starts with a participant partway through a saved task
-    When the tester follows this procedure: In a representative task, pause and return after a delay. Ask the person to continue without supplying the next step.
-    Then Record whether they recognise the task, understand what was retained or changed and can resume or recover. Record where assistance was needed.
+    When In a representative task, pause and return after a delay. Ask the person to continue without supplying the next step.
+    Then the returned task identifies the draft and shows what was retained or changed
+    And the person can continue or find a recovery route.
 ```
 
 ## Retrieval pack

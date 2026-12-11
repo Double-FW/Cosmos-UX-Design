@@ -23,49 +23,49 @@ Feature: Badge
   @BADGE-01
   Scenario: The badge and its item are clear in reading order
     Given a card or list item owns a badge and contains a named action
-    When the tester follows this procedure: Read a card or list item with a screen reader, Tab to its control and, for links, open the screen reader’s list of links.
+    When Read a card or list item with a screen reader, Tab to its control and, for links, open the screen reader’s list of links.
     Then The badge and its item are clear in reading order. The badge adds no tab stop. A supplementary description is available on focus. Text included in a link’s name follows its destination label and is available in the list of links.
 
   @BADGE-02
   Scenario: Visible wording still conveys the meaning if the icon, dot or background changes or disappears
     Given a set of badges includes status conveyed with an icon or dot and text
-    When the tester follows this procedure: Inspect badges with icons or dots. Repeat in greyscale and with forced colours.
+    When Inspect badges with icons or dots. Repeat in greyscale and with forced colours.
     Then Visible wording still conveys the meaning if the icon, dot or background changes or disappears. Assistive technology reads the text and skips decorative graphics.
 
   @BADGE-03
   Scenario: The group retains its list semantics and follows the visible sequence
     Given a group contains several badges with distinct names
-    When the tester follows this procedure: Navigate a group of badges in reading order. Repeat with any list markers suppressed by CSS.
+    When Navigate a group of badges in reading order. Repeat with any list markers suppressed by CSS.
     Then The group retains its list semantics and follows the visible sequence.
 
   @BADGE-04
   Scenario: Labels wrap without clipping or overlap, groups stay readable and nearby controls remain usable
     Given a badge fixture includes a long translated label and adjacent text
-    When the tester follows this procedure: Test a long or translated label at 200% text size. In separate checks, apply the text spacing overrides and test vertically scrolling content at 320 CSS pixels wide.
+    When Test a long or translated label at 200% text size. In separate checks, apply the text spacing overrides and test vertically scrolling content at 320 CSS pixels wide.
     Then Labels wrap without clipping or overlap, groups stay readable and nearby controls remain usable. Badge content and controls fit at 320 CSS pixels without introducing horizontal scrolling.
 
   @BADGE-05
   Scenario: Each applicable pair meets the thresholds in the colour guide
     Given the badge uses several supported surfaces and may be inside a focusable link
-    When the tester follows this procedure: Measure text and any meaningful graphic contrast for the variants and surfaces in use, including inverse treatments. Tab to any parent control in each supported theme and in forced colours.
+    When Measure text and any meaningful graphic contrast for the variants and surfaces in use, including inverse treatments. Tab to any parent control in each supported theme and in forced colours.
     Then Each applicable pair meets the thresholds in the colour guide. Keyboard focus remains visible even if the badge background disappears.
 
   @BADGE-06
   Scenario: The initial count is readable without an unsolicited announcement
     Given an unread count can update from zero to one and several items
-    When the tester follows this procedure: Load the count variant with a screen reader. Trigger updates across zero, one and multiple items, where supported. Repeat with rapid updates and with an existing confirmation for the same action.
+    When Load the count variant with a screen reader. Trigger updates across zero, one and multiple items, where supported. Repeat with rapid updates and with an existing confirmation for the same action.
     Then The initial count is readable without an unsolicited announcement. Wording agrees with the count. Each meaningful action outcome is conveyed with context and without duplicate or intermediate announcements. Focus stays with the user.
 
   @BADGE-07
   Scenario: The changed category is available in the reading order
     Given a badge can change category or disappear while the owning item stays in place
-    When the tester follows this procedure: Trigger a routine category change and, where supported, remove a badge that indicated a change in state.
+    When Trigger a routine category change and, where supported, remove a badge that indicated a change in state.
     Then The changed category is available in the reading order. If a removal matters, the new state is clear in the page content and is announced when it is a status message.
 
   @BADGE-08
   Scenario: The initial labels and values remain readable
     Given initial badge information is available with enhancements disabled
-    When the tester follows this procedure: Block scripts and reload a page with badges.
+    When Block scripts and reload a page with badges.
     Then The initial labels and values remain readable. Any enhanced update has the fallback provided by the host feature.
 ```
 

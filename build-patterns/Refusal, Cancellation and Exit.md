@@ -23,19 +23,19 @@ Feature: Refusal, Cancellation and Exit
   @REFUSAL-CANCELLATION-AND-EXIT-01
   Scenario: The cancellation route is findable and operable
     Given the service has a manage view, a cancellation route and a known sign-up route
-    When the tester follows this procedure: Start where a customer manages the service and follow the cancellation route by keyboard and screen reader. Compare it with the route for starting the service.
+    When Start where a customer manages the service and follow the cancellation route by keyboard and screen reader. Compare it with the route for starting the service.
     Then The cancellation route is findable and operable. Any additional effort has a clear purpose and a usable route through it.
 
   @REFUSAL-CANCELLATION-AND-EXIT-02
   Scenario: The refusal stays in effect while applicable
     Given an optional offer can be declined and the journey may open a confirmation dialog
-    When the tester follows this procedure: Decline an optional offer, revisit the task, and cancel or go back from any confirmation dialog.
+    When Decline an optional offer, revisit the task, and cancel or go back from any confirmation dialog.
     Then The refusal stays in effect while applicable. Going back preserves the task state and restores focus to a usable location.
 
   @REFUSAL-CANCELLATION-AND-EXIT-03
   Scenario: The result and effective date are clear when confirmed
     Given a cancellation request can succeed, remain pending or fail
-    When the tester follows this procedure: Complete cancellation, then test a failed or pending request.
+    When Complete cancellation, then test a failed or pending request.
     Then The result and effective date are clear when confirmed. A failure or pending request is distinguishable and provides the next step.
 ```
 

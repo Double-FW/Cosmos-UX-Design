@@ -23,37 +23,37 @@ Feature: Reminders and Saved Actions
   @REMINDERS-AND-SAVED-ACTIONS-01
   Scenario: Both routes expose the task, next action and any deadline, and let the person continue
     Given the service offers a saved list and supports optional future reminders
-    When the tester follows this procedure: Save without a reminder. Return through the service’s saved list. Repeat after scheduling a reminder and missing it.
+    When Save without a reminder. Return through the service’s saved list. Repeat after scheduling a reminder and missing it.
     Then Both routes expose the task, next action and any deadline, and let the person continue.
 
   @REMINDERS-AND-SAVED-ACTIONS-02
   Scenario: Labels are clear and timing, channel, result and expiry are distinguishable
     Given a saved action allows a reminder to be scheduled, changed and cancelled
-    When the tester follows this procedure: Use keyboard and a supported screen reader to schedule, change and cancel a reminder. Try snooze if available.
+    When Use keyboard and a supported screen reader to schedule, change and cancel a reminder. Try snooze if available.
     Then Labels are clear and timing, channel, result and expiry are distinguishable. Cancelling a reminder leaves the saved task intact.
 
   @REMINDERS-AND-SAVED-ACTIONS-03
   Scenario: Feedback identifies the failed operation
     Given the fixture can fail save, scheduling or delivery independently
-    When the tester follows this procedure: Fail saving, scheduling and delivery in separate runs. Retry a queued request.
+    When Fail saving, scheduling and delivery in separate runs. Retry a queued request.
     Then Feedback identifies the failed operation. A saved task remains available when scheduling or delivery fails. A retry does not create a duplicate reminder.
 
   @REMINDERS-AND-SAVED-ACTIONS-04
   Scenario: The displayed time matches the scheduling rule
     Given an action has a deadline and a pending reminder with a known local time
-    When the tester follows this procedure: Change the deadline or cross a supported time-zone or daylight-saving boundary. Complete or delete the task before a queued reminder is due.
+    When Change the deadline or cross a supported time-zone or daylight-saving boundary. Complete or delete the task before a queued reminder is due.
     Then The displayed time matches the scheduling rule. Obsolete reminders are suppressed.
 
   @REMINDERS-AND-SAVED-ACTIONS-05
   Scenario: The current state is clear
     Given an old reminder can be followed after sign-out, completion or expiry
-    When the tester follows this procedure: Follow an old reminder after expiry, completion or sign-out. Check previews on a shared or locked device.
+    When Follow an old reminder after expiry, completion or sign-out. Check previews on a shared or locked device.
     Then The current state is clear. Private task details remain protected, and any account check occurs before those details are shown.
 
   @REMINDERS-AND-SAVED-ACTIONS-06
   Scenario: Record whether they can find the task, identify the next action and complete or decline it
     Given an approved representative task lets the participant return by a reminder or the saved list
-    When the tester follows this procedure: In a representative task study, ask someone to save an action and return after a delay, once with a reminder and once through the saved list.
+    When In a representative task study, ask someone to save an action and return after a delay, once with a reminder and once through the saved list.
     Then Record whether they can find the task, identify the next action and complete or decline it. Record delivery separately from notice and completion.
 ```
 
