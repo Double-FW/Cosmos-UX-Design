@@ -27,16 +27,17 @@ Feature: Modal Dialogs
     Then the dialog is absent visually and from the accessibility tree.
 
   @MODAL-DIALOGS-02
-  Scenario: The trigger has a clear name and works with the keyboard
-    Given a closed modal has an opener, a visible title and a defined initial focus target
-    When the person opens the dialog
-    Then focus moves to a useful element inside the named dialog and its role is exposed.
+  Scenario: Open a named modal
+    Given a closed modal has a named opener, visible title and defined initial focus target
+    When the person activates the opener with keyboard, pointer or touch
+    Then the dialog opens with its name and role exposed and focus moves to a useful element inside
 
   @MODAL-DIALOGS-03
-  Scenario: Tab and Shift+Tab can reach all relevant modal controls without moving focus onto the underlying page
+  Scenario: Navigate the modal without reaching the inactive page
     Given an open modal contains at least two controls and separate background actions
-    When the person tabs through its controls
-    Then Tab and Shift+Tab stay inside the dialog and the underlying page is unavailable to pointer and screen reader navigation.
+    When the person uses Tab and Shift+Tab through the dialog
+    Then focus remains within the modal rather than reaching the underlying page
+    And the underlying page is inactive to pointer and screen reader interaction
 
   @MODAL-DIALOGS-04
   Scenario: A visible backdrop or equivalent treatment indicates that the underlying page is inactive
@@ -51,10 +52,12 @@ Feature: Modal Dialogs
     Then the content and controls remain reachable at the supported text sizes and widths.
 
   @MODAL-DIALOGS-06
-  Scenario: The visible close or cancel control closes the modal
-    Given an open modal has its documented Escape and visible close policy
-    When the person attempts dismissal
-    Then the close control works and Escape and outside activation follow the declared dismissal policy.
+  Scenario: Dismiss a modal
+    Given an open modal offers a visible Close or Cancel control and a documented Escape policy
+    When the person activates the visible control
+    Then the modal closes
+    When the person requests dismissal with Escape or outside activation
+    Then the result follows the documented policy and outside activation is not the only way to close
 
   @MODAL-DIALOGS-07
   Scenario: After closing, the underlying page is usable again and focus returns to the trigger or the next logical location
@@ -75,16 +78,19 @@ Feature: Modal Dialogs
     Then focus enters the dialog and the person can identify the decision.
 
   @MODAL-DIALOGS-10
-  Scenario: Check initial focus, read the heading and choices, cancel, and resume at the trigger
-    Given a decision modal contains entered values and offers a cancellation route
-    When the person cancels the decision
-    Then the dialog closes and focus returns to the trigger with the original task available.
+  Scenario: Cancel a decision and return to the task
+    Given a person has opened a decision modal from an unfinished task
+    When they read the heading and choices and activate Cancel
+    Then the dialog closes and focus returns to the trigger or a logical continuation
+    And the original task and its entered values remain available
 
   @MODAL-DIALOGS-11
-  Scenario: If a choice leads to another page, check that it is a link and opens the intended destination
-    Given a modal offers distinct choices whose results can be verified in the host
-    When the person activates a choice
-    Then a navigation choice opens its named destination and an in-place action completes its stated operation.
+  Scenario: Choose a destination or in-place action
+    Given a modal offers a destination link and an in-place action
+    When the person follows the link
+    Then its named destination opens
+    When the person activates the in-place action in a separate run
+    Then its stated operation occurs
 ```
 
 ## Retrieval pack

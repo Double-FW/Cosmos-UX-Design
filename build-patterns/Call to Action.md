@@ -21,16 +21,20 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Call to Action
 
   @CALL-TO-ACTION-01
-  Scenario: The action is easy to locate and its wording distinguishes it from nearby choices
-    Given a view has a primary action with context about its outcome
-    When Find the main action visually and then through keyboard or screen reader navigation. Read its label and the preceding context.
-    Then The action is easy to locate and its wording distinguishes it from nearby choices. Conditions, deadlines and consequences needed for a decision are available before activation.
+  Scenario: Find the primary action and understand its consequences
+    Given a page has a primary action and other nearby choices
+    When the person reads the action and its surrounding information before activating it
+    Then the visible wording distinguishes the action and identifies what happens next
+    And material conditions, deadlines and consequences are available before the decision
 
   @CALL-TO-ACTION-02
-  Scenario: The visible wording is included in the name
-    Given the fixture has a destination link and a separate command button
-    When Inspect the role and accessible name. Use Enter on a link and Enter and Space on a button.
-    Then The visible wording is included in the name. The role and keys match the behaviour, and activation reaches the stated destination or performs the stated action.
+  Scenario: Activate a destination and a command
+    Given a page has a destination link and a separate command button
+    When the person activates the link with Enter
+    Then the stated destination opens
+    When the person activates the button with Enter or Space
+    Then the stated action occurs
+    And each control exposes the role matching its behaviour and includes its visible wording in its accessible name
 
   @CALL-TO-ACTION-03
   Scenario: The label, any boundary needed to identify the control and its focus indicator remain visible
@@ -45,10 +49,12 @@ Feature: Call to Action
     Then The target meets the applicable criterion and people can activate it without accidentally selecting a neighbouring control.
 
   @CALL-TO-ACTION-05
-  Scenario: The result matches the promise made by the label
-    Given a command can succeed and can be ineligible or fail in a controlled run
-    When Complete an action, then test an ineligible or failed attempt where relevant.
-    Then The result matches the promise made by the label. Failure explains what happened and how to continue.
+  Scenario: Understand the result or recover from failure
+    Given an action can succeed or fail and has a clear label
+    When the person activates it and the action succeeds
+    Then the result matches the promise made by the label
+    When an attempted action is ineligible or fails
+    Then feedback explains what happened and how the person can continue
 ```
 
 ## Retrieval pack
