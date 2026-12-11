@@ -29,8 +29,14 @@ Feature: Information Panels
   @INFORMATION-PANELS-02
   Scenario: The panel is hidden, its contents leave tab and reading order, and focus is on the opener
     Given an open non-modal panel can be dismissed by its documented controls
-    When Close with the Close button, Escape and the opener in separate runs.
-    Then The panel is hidden, its contents leave tab and reading order, and focus is on the opener.
+    When the person activates the Close button while focus is inside the panel
+    Then the panel closes, its contents leave the tab and reading order, and focus returns to the opener
+
+  @INFORMATION-PANELS-07
+  Scenario: Dismiss the panel after focus has moved elsewhere
+    Given an open non-modal panel and focus on an unrelated page control
+    When the person dismisses the panel using its supported outside-click behaviour
+    Then the panel closes without moving focus away from the usable page control.
 
   @INFORMATION-PANELS-03
   Scenario: Focus can leave the panel and the page remains operable

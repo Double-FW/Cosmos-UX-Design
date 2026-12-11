@@ -29,8 +29,14 @@ Feature: Mega Menu
   @MEGA-MENU-02
   Scenario: The open panel closes in both cases
     Given one panel is open and the navigation has another independently focusable control
-    When Press Escape from a link inside the open panel. Then reopen the panel, move focus to a different navigation control without activating it and press Escape again.
-    Then The open panel closes in both cases. Focus returns to the opener in the first case and stays on the other control in the second.
+    When the person presses Escape while focus is on a link inside the panel
+    Then the panel closes and focus returns to its opener
+
+  @MEGA-MENU-07
+  Scenario: Preserve focus on another navigation control when dismissing
+    Given a panel is open and focus has moved to another usable navigation control
+    When the person presses Escape
+    Then the panel closes and focus stays on that navigation control.
 
   @MEGA-MENU-03
   Scenario: The panel closes
