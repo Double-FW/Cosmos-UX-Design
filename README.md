@@ -147,6 +147,8 @@ For example, when building manual Tabs, check that the arrow keys move focus whi
 
 [Agent instructions for integrating Cosmos into delivery](AGENTS.md#integrate-cosmos-into-agent-led-delivery)
 
+To evaluate how an agent applies these guides, use the [Cosmos calibration trial](calibration/). It includes component and interrupted-journey prompts, assessor expectations and an evidence template. The calibration pack is maintained in the GitHub source repository and is not included in the curated Hugging Face export.
+
 ## Shared implementation guidance
 
 | Topic | Implementation | Related checks or variations |
