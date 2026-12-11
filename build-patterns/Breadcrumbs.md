@@ -21,40 +21,41 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Breadcrumbs
 
   @BREADCRUMBS-01
-  Scenario: The breadcrumbs list is contained within a `nav` HTML element
-    Given a deep page has a breadcrumb trail and a separate primary navigation landmark
-    When the person navigates by landmark
-    Then The breadcrumbs list is contained within a `nav` HTML element.
+  Scenario: Find the trail among page landmarks
+    Given a deep page has a breadcrumb trail and separate primary navigation
+    When the person moves through page landmarks
+    Then the trail is contained in a navigation landmark
 
   @BREADCRUMBS-02
-  Scenario: Identify the breadcrumb navigation
-    Given a page has several navigation landmarks including its breadcrumb trail
-    When the person inspects the navigation name
-    Then the breadcrumb navigation has an accessible name that distinguishes it from the other navigation landmarks.
+  Scenario: Distinguish the trail from other navigation
+    Given a page has a breadcrumb trail and other navigation landmarks
+    When the person encounters the trail using assistive technology
+    Then its accessible name identifies it as breadcrumb navigation and distinguishes it from the other landmarks
 
   @BREADCRUMBS-03
-  Scenario: The breadcrumb items are implemented as list items in an `ol` or `ul` HTML element
-    Given a catalogue item has at least two ancestor levels
-    When the person reads the trail
-    Then The breadcrumb items are implemented as list items in an `ol` or `ul` HTML element.
+  Scenario: Understand the hierarchy
+    Given an item page has at least two ancestor levels
+    When the person reads the breadcrumb trail
+    Then its items form a list in hierarchy order ending with the current page
 
   @BREADCRUMBS-04
-  Scenario: Ancestors are links
-    Given the current page has a working link to a named ancestor
-    When the person follows an ancestor
-    Then Ancestors are links. The current page is identified and is not a link.
+  Scenario: Return to an ancestor
+    Given a breadcrumb trail has a named ancestor link and an unlinked current page
+    When the person activates the ancestor link with keyboard, pointer or touch
+    Then the browser opens that ancestor and its breadcrumb identifies the new current page
 
   @BREADCRUMBS-05
-  Scenario: Only the breadcrumb list item representing the current page has an HTML attribute and value of `aria-current="page"`
-    Given the trail identifies a current page and at least one ancestor
-    When the person locates the current page
-    Then Only the breadcrumb list item representing the current page has an HTML attribute and value of `aria-current="page"`
+  Scenario: Identify the current page
+    Given a breadcrumb trail contains at least one ancestor and a current page
+    When the person reads the trail
+    Then the last item identifies the current page visually and exposes aria-current as page
+    And no ancestor is marked as the current page
 
   @BREADCRUMBS-06
-  Scenario: The visual separator used to divide each breadcrumb item is not read out by screen readers
-    Given a trail includes visible decorative separators
+  Scenario: Read the trail without decorative separators
+    Given a breadcrumb trail has visible decorative separators between items
     When the person reads the trail with a screen reader
-    Then The visual separator used to divide each breadcrumb item is not read out by screen readers.
+    Then the labels and links are available in order without the separators being announced
 ```
 
 ## Retrieval pack
@@ -69,7 +70,7 @@ Feature: Breadcrumbs
 
 Use the breadcrumb matrix row for hierarchy, current-page state and ordinary links. Run the name and order checks with the supported screen reader. Keep numbered pagination evidence separate. [QA applicability and review](../qa/Review.md#contradictions-and-applicability).
 
-Inspect nav, ordered links and current marker and activate an ancestor. Automated checks can collect Landmark role and current item count. For agent-assisted review retain before and after observations. Human judgement: Can the person identify their level and return to an ancestor?
+Inspect the named nav, list, ancestor links and current-page marker. Activate an ancestor and check the resulting trail; inspect the destination separately. Automated checks can collect landmark roles and current-item count, but a supported screen reader is needed to check the name, reading order and decorative separators. Ask a reviewer whether the hierarchy and destination labels make sense.
 
 - `BREADCRUMBS-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Breadcrumbs.md#L82)
 - `BREADCRUMBS-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Breadcrumbs.md#L83)

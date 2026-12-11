@@ -21,10 +21,10 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Accordion
 
   @ACCORDION-01
-  Scenario: The group has at least two control–panel pairs
-    Given a native or custom accordion contains at least two control–panel pairs
-    When Inspect the document structure. Find each control and its panel.
-    Then The group has at least two control–panel pairs. Each panel follows its control or enclosing heading in source order.
+  Scenario: Find a section in an accordion group
+    Given a native or custom accordion contains at least two control and panel pairs
+    When the person reads through the group
+    Then each labelled control is followed in source order by its own panel or its panel content when open
 
   @ACCORDION-02
   Scenario: Each input opens or closes the correct panel
@@ -32,25 +32,33 @@ Feature: Accordion
     When the person presses Enter on the collapsed panel's header
     Then that panel opens, its header exposes the expanded state and focus stays on the header
     When the person presses Space on the same header
-    Then that panel closes, its header exposes the collapsed state and focus remains on the header.
+    Then that panel closes, its header exposes the collapsed state and focus remains on the header
+    And clicking or tapping the header also opens and closes that panel.
 
   @ACCORDION-03
-  Scenario: The control stays visible, looks interactive and has a label that identifies its panel
-    Given an accordion contains short, distinct panel labels and can be inspected in both states
-    When Inspect each header when open and closed, including in forced colours. Read the label and listen to its accessible name and state with a screen reader.
-    Then The control stays visible, looks interactive and has a label that identifies its panel. A visible marker communicates the state. The screen reader exposes the control, its name and state.
+  Scenario: Recognise a panel and its state
+    Given an accordion has distinct labels and panels in open and closed states
+    When the person finds a header visually or using a screen reader
+    Then the visible label identifies its panel and the control looks interactive
+    And a visible marker shows whether the panel is open or closed
+    And the control exposes its name and expanded or collapsed state
 
   @ACCORDION-04
-  Scenario: The button references the correct panel
-    Given a custom accordion uses a button associated with each panel
-    When Inspect each custom button and panel before and after activation.
-    Then The button references the correct panel. `aria-expanded` is `true` when open and `false` when closed. Every affected button updates when the visible panel changes.
+  Scenario: Keep custom controls and panels in sync
+    Given a custom accordion has a button associated with each panel
+    When the person opens a closed panel and then closes it where allowed
+    Then the activated button references its own panel and exposes aria-expanded true while it is open and false while it is closed
+    And any other panel and button affected by the action update together
 
   @ACCORDION-05
-  Scenario: The closed content is invisible, absent from screen reader navigation and skipped by Tab
-    Given a closable panel contains both readable text and a focusable control
-    When Start with a collapsed panel. Read past the control with a screen reader and Tab past it. Return to the control, open the panel and repeat. Close it again where allowed.
-    Then The closed content is invisible, absent from screen reader navigation and skipped by Tab. Once open, it follows its control in reading order and its interactive elements are reachable. After closing, the content leaves reading and focus order again.
+  Scenario: Navigate a panel before and after opening
+    Given a collapsed panel contains text and a focusable link
+    When the person reads or tabs past its header
+    Then the hidden text and link are skipped
+    When the person returns to the header and opens the panel
+    Then its text follows the header in reading order and its link can receive focus
+    When the person closes the panel where allowed
+    Then its content is hidden visually and is removed from reading and keyboard focus order
 
   @ACCORDION-06
   Scenario: both remain open in an independent group and only the second stays open in a single-open group

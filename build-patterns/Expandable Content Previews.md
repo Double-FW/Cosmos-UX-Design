@@ -21,34 +21,41 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Expandable Content Previews
 
   @EXPANDABLE-CONTENT-PREVIEWS-01
-  Scenario: The hidden content is skipped in both reading and tab order
-    Given a collapsed preview ends in a visible link and contains additional hidden links
-    When Start collapsed. Read through the preview with a screen reader. Tab from the final visible link.
-    Then The hidden content is skipped in both reading and tab order. Focus reaches the expansion button, whose name and collapsed state identify what can be opened.
+  Scenario: Navigate a collapsed preview
+    Given an enhanced preview is collapsed and has a visible link before its expansion button and a link in the hidden remainder
+    When the person reads or tabs forward from the visible link
+    Then the hidden remainder and its link are skipped
+    And the expansion button identifies the content and exposes its collapsed state
 
   @EXPANDABLE-CONTENT-PREVIEWS-02
-  Scenario: Focus moves to the visible continuation marker immediately before the revealed content
-    Given a collapsed preview has a defined continuation target immediately after its visible content
-    When Activate the expansion button. Read forward from the focus target, then press Tab.
-    Then Focus moves to the visible continuation marker immediately before the revealed content. Reading continues at the boundary and Tab reaches the next link or control.
+  Scenario: Resume at the newly revealed content
+    Given an enhanced preview is collapsed and has a continuation marker before the hidden remainder
+    When the person activates its expansion button
+    Then the remainder becomes visible and available to assistive technology and the button exposes its expanded state
+    And focus moves to the visible continuation marker
+    When the person reads forward and then presses Tab
+    Then reading continues into the revealed content and Tab reaches its next interactive element or the collapse control
 
   @EXPANDABLE-CONTENT-PREVIEWS-03
-  Scenario: Focus stays on the control
-    Given a preview is expanded and its Collapse control is reachable
-    When Reach the collapse control and activate it.
-    Then Focus stays on the control. Its name and state reflect the collapsed preview. The remainder leaves visual, reading and focus order.
+  Scenario: Collapse after reading
+    Given the enhanced preview is expanded and its collapse button follows the revealed content
+    When the person activates the collapse button
+    Then focus remains on that button, whose name and state reflect the collapsed preview
+    And the marker and remainder leave visual, reading and keyboard focus order
 
   @EXPANDABLE-CONTENT-PREVIEWS-04
-  Scenario: No text or controls are partly hidden
-    Given a responsive preview can change its visible cutoff near a focusable link
-    When Increase text size, then test a narrow viewport separately. If the boundary adapts, resize while a link near it has focus.
-    Then No text or controls are partly hidden. Resizing leaves focus on usable content. The button, boundary and continuation focus indicator remain clear in forced colours.
+  Scenario: Keep the focused content available as the layout changes
+    Given an enhanced preview uses a responsive cutoff and a link near the boundary has focus
+    When the person enlarges text or narrows the viewport
+    Then the cutoff remains at a complete block and does not partly hide text or controls
+    And content containing focus remains visible until the person moves on
+    And the expansion control and its boundary remain usable
 
   @EXPANDABLE-CONTENT-PREVIEWS-05
-  Scenario: With scripts blocked the full content is readable
-    Given the baseline exposes the full content or a working onward route
-    When Block scripts and reload. Then enable scripts and disable CSS in a separate run.
-    Then With scripts blocked the full content is readable. With CSS disabled, the working control and reading order remain available.
+  Scenario: Read the article when enhancement is unavailable
+    Given the full article is available before the preview enhancement starts
+    When the person opens the page with scripts blocked or the enhancement cannot initialise reliably
+    Then the full article remains readable and no unusable expansion control is shown
 ```
 
 ## Retrieval pack
@@ -63,7 +70,7 @@ Feature: Expandable Content Previews
 
 Reuse the disclosure state and exposure checks where both patterns agree. For a preview that moves focus, check the continuation target and collapse return separately. Use a screen reader to confirm where reading resumes. [QA applicability and review](../qa/Review.md#contradictions-and-applicability).
 
-Expand with focus on the trigger and verify continuation target and next Tab. Automated checks can collect Continuation target and next Tab destination. For agent-assisted review retain before and after observations. Human judgement: Can the person resume at the first new content?
+Start with a link on each side of the preview boundary. Check the collapsed reading and tab order, expand, inspect focus at the continuation marker, then collapse. Repeat with the supported screen reader. Resize while a link near a responsive boundary has focus; check forced colours and a separate run with CSS disabled. Block scripts and check the complete article remains available. Ask a reviewer whether the continuation marker makes the reading position clear.
 
 - `EXPANDABLE-CONTENT-PREVIEWS-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Expandable%20Content%20Previews.md#L121)
 - `EXPANDABLE-CONTENT-PREVIEWS-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Expandable%20Content%20Previews.md#L122)
