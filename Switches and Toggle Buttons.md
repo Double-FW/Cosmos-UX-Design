@@ -60,6 +60,7 @@ The following IDs identify Cosmos verification procedures. Record the tested var
 | SWITCH-TOGGLE-03 | Use a command with a changing name. Browser and screen reader. Record the two names and media state. | The visible and accessible names identify the next action and playback follows each command. |
 | SWITCH-TOGGLE-04 | Recover from a failed setting update. Controlled fixture and human review. Capture pending, failed and confirmed states. | The confirmed on state is kept or restored after failure, the reason and retry are clear and success reflects the applied state. |
 | SWITCH-TOGGLE-05 | Identify focus and state from visual cues. Human technical review. Record the observed cues and whether activation remains possible. | The name, focus and state remain distinguishable and the control can be operated. |
+| SWITCH-TOGGLE-06 | Turn off a saved setting by touch. Check its visible and exposed state and reload. | The confirmed off state survives reload and the control name remains stable. |
 
 ## Sources
 
