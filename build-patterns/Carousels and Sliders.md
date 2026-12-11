@@ -21,28 +21,36 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Carousels and Sliders
 
   @CAROUSELS-AND-SLIDERS-01
-  Scenario: Focus stays visible and moves predictably
-    Given a finite paged carousel has three slides and at least one inactive slide has a link
-    When Tab into the carousel. Activate both directions with Enter and Space in separate runs. Reach both ends, then Tab and Shift+Tab through the page.
-    Then Focus stays visible and moves predictably. Inactive slide controls are skipped. Unavailable actions are identified and do nothing.
+  Scenario: Navigate a finite carousel
+    Given a paged carousel has three slides and an inactive slide contains a link
+    When the person tabs into it and activates its direction controls with Enter or Space
+    Then the requested slide is shown and focus remains visible and predictable
+    And controls in inactive slides are skipped
+    When the person reaches either end
+    Then unavailable directions are identified and do not change the slide
+    And Tab and Shift+Tab can continue through the page
 
   @CAROUSELS-AND-SLIDERS-02
-  Scenario: Names identify the collection, slides and buttons
-    Given a manual carousel names its collection, slides and direction controls
-    When With a supported screen reader, find the collection, change slides and browse the result. Try each button by its visible label using supported voice control.
-    Then Names identify the collection, slides and buttons. Position is available without duplicate announcements. Voice activation has the same effect as a click.
+  Scenario: Identify and operate a carousel
+    Given a manual carousel has named collection, slides and direction controls
+    When the person finds it and changes slide using keyboard or a supported voice command
+    Then the names identify the collection, slides and controls
+    And the current position is available without duplicate announcements
+    And voice activation has the same effect as a click
 
   @CAROUSELS-AND-SLIDERS-03
-  Scenario: Both directions work without dragging
-    Given a paged carousel can advance in both directions and has a touch-operable control
-    When Repeat by touch. If a swipe or drag is available, also change slides by tapping the controls without a gesture.
-    Then Both directions work without dragging. Controls and visible slide content are usable.
+  Scenario: Change slides without dragging
+    Given a paged carousel has touch-operable controls for both directions
+    When the person taps the direction controls
+    Then slides change in both directions without a swipe or drag
+    And the controls and visible slide remain usable
 
   @CAROUSELS-AND-SLIDERS-04
-  Scenario: Rotation is off initially and stops on focus entry or hover
-    Given a paged carousel offers optional user-started rotation and starts paused
-    When If rotation is offered, start it, enter by keyboard and repeat by hovering. Leave, then restart explicitly. Repeat with reduced motion enabled.
-    Then Rotation is off initially and stops on focus entry or hover. It stays stopped until requested. The content remains usable without non-essential motion.
+  Scenario: Stop optional rotation
+    Given a carousel offers optional rotation and starts paused
+    When the person starts rotation and then moves keyboard focus into the carousel or hovers over it
+    Then rotation stops and remains stopped until the person explicitly restarts it
+    And the content remains usable with reduced motion
 
   @CAROUSELS-AND-SLIDERS-05
   Scenario: Text and controls remain usable
@@ -51,10 +59,12 @@ Feature: Carousels and Sliders
     Then Text and controls remain usable. Focus and current position are distinguishable. A scrolling list reveals focused items.
 
   @CAROUSELS-AND-SLIDERS-06
-  Scenario: All content is reachable through the baseline or equivalent route
-    Given the collection has a baseline route to all items and its enhancement can be disabled
-    When Block scripts and reload. In a separate run, restore scripts and disable CSS. Test find-in-page and any ‘View all’ route.
-    Then All content is reachable through the baseline or equivalent route. Behaviour remains understandable without styling and people have a reliable way to find the items.
+  Scenario: Reach carousel content without enhancement
+    Given a collection has a baseline or equivalent route to all items
+    When the person opens it with scripts blocked
+    Then all items remain reachable through that route
+    When CSS is unavailable
+    Then the behaviour remains understandable and the person has a reliable way to find the items
 
   @CAROUSELS-AND-SLIDERS-07
   Scenario: The collections are distinguishable

@@ -21,10 +21,14 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Mega Menu
 
   @MEGA-MENU-01
-  Scenario: The trigger exposes its expanded state and shows a visible cue
-    Given at least two named top-level disclosure panels are closed
-    When Tab to each trigger and use Enter and Space in separate runs. Open a second panel after the first.
-    Then The trigger exposes its expanded state and shows a visible cue. Only one panel stays open. Open links follow their trigger and closed links leave the tab order and accessibility tree.
+  Scenario: Open one navigation group at a time
+    Given two named navigation groups are closed and each has a disclosure button
+    When the person focuses the first button and presses Enter or Space
+    Then its panel opens, the button exposes its expanded state and a visible cue indicates that it is open
+    And its links follow the trigger in keyboard order
+    When the person opens the second group
+    Then the first panel closes and its links leave the keyboard and screen reader navigation order
+    And only the second panel is open
 
   @MEGA-MENU-02
   Scenario: The open panel closes in both cases
@@ -39,10 +43,12 @@ Feature: Mega Menu
     Then the panel closes and focus stays on that navigation control.
 
   @MEGA-MENU-03
-  Scenario: The panel closes
-    Given the open menu is beside a focusable page control and plain content
-    When Tab or Shift+Tab out of the navigation. Repeat with an outside click on a focusable control and on plain content.
-    Then The panel closes. A new focus destination stays usable. If closing would hide the focused link, focus returns to the opener.
+  Scenario: Leave an open menu
+    Given a menu panel is open and the page has other focusable controls
+    When the person tabs out of the navigation or clicks a control outside it
+    Then the panel closes and the person's new focus destination remains usable
+    When a supported dismissal would hide the currently focused link
+    Then focus returns to the panel's opener
 
   @MEGA-MENU-04
   Scenario: The sequence remains predictable and every group label and link stays readable and reachable when the groups stack
@@ -57,10 +63,12 @@ Feature: Mega Menu
     Then The open state, panel boundary and focus indicator are distinguishable.
 
   @MEGA-MENU-06
-  Scenario: With scripts blocked, the group labels and all destinations are available
-    Given top-level destinations and panel links have working baseline routes
-    When Block scripts and reload. In a separate run, restore scripts and disable CSS.
-    Then With scripts blocked, the group labels and all destinations are available. With CSS disabled, the triggers still operate and the screen reader can identify their states.
+  Scenario: Reach destinations without enhancement
+    Given the navigation has working baseline routes for its groups and destinations
+    When the person opens the page with scripts unavailable
+    Then the group labels and all destination links are available and operable
+    When the enhancement runs without CSS
+    Then its controls still operate and expose their expanded or collapsed states
 ```
 
 ## Retrieval pack
@@ -87,5 +95,7 @@ Open panels and test Escape inside and outside, Tab out and outside click. Autom
 - `MEGA-MENU-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Mega%20Menu.md#L155)
 - `MEGA-MENU-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Mega%20Menu.md#L156)
 - `MEGA-MENU-06` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Mega%20Menu.md#L157)
+
+- `MEGA-MENU-07` · Open a panel, move focus to another navigation control and press Escape. Check that the panel closes without moving focus from that control.
 
 Use the [manual and ACT procedures](../Mega%20Menu.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

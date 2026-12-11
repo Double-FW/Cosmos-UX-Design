@@ -21,64 +21,79 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Tooltips
 
   @TOOLTIPS-01
-  Scenario: Neither tooltip is visible or encountered as a separate item
-    Given two independent tooltip triggers are present with focus and pointer elsewhere
-    When Load the page with the pointer and keyboard focus away from both triggers. Browse the page with a screen reader and check its separate reading order.
-    Then Neither tooltip is visible or encountered as a separate item. Trigger names and essential information remain available.
+  Scenario: Keep tooltips closed until requested
+    Given two tooltip triggers are present with keyboard focus and pointer elsewhere
+    When the page loads and the person reads through it
+    Then neither tooltip is visible or encountered as a separate item
+    And trigger names and essential information remain available
 
   @TOOLTIPS-02
-  Scenario: The trigger keeps its own name and is associated with the supplemental description
+  Scenario: Read a trigger and its description
     Given a named trigger has a supplemental accessible description
-    When In separate runs, Tab to the trigger and reach it with the screen reader’s browse cursor if supported. Listen and inspect the trigger’s computed name and description.
-    Then The trigger keeps its own name and is associated with the supplemental description. Verify that the description is available using the supported screen reader’s normal reading or focus commands. Browse-cursor navigation may expose the description without opening the visual tooltip.
+    When the person reaches the trigger by keyboard or supported screen reader navigation
+    Then its own name remains distinct from its associated description
+    And the description is available using the supported screen reader's normal commands
+    And reading by browse cursor may expose the description without opening the visual tooltip
 
   @TOOLTIPS-03
-  Scenario: The tooltip opens, stays visible over either area without timing out, and closes when the pointer leaves both
-    Given a tooltip trigger can be hovered with keyboard focus elsewhere
-    When With focus elsewhere, hover the trigger. Move the pointer onto the tooltip and back, pause to read it, then move away from both.
-    Then The tooltip opens, stays visible over either area without timing out, and closes when the pointer leaves both.
+  Scenario: Read a tooltip with a pointer
+    Given a tooltip trigger can be hovered and keyboard focus is elsewhere
+    When the person moves the pointer onto the trigger and then onto the tooltip
+    Then the tooltip opens and stays visible over either area without timing out
+    When the person moves the pointer away from both areas
+    Then the tooltip closes
 
   @TOOLTIPS-04
-  Scenario: The tooltip opens on focus
-    Given a named tooltip trigger is reachable by Tab and the pointer is elsewhere
-    When With the pointer away, Tab to the trigger. Press Escape while it has focus, wait, then Tab away. Repeat without pressing Escape.
-    Then The tooltip opens on focus. Escape closes it without moving focus or reopening it while focus stays put. Moving focus away closes an open tooltip. Tab does not stop on the tooltip or its contents.
+  Scenario: Open and dismiss a tooltip with a keyboard
+    Given a tooltip trigger is reachable by Tab and the pointer is elsewhere
+    When the person tabs to the trigger
+    Then the tooltip opens without moving focus
+    When the person presses Escape
+    Then the tooltip closes and stays closed while the same focus condition remains
+    When the person moves focus away without dismissing an open tooltip
+    Then it closes and Tab does not stop on the tooltip or its contents
 
   @TOOLTIPS-05
-  Scenario: The tooltip stays visible while focus still calls for it
+  Scenario: Resolve overlapping hover and focus
     Given the same trigger can be hovered and focused independently
-    When Focus a trigger and then hover it. Move the pointer away while keeping focus there. In a separate run, hover the trigger with focus elsewhere and press Escape without moving the pointer.
-    Then The tooltip stays visible while focus still calls for it. Escape dismisses the hovered tooltip without moving the pointer or focus, and the tooltip stays closed until the opening condition changes.
+    When the person focuses it, hovers over it and then moves the pointer away while retaining focus
+    Then the tooltip remains visible while focus still calls for it
+    When the tooltip is open on hover with focus elsewhere and the person presses Escape
+    Then it closes without moving pointer or focus and stays closed until the opening condition changes
 
   @TOOLTIPS-06
-  Scenario: When the second tooltip opens, it replaces the first
-    Given two triggers can be activated in either keyboard or pointer order
-    When Keep focus on the first trigger while hovering the second. Repeat by hovering the first trigger and using the keyboard to focus the second.
-    Then When the second tooltip opens, it replaces the first. Keyboard focus remains where the person put it.
+  Scenario: Open a second tooltip
+    Given two tooltip triggers can be reached by keyboard or pointer
+    When the person opens the second tooltip while the first is visible
+    Then the second replaces the first and keyboard focus stays where the person placed it
 
   @TOOLTIPS-07
-  Scenario: The primary action works without an extra tap or gesture
+  Scenario: Use a tooltip trigger on touch
     Given a trigger has a primary action usable on a touchscreen
-    When On a touchscreen, tap a trigger with a primary action. If the product also shows a tooltip on touch, open it and tap outside, then repeat by activating another element. Test voice activation where supported.
-    Then The primary action works without an extra tap or gesture. Any touch tooltip closes on outside tap or activation of another element. Supplemental information that matters has a usable route.
+    When the person taps the trigger
+    Then the primary action works without an extra tap or gesture
+    And important supplemental information has a usable touch-accessible route
+    When a supported touch tooltip is shown and the person taps outside or activates another element
+    Then the tooltip closes
 
   @TOOLTIPS-08
-  Scenario: While its opening condition holds, the tooltip stays associated with its trigger and its text remains readable without clipping or
-    Given an open tooltip is near a viewport edge and contains enough text to wrap
-    When Open a tooltip and check it after scrolling, zooming, resizing and rotating the supported viewport. Check enlarged text and line spacing separately.
-    Then While its opening condition holds, the tooltip stays associated with its trigger and its text remains readable without clipping or overlap.
+  Scenario: Keep an open tooltip readable
+    Given an open tooltip is near a viewport edge and its text wraps
+    When the person scrolls, zooms, resizes or rotates the supported viewport while its opening condition holds
+    Then the tooltip remains associated with its trigger and its text is readable without clipping or overlap
 
   @TOOLTIPS-09
-  Scenario: Text meets the contrast thresholds in Layout
-    Given a tooltip is shown in each supported theme and uses any optional animation
-    When Measure text contrast in the default theme and other supported themes. Repeat the visual checks in forced colours and with reduced motion.
-    Then Text meets the contrast thresholds in Layout. Text and any essential boundary remain distinguishable in forced colours, and the tooltip works without non-essential animation.
+  Scenario: Read a tooltip with display preferences
+    Given a tooltip is available in supported themes and may use optional animation
+    When the person views it in forced colours or with reduced motion
+    Then text and any essential boundary remain distinguishable and the tooltip works without non-essential animation
+    And text meets the contrast thresholds in the layout guidance
 
   @TOOLTIPS-10
-  Scenario: The control’s name and all essential task information remain available
+  Scenario: Use the trigger without enhancement
     Given the primary label and action are available in the baseline
-    When Disable scripts or the enhancement where feasible.
-    Then The control’s name and all essential task information remain available.
+    When the person opens the page without scripts or tooltip enhancement
+    Then the control's name and all essential task information remain available
 ```
 
 ## Retrieval pack

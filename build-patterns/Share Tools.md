@@ -21,40 +21,51 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Share Tools
 
   @SHARE-TOOLS-01
-  Scenario: The group and links have clear names
-    Given a group has two service links with distinct destinations
-    When Use a supported screen reader and keyboard to reach the group and move through each service link. Activate each link.
-    Then The group and links have clear names. Any new tab is identified before activation. The destination receives the intended page address.
+  Scenario: Choose a sharing destination
+    Given a sharing group offers links to two distinct services
+    When the person reads the group and chooses a service by keyboard, pointer or touch
+    Then the group and links have clear names and any new tab is identified before activation
+    And the chosen destination receives the intended page address
 
   @SHARE-TOOLS-02
-  Scenario: The link is visible on focus
-    Given a group is followed by a usable control and has a working skip link
-    When Tab to ‘Skip sharing’, activate it and press Tab again. Repeat for each group if there are several.
-    Then The link is visible on focus. It moves focus past its own group, and the next Tab reaches the next control after it.
+  Scenario: Skip a sharing group
+    Given a sharing group has a skip link and a usable control follows the group
+    When the person tabs to Skip sharing and activates it
+    Then the link is visible on focus and focus moves past that group
+    When the person presses Tab again
+    Then focus reaches the next control after the group
 
   @SHARE-TOOLS-03
-  Scenario: The expanded state and visible contents agree
-    Given share controls are hidden in a closed enhanced panel
-    When Open the sharing panel from its button. Close it with Close and Escape in separate runs. Reopen and Tab onward.
-    Then The expanded state and visible contents agree. Closing from inside restores focus to the opener. Closed controls are skipped and Tab can continue beyond the panel.
+  Scenario: Open and close sharing options
+    Given an enhanced sharing panel is closed and its controls are hidden
+    When the person activates its button
+    Then the panel opens and the button exposes the expanded state
+    When the person closes it from within using Close or Escape where supported
+    Then focus returns to the opener, its state is collapsed and the hidden controls leave keyboard and screen reader navigation
+    And the person can reopen the panel or continue beyond it
 
   @SHARE-TOOLS-04
-  Scenario: Focusing the field leaves the clipboard alone
-    Given a group exposes its address in a selectable field
-    When Tab into the address field, then select all and copy using the platform shortcut. Repeat using touch selection on a supported device. Paste into a text editor.
-    Then Focusing the field leaves the clipboard alone. Manual copying gives the full address from the field.
+  Scenario: Copy an address manually
+    Given a sharing group displays the page address in a selectable field
+    When the person focuses the field
+    Then the clipboard is unchanged
+    When the person selects and copies the field value using a keyboard shortcut or touch selection
+    Then the full displayed address is available to paste
 
   @SHARE-TOOLS-05
-  Scenario: Focus stays on the button
-    Given an enhanced group has a working clipboard action that can be blocked
-    When Activate ‘Copy link’ with the keyboard. Paste into a text editor. Then repeat with clipboard access blocked.
-    Then Focus stays on the button. The success message follows a successful copy. On failure, visible and announced instructions explain how to copy manually.
+  Scenario: Copy an address with the enhanced button
+    Given a sharing group has a Copy link button and a manual copy route
+    When the person activates Copy link and the clipboard write succeeds
+    Then focus stays on the button and a success message confirms the copy
+    When clipboard access is blocked and the person tries again
+    Then visible and announced instructions explain how to copy the address manually
 
   @SHARE-TOOLS-06
-  Scenario: The baseline sharing options are usable
-    Given the baseline offers an ordinary service link and the shareable address
-    When Block scripts and reload. Try the service link and copy the address manually.
-    Then The baseline sharing options are usable. Enhancement controls that cannot work are unavailable.
+  Scenario: Share without enhancement
+    Given the baseline provides an ordinary service link and the shareable address
+    When the person opens the page with scripts blocked
+    Then the service link works and the address can be selected and copied manually
+    And enhancement controls that cannot work are unavailable
 
   @SHARE-TOOLS-07
   Scenario: Labels, controls and focus remain visible

@@ -21,22 +21,25 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Metadata Strips
 
   @METADATA-STRIPS-01
-  Scenario: Each detail is heard once with its meaning and units
-    Given a strip shows a publication time and a duration beside the item it describes
-    When Read the strip in context with a screen reader. Compare the publication time and duration with the visible values.
-    Then Each detail is heard once with its meaning and units. Decorative icons and separators add no extra speech.
+  Scenario: Understand time and duration
+    Given a metadata strip shows a publication time and a duration beside its item
+    When the person reads the strip visually or with a screen reader
+    Then each value is available once with its meaning and units
+    And decorative icons and separators add no extra speech
 
   @METADATA-STRIPS-02
-  Scenario: The list relationship or term–value order is clear
-    Given a strip uses a list or term–value pairs with visible or suppressed markers
-    When Navigate by lists or read the term–value pairs in order. Repeat with any list markers suppressed.
-    Then The list relationship or term–value order is clear. Each value can be matched to its label and the item it describes.
+  Scenario: Match values to their labels
+    Given a metadata strip groups related values in a list or term–value pairs
+    When the person reads the strip or navigates its list
+    Then each value can be matched to its label and the item it describes
+    And any list relationship remains available when visual list markers are suppressed
 
   @METADATA-STRIPS-03
-  Scenario: Links are distinguishable without colour and their names identify their destinations
-    Given a strip contains linked metadata values and any new-tab links are labelled
-    When Tab to any linked values. Inspect focus and link styling. Activate any link that opens a new tab.
-    Then Links are distinguishable without colour and their names identify their destinations. Any new-tab behaviour is indicated in advance.
+  Scenario: Follow a linked metadata value
+    Given a metadata strip has links and may include a link that opens a new tab
+    When the person tabs to and activates a linked value
+    Then the link name identifies its destination and its focus indicator is visible
+    And link styling does not depend on colour alone and any new tab is indicated before activation
 
   @METADATA-STRIPS-04
   Scenario: Entries can wrap without clipping or overlap, and the details, links and focus remain clear

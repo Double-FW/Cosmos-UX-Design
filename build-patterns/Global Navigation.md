@@ -21,16 +21,18 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Global Navigation
 
   @GLOBAL-NAVIGATION-01
-  Scenario: The skip link reaches the main content
-    Given a page starts with a skip link before a repeated header
-    When Tab from the beginning of the page and activate the skip link. Then navigate by landmarks with a screen reader.
-    Then The skip link reaches the main content. The page header and global navigation can be identified and distinguished from other regions.
+  Scenario: Skip the repeated header
+    Given a page begins with a skip link before its repeated header
+    When the person tabs to and activates the skip link
+    Then they reach the main content
+    And the page header and global navigation can be distinguished from other landmarks
 
   @GLOBAL-NAVIGATION-02
-  Scenario: Each destination or action has a clear name
-    Given the header offers sign-in and account variants and may expose an unread notification count
-    When Check Home, Search and the signed-in and signed-out account variants. Where notifications show a count, read the link or control with a screen reader.
-    Then Each destination or action has a clear name. The count includes what it counts. Icon-only presentations retain their accessible names.
+  Scenario: Identify header destinations and account state
+    Given the header offers Home, Search and signed-in or signed-out account destinations
+    When the person reads or focuses each available destination
+    Then its name identifies the destination or action, including when an icon is used alone
+    And an unread notification count says what it counts where present
 
   @GLOBAL-NAVIGATION-03
   Scenario: The expanded state is available
@@ -39,16 +41,20 @@ Feature: Global Navigation
     Then The expanded state is available. Focus follows the documented variant. Links are available once and in order. A distinct navigation drawer is identifiable by its landmark name. A drawer that moves focus opens and closes without animation when operated by keyboard.
 
   @GLOBAL-NAVIGATION-04
-  Scenario: Explicit dismissal restores focus when the focused item would be hidden
-    Given the non-modal drawer is open and focus is on an internal link
-    When Dismiss the drawer from inside it, then reopen it and Tab onward.
-    Then Explicit dismissal restores focus when the focused item would be hidden. Tabbing onward reaches the intended destination. Hidden links are skipped.
+  Scenario: Close a navigation drawer from inside
+    Given a non-modal navigation drawer is open and a link inside it has focus
+    When the person explicitly dismisses the drawer
+    Then it closes and focus returns to its opener before the focused link is hidden
+    And hidden links leave keyboard navigation
+    When the person reopens it and tabs onward
+    Then focus reaches the intended next destination
 
   @GLOBAL-NAVIGATION-05
-  Scenario: The baseline destinations still work through ordinary links
-    Given the header exposes ordinary destinations through its baseline markup
-    When Block scripts and reload. Use the keyboard to follow each type of destination. Where switch access is supported, repeat a representative navigation task using switches.
-    Then The baseline destinations still work through ordinary links.
+  Scenario: Follow baseline navigation without scripts
+    Given the header provides ordinary links to its destinations
+    When the person opens the page with scripts blocked and follows a destination by keyboard
+    Then the destination remains available through its ordinary link
+    And a representative navigation task is operable with switch access where supported
 
   @GLOBAL-NAVIGATION-06
   Scenario: Destinations remain reachable, focused links stay usable and the empty priority list adds no announcement

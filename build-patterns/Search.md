@@ -30,34 +30,39 @@ Feature: Search
     And hidden controls and suggestions are skipped in keyboard navigation.
 
   @SEARCH-02
-  Scenario: The two search scopes are distinct
-    Given both site-wide and local search are present on the same page
-    When Open the screen reader’s landmark list on a page with both site-wide and local search. Navigate to each landmark and inspect the field and buttons.
-    Then The two search scopes are distinct. The field and each button have names that identify their purpose. The names agree with any visible text.
+  Scenario: Distinguish search scopes
+    Given a page contains site-wide and local search
+    When the person navigates to either search landmark and its controls
+    Then the search scopes are distinct and the field and buttons have names that identify their purposes
+    And those names agree with their visible text
 
   @SEARCH-03
-  Scenario: The count is announced without moving focus from the input
-    Given typing a query can produce linked suggestions that open destinations
-    When With a screen reader running, type a query that returns suggestions. Wait for the update, then use Tab to reach a suggestion and Enter to open it.
-    Then The count is announced without moving focus from the input. Suggestions are grouped and named. The link opens the expected destination.
+  Scenario: Open a linked suggestion
+    Given a search field can offer suggestions as links to destinations
+    When the person types a query that returns suggestions
+    Then the count is announced without moving focus from the field and the suggestions are grouped and named
+    When the person tabs to a suggestion and presses Enter
+    Then its intended destination opens
 
   @SEARCH-04
-  Scenario: Both routes submit the typed query and display results in the stated scope
-    Given the field contains a query and its linked suggestions are visible
-    When Repeat the query with suggestions visible. Press Enter from the field. Repeat using the submit button.
-    Then Both routes submit the typed query and display results in the stated scope.
+  Scenario: Submit the query rather than a suggestion
+    Given a search field contains a query and linked suggestions are visible
+    When the person presses Enter in the field or activates the submit button
+    Then the query is submitted and the results match the stated search scope
 
   @SEARCH-05
-  Scenario: Old suggestions become unavailable, late responses do not replace current suggestions and the form still submits
-    Given the linked-suggestion service can return no suggestions, fail or return a delayed result
-    When Clear the query, enter a query with no suggestions, then simulate a delayed or failed response and type a different query.
-    Then Old suggestions become unavailable, late responses do not replace current suggestions and the form still submits.
+  Scenario: Replace stale suggestions
+    Given a linked-suggestion response can be delayed or fail
+    When the person changes or clears the query before an earlier response arrives
+    Then old suggestions become unavailable and a late response cannot replace suggestions for the current query
+    When the suggestion service returns no results or fails
+    Then the person can still submit the search form
 
   @SEARCH-06
-  Scenario: Search remains findable and the results match the query and scope
-    Given a working search page or baseline form is available without suggestions
-    When Block scripts and reload. Follow the header search link if present, then submit a query through the baseline form.
-    Then Search remains findable and the results match the query and scope.
+  Scenario: Search without suggestions
+    Given a search page or baseline form works without enhancement
+    When the person opens the page with scripts blocked, follows the header search link if present and submits a query
+    Then search remains findable and the results match the query and scope
 
   @SEARCH-07
   Scenario: Both paths work by touch and submission works even when the on-screen keyboard ignores the hint

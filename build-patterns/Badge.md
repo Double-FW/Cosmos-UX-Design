@@ -21,16 +21,19 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Badge
 
   @BADGE-01
-  Scenario: The badge and its item are clear in reading order
-    Given a card or list item owns a badge and contains a named action
-    When Read a card or list item with a screen reader, Tab to its control and, for links, open the screen reader’s list of links.
-    Then The badge and its item are clear in reading order. The badge adds no tab stop. A supplementary description is available on focus. Text included in a link’s name follows its destination label and is available in the list of links.
+  Scenario: Read a badge with its item
+    Given a card or list item has an informational badge and a named action
+    When the person reads the item or tabs to its action
+    Then the badge meaning is associated with its item and the badge adds no separate tab stop
+    And any supplementary description is available on focus
+    And badge text included in a link name follows the destination label and is available in a list of links
 
   @BADGE-02
-  Scenario: Visible wording still conveys the meaning if the icon, dot or background changes or disappears
-    Given a set of badges includes status conveyed with an icon or dot and text
-    When Inspect badges with icons or dots. Repeat in greyscale and with forced colours.
-    Then Visible wording still conveys the meaning if the icon, dot or background changes or disappears. Assistive technology reads the text and skips decorative graphics.
+  Scenario: Understand a badge without its decorative treatment
+    Given a badge shows a status using words and a decorative icon or dot
+    When the person reads it in forced colours or without relying on colour
+    Then the visible wording still conveys the status
+    And assistive technology exposes the wording and skips the decorative graphic
 
   @BADGE-03
   Scenario: The group retains its list semantics and follows the visible sequence
@@ -51,22 +54,28 @@ Feature: Badge
     Then Each applicable pair meets the thresholds in the colour guide. Keyboard focus remains visible even if the badge background disappears.
 
   @BADGE-06
-  Scenario: The initial count is readable without an unsolicited announcement
-    Given an unread count can update from zero to one and several items
-    When Load the count variant with a screen reader. Trigger updates across zero, one and multiple items, where supported. Repeat with rapid updates and with an existing confirmation for the same action.
-    Then The initial count is readable without an unsolicited announcement. Wording agrees with the count. Each meaningful action outcome is conveyed with context and without duplicate or intermediate announcements. Focus stays with the user.
+  Scenario: Follow a changing count
+    Given an unread count is present on the initial page and can update after a person's action
+    When the person reads the initial count
+    Then its wording identifies what is counted without an unsolicited announcement
+    When the action produces a confirmed new count
+    Then the displayed value and wording agree and the outcome is announced with context when it is a status message
+    And focus remains where the person left it and duplicate or intermediate announcements are avoided
 
   @BADGE-07
-  Scenario: The changed category is available in the reading order
-    Given a badge can change category or disappear while the owning item stays in place
-    When Trigger a routine category change and, where supported, remove a badge that indicated a change in state.
-    Then The changed category is available in the reading order. If a removal matters, the new state is clear in the page content and is announced when it is a status message.
+  Scenario: Notice a changed or removed badge
+    Given a badge can change category or disappear while its item remains on the page
+    When its category changes
+    Then the new category is available in reading order
+    When the badge disappears and that change matters
+    Then the new state is clear in the page content and is announced when it is a status message
 
   @BADGE-08
-  Scenario: The initial labels and values remain readable
-    Given initial badge information is available with enhancements disabled
-    When Block scripts and reload a page with badges.
-    Then The initial labels and values remain readable. Any enhanced update has the fallback provided by the host feature.
+  Scenario: Read initial badge information without enhancement
+    Given a page provides initial badge labels and values in its baseline content
+    When the person opens it with scripts blocked
+    Then the labels and values remain readable
+    And any enhanced update has the fallback provided by the host feature
 ```
 
 ## Retrieval pack
