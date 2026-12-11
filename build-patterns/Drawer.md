@@ -28,9 +28,11 @@ Feature: Drawer
 
   @DRAWER-02
   Scenario: Focus follows the documented order
-    Given a non-modal drawer is open beside an independently usable page action
-    When the tester follows this procedure: For a non-modal drawer, open it and Tab and Shift+Tab between drawer and page. Browse both with a screen reader and use a page control with a pointer.
-    Then Focus follows the documented order. The page remains available and no focused control is obscured by the drawer.
+    Given a closed in-flow non-modal drawer has focus on its opener and contains a link
+    When the person presses Enter to open the drawer and then presses Tab
+    Then the drawer opens and exposes its expanded state while focus stays on the opener
+    And the next Tab reaches the link in the drawer
+    And the person can continue to the page action without focused controls being obscured
 
   @DRAWER-03
   Scenario: Focus starts at a useful place in the named dialog

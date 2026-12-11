@@ -58,10 +58,11 @@ Feature: Tabs
     When the page loads
     Then the matching panel opens before its target is reached, on fresh load an unrelated fragment keeps its own destination and an unmatched target leaves the first panel selected
 
-  Scenario: TABS-P2-09 — The person selects another panel twice then uses Back and Forward
-    Given selection updates history and the initial URL has no fragment
-    When the person selects another panel twice then uses Back and Forward
-    Then one Back restores the default panel, Forward restores the selected panel and focus remains usable even if its former panel closes
+  Scenario: TABS-P2-09 — Return through selected panels using browser history
+    Given selection updates history and Overview is selected at the initial URL without a fragment
+    When the person selects Delivery, selects Returns, then uses Back twice and Forward twice
+    Then Back restores Delivery and then Overview, and Forward restores Delivery and then Returns
+    And focus remains on a usable visible target when a panel closes
 
   Scenario: TABS-P2-10 — The person uses forced colours, narrow width and enlarged text in separate runs
     Given focus and selection can occupy different tabs
@@ -109,7 +110,7 @@ Run each row from its Given state using its When action. Compare with the comple
 | TABS-P2-06 | Supplied Test Case 1 | Automated. Run when an existing panel-focus variant exposes each tab in the Tab sequence. | Focus moves to its named panel outside the tab sequence, tab continues into or after the content and shift+tab from the panel returns to the list. | Browser assertion trace with before and after state. |
 | TABS-P2-07 | CTL-168, PRACTICE-PE-01 | Automated. Run when scripts are blocked or enhancement fails before initialisation. | All headed sections remain visible and each link reaches its destination without tab roles. | Browser assertion trace with before and after state. |
 | TABS-P2-08 | Cosmos direct links | Automated. Run when a URL identifies a panel or a descendant in it. | The matching panel opens before its target is reached, on fresh load an unrelated fragment keeps its own destination and an unmatched target leaves the first panel selected. | Browser assertion trace with before and after state. |
-| TABS-P2-09 | Cosmos history check | Automated. Run when selection updates history and the initial URL has no fragment. | One back restores the default panel, forward restores the selected panel and focus remains usable even if its former panel closes. | Browser assertion trace with before and after state. |
+| TABS-P2-09 | Cosmos history check | Automated. Run when selection updates history and the initial URL has no fragment. | Back restores each previously selected panel, Forward restores each later selection, and focus remains usable if its former panel closes. | Browser assertion trace with before and after state. |
 | TABS-P2-10 | CTL-004, Supplied Test Cases 4 and 5 | Human judgement. Run when focus and selection can occupy different tabs. | Labels remain readable, focus and selection distinguishable and the visible orientation matches the keyboard commands. | Participant or tester observation, task result and supported environment. |
 
 Use the [manual procedures](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/qa/supplied/tabs.md) to assess panel discovery by speech, screen reader browsing, forced colours and layout. Apply panel-focus expectations only to the maintained variant. These are Cosmos or supplied checks. The proposed W3C ACT rules above cover narrower element-level expectations.

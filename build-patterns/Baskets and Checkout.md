@@ -40,9 +40,17 @@ Feature: Baskets and Checkout
 
   @BASKETS-AND-CHECKOUT-04
   Scenario: Payment outcomes are distinguishable
-    Given a sandbox payment flow can return success, decline, timeout or an uncertain result
-    When the tester follows this procedure: Complete payment using keyboard and a supported screen reader, including any external step. Then simulate a decline, timeout or uncertain result and retry through the offered route.
-    Then Payment outcomes are distinguishable. The result provides an appropriate next action and a retry creates no duplicate order or charge.
+    Given a sandbox payment attempt has returned a confirmed decline without a charge
+    When the person reviews the decline and follows the offered retry route
+    Then the decline and next action are clear and the basket remains available
+    And a deliberate retry does not create a duplicate order or charge
+
+  @BASKETS-AND-CHECKOUT-06
+  Scenario: Check an uncertain payment before trying again
+    Given a payment response is lost and the provider outcome is not yet known
+    When the person returns to checkout and asks to check the order
+    Then the pending or unknown outcome and a usable next step are available
+    And the service checks the existing attempt before offering another payment
 
   @BASKETS-AND-CHECKOUT-05
   Scenario: Item actions, summary and focus remain visible
@@ -80,3 +88,5 @@ Edit quantities, review totals, attempt validation failure, return and verify pa
 Use the [manual and ACT procedures](../Baskets%20and%20Checkout.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.
 
 Use the [interrupted checkout journey checks](../qa/journeys/interrupted-checkout.md) to verify recovery across the basket, payment, sign-in and support in a single host flow.
+
+Use BASKETS-AND-CHECKOUT-06 with the interrupted checkout journey checks to verify the displayed state against the sandbox payment record.
