@@ -23,37 +23,37 @@ Feature: Customer Surveys and Feedback
   @CUSTOMER-SURVEYS-AND-FEEDBACK-01
   Scenario: Feedback is reachable without completing the service
     Given representative routes reach success, failure or an exit and can show an optional invitation
-    When the tester follows this procedure: Find feedback after success, from a failure or exit point and before sign-in where relevant. Decline an invitation and continue.
+    When Find feedback after success, from a failure or exit point and before sign-in where relevant. Decline an invitation and continue.
     Then Feedback is reachable without completing the service. Declining leaves the task and its outcomes available.
 
   @CUSTOMER-SURVEYS-AND-FEEDBACK-02
   Scenario: The question, scale, selected value and optional status are clear
     Given a feedback form offers a rating and an optional written response
-    When the tester follows this procedure: Use a screen reader and keyboard to find the form, choose a rating and submit. Repeat with a comment only and then by touch.
+    When Use a screen reader and keyboard to find the form, choose a rating and submit. Repeat with a comment only and then by touch.
     Then The question, scale, selected value and optional status are clear. Either answer can be sent and the result is available in text.
 
   @CUSTOMER-SURVEYS-AND-FEEDBACK-03
   Scenario: Instructions explain what to do
     Given a form can reject an empty response, fail a request and confirm a successful one
-    When the tester follows this procedure: Submit without an answer. Then enter a response, simulate failure, correct or retry, and attempt a second submission after success.
+    When Submit without an answer. Then enter a response, simulate failure, correct or retry, and attempt a second submission after success.
     Then Instructions explain what to do. Failure preserves answers and exposes a retry. Success follows acceptance and repetition does not duplicate it.
 
   @CUSTOMER-SURVEYS-AND-FEEDBACK-04
   Scenario: Questions, labels, controls, visible focus and feedback remain usable
     Given the form has several labelled options and enough content to reflow
-    When the tester follows this procedure: Increase text size to 200%, then separately test reflow at a narrow width. Repeat in forced colours.
+    When Increase text size to 200%, then separately test reflow at a narrow width. Repeat in forced colours.
     Then Questions, labels, controls, visible focus and feedback remain usable.
 
   @CUSTOMER-SURVEYS-AND-FEEDBACK-05
   Scenario: An accessible feedback route remains available
     Given the external feedback tool can be blocked and the service has an independent help route
-    When the tester follows this procedure: Try the real service with scripts blocked or the external survey unavailable. Follow the help or complaints route.
+    When Try the real service with scripts blocked or the external survey unavailable. Follow the help or complaints route.
     Then An accessible feedback route remains available. The service explains which route provides help or a reply.
 
   @CUSTOMER-SURVEYS-AND-FEEDBACK-06
   Scenario: Reports show who was invited and whose experience is missing where that is known
     Given an approved sample records invitation and response channels and task outcomes
-    When the tester follows this procedure: Review invitations and responses from a sample across outcome and channel.
+    When Review invitations and responses from a sample across outcome and channel.
     Then Reports show who was invited and whose experience is missing where that is known. Skips and non-applicable responses stay distinct from ratings.
 ```
 

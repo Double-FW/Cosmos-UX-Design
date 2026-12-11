@@ -23,37 +23,37 @@ Feature: Chatbots
   @CHATBOTS-01
   Scenario: The launcher identifies chat and exposes its state
     Given chat is closed and the page exposes a working chat or support entry
-    When the tester follows this procedure: Start with chat closed. Use Tab and a supported screen reader to find, open, navigate and close chat. In a separate run, block scripts.
+    When Start with chat closed. Use Tab and a supported screen reader to find, open, navigate and close chat. In a separate run, block scripts.
     Then The launcher identifies chat and exposes its state. Focus is usable after closing. Hidden controls are skipped and the alternative support route is available.
 
   @CHATBOTS-02
   Scenario: Enter allows a line break in the textarea and the message is sent only through the intended action
     Given an open chat accepts a multiline draft and may offer a send shortcut
-    When the tester follows this procedure: Type multiple lines and send using the named button. Test any optional keyboard shortcut with input-method composition.
+    When Type multiple lines and send using the named button. Test any optional keyboard shortcut with input-method composition.
     Then Enter allows a line break in the textarea and the message is sent only through the intended action. The composer has a clear name and remains usable.
 
   @CHATBOTS-03
   Scenario: The draft and reading location remain usable
     Given a chat reply can arrive or stream while the person is away from the transcript end
-    When the tester follows this procedure: Send a message, begin a new draft or read earlier messages, then let the reply arrive. Repeat with streamed responses and rapid updates where offered.
+    When Send a message, begin a new draft or read earlier messages, then let the reply arrive. Repeat with streamed responses and rapid updates where offered.
     Then The draft and reading location remain usable. Feedback identifies progress and completion without repeating the transcript or individual tokens. The latest reply and older messages can be reached on demand.
 
   @CHATBOTS-04
   Scenario: Stop prevents further output for the cancelled response
     Given the chat service can hold, cancel or fail a response and retains a draft on reopen
-    When the tester follows this procedure: Stop a pending response, retry after a failed request, and close and reopen with a draft.
+    When Stop a pending response, retry after a failed request, and close and reopen with a draft.
     Then Stop prevents further output for the cancelled response. Partial output is identified if retained. A retry does not duplicate an accepted message, and any draft loss is explained.
 
   @CHATBOTS-05
   Scenario: Chat and its support route stay operable
     Given a chat panel is open and has controls near the touch keyboard or in a modal
-    When the tester follows this procedure: Increase text size, then separately test a narrow viewport, forced colours and the touch keyboard. If the host uses a modal, test focus containment and return.
+    When Increase text size, then separately test a narrow viewport, forced colours and the touch keyboard. If the host uses a modal, test focus containment and return.
     Then Chat and its support route stay operable. The composer and chat panel do not hide focused controls. The modal variant follows the Modal Dialogs checks.
 
   @CHATBOTS-06
   Scenario: The service explains the route and any wait or data transfer
     Given the chatbot has a known unsupported request and an alternative or human transfer route
-    When the tester follows this procedure: Ask a question outside the tool’s scope and follow the human support or alternative route. If handoff is offered, try accepting and declining the transfer.
+    When Ask a question outside the tool’s scope and follow the human support or alternative route. If handoff is offered, try accepting and declining the transfer.
     Then The service explains the route and any wait or data transfer. People can continue safely in either case.
 ```
 

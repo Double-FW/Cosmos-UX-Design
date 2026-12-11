@@ -23,31 +23,31 @@ Feature: Call to Action
   @CALL-TO-ACTION-01
   Scenario: The action is easy to locate and its wording distinguishes it from nearby choices
     Given a view has a primary action with context about its outcome
-    When the tester follows this procedure: Find the main action visually and then through keyboard or screen reader navigation. Read its label and the preceding context.
+    When Find the main action visually and then through keyboard or screen reader navigation. Read its label and the preceding context.
     Then The action is easy to locate and its wording distinguishes it from nearby choices. Conditions, deadlines and consequences needed for a decision are available before activation.
 
   @CALL-TO-ACTION-02
   Scenario: The visible wording is included in the name
     Given the fixture has a destination link and a separate command button
-    When the tester follows this procedure: Inspect the role and accessible name. Use Enter on a link and Enter and Space on a button.
+    When Inspect the role and accessible name. Use Enter on a link and Enter and Space on a button.
     Then The visible wording is included in the name. The role and keys match the behaviour, and activation reaches the stated destination or performs the stated action.
 
   @CALL-TO-ACTION-03
   Scenario: The label, any boundary needed to identify the control and its focus indicator remain visible
     Given the primary action appears near content that can wrap or obscure focus
-    When the tester follows this procedure: Increase text size and test a narrow viewport separately. Turn on forced colours and Tab to the CTA.
+    When Increase text size and test a narrow viewport separately. Turn on forced colours and Tab to the CTA.
     Then The label, any boundary needed to identify the control and its focus indicator remain visible. The action stays in a meaningful order relative to the information it needs.
 
   @CALL-TO-ACTION-04
   Scenario: The target meets the applicable criterion and people can activate it without accidentally selecting a neighbouring control
     Given two nearby actions have measurable pointer areas
-    When the tester follows this procedure: Measure the actual pointer target and, where needed, check adjacent targets against the spacing exception. Try the supported touch and pointer inputs.
+    When Measure the actual pointer target and, where needed, check adjacent targets against the spacing exception. Try the supported touch and pointer inputs.
     Then The target meets the applicable criterion and people can activate it without accidentally selecting a neighbouring control.
 
   @CALL-TO-ACTION-05
   Scenario: The result matches the promise made by the label
     Given a command can succeed and can be ineligible or fail in a controlled run
-    When the tester follows this procedure: Complete an action, then test an ineligible or failed attempt where relevant.
+    When Complete an action, then test an ineligible or failed attempt where relevant.
     Then The result matches the promise made by the label. Failure explains what happened and how to continue.
 ```
 

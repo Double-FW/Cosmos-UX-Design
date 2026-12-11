@@ -23,43 +23,43 @@ Feature: Notifications and Status Messages
   @NOTIFICATIONS-AND-STATUS-MESSAGES-01
   Scenario: The result is announced without moving focus and remains readable while relevant
     Given an ordinary action can succeed after a pending state
-    When the tester follows this procedure: Trigger a routine action. Wait, then find its feedback visually and with a screen reader.
+    When Trigger a routine action. Wait, then find its feedback visually and with a screen reader.
     Then The result is announced without moving focus and remains readable while relevant.
 
   @NOTIFICATIONS-AND-STATUS-MESSAGES-02
   Scenario: Errors are associated with the relevant fields or task
     Given a form can return several field errors and the service can fail a separate request
-    When the tester follows this procedure: Trigger several field errors and a separate failed request. Follow the recovery instructions.
+    When Trigger several field errors and a separate failed request. Follow the recovery instructions.
     Then Errors are associated with the relevant fields or task. The feedback identifies what to correct or how to retry, and the draft remains available.
 
   @NOTIFICATIONS-AND-STATUS-MESSAGES-03
   Scenario: The update leaves the current task usable
     Given a signed-in person can receive an unread item while using another page
-    When the tester follows this procedure: Receive a background update while working elsewhere. Open Notifications with the keyboard and read the entries.
+    When Receive a background update while working elsewhere. Open Notifications with the keyboard and read the entries.
     Then The update leaves the current task usable. The centre has a clear name and the relevant entry has understandable content and actions.
 
   @NOTIFICATIONS-AND-STATUS-MESSAGES-04
   Scenario: Read state and counts agree
     Given the notification centre has an unread item and can be emptied or fail to load
-    When the tester follows this procedure: Mark an entry as read, clear an entry if supported, then reopen the centre. Test the empty and failed-loading states.
+    When Mark an entry as read, clear an entry if supported, then reopen the centre. Test the empty and failed-loading states.
     Then Read state and counts agree. A read entry remains available according to the retention policy. Clearing leaves a logical focus position and failure has a recovery path.
 
   @NOTIFICATIONS-AND-STATUS-MESSAGES-05
   Scenario: The modal identifies the decision, keeps the background inactive and can be dismissed
     Given an urgent feedback variant opens a modal with documented actions
-    When the tester follows this procedure: Test any modal used for urgent feedback. Open it, read its choices and dismiss it with the keyboard.
+    When Test any modal used for urgent feedback. Open it, read its choices and dismiss it with the keyboard.
     Then The modal identifies the decision, keeps the background inactive and can be dismissed. Focus returns to the opener or the next logical place.
 
   @NOTIFICATIONS-AND-STATUS-MESSAGES-06
   Scenario: The same information can still be found
     Given the host uses a temporary toast alongside any persistent source of information
-    When the tester follows this procedure: Review any remaining toast while magnified and with a screen reader. Let it disappear.
+    When Review any remaining toast while magnified and with a screen reader. Let it disappear.
     Then The same information can still be found. Any action or material condition is available in a persistent place.
 
   @NOTIFICATIONS-AND-STATUS-MESSAGES-07
   Scenario: The report adds one unread entry
     Given a background task can finish and the unread entry can be marked read or rejected
-    When the tester follows this procedure: Follow the worked example from a background completion to marking the notice as read. Repeat with scripts blocked and simulate a failed read update separately.
+    When Follow the worked example from a background completion to marking the notice as read. Repeat with scripts blocked and simulate a failed read update separately.
     Then The report adds one unread entry. With scripts blocked, the updated count and entry are available on the next page load. The centre opens from a working link. A successful read update decreases the count without removing the report entry. A failed update leaves the count and read state consistent and gives the person a way to retry.
 ```
 
