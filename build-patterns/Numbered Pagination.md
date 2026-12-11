@@ -48,9 +48,13 @@ Feature: Numbered Pagination
 
   @PAGINATION-04
   Scenario: Use restored history
-    Given an in-place enhancement updates the URL and the user has read from two results pages
-    When the person activates Back and Forward
-    Then the expected result scope and page return with the documented focus or reading position
+    Given the person has navigated from results page 1 to page 2 and then page 3 with a query and filter applied
+    And the in-place enhancement updates browser history
+    When the person activates Back
+    Then page 2 returns with the same query and filter
+    And focus or reading position follows the host's documented history restoration behaviour
+    When the person activates Forward
+    Then page 3 returns with the same query and filter and a usable reading position
 
   @PAGINATION-05
   Scenario: Recover from a failed request

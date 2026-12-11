@@ -32,15 +32,22 @@ Feature: Combobox
 
   @COMBOBOX-01
   Scenario: Enter a value using suggestions
-    Given an editable combobox has matching listbox options and no active option
-    When the person types a query, moves through results with the Arrow keys and presses Enter
-    Then the active option stays visible and identifiable, the chosen value is entered and the popup closes
+    Given an editable combobox has focus, matching listbox options and no active option
+    When the person presses Down Arrow
+    Then the first option becomes active and visible while focus remains on the input
+    And the input identifies the active option through aria-activedescendant
+    When the person presses Enter
+    Then the active option's value appears in the input and the popup closes
+    And focus remains on the input and aria-expanded is false
 
   @COMBOBOX-02
   Scenario: Keep typed text on dismissal
-    Given a free-text combobox contains typed text and has a highlighted suggestion
-    When the person presses Escape and Tabs to the next field, then submits in a separate run
-    Then the popup closes, no different value is selected and the typed value can be submitted
+    Given a free-text combobox contains typed text, has focus and shows an active suggestion
+    When the person presses Escape
+    Then the popup closes without replacing the typed text
+    And the input no longer identifies an active option
+    When the person presses Tab
+    Then focus reaches the next form control and the typed value remains available for submission
 
   @COMBOBOX-03
   Scenario: Use either input route
