@@ -21,10 +21,12 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Video Controls
 
   @VIDEO-CONTROLS-01
-  Scenario: Native controls remain usable when media loads
-    Given a video has native baseline controls and the host can simulate a missing media source
-    When Block scripts and reload. Repeat with an enhancement failure. Simulate an unavailable media source.
-    Then Native controls remain usable when media loads. A media error is clear and any supplied alternative stays reachable. Uninitialised controls do not appear.
+  Scenario: Use the player without enhancement
+    Given a video has native baseline controls and custom enhancement may fail
+    When the person opens the page with scripts blocked or the enhancement fails
+    Then native controls remain usable if the media loads and uninitialised custom controls are not shown
+    When the media source is unavailable
+    Then the error is clear and any supplied alternative remains reachable
 
   @VIDEO-CONTROLS-02
   Scenario: Play/Pause comes first and Mute/Unmute comes next where present
@@ -37,16 +39,19 @@ Feature: Video Controls
     And the person can continue out of the player using the keyboard.
 
   @VIDEO-CONTROLS-03
-  Scenario: On/off controls for available services are easy to find
-    Given the fixture provides captions and either an audio-description track or a described version
-    When Enable and disable captions and audio description. Check alternate tracks or the described version if provided.
-    Then On/off controls for available services are easy to find. The selected state agrees with what is shown or heard. Captions are legible, synchronised and clear of the controls.
+  Scenario: Choose available caption and description services
+    Given a video offers captions and either audio description or a described version
+    When the person turns an available service on or off
+    Then its control is easy to find and its selected state agrees with what is shown or heard
+    And captions remain legible, synchronised and clear of the controls
 
   @VIDEO-CONTROLS-04
-  Scenario: The video moves to the requested position within the available range
-    Given a seekable clip has known start, midpoint and duration
-    When Seek by keyboard, touch and pointer. With a screen reader, check the value before and after seeking, and listen during normal playback.
-    Then The video moves to the requested position within the available range. Visible and accessible elapsed time and duration agree. Continuous playback does not create repeated live announcements.
+  Scenario: Seek to a position
+    Given a seekable clip has a known start, midpoint and duration
+    When the person seeks using keyboard, touch or pointer
+    Then the video moves to the requested position within its available range
+    And the visible and accessible elapsed time and duration agree
+    And ordinary playback does not repeatedly announce the changing time
 
   @VIDEO-CONTROLS-05
   Scenario: Controls can be revealed without hover
@@ -73,10 +78,11 @@ Feature: Video Controls
     Then The default is one play-through. Each opted-in mode behaves as labelled. Pausing cancels any pending start. The next item waits for activation after opt-out, and focus remains usable throughout.
 
   @VIDEO-CONTROLS-09
-  Scenario: Feedback is perceivable, controls reflect the actual state and the available recovery action is clear
-    Given the fixture can hold a playback request in a buffering state and then fail it
-    When Interrupt playback or seek with buffering, then simulate a playback failure.
-    Then Feedback is perceivable, controls reflect the actual state and the available recovery action is clear.
+  Scenario: Respond to buffering or playback failure
+    Given playback or seeking can be delayed by buffering and a request can fail
+    When the interruption occurs
+    Then feedback is perceivable and the controls reflect the actual playback state
+    And the available recovery action is clear
 ```
 
 ## Retrieval pack

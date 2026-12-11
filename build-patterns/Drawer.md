@@ -21,10 +21,12 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Drawer
 
   @DRAWER-01
-  Scenario: The opener identifies the task and any disclosure state matches visibility
-    Given a closed drawer has a named opener and the variant under test is identified
-    When the tester follows this procedure: Starting closed, find and activate the opener with Enter, Space and touch in separate runs. Inspect the accessibility tree before and after opening.
-    Then The opener identifies the task and any disclosure state matches visibility. Closed controls are absent from the tab order and reading order. Opening exposes the drawer name or visible heading.
+  Scenario: Open a named drawer
+    Given a drawer is closed and its opener identifies the task
+    When the person activates the opener with keyboard or touch
+    Then the drawer opens and its name or visible heading is available
+    And any disclosure state reflects the open drawer
+    And while closed, its controls are absent from keyboard and screen reader navigation
 
   @DRAWER-02
   Scenario: Focus follows the documented order
@@ -35,34 +37,44 @@ Feature: Drawer
     And the person can continue to the page action without focused controls being obscured
 
   @DRAWER-03
-  Scenario: Focus starts at a useful place in the named dialog
-    Given a modal drawer has a meaningful initial target and the page behind it has an action
-    When the tester follows this procedure: For a modal drawer, open it and check initial focus and announcement. Tab and Shift+Tab through the drawer. Attempt to use the underlying page with a screen reader and pointer.
-    Then Focus starts at a useful place in the named dialog. Page content is inactive across input methods.
+  Scenario: Use a modal drawer
+    Given a closed modal drawer has a meaningful initial focus target and the underlying page has an action
+    When the person opens the drawer
+    Then the named dialog opens and focus moves to its useful starting point
+    When the person tabs or shift-tabs through the drawer
+    Then focus stays inside and the underlying page is inactive to keyboard, pointer and screen reader interaction
 
   @DRAWER-04
-  Scenario: Dismissal is available without a gesture or backdrop click
-    Given the drawer can reopen after closing and the modal fixture can remove its opener
-    When the tester follows this procedure: Close via the visible control. For a modal drawer, repeat with Escape and check the result when the opener is removed. For a custom non-modal drawer, test any additional dismissal it offers.
-    Then Dismissal is available without a gesture or backdrop click. Focus returns to an appropriate visible target when the focused content is removed.
+  Scenario: Dismiss a drawer and restore focus
+    Given a drawer is open and focus is inside it
+    When the person uses the visible Close control
+    Then the drawer closes without requiring a gesture or backdrop click
+    And focus returns to the opener or another logical visible control if the opener is gone
+    When the open drawer is modal and the person presses Escape
+    Then it closes and focus returns to an appropriate visible target
 
   @DRAWER-05
-  Scenario: Each action has the stated effect
+  Scenario: Apply or cancel drawer edits
     Given an editing drawer has unsaved changes and offers Apply and Cancel
-    When the tester follows this procedure: If the drawer edits information, try Apply, Cancel and any other dismissal separately with unsaved changes.
-    Then Each action has the stated effect. No dismissal unexpectedly applies or loses changes.
+    When the person activates Apply
+    Then the stated changes are applied
+    When the person makes another change and activates Cancel or another dismissal
+    Then dismissal does not unexpectedly apply or lose changes and any retention or discard choice is clear
 
   @DRAWER-06
-  Scenario: Drawer content and controls remain reachable
-    Given an open drawer contains enough content to scroll to a final action
-    When the tester follows this procedure: Increase text size, then separately test reflow at a width equivalent to 320 CSS pixels for vertically scrolling content. Scroll to the last action with the keyboard and cross any layout breakpoint with the drawer open.
-    Then Drawer content and controls remain reachable. Fixed content does not obscure focus. The layout preserves entered information and uses the correct focus and page-availability rules.
+  Scenario: Reach drawer actions after resizing
+    Given an open drawer contains entered information and enough content to scroll to a final action
+    When the person enlarges text, narrows the viewport or crosses a layout breakpoint
+    Then the entered information remains available and the final action is reachable by keyboard
+    And fixed content does not obscure focus and the resulting variant follows its focus and page-availability rules
 
   @DRAWER-07
-  Scenario: Boundaries and focus remain identifiable, the drawer works without non-essential motion, and a usable baseline remains
-    Given a drawer has a working baseline route and uses state cues in the enhanced view
-    When the tester follows this procedure: Repeat with forced colours and reduced motion, then block scripts and reload.
-    Then Boundaries and focus remain identifiable, the drawer works without non-essential motion, and a usable baseline remains.
+  Scenario: Use the drawer with display preferences or without enhancement
+    Given a drawer has a working baseline route and visible state cues
+    When the person uses it in forced colours or with reduced motion
+    Then boundaries and focus remain identifiable and non-essential motion is not needed
+    When scripts or enhancement are unavailable
+    Then the task remains reachable through the baseline route
 ```
 
 ## Retrieval pack

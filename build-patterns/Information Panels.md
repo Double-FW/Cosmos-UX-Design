@@ -21,10 +21,11 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Information Panels
 
   @INFORMATION-PANELS-01
-  Scenario: The trigger is named and collapsed initially
-    Given a non-modal information panel is closed and its trigger is in the page order
-    When Start with the enhanced panel closed. Tab to the trigger, listen to its name and state, then open with Enter and Space in separate runs.
-    Then The trigger is named and collapsed initially. Opening exposes its expanded state, moves focus to Close and makes the group name and content available.
+  Scenario: Open an information panel
+    Given a non-modal information panel is closed and its named trigger is in page order
+    When the person tabs to the trigger and presses Enter or Space
+    Then the panel opens and the trigger exposes its expanded state
+    And focus moves to Close and the panel name and content are available
 
   @INFORMATION-PANELS-02
   Scenario: The panel is hidden, its contents leave tab and reading order, and focus is on the opener
@@ -39,10 +40,13 @@ Feature: Information Panels
     Then the panel closes without moving focus away from the usable page control.
 
   @INFORMATION-PANELS-03
-  Scenario: Focus can leave the panel and the page remains operable
-    Given the open panel has a last focusable control and the page offers an unrelated control and plain content
-    When Open the panel, Tab past its last control, then repeat by clicking an unrelated control. Also try clicking outside on plain content.
-    Then Focus can leave the panel and the page remains operable. Dismissal preserves a new focus destination or restores focus to the opener if the click leaves no usable target.
+  Scenario: Leave a non-modal panel
+    Given an information panel is open and the page has another usable control
+    When the person tabs beyond the panel or clicks the other control
+    Then focus can leave the panel and the rest of the page remains operable
+    And dismissal preserves the new focus destination
+    When an outside click dismisses the panel without leaving a usable focus target
+    Then focus returns to the opener
 
   @INFORMATION-PANELS-04
   Scenario: The panel and all controls remain visible and usable
@@ -57,10 +61,11 @@ Feature: Information Panels
     Then It dismisses only in the intended cases; focus remains usable, and dismissal does not interrupt or lose the user's task.
 
   @INFORMATION-PANELS-06
-  Scenario: The supplementary content or its working destination is available, and enhancement controls do not appear in an unusable state
-    Given the supplementary information is available through a baseline route
-    When Block scripts and reload.
-    Then The supplementary content or its working destination is available, and enhancement controls do not appear in an unusable state.
+  Scenario: Reach supplementary information without scripts
+    Given supplementary information has a baseline route
+    When the person opens the page with scripts blocked
+    Then the information or its working destination remains available
+    And enhancement controls that cannot work are not shown as usable
 ```
 
 ## Retrieval pack
@@ -83,5 +88,7 @@ Test configured dismissal, reading order, normal page access and return only whe
 - `INFORMATION-PANELS-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Information%20Panels.md#L128)
 - `INFORMATION-PANELS-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Information%20Panels.md#L129)
 - `INFORMATION-PANELS-06` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Information%20Panels.md#L130)
+
+- `INFORMATION-PANELS-07` · With outside-click dismissal enabled, move focus to another usable page control and dismiss the open panel. Check that focus remains on that control.
 
 Use the [manual and ACT procedures](../Information%20Panels.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

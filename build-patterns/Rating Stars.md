@@ -21,22 +21,26 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Rating Stars
 
   @RATING-STARS-01
-  Scenario: The current score and maximum are understandable in text
+  Scenario: Read a rating or an unrated item
     Given a read-only scale includes a fractional rating and an unrated item
-    When Read a published rating with a screen reader and compare it with the graphic. Include a fractional rating and an unrated item.
-    Then The current score and maximum are understandable in text. Decorative stars add no speech, and an unrated item does not appear to have received a low score.
+    When the person reads each item visually or with a screen reader
+    Then the rating and maximum are understandable in text and decorative stars add no extra speech
+    And the unrated item is distinguishable from an item with a low score
 
   @RATING-STARS-02
-  Scenario: The question, scale, focused option and checked state are available
+  Scenario: Choose a rating by keyboard
     Given an interactive rating uses a named native radio group
-    When Tab into the group, move with the arrow keys, select with Space and Tab onward. Read the group with a screen reader.
-    Then The question, scale, focused option and checked state are available. Focus stays visible. Selection can change before submission and Tab can leave the group.
+    When the person tabs into the group and moves between options with the arrow keys
+    Then the question, scale, focused option and checked state are available and focus is visible
+    When the person selects or changes a value and presses Tab
+    Then the chosen value remains selected and focus can leave the group
 
   @RATING-STARS-03
-  Scenario: Each option is independently operable and its target meets the documented size
-    Given an interactive group offers adjacent ratings with visible labels
-    When Use a pointer or touch to select adjacent values. Measure the clickable labels.
-    Then Each option is independently operable and its target meets the documented size.
+  Scenario: Choose an adjacent rating by touch or pointer
+    Given an interactive group offers adjacent rating options with visible labels
+    When the person selects one value and then an adjacent value by touch or pointer
+    Then each option can be selected independently without accidentally choosing its neighbour
+    And each target meets the size documented in the guide
 
   @RATING-STARS-04
   Scenario: The selected value stays identifiable throughout
@@ -45,10 +49,13 @@ Feature: Rating Stars
     Then The selected value stays identifiable throughout. The focus indicator identifies the focused control separately, without depending on colour alone.
 
   @RATING-STARS-05
-  Scenario: The display stays readable and the form remains usable
-    Given a baseline rating form can submit or validate without enhancement
-    When Block scripts, then test with CSS disabled separately. Submit no rating, then select and submit a value.
-    Then The display stays readable and the form remains usable. For the required example, a missing value can be corrected. The submitted value and confirmation agree.
+  Scenario: Submit or correct a rating without enhancement
+    Given a required baseline rating form can submit and validate without scripts
+    When the person submits it without choosing a rating
+    Then the error identifies the missing value and the form remains available for correction
+    When the person selects a rating and submits again
+    Then the form can be submitted and the confirmation agrees with the selected value
+    And the display and form also remain usable when CSS is unavailable
 
   @RATING-STARS-06
   Scenario: Labels stay legible, groups can wrap and reading, visual and focus order remain meaningful

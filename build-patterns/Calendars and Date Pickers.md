@@ -21,16 +21,19 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Calendars and Date Pickers
 
   @CALENDARS-AND-DATE-PICKERS-01
-  Scenario: The format and parts are clear
-    Given a date field accepts direct entry and its fixture defines the date format and valid range
-    When Enter a known date directly, then try an incomplete date, 31 April and a valid leap day in a permitted year.
-    Then The format and parts are clear. Impossible and incomplete dates get specific errors. Valid dates are retained and the error can be corrected without re-entry.
+  Scenario: Enter and correct a date
+    Given a date field explains its expected format and permitted range
+    When the person types an incomplete date or an impossible date such as 31 April
+    Then feedback identifies the problem and how to correct it without discarding the entered value
+    When the person enters a valid leap day in a permitted year
+    Then the date is retained and can be submitted
 
   @CALENDARS-AND-DATE-PICKERS-02
-  Scenario: The input name, format and chosen value are understandable
-    Given the host offers text entry and an optional picker in at least two supported locales
-    When On supported desktop and mobile browsers, use a screen reader to enter a date and operate any picker. Repeat with another supported locale.
-    Then The input name, format and chosen value are understandable. The submitted date matches the intended day even when the displayed format changes.
+  Scenario: Enter a date in a supported locale
+    Given the host offers direct date entry and an optional picker in supported locales
+    When the person enters or selects a date using a supported browser and screen reader
+    Then the input name, expected format and chosen value are understandable
+    And the submitted date matches the intended day when the displayed format changes
 
   @CALENDARS-AND-DATE-PICKERS-03
   Scenario: Focus starts in a useful place, day and month states are available, and focus returns predictably
@@ -41,22 +44,27 @@ Feature: Calendars and Date Pickers
     Then the dialog closes, the accepted field value remains unchanged and focus returns to the calendar opener.
 
   @CALENDARS-AND-DATE-PICKERS-04
-  Scenario: Availability agrees across routes
-    Given typed entry and calendar selection share availability data that can change before confirmation
-    When Try an unavailable date through both the picker and direct entry or list. Then make a selected date unavailable before confirmation.
-    Then Availability agrees across routes. The service explains the change, preserves other valid entries and offers another choice.
+  Scenario: Recover when a date becomes unavailable
+    Given direct entry and the calendar use the same availability rules
+    When the person tries an unavailable date through either route
+    Then the service identifies that the date is unavailable and offers another choice
+    When an already selected date becomes unavailable before confirmation
+    Then the change is explained and other valid entries are preserved
 
   @CALENDARS-AND-DATE-PICKERS-05
-  Scenario: The result follows the stated range rules
-    Given a date-range variant defines permitted endpoints and whether a same-day range is allowed
-    When Where a range is supported, test the same day, reversed endpoints and boundary dates.
-    Then The result follows the stated range rules. Errors identify the affected field or combination and offer a correction.
+  Scenario: Correct an invalid date range
+    Given a date-range task states its permitted endpoints and whether a same-day range is allowed
+    When the person enters a same-day, reversed or boundary range
+    Then the service applies the stated rules
+    And an invalid range identifies the affected field or combination and explains how to correct it
 
   @CALENDARS-AND-DATE-PICKERS-06
-  Scenario: Dates, controls and states stay distinguishable
-    Given the date task has a usable baseline entry route and an enhanced calendar
-    When Enlarge text, then separately test a narrow viewport, forced colours and blocked scripts.
-    Then Dates, controls and states stay distinguishable. A usable route to enter or find dates remains available without the custom calendar.
+  Scenario: Enter a date without the enhanced calendar
+    Given the date task has a baseline entry route and an enhanced calendar
+    When the person uses the task at enlarged text, narrow width or in forced colours
+    Then dates, controls and states remain distinguishable
+    When scripts are blocked
+    Then a usable route to enter or find dates remains available
 ```
 
 ## Retrieval pack

@@ -63,9 +63,11 @@ Feature: Combobox
 
   @COMBOBOX-05
   Scenario: Recover from stale or unavailable suggestions
-    Given the test service can delay one query, return another first and fail a third
-    When the person changes the query and tries the fallback after a failed response
-    Then only choices for the current query can be accepted and the fallback remains usable
+    Given a suggestion service can delay a response and offers a fallback when it fails
+    When the person changes the query before the earlier response arrives
+    Then only suggestions for the current query can be accepted
+    When the current suggestion request fails
+    Then the person can use the fallback while their typed input remains available
 ```
 
 ## Retrieval pack
