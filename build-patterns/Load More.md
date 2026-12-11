@@ -23,37 +23,37 @@ Feature: Load More
   @LOAD-MORE-01
   Scenario: The URLs load the expected results and retain the query, filters and sort
     Given a paged fallback provides links through the first, middle and final results
-    When the tester follows this procedure: Block scripts and follow the pagination links with the keyboard. Check the first, intermediate and final page where available.
+    When Block scripts and follow the pagination links with the keyboard. Check the first, intermediate and final page where available.
     Then The URLs load the expected results and retain the query, filters and sort. The current page is identifiable. Unavailable links are absent and the skip link can reach the main content.
 
   @LOAD-MORE-02
   Scenario: The loading message is visible and available to assistive technology
     Given a focused Load more button can request another batch and the response can be delayed
-    When the tester follows this procedure: Activate Load more with the keyboard. Delay the response and try activating it again.
+    When Activate Load more with the keyboard. Delay the response and try activating it again.
     Then The loading message is visible and available to assistive technology. The first batch remains usable and only one request appends the next batch.
 
   @LOAD-MORE-03
   Scenario: The new results follow the earlier ones
     Given a batch is pending after the person activates Load more
-    When the tester follows this procedure: Let the request complete, read forward from the marker and press Tab. Repeat by moving focus away from the button while a request is pending.
+    When Let the request complete, read forward from the marker and press Tab. Repeat by moving focus away from the button while a request is pending.
     Then The new results follow the earlier ones. Focus moves to the range marker when the keyboard user is still waiting on the button. If focus has moved, it stays at its new destination and the range is announced separately.
 
   @LOAD-MORE-04
   Scenario: Earlier results remain available after failure
     Given the results fixture can fail a batch request and replace its query when filters or sorting change
-    When the tester follows this procedure: Force a failed response, then retry or follow the fallback link. If filters or sort are available, change them while a request is pending.
+    When Force a failed response, then retry or follow the fallback link. If filters or sort are available, change them while a request is pending.
     Then Earlier results remain available after failure. Retry loads the intended batch once. An earlier response cannot add results to a newer selection.
 
   @LOAD-MORE-05
   Scenario: The interface communicates that there are no more results
     Given the service can return its final batch or an empty batch
-    When the tester follows this procedure: Load the final batch. Repeat with a response that returns no further items.
+    When Load the final batch. Repeat with a response that returns no further items.
     Then The interface communicates that there are no more results. Focus remains usable and the person can reach content after the results.
 
   @LOAD-MORE-06
   Scenario: Pagination and feedback remain usable
     Given the page uses a pending state and can add a batch at a narrow width
-    When the tester follows this procedure: Narrow the viewport and repeat at increased zoom. Test loading with reduced motion enabled.
+    When Narrow the viewport and repeat at increased zoom. Test loading with reduced motion enabled.
     Then Pagination and feedback remain usable. Visible text communicates progress even when animation is reduced.
 ```
 

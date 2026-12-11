@@ -27,10 +27,10 @@ Feature: Breadcrumbs
     Then The breadcrumbs list is contained within a `nav` HTML element.
 
   @BREADCRUMBS-02
-  Scenario: The containing `nav` HTML element has the HTML attribute of `aria-label="breadcrumb"` with a reasonable value (not necessarily "br
+  Scenario: Identify the breadcrumb navigation
     Given a page has several navigation landmarks including its breadcrumb trail
     When the person inspects the navigation name
-    Then The containing `nav` HTML element has the HTML attribute of `aria-label="breadcrumb"` with a reasonable value (not necessarily "breadcrumb").
+    Then the breadcrumb navigation has an accessible name that distinguishes it from the other navigation landmarks.
 
   @BREADCRUMBS-03
   Scenario: The breadcrumb items are implemented as list items in an `ol` or `ul` HTML element

@@ -23,37 +23,37 @@ Feature: Mega Menu
   @MEGA-MENU-01
   Scenario: The trigger exposes its expanded state and shows a visible cue
     Given at least two named top-level disclosure panels are closed
-    When the tester follows this procedure: Tab to each trigger and use Enter and Space in separate runs. Open a second panel after the first.
+    When Tab to each trigger and use Enter and Space in separate runs. Open a second panel after the first.
     Then The trigger exposes its expanded state and shows a visible cue. Only one panel stays open. Open links follow their trigger and closed links leave the tab order and accessibility tree.
 
   @MEGA-MENU-02
   Scenario: The open panel closes in both cases
     Given one panel is open and the navigation has another independently focusable control
-    When the tester follows this procedure: Press Escape from a link inside the open panel. Then reopen the panel, move focus to a different navigation control without activating it and press Escape again.
+    When Press Escape from a link inside the open panel. Then reopen the panel, move focus to a different navigation control without activating it and press Escape again.
     Then The open panel closes in both cases. Focus returns to the opener in the first case and stays on the other control in the second.
 
   @MEGA-MENU-03
   Scenario: The panel closes
     Given the open menu is beside a focusable page control and plain content
-    When the tester follows this procedure: Tab or Shift+Tab out of the navigation. Repeat with an outside click on a focusable control and on plain content.
+    When Tab or Shift+Tab out of the navigation. Repeat with an outside click on a focusable control and on plain content.
     Then The panel closes. A new focus destination stays usable. If closing would hide the focused link, focus returns to the opener.
 
   @MEGA-MENU-04
   Scenario: The sequence remains predictable and every group label and link stays readable and reachable when the groups stack
     Given a panel presents several visual columns of navigation links
-    When the tester follows this procedure: For a multi-column panel, compare the visual, reading and focus sequences. Repeat at a narrow width and with increased text size and zoom.
+    When For a multi-column panel, compare the visual, reading and focus sequences. Repeat at a narrow width and with increased text size and zoom.
     Then The sequence remains predictable and every group label and link stays readable and reachable when the groups stack.
 
   @MEGA-MENU-05
   Scenario: The open state, panel boundary and focus indicator are distinguishable
     Given the enhanced navigation has two panels with visible state and focus cues
-    When the tester follows this procedure: Enable forced colours and operate both panels with the keyboard.
+    When Enable forced colours and operate both panels with the keyboard.
     Then The open state, panel boundary and focus indicator are distinguishable.
 
   @MEGA-MENU-06
   Scenario: With scripts blocked, the group labels and all destinations are available
     Given top-level destinations and panel links have working baseline routes
-    When the tester follows this procedure: Block scripts and reload. In a separate run, restore scripts and disable CSS.
+    When Block scripts and reload. In a separate run, restore scripts and disable CSS.
     Then With scripts blocked, the group labels and all destinations are available. With CSS disabled, the triggers still operate and the screen reader can identify their states.
 ```
 

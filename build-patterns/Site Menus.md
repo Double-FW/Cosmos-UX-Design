@@ -23,43 +23,43 @@ Feature: Site Menus
   @SITE-MENUS-01
   Scenario: The site navigation has a distinct name and the child links are nested under the correct parent
     Given multiple navigation landmarks include a site menu with grouped links
-    When the tester follows this procedure: Use a screen reader to list the navigation landmarks and browse the site menu’s lists.
+    When Use a screen reader to list the navigation landmarks and browse the site menu’s lists.
     Then The site navigation has a distinct name and the child links are nested under the correct parent. The parent link and submenu button have distinct purposes.
 
   @SITE-MENUS-02
   Scenario: Focus stays on the button on opening
     Given an enhanced submenu is collapsed and an item follows its links in the page order
-    When the tester follows this procedure: Start with a collapsed submenu. Open with Enter and then Space in separate runs. Tab through its links and onward.
+    When Start with a collapsed submenu. Open with Enter and then Space in separate runs. Tab through its links and onward.
     Then Focus stays on the button on opening. The state changes and the first child link is next. Focus continues through the menu and into the page.
 
   @SITE-MENUS-03
   Scenario: Focus returns to the controlling button after Escape
     Given a submenu is open and one child link has focus
-    When the tester follows this procedure: From a child link, press Escape. Reopen and close with the button.
+    When From a child link, press Escape. Reopen and close with the button.
     Then Focus returns to the controlling button after Escape. Closing updates the state and removes the links from keyboard and screen reader navigation.
 
   @SITE-MENUS-04
   Scenario: The current destination is indicated visually and programmatically
     Given a representative route can open from each of the top and child levels
-    When the tester follows this procedure: Load a page linked inside a submenu, then load a top-level destination.
+    When Load a page linked inside a submenu, then load a top-level destination.
     Then The current destination is indicated visually and programmatically. Its containing submenu starts open when applicable. A parent link does not take the child’s current-page state.
 
   @SITE-MENUS-05
   Scenario: The menu remains operable
     Given a responsive fixture has an optional whole-menu disclosure and initially visible links
-    When the tester follows this procedure: At a narrow width, test the whole-menu button if provided. Change width or zoom while a menu link has focus.
+    When At a narrow width, test the whole-menu button if provided. Change width or zoom while a menu link has focus.
     Then The menu remains operable. Focus stays on a visible target or moves to the control that can reveal it. Visual order matches tab order.
 
   @SITE-MENUS-06
   Scenario: Current page, keyboard focus and expanded state are distinguishable
     Given the menu shows a current link and an adjacent expandable submenu
-    When the tester follows this procedure: Enable forced colours and tab from the current link to another link and a submenu button.
+    When Enable forced colours and tab from the current link to another link and a submenu button.
     Then Current page, keyboard focus and expanded state are distinguishable.
 
   @SITE-MENUS-07
   Scenario: With scripts blocked, the destination links work and disclosure buttons remain hidden
     Given the site exposes primary and nested destinations in its baseline markup
-    When the tester follows this procedure: Block scripts and reload. In a separate run, restore scripts and disable CSS.
+    When Block scripts and reload. In a separate run, restore scripts and disable CSS.
     Then With scripts blocked, the destination links work and disclosure buttons remain hidden. With CSS disabled, the nesting and disclosure behaviour remain available.
 ```
 
