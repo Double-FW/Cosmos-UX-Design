@@ -23,31 +23,31 @@ Feature: Expandable Content Previews
   @EXPANDABLE-CONTENT-PREVIEWS-01
   Scenario: The hidden content is skipped in both reading and tab order
     Given a collapsed preview ends in a visible link and contains additional hidden links
-    When the tester follows this procedure: Start collapsed. Read through the preview with a screen reader. Tab from the final visible link.
+    When Start collapsed. Read through the preview with a screen reader. Tab from the final visible link.
     Then The hidden content is skipped in both reading and tab order. Focus reaches the expansion button, whose name and collapsed state identify what can be opened.
 
   @EXPANDABLE-CONTENT-PREVIEWS-02
   Scenario: Focus moves to the visible continuation marker immediately before the revealed content
     Given a collapsed preview has a defined continuation target immediately after its visible content
-    When the tester follows this procedure: Activate the expansion button. Read forward from the focus target, then press Tab.
+    When Activate the expansion button. Read forward from the focus target, then press Tab.
     Then Focus moves to the visible continuation marker immediately before the revealed content. Reading continues at the boundary and Tab reaches the next link or control.
 
   @EXPANDABLE-CONTENT-PREVIEWS-03
   Scenario: Focus stays on the control
     Given a preview is expanded and its Collapse control is reachable
-    When the tester follows this procedure: Reach the collapse control and activate it.
+    When Reach the collapse control and activate it.
     Then Focus stays on the control. Its name and state reflect the collapsed preview. The remainder leaves visual, reading and focus order.
 
   @EXPANDABLE-CONTENT-PREVIEWS-04
   Scenario: No text or controls are partly hidden
     Given a responsive preview can change its visible cutoff near a focusable link
-    When the tester follows this procedure: Increase text size, then test a narrow viewport separately. If the boundary adapts, resize while a link near it has focus.
+    When Increase text size, then test a narrow viewport separately. If the boundary adapts, resize while a link near it has focus.
     Then No text or controls are partly hidden. Resizing leaves focus on usable content. The button, boundary and continuation focus indicator remain clear in forced colours.
 
   @EXPANDABLE-CONTENT-PREVIEWS-05
   Scenario: With scripts blocked the full content is readable
     Given the baseline exposes the full content or a working onward route
-    When the tester follows this procedure: Block scripts and reload. Then enable scripts and disable CSS in a separate run.
+    When Block scripts and reload. Then enable scripts and disable CSS in a separate run.
     Then With scripts blocked the full content is readable. With CSS disabled, the working control and reading order remain available.
 ```
 
