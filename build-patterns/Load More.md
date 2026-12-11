@@ -35,8 +35,16 @@ Feature: Load More
   @LOAD-MORE-03
   Scenario: The new results follow the earlier ones
     Given a batch is pending after the person activates Load more
-    When Let the request complete, read forward from the marker and press Tab. Repeat by moving focus away from the button while a request is pending.
-    Then The new results follow the earlier ones. Focus moves to the range marker when the keyboard user is still waiting on the button. If focus has moved, it stays at its new destination and the range is announced separately.
+    When the request completes while keyboard focus remains on Load more
+    Then the new results follow the earlier ones and focus moves to the range marker
+    And reading forward from the marker reaches the new results and Tab reaches the next available action
+
+  @LOAD-MORE-07
+  Scenario: Preserve focus when the person moves on during loading
+    Given a batch is pending and the person has moved focus from Load more to another control
+    When the request completes
+    Then focus stays on the person's chosen control
+    And the new result range is announced without interrupting the current action.
 
   @LOAD-MORE-04
   Scenario: Earlier results remain available after failure
