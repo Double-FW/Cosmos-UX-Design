@@ -23,8 +23,11 @@ Feature: Search
   @SEARCH-01
   Scenario: Focus enters the search field
     Given a site-wide inline search panel is closed and its opener is in the header
-    When Start with site-wide search closed. Tab to its opener and activate it. Tab to Close and activate it.
-    Then Focus enters the search field. Closing returns focus to the opener without submitting. Hidden controls and links are skipped.
+    When the person activates the opener using Enter
+    Then the search panel opens and focus moves to the search field
+    When the person activates Close
+    Then the panel closes without submitting and focus returns to the opener
+    And hidden controls and suggestions are skipped in keyboard navigation.
 
   @SEARCH-02
   Scenario: The two search scopes are distinct

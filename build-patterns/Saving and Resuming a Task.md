@@ -35,8 +35,15 @@ Feature: Saving and Resuming a Task
   @SAVING-AND-RESUMING-A-TASK-03
   Scenario: A valid draft reopens in context after sign-in
     Given an expired session has a return route and the fixture can return a valid or unavailable draft
-    When Start from an expired session, follow the return route and sign in again. In a separate run use an expired or unavailable draft.
-    Then A valid draft reopens in context after sign-in. An unavailable draft gets a clear explanation and a route to recover, start again or get help where available.
+    When the person follows the return route and signs in again
+    Then a valid draft reopens in context with its retained answers and next action available
+
+  @SAVING-AND-RESUMING-A-TASK-06
+  Scenario: Explain an unavailable draft after sign-in
+    Given the session has expired and the saved draft is unavailable
+    When the person follows the return route and signs in again
+    Then the service explains that the draft is unavailable
+    And offers an applicable route to recover, start again or get help.
 
   @SAVING-AND-RESUMING-A-TASK-04
   Scenario: Other valid work survives
