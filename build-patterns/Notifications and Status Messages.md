@@ -23,8 +23,10 @@ Feature: Notifications and Status Messages
   @NOTIFICATIONS-AND-STATUS-MESSAGES-01
   Scenario: The result is announced without moving focus and remains readable while relevant
     Given an ordinary action can succeed after a pending state
-    When Trigger a routine action. Wait, then find its feedback visually and with a screen reader.
-    Then The result is announced without moving focus and remains readable while relevant.
+    When the person activates Save and the service confirms success
+    Then a visible confirmation says that the change was saved
+    And the update is available to assistive technology without moving focus
+    And the confirmation remains available to read while relevant.
 
   @NOTIFICATIONS-AND-STATUS-MESSAGES-02
   Scenario: Errors are associated with the relevant fields or task

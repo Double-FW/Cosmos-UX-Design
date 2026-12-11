@@ -35,8 +35,12 @@ Feature: Filter and Sort
   @FILTER-AND-SORT-03
   Scenario: Focus stays on the trigger when it opens
     Given a narrow layout places some filter links behind a closed More filters control
-    When At a narrow width, Tab to More filters and open it. Tab through the revealed links, then close the list.
-    Then Focus stays on the trigger when it opens. The first revealed link follows it. Each visible choice is reachable once. Hidden links are skipped after closing.
+    When the person focuses More filters and activates it
+    Then the control exposes its expanded state and focus remains on the control
+    When the person presses Tab
+    Then focus reaches the first revealed filter link
+    When the person returns to More filters and closes it
+    Then the control exposes its collapsed state and the hidden links are skipped by Tab.
 
   @FILTER-AND-SORT-04
   Scenario: The focused link stays usable, the current choice remains identifiable and the overflow control stays visible
