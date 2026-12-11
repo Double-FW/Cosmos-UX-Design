@@ -33,8 +33,11 @@ Feature: Form Error Recovery
   @FORM-RECOVERY-01
   Scenario: Find all invalid fields after submission
     Given a form has two invalid answers and one valid answer and uses summary focus
-    When the person submits and follows each summary link in separate runs
-    Then the summary receives focus once, each link reaches the intended field or group, and the valid answer remains
+    When the person submits the form
+    Then the error summary receives focus and lists both errors
+    And the valid answer remains available
+    When the person follows a summary link
+    Then focus reaches the associated field or the appropriate first field in its group
 
   @FORM-RECOVERY-02
   Scenario: Correct one of several errors

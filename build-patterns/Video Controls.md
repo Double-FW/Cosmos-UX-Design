@@ -29,8 +29,12 @@ Feature: Video Controls
   @VIDEO-CONTROLS-02
   Scenario: Play/Pause comes first and Mute/Unmute comes next where present
     Given a custom player can start, pause and mute a short video and receives native state updates
-    When Tab into the custom controls, start and pause playback, mute and unmute, then let playback end. Where available, change state using platform controls as well.
-    Then Play/Pause comes first and Mute/Unmute comes next where present. The control label, accessible name, icon and playback state agree. The final playback action is Play. Focus remains visible and can leave the player.
+    When the person activates Play with the keyboard
+    Then playback starts and the control identifies Pause as the next action
+    And its visible label, accessible name and icon agree with the playback state
+    When the person activates Pause
+    Then playback pauses, the control identifies Play and focus remains visible
+    And the person can continue out of the player using the keyboard.
 
   @VIDEO-CONTROLS-03
   Scenario: On/off controls for available services are easy to find

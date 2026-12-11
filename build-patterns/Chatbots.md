@@ -41,8 +41,23 @@ Feature: Chatbots
   @CHATBOTS-04
   Scenario: Stop prevents further output for the cancelled response
     Given the chat service can hold, cancel or fail a response and retains a draft on reopen
-    When Stop a pending response, retry after a failed request, and close and reopen with a draft.
-    Then Stop prevents further output for the cancelled response. Partial output is identified if retained. A retry does not duplicate an accepted message, and any draft loss is explained.
+    When the person activates Stop while the response is pending
+    Then no further output is added to that response
+    And any retained partial response is identified as incomplete
+
+  @CHATBOTS-07
+  Scenario: Retry a failed response without duplicating the message
+    Given the person's message was accepted but the response failed
+    When the person activates Retry
+    Then the service retries the response without posting a duplicate message
+    And the resulting progress, completion or failure is available to review.
+
+  @CHATBOTS-08
+  Scenario: Return to a draft after closing chat
+    Given a person has an unsent draft in an open chat
+    When they close and reopen chat
+    Then the draft remains available for editing if retained
+    And if the draft was not retained, the interface explains the loss.
 
   @CHATBOTS-05
   Scenario: Chat and its support route stay operable
