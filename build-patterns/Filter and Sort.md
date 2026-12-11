@@ -23,37 +23,37 @@ Feature: Filter and Sort
   @FILTER-AND-SORT-01
   Scenario: Only the intended criteria change
     Given a submitted query has at least two sort orders and a filter with matching items
-    When the tester follows this procedure: Start from a results URL with a query. Apply a filter, change the sort order and then change the filter again.
+    When Start from a results URL with a query. Apply a filter, change the sort order and then change the filter again.
     Then Only the intended criteria change. The results, current indicators and URL agree for navigation-based controls. The other choices and search query remain in effect.
 
   @FILTER-AND-SORT-02
   Scenario: Labels and selection states are available
     Given the filter form offers a native radio group or checkboxes
-    When the tester follows this procedure: In a form, change a radio or checkbox with the keyboard, then apply the choices.
+    When In a form, change a radio or checkbox with the keyboard, then apply the choices.
     Then Labels and selection states are available. Where applying opens a new view, the explicit Apply action initiates navigation.
 
   @FILTER-AND-SORT-03
   Scenario: Focus stays on the trigger when it opens
     Given a narrow layout places some filter links behind a closed More filters control
-    When the tester follows this procedure: At a narrow width, Tab to More filters and open it. Tab through the revealed links, then close the list.
+    When At a narrow width, Tab to More filters and open it. Tab through the revealed links, then close the list.
     Then Focus stays on the trigger when it opens. The first revealed link follows it. Each visible choice is reachable once. Hidden links are skipped after closing.
 
   @FILTER-AND-SORT-04
   Scenario: The focused link stays usable, the current choice remains identifiable and the overflow control stays visible
     Given a horizontal or wrapping filter-link row has both a current item and a focused link
-    When the tester follows this procedure: Increase text size, then narrow the viewport while a filter link has focus. Check the current selection and repeat with forced colours.
+    When Increase text size, then narrow the viewport while a filter link has focus. Check the current selection and repeat with forced colours.
     Then The focused link stays usable, the current choice remains identifiable and the overflow control stays visible.
 
   @FILTER-AND-SORT-05
   Scenario: Every choice in the baseline can still be reached and applied
     Given the service offers working baseline filter and sort routes
-    When the tester follows this procedure: Block scripts and reload, then apply a filter and sort.
+    When Block scripts and reload, then apply a filter and sort.
     Then Every choice in the baseline can still be reached and applied. A horizontal baseline brings focused links into view.
 
   @FILTER-AND-SORT-06
   Scenario: The results state is clear, any waiting message is available where needed, and the person can revise or clear the choices
     Given an applied filter can produce zero results and an in-place update can be delayed
-    When the tester follows this procedure: Apply a filter that produces no matches. Where results update in place, repeat with a screen reader and a slow response.
+    When Apply a filter that produces no matches. Where results update in place, repeat with a screen reader and a slow response.
     Then The results state is clear, any waiting message is available where needed, and the person can revise or clear the choices. In-place updates leave focus usable.
 ```
 
