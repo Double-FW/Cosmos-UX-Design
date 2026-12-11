@@ -21,22 +21,31 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Chatbots
 
   @CHATBOTS-01
-  Scenario: The launcher identifies chat and exposes its state
-    Given chat is closed and the page exposes a working chat or support entry
-    When Start with chat closed. Use Tab and a supported screen reader to find, open, navigate and close chat. In a separate run, block scripts.
-    Then The launcher identifies chat and exposes its state. Focus is usable after closing. Hidden controls are skipped and the alternative support route is available.
+  Scenario: Open and close chat
+    Given chat is closed and the page provides a named chat launcher
+    When the person finds and activates the launcher
+    Then chat opens with a usable focus position and the launcher exposes its state
+    When the person closes chat
+    Then focus returns to the opener or a useful replacement if closing would hide it
+    And hidden chat controls leave keyboard navigation
+    And an alternative support route is available when chat or scripts are unavailable
 
   @CHATBOTS-02
-  Scenario: Enter allows a line break in the textarea and the message is sent only through the intended action
-    Given an open chat accepts a multiline draft and may offer a send shortcut
-    When Type multiple lines and send using the named button. Test any optional keyboard shortcut with input-method composition.
-    Then Enter allows a line break in the textarea and the message is sent only through the intended action. The composer has a clear name and remains usable.
+  Scenario: Compose a multiline message
+    Given an open chat has a named multiline composer and a Send button
+    When the person types a line and presses Enter
+    Then a line break is inserted without sending the message
+    When the person activates Send
+    Then the message is sent and the composer remains usable
+    And any optional send shortcut does not interrupt input-method composition
 
   @CHATBOTS-03
-  Scenario: The draft and reading location remain usable
-    Given a chat reply can arrive or stream while the person is away from the transcript end
-    When Send a message, begin a new draft or read earlier messages, then let the reply arrive. Repeat with streamed responses and rapid updates where offered.
-    Then The draft and reading location remain usable. Feedback identifies progress and completion without repeating the transcript or individual tokens. The latest reply and older messages can be reached on demand.
+  Scenario: Receive a reply while working elsewhere in chat
+    Given a reply may arrive or stream while the person reads earlier messages or writes a new draft
+    When the reply arrives
+    Then the draft and reading position remain usable
+    And progress and completion are communicated without repeating the transcript or announcing individual tokens
+    And the person can choose to reach the latest reply and earlier messages
 
   @CHATBOTS-04
   Scenario: Stop prevents further output for the cancelled response
@@ -66,10 +75,12 @@ Feature: Chatbots
     Then Chat and its support route stay operable. The composer and chat panel do not hide focused controls. The modal variant follows the Modal Dialogs checks.
 
   @CHATBOTS-06
-  Scenario: The service explains the route and any wait or data transfer
-    Given the chatbot has a known unsupported request and an alternative or human transfer route
-    When Ask a question outside the tool’s scope and follow the human support or alternative route. If handoff is offered, try accepting and declining the transfer.
-    Then The service explains the route and any wait or data transfer. People can continue safely in either case.
+  Scenario: Take or decline a support handoff
+    Given the chatbot cannot handle a request and offers an alternative or human support route
+    When the person asks for help outside its scope
+    Then the service explains the available route, any wait and any proposed transfer of information
+    When the person accepts or declines a proposed handoff
+    Then the appropriate next step is clear and the person can continue safely
 ```
 
 ## Retrieval pack
@@ -98,5 +109,8 @@ Send, stream, interrupt, retry and hand off and test focus, ordered transcript a
 - `CHATBOTS-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Chatbots.md#L197)
 - `CHATBOTS-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Chatbots.md#L198)
 - `CHATBOTS-06` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Chatbots.md#L199)
+
+- `CHATBOTS-07` · In a controlled fixture, fail an accepted message's response and retry. Check the transcript for duplicate messages and review the retry outcome.
+- `CHATBOTS-08` · Enter an unsent draft, close and reopen chat. Check the draft or the explanation when it is not retained.
 
 Use the [manual and ACT procedures](../Chatbots.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

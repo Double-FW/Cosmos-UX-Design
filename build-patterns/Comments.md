@@ -21,34 +21,52 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Comments
 
   @COMMENTS-01
-  Scenario: The discussion has a clear name
-    Given a discussion contains a heading, sorting controls and a thread with replies
-    When Read the discussion heading, sort control and list with a screen reader. Navigate by headings and list items, including replies.
-    Then The discussion has a clear name. The total’s scope is understandable. Individual comments are distinguishable and replies are nested with their parent.
+  Scenario: Navigate a discussion and its replies
+    Given a discussion contains a heading, sorting control and comments with replies
+    When the person navigates by headings and list items
+    Then the discussion has a clear name and the scope of its total is understandable
+    And individual comments are distinguishable and replies are nested with their parent
 
   @COMMENTS-02
-  Scenario: The intended comment is available and keyboard navigation can continue from it
-    Given a published comment has a stable permalink and the page offers a contribution route
-    When Activate a comment permalink with the keyboard, open the copied URL directly, then try ‘Leave a comment’ after the stream.
-    Then The intended comment is available and keyboard navigation can continue from it. The link at the end takes the reader to the available comment field or sign-in control.
+  Scenario: Return to a comment from its link
+    Given a published comment has a stable permalink and a contribution route
+    When the person follows its link or opens the copied URL directly
+    Then the intended comment is available and keyboard navigation can continue from it
+    When the person follows Leave a comment after the stream
+    Then they reach the available comment field or sign-in control
 
   @COMMENTS-03
-  Scenario: The limit, remaining count and recovery instructions are available
-    Given the comment form has a known length limit and can simulate failure and moderation
-    When Submit an empty comment, edit a draft near its limit and simulate a failed submission. Then try successful public posting and moderation where supported.
-    Then The limit, remaining count and recovery instructions are available. Failed submissions retain the draft. Successful submissions clear it and communicate the actual outcome without losing focus. The public list and total reflect published comments.
+  Scenario: Submit a comment and recover from failure
+    Given a comment form has a stated length limit and supports public posting or moderation
+    When the person submits an empty comment
+    Then validation explains what to correct
+    When the person edits a draft near the limit and submits it
+    Then the limit and remaining count are available
+    When validation or the submission fails
+    Then recovery instructions are available and the draft is retained
+    When the service accepts a submission
+    Then the draft clears and feedback distinguishes a public comment from one awaiting moderation
+    And focus remains usable and the public list and total reflect published comments
 
   @COMMENTS-04
-  Scenario: The labelled field receives focus and identifies its parent
-    Given a published comment has its own Reply control and the service accepts a response
-    When Open Reply on a specific comment, cancel, then reopen it and submit a reply.
-    Then The labelled field receives focus and identifies its parent. Cancelling returns focus to Reply. A published reply appears under the correct parent.
+  Scenario: Reply to the intended comment
+    Given a published comment has its own Reply control
+    When the person activates Reply
+    Then focus moves to the labelled reply field and the form identifies the parent comment
+    When the person cancels
+    Then focus returns to that Reply control
+    When the person reopens the form and submits an accepted reply
+    Then the published reply appears under the correct parent
 
   @COMMENTS-05
-  Scenario: The selection and displayed order agree after success
-    Given two sort orders produce known thread sequences and a loading response can fail
-    When Change the sort order with the keyboard. Repeat with a slow or failed response.
-    Then The selection and displayed order agree after success. Replies stay with their parents. Focus stays on a usable control and any wait or failure is communicated.
+  Scenario: Sort a discussion and recover if loading fails
+    Given a discussion offers two sort orders and retains replies under their parent comments
+    When the person chooses another order
+    Then focus remains on a usable control and any wait is communicated
+    When the new order loads
+    Then the selection and displayed order agree and replies remain with their parents
+    When loading fails
+    Then the failure and a recovery route are communicated
 
   @COMMENTS-06
   Scenario: Reaction labels stay stable, pressed states and totals agree, and selected states are visible without colour

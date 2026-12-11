@@ -21,16 +21,21 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Saving and Resuming a Task
 
   @SAVING-AND-RESUMING-A-TASK-01
-  Scenario: The save confirmation reflects the storage outcome
+  Scenario: Save and return to the right task
     Given a draft has editable answers and offers Save and leave
-    When Enter several answers, select ‘Save and leave’, then return through the advertised route. Where cross-device access is supported, repeat on another device.
-    Then The save confirmation reflects the storage outcome. The right task, valid answers and next action are available through each advertised route.
+    When the person enters answers, chooses Save and leave and the service confirms storage
+    Then the confirmation reflects the actual storage outcome
+    When the person returns through an advertised route, including another device if supported
+    Then the right task, retained valid answers and next action are available
 
   @SAVING-AND-RESUMING-A-TASK-02
-  Scenario: While the save is pending or has failed, the interface does not claim success or leave unexpectedly
-    Given the save service can delay or fail while answers remain editable
-    When Delay or fail a save, try leaving, then retry. Separately, trigger several autosaves while editing with a screen reader.
-    Then While the save is pending or has failed, the interface does not claim success or leave unexpectedly. Retained input is usable for retry. Autosave does not move focus or trigger repeated announcements.
+  Scenario: Recover from a delayed or failed save
+    Given a draft has editable answers and its save can be delayed or fail
+    When the person requests Save and leave
+    Then the interface does not claim success or leave unexpectedly while the save is pending or has failed
+    And retained input remains usable for retry
+    When autosave runs while the person continues editing
+    Then focus does not move and repeated announcements do not interrupt the task
 
   @SAVING-AND-RESUMING-A-TASK-03
   Scenario: A valid draft reopens in context after sign-in
@@ -46,10 +51,12 @@ Feature: Saving and Resuming a Task
     And offers an applicable route to recover, start again or get help.
 
   @SAVING-AND-RESUMING-A-TASK-04
-  Scenario: Other valid work survives
-    Given a saved draft contains a choice that can become unavailable and can be edited from two sessions
-    When Resume with an unavailable choice, then repeat after changing the same draft in a second tab or device.
-    Then Other valid work survives. The invalid choice has a clear correction route, and conflicting updates do not silently replace newer work.
+  Scenario: Recover an unavailable choice or conflicting draft
+    Given a saved draft contains valid work and a choice that can become unavailable
+    When the person resumes after that choice becomes unavailable
+    Then the other valid work remains and a correction route is clear
+    When the same draft has conflicting updates from another session
+    Then newer work is not silently replaced
 
   @SAVING-AND-RESUMING-A-TASK-05
   Scenario: Record whether they recognise the task, understand what was retained or changed and can resume or recover
@@ -84,5 +91,7 @@ Save, abandon, reload, reauthenticate and resume after changes and verify restor
 - `SAVING-AND-RESUMING-A-TASK-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Saving%20and%20Resuming%20a%20Task.md#L90)
 - `SAVING-AND-RESUMING-A-TASK-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Saving%20and%20Resuming%20a%20Task.md#L91)
 - `SAVING-AND-RESUMING-A-TASK-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Saving%20and%20Resuming%20a%20Task.md#L92)
+
+- `SAVING-AND-RESUMING-A-TASK-06` · Expire the session and make the saved draft unavailable in a controlled fixture. Sign in through the return route and check the explanation and available recovery, restart or support route.
 
 Use the [manual and ACT procedures](../Saving%20and%20Resuming%20a%20Task.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

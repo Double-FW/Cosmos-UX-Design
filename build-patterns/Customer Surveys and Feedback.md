@@ -21,22 +21,29 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Customer Surveys and Feedback
 
   @CUSTOMER-SURVEYS-AND-FEEDBACK-01
-  Scenario: Feedback is reachable without completing the service
-    Given representative routes reach success, failure or an exit and can show an optional invitation
-    When Find feedback after success, from a failure or exit point and before sign-in where relevant. Decline an invitation and continue.
-    Then Feedback is reachable without completing the service. Declining leaves the task and its outcomes available.
+  Scenario: Offer feedback without blocking the task
+    Given the service offers optional feedback after success and from a failure or exit point
+    When the person finds feedback before completing the task or declines an invitation
+    Then the feedback route is reachable without completing the service
+    And declining leaves the task and its outcomes available
 
   @CUSTOMER-SURVEYS-AND-FEEDBACK-02
-  Scenario: The question, scale, selected value and optional status are clear
+  Scenario: Send a rating or comment
     Given a feedback form offers a rating and an optional written response
-    When Use a screen reader and keyboard to find the form, choose a rating and submit. Repeat with a comment only and then by touch.
-    Then The question, scale, selected value and optional status are clear. Either answer can be sent and the result is available in text.
+    When the person finds the form and chooses a rating using keyboard, screen reader or touch
+    Then the question, scale, chosen value and optional status are clear
+    When the person submits a rating or a comment on its own
+    Then the answer can be sent and the result is available in text
 
   @CUSTOMER-SURVEYS-AND-FEEDBACK-03
-  Scenario: Instructions explain what to do
-    Given a form can reject an empty response, fail a request and confirm a successful one
-    When Submit without an answer. Then enter a response, simulate failure, correct or retry, and attempt a second submission after success.
-    Then Instructions explain what to do. Failure preserves answers and exposes a retry. Success follows acceptance and repetition does not duplicate it.
+  Scenario: Recover from a failed feedback submission
+    Given a feedback form can reject an empty answer and a submission request can fail
+    When the person submits without an answer
+    Then instructions explain what to do
+    When the person enters a response and the request fails
+    Then their answer remains available and the interface offers a retry
+    When the service accepts the response
+    Then the interface confirms receipt and a repeated action does not create a duplicate submission
 
   @CUSTOMER-SURVEYS-AND-FEEDBACK-04
   Scenario: Questions, labels, controls, visible focus and feedback remain usable
@@ -45,10 +52,11 @@ Feature: Customer Surveys and Feedback
     Then Questions, labels, controls, visible focus and feedback remain usable.
 
   @CUSTOMER-SURVEYS-AND-FEEDBACK-05
-  Scenario: An accessible feedback route remains available
-    Given the external feedback tool can be blocked and the service has an independent help route
-    When Try the real service with scripts blocked or the external survey unavailable. Follow the help or complaints route.
-    Then An accessible feedback route remains available. The service explains which route provides help or a reply.
+  Scenario: Find another feedback route
+    Given an external survey is unavailable or scripts are blocked
+    When the person follows the service's help or complaints route
+    Then an accessible route for feedback remains available
+    And the service explains which route provides help or a reply
 
   @CUSTOMER-SURVEYS-AND-FEEDBACK-06
   Scenario: Reports show who was invited and whose experience is missing where that is known

@@ -21,22 +21,25 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 Feature: Support, Escalation and Handoffs
 
   @SUPPORT-ESCALATION-AND-HANDOFFS-01
-  Scenario: An accessible route can handle the same problem
-    Given a representative task fails and its normal support channel can be unavailable
-    When Start from a failed task and try to reach support with the available keyboard and screen reader routes. Repeat with the usual channel unavailable.
-    Then An accessible route can handle the same problem. The person can find any requirements and know what to expect.
+  Scenario: Find help when a task or channel fails
+    Given a person's task has failed and the usual support channel is unavailable
+    When the person looks for support using the available keyboard or screen reader route
+    Then an accessible alternative can handle the same problem
+    And its requirements and what to expect are clear
 
   @SUPPORT-ESCALATION-AND-HANDOFFS-02
-  Scenario: The person knows who owns the next step and can use an existing reference
-    Given a support request can pass between two teams or channels with an existing reference
-    When Follow a request across a team or channel transfer.
-    Then The person knows who owns the next step and can use an existing reference. Relevant information carries forward where appropriate.
+  Scenario: Follow a request across a handoff
+    Given a support request has an existing reference and needs another team or channel
+    When the request is transferred
+    Then the person can tell who owns the next step and can use the existing reference
+    And relevant information is carried forward where appropriate
 
   @SUPPORT-ESCALATION-AND-HANDOFFS-03
-  Scenario: The original request remains available
-    Given the transfer can fail or exceed the stated response time
-    When Simulate a failed transfer or no response within the stated time. Follow the retry or escalation route.
-    Then The original request remains available. The person can tell who to contact and can continue without starting the original task again.
+  Scenario: Recover from a failed or delayed handoff
+    Given a support request has been handed off and has a stated response time
+    When the transfer fails or no response arrives within that time
+    Then the original request remains available and the person can find a retry or escalation route
+    And they can continue without starting the original task again
 ```
 
 ## Retrieval pack
