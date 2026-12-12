@@ -15,7 +15,9 @@ description: "Specify and verify the Badge pattern in the host interface."
 
 Build Badge to show a status, category or count alongside the item it describes. Use a badge to help people identify a status, category or count at a glance. Place it with the item it describes so the relationship also makes sense when someone reads the page with a screen reader. Use a link or button when the person needs to act, such as applying a filter.
 
-Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [QA matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/testing-matrix/Design%20Patterns.md#L31) to select additional checks.
+Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Badge matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Badge
@@ -83,7 +85,7 @@ Feature: Badge
 - [Markup](../Badge.md#markup) — which structure and relationships does the variant need?
 - [Layout](../Badge.md#layout) — which visual states and reading order need to survive display changes?
 - [Behaviour](../Badge.md#behaviour) — which transitions apply to this host?
-- [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Badge.md#reference-implementation) — inspect dependencies and starting state when translating the example.
+- [Original example (historical)](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Badge.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Badge.md#sources) — check the scope of each technical claim.
 
 ## Verification and acceptance
@@ -92,13 +94,13 @@ Apply live announcement checks only to user-relevant changes that need feedback.
 
 Inspect badge meaning and association by colour, text and accessibility tree and test announcements only if it changes and matters. Automated checks can collect Badge text and owning item association. For agent-assisted review retain before and after observations. Human judgement: Can the person tell what the badge describes and whether action is needed?
 
-- `BADGE-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Badge.md#L129)
-- `BADGE-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Badge.md#L130)
-- `BADGE-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Badge.md#L131)
-- `BADGE-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Badge.md#L132)
-- `BADGE-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Badge.md#L133)
-- `BADGE-06` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Badge.md#L134)
-- `BADGE-07` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Badge.md#L135)
-- `BADGE-08` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Badge.md#L136)
+- `BADGE-01` · [Guide procedure and expected result](../Badge.md#badge-01)
+- `BADGE-02` · [Guide procedure and expected result](../Badge.md#badge-02)
+- `BADGE-03` · [Guide procedure and expected result](../Badge.md#badge-03)
+- `BADGE-04` · [Guide procedure and expected result](../Badge.md#badge-04)
+- `BADGE-05` · [Guide procedure and expected result](../Badge.md#badge-05)
+- `BADGE-06` · [Guide procedure and expected result](../Badge.md#badge-06)
+- `BADGE-07` · [Guide procedure and expected result](../Badge.md#badge-07)
+- `BADGE-08` · [Guide procedure and expected result](../Badge.md#badge-08)
 
 Use the [manual and ACT procedures](../Badge.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

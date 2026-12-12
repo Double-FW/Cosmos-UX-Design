@@ -13,9 +13,9 @@ description: "Specify and verify Form Error Recovery in the host interface."
 
 ## Standalone build prompt
 
-Use this pattern after an unsuccessful form submission. Help people find what needs attention, return to the affected fields, correct their answers and try again. Treat a temporary service failure separately from an invalid answer. Use [Forms](../Forms.md) and [HTML Form Elements](../HTML%20Form%20Elements.md) for individual controls.
+Use this pattern after an unsuccessful form submission. Help people find what needs attention, return to the affected fields, correct their answers and try again. Treat a temporary service failure separately from an invalid answer. Use [Forms](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Forms.md) and [HTML Form Elements](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/HTML%20Form%20Elements.md) for individual controls.
 
-Confirm the relevant variants, host constraints, browsers, input modes and supported assistive technology. Fill in the [Component Semantics Contract](../Component%20Semantics%20Contract.md#contract-template) for each variant and attach evidence from the rendered interface.
+Confirm the relevant variants, host constraints, browsers, input modes and supported assistive technology. Fill in the [Component Semantics Contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template) for each variant and attach evidence from the rendered interface.
 
 Give the error summary a heading and list the errors as links to the controls or the appropriate first field in a group. Match the wording beside the field and in the summary. Keep field hints available and associate the inline error with the input. Only set `aria-invalid="true"` while the field is invalid.
 
@@ -26,6 +26,8 @@ On an unsuccessful submit, show all detected errors the person can act on and ta
 Preserve valid answers and editable invalid values where appropriate. Where a field must be entered again, explain it. When an error has been resolved, remove its invalid state and error association and keep the summary consistent. Retain unrelated errors and hints.
 
 On a service failure, explain whether the submission was accepted or still pending, keep recoverable inputs and offer a usable retry or support route. Confirm successful resubmission with a clear outcome.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Form Error Recovery

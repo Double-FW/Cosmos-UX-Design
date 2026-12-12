@@ -15,7 +15,9 @@ description: "Specify and verify the Cards pattern in the host interface."
 
 Build Cards to group related content and actions into items people can browse. Use cards when people need to scan a collection and preview, play, save or share an item without leaving the page. Put each card’s headline first in the reading order so people navigating by headings or using a screen reader can identify the item before they encounter its contents. Use Promotional Cards when the main purpose is to link to featured content elsewhere.
 
-Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [QA matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/testing-matrix/Design%20Patterns.md#L15) to select additional checks.
+Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Cards matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Cards
@@ -75,7 +77,7 @@ Feature: Cards
 - [Markup](../Cards.md#markup) — which structure and relationships does the variant need?
 - [Layout](../Cards.md#layout) — which visual states and reading order need to survive display changes?
 - [Behaviour](../Cards.md#behaviour) — which transitions apply to this host?
-- [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Cards.md#reference-implementation) — inspect dependencies and starting state when translating the example.
+- [Original example (historical)](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Cards.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Cards.md#sources) — check the scope of each technical claim.
 
 ### Variant and interaction decisions
@@ -88,13 +90,13 @@ Use the supplied headline-first check on the applicable card variant. Review the
 
 Inspect reading order and heading and traverse primary and secondary controls through each variant. Automated checks can collect Heading order and link destinations. For agent-assisted review retain before and after observations. Human judgement: Can the person distinguish the card’s destination from other actions?
 
-- `CARDS-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Cards.md#L108)
-- `CARDS-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Cards.md#L109)
-- `CARDS-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Cards.md#L110)
-- `CARDS-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Cards.md#L114)
-- `CARDS-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Cards.md#L115)
-- `CARDS-06` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Cards.md#L116)
-- `CARDS-07` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Cards.md#L117)
-- `CARDS-08` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Cards.md#L118)
+- `CARDS-01` · [Guide procedure and expected result](../Cards.md#cards-01)
+- `CARDS-02` · [Guide procedure and expected result](../Cards.md#cards-02)
+- `CARDS-03` · [Guide procedure and expected result](../Cards.md#cards-03)
+- `CARDS-04` · [Guide procedure and expected result](../Cards.md#cards-04)
+- `CARDS-05` · [Guide procedure and expected result](../Cards.md#cards-05)
+- `CARDS-06` · [Guide procedure and expected result](../Cards.md#cards-06)
+- `CARDS-07` · [Guide procedure and expected result](../Cards.md#cards-07)
+- `CARDS-08` · [Guide procedure and expected result](../Cards.md#cards-08)
 
 Use the [manual and ACT procedures](../Cards.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

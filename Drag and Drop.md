@@ -91,12 +91,12 @@ Use a list with at least three items, plus an empty destination if items can mov
 
 | Method and action | Expected result |
 | --- | --- |
-| Move one item twice using a mouse click, then repeat on touch using taps. Compare with dragging if offered. | Every movement, destination and position is available without dragging. Each route leaves the same result. |
-| Tab to the item’s move control. Use Enter, then Space on a separate run. Move to each boundary and attempt another move. | Focus stays on a useful control. Unavailable actions are exposed and do nothing. Visual and reading order agree after each move. |
-| Use a supported screen reader to find a move control, move the item and navigate the resulting list. Move to an empty group where supported. | The item, action, destination and position are understandable. One concise result is announced where needed. The new order remains available to read. |
-| Start a drag and release outside a valid destination. Repeat with any keyboard pickup and cancel controls. Simulate a failed save where applicable. | An abandoned move leaves the accepted order intact. An unsuccessful save explains the outcome and the recovery route. |
-| Enlarge text, then test narrow width and forced colours separately. Block scripts in another run. | Move actions and focus remain visible. The content stays available and essential editing has a working fallback. |
-| For file upload, choose a file without dropping it. Repeat with an invalid file and remove it. | The chooser reaches the same outcome as dropping. File restrictions, errors and removal are usable without a gesture. |
+| <span id="drag-and-drop-01"></span> Move one item twice using a mouse click, then repeat on touch using taps. Compare with dragging if offered. | Every movement, destination and position is available without dragging. Each route leaves the same result. |
+| <span id="drag-and-drop-02"></span> Tab to the item’s move control. Use Enter, then Space on a separate run. Move to each boundary and attempt another move. | Focus stays on a useful control. Unavailable actions are exposed and do nothing. Visual and reading order agree after each move. |
+| <span id="drag-and-drop-03"></span> Use a supported screen reader to find a move control, move the item and navigate the resulting list. Move to an empty group where supported. | The item, action, destination and position are understandable. One concise result is announced where needed. The new order remains available to read. |
+| <span id="drag-and-drop-04"></span> Start a drag and release outside a valid destination. Repeat with any keyboard pickup and cancel controls. Simulate a failed save where applicable. | An abandoned move leaves the accepted order intact. An unsuccessful save explains the outcome and the recovery route. |
+| <span id="drag-and-drop-05"></span> Enlarge text, then test narrow width and forced colours separately. Block scripts in another run. | Move actions and focus remain visible. The content stays available and essential editing has a working fallback. |
+| <span id="drag-and-drop-06"></span> For file upload, choose a file without dropping it. Repeat with an invalid file and remove it. | The chooser reaches the same outcome as dropping. File restrictions, errors and removal are usable without a gesture. |
 
 ### Related W3C ACT rules
 

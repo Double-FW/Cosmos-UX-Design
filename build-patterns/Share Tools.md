@@ -15,7 +15,9 @@ description: "Specify and verify the Share Tools pattern in the host interface."
 
 Build Share Tools to let people share a page or copy its link. Help people pass on a page using a service they choose or by copying its link. A long row of sharing controls can slow someone navigating by keyboard, and an icon alone can be hard to identify. Keep the options easy to find and easy to bypass. A selectable page link is enough if people only need the address.
 
-Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [QA matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/testing-matrix/Design%20Patterns.md#L36) to select additional checks.
+Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Share Tools matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Share Tools
@@ -79,7 +81,7 @@ Feature: Share Tools
 - [Markup](../Share%20Tools.md#markup) — which structure and relationships does the variant need?
 - [Layout](../Share%20Tools.md#layout) — which visual states and reading order need to survive display changes?
 - [Behaviour](../Share%20Tools.md#behaviour) — which transitions apply to this host?
-- [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Share%20Tools.md#reference-implementation) — inspect dependencies and starting state when translating the example.
+- [Original example (historical)](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Share%20Tools.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Share%20Tools.md#sources) — check the scope of each technical claim.
 
 ### Variant and interaction decisions
@@ -94,12 +96,12 @@ Run clipboard assertions only for the copy enhancement and exercise the ordinary
 
 Test share and copy paths including cancelled sharing and blocked clipboard. Automated checks can collect Copied value and simulated clipboard rejection. For agent-assisted review retain before and after observations. Human judgement: Can the person distinguish share destinations and confirm the intended link was copied?
 
-- `SHARE-TOOLS-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Share%20Tools.md#L95)
-- `SHARE-TOOLS-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Share%20Tools.md#L96)
-- `SHARE-TOOLS-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Share%20Tools.md#L97)
-- `SHARE-TOOLS-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Share%20Tools.md#L98)
-- `SHARE-TOOLS-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Share%20Tools.md#L99)
-- `SHARE-TOOLS-06` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Share%20Tools.md#L100)
-- `SHARE-TOOLS-07` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Share%20Tools.md#L101)
+- `SHARE-TOOLS-01` · [Guide procedure and expected result](../Share%20Tools.md#share-tools-01)
+- `SHARE-TOOLS-02` · [Guide procedure and expected result](../Share%20Tools.md#share-tools-02)
+- `SHARE-TOOLS-03` · [Guide procedure and expected result](../Share%20Tools.md#share-tools-03)
+- `SHARE-TOOLS-04` · [Guide procedure and expected result](../Share%20Tools.md#share-tools-04)
+- `SHARE-TOOLS-05` · [Guide procedure and expected result](../Share%20Tools.md#share-tools-05)
+- `SHARE-TOOLS-06` · [Guide procedure and expected result](../Share%20Tools.md#share-tools-06)
+- `SHARE-TOOLS-07` · [Guide procedure and expected result](../Share%20Tools.md#share-tools-07)
 
 Use the [manual and ACT procedures](../Share%20Tools.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

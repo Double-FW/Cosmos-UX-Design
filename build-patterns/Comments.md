@@ -15,7 +15,9 @@ description: "Specify and verify the Comments pattern in the host interface."
 
 Build Comments to help people read, navigate and contribute to a discussion. Help people find the discussion, follow replies and post their own contribution. Repeated headings can make comments hard to distinguish in a screen reader’s headings list. Replacing a sorted list or hiding a focused control can also make someone using a keyboard lose their place.
 
-Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [QA matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/testing-matrix/Design%20Patterns.md#L33) to select additional checks.
+Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Comments matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Comments
@@ -86,7 +88,7 @@ Feature: Comments
 - [Markup](../Comments.md#markup) — which structure and relationships does the variant need?
 - [Layout](../Comments.md#layout) — which visual states and reading order need to survive display changes?
 - [Behaviour](../Comments.md#behaviour) — which transitions apply to this host?
-- [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Comments.md#reference-implementation) — inspect dependencies and starting state when translating the example.
+- [Original example (historical)](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Comments.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Comments.md#sources) — check the scope of each technical claim.
 
 ### Variant and interaction decisions
@@ -101,12 +103,12 @@ Apply reply nesting and moderation checks only where the host offers those state
 
 Follow a reply, submit successfully and fail and check thread structure, feedback and preserved text. Automated checks can collect Reply nesting and submission status. For agent-assisted review retain before and after observations. Human judgement: Can the person find the relevant reply and know whether their comment was posted?
 
-- `COMMENTS-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Comments.md#L127)
-- `COMMENTS-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Comments.md#L128)
-- `COMMENTS-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Comments.md#L129)
-- `COMMENTS-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Comments.md#L130)
-- `COMMENTS-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Comments.md#L131)
-- `COMMENTS-06` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Comments.md#L132)
-- `COMMENTS-07` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Comments.md#L133)
+- `COMMENTS-01` · [Guide procedure and expected result](../Comments.md#comments-01)
+- `COMMENTS-02` · [Guide procedure and expected result](../Comments.md#comments-02)
+- `COMMENTS-03` · [Guide procedure and expected result](../Comments.md#comments-03)
+- `COMMENTS-04` · [Guide procedure and expected result](../Comments.md#comments-04)
+- `COMMENTS-05` · [Guide procedure and expected result](../Comments.md#comments-05)
+- `COMMENTS-06` · [Guide procedure and expected result](../Comments.md#comments-06)
+- `COMMENTS-07` · [Guide procedure and expected result](../Comments.md#comments-07)
 
 Use the [manual and ACT procedures](../Comments.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

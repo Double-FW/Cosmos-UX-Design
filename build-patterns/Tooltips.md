@@ -15,7 +15,9 @@ description: "Specify and verify the Tooltips pattern in the host interface."
 
 Build Tooltips to provide brief, non-interactive supplementary information without hiding labels. A tooltip is a brief, non-interactive text description associated with a trigger. It can appear when a person points to the trigger or moves keyboard focus to it. It does not take focus and cannot contain controls, links, forms or other content that a person needs to operate.
 
-Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [QA matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/testing-matrix/Design%20Patterns.md#L22) to select additional checks.
+Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Tooltips matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Tooltips
@@ -101,7 +103,7 @@ Feature: Tooltips
 - [Markup](../Tooltips.md#markup) — which structure and relationships does the variant need?
 - [Layout](../Tooltips.md#layout) — which visual states and reading order need to survive display changes?
 - [Behaviour](../Tooltips.md#behaviour) — which transitions apply to this host?
-- [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#reference-implementation) — inspect dependencies and starting state when translating the example.
+- [Original example (historical)](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Tooltips.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Tooltips.md#sources) — check the scope of each technical claim.
 
 ## Verification and acceptance
@@ -110,16 +112,16 @@ Use the Cosmos pointer, keyboard and description cases. Check the trigger’s co
 
 Run Cosmos hover/focus, Escape, description, touch and layout cases and apply field-label checks only to a relevant field trigger. Automated checks can collect Computed description, focus, Escape and visibility. For agent-assisted review retain before and after observations. Human judgement: Can a participant discover supplemental information and use the trigger without needing the tooltip?
 
-- `TOOLTIPS-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/a1597c4e14cb8bac2755e6ab122f51c410f2620b/Tooltips.md#L87)
-- `TOOLTIPS-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/a1597c4e14cb8bac2755e6ab122f51c410f2620b/Tooltips.md#L88)
-- `TOOLTIPS-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/a1597c4e14cb8bac2755e6ab122f51c410f2620b/Tooltips.md#L89)
-- `TOOLTIPS-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/a1597c4e14cb8bac2755e6ab122f51c410f2620b/Tooltips.md#L90)
-- `TOOLTIPS-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/a1597c4e14cb8bac2755e6ab122f51c410f2620b/Tooltips.md#L91)
-- `TOOLTIPS-06` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/a1597c4e14cb8bac2755e6ab122f51c410f2620b/Tooltips.md#L92)
-- `TOOLTIPS-07` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/a1597c4e14cb8bac2755e6ab122f51c410f2620b/Tooltips.md#L93)
-- `TOOLTIPS-08` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/a1597c4e14cb8bac2755e6ab122f51c410f2620b/Tooltips.md#L94)
-- `TOOLTIPS-09` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/a1597c4e14cb8bac2755e6ab122f51c410f2620b/Tooltips.md#L95)
-- `TOOLTIPS-10` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/a1597c4e14cb8bac2755e6ab122f51c410f2620b/Tooltips.md#L96)
+- `TOOLTIPS-01` · [Guide procedure and expected result](../Tooltips.md#tooltips-01)
+- `TOOLTIPS-02` · [Guide procedure and expected result](../Tooltips.md#tooltips-02)
+- `TOOLTIPS-03` · [Guide procedure and expected result](../Tooltips.md#tooltips-03)
+- `TOOLTIPS-04` · [Guide procedure and expected result](../Tooltips.md#tooltips-04)
+- `TOOLTIPS-05` · [Guide procedure and expected result](../Tooltips.md#tooltips-05)
+- `TOOLTIPS-06` · [Guide procedure and expected result](../Tooltips.md#tooltips-06)
+- `TOOLTIPS-07` · [Guide procedure and expected result](../Tooltips.md#tooltips-07)
+- `TOOLTIPS-08` · [Guide procedure and expected result](../Tooltips.md#tooltips-08)
+- `TOOLTIPS-09` · [Guide procedure and expected result](../Tooltips.md#tooltips-09)
+- `TOOLTIPS-10` · [Guide procedure and expected result](../Tooltips.md#tooltips-10)
 
 The imported procedures are preserved in the owning guide. Use this crosswalk when reading older trial records. Imported keyboard-focus and screen-reader browse commands have distinct expectations. The guide’s focus scenario governs visual opening.
 

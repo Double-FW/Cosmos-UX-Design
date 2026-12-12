@@ -15,7 +15,9 @@ description: "Specify and verify the Information Panels pattern in the host inte
 
 Build Information Panels to open and dismiss supplementary information without leaving the task. Use a non-modal information panel for short, contextual content people can choose to open, such as delivery details or sharing tools. Keep essential instructions available in the main content. Use Disclosure when supplementary information can expand in place and focus can stay on its trigger. Use Modal Dialogs when the underlying page needs to be inactive.
 
-Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [QA matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/testing-matrix/Design%20Patterns.md#L24) to select additional checks.
+Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Information Panels matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Information Panels
@@ -73,7 +75,7 @@ Feature: Information Panels
 - [Markup](../Information%20Panels.md#markup) — which structure and relationships does the variant need?
 - [Layout](../Information%20Panels.md#layout) — which visual states and reading order need to survive display changes?
 - [Behaviour](../Information%20Panels.md#behaviour) — which transitions apply to this host?
-- [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Information%20Panels.md#reference-implementation) — inspect dependencies and starting state when translating the example.
+- [Original example (historical)](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Information%20Panels.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Information%20Panels.md#sources) — check the scope of each technical claim.
 
 ## Verification and acceptance
@@ -82,12 +84,12 @@ Apply the modal suite only when the host actually uses a modal dialog. Test non-
 
 Test configured dismissal, reading order, normal page access and return only when needed. Automated checks can collect Visibility and focus after close routes. For agent-assisted review retain before and after observations. Human judgement: Can the person find the detail and resume their task?
 
-- `INFORMATION-PANELS-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Information%20Panels.md#L125)
-- `INFORMATION-PANELS-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Information%20Panels.md#L126)
-- `INFORMATION-PANELS-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Information%20Panels.md#L127)
-- `INFORMATION-PANELS-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Information%20Panels.md#L128)
-- `INFORMATION-PANELS-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Information%20Panels.md#L129)
-- `INFORMATION-PANELS-06` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Information%20Panels.md#L130)
+- `INFORMATION-PANELS-01` · [Guide procedure and expected result](../Information%20Panels.md#information-panels-01)
+- `INFORMATION-PANELS-02` · [Guide procedure and expected result](../Information%20Panels.md#information-panels-02)
+- `INFORMATION-PANELS-03` · [Guide procedure and expected result](../Information%20Panels.md#information-panels-03)
+- `INFORMATION-PANELS-04` · [Guide procedure and expected result](../Information%20Panels.md#information-panels-04)
+- `INFORMATION-PANELS-05` · [Guide procedure and expected result](../Information%20Panels.md#information-panels-05)
+- `INFORMATION-PANELS-06` · [Guide procedure and expected result](../Information%20Panels.md#information-panels-06)
 
 - `INFORMATION-PANELS-07` · With outside-click dismissal enabled, move focus to another usable page control and dismiss the open panel. Check that focus remains on that control.
 

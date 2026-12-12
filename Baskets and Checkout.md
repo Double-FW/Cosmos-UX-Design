@@ -94,11 +94,11 @@ Use a test payment environment and fictitious order data. Include the host check
 
 | Method and action | Expected result |
 | --- | --- |
-| Add two items. Use keyboard and a supported screen reader to identify and edit each quantity. Remove the focused item, then remove the last item. | Each action identifies its item. Totals reflect accepted changes. Focus stays usable and the empty basket gives a next step. |
-| Try a discount that fails. Then change delivery or make an item unavailable between review and payment. | The basket stays intact after the discount error. Material changes are explained and the person can review the current order before committing. |
-| Complete guest checkout where offered. Use Back and the review page’s change links to edit an address or delivery choice. | The guest route is findable. Valid details remain available and the person can return to review without re-entering them unnecessarily. |
-| Complete payment using keyboard and a supported screen reader, including any external step. Then simulate a decline, timeout or uncertain result and retry through the offered route. | Payment outcomes are distinguishable. The result provides an appropriate next action and a retry creates no duplicate order or charge. |
-| Enlarge text, then test narrow width, forced colours and blocked scripts in separate runs. | Item actions, summary and focus remain visible. The baseline basket and checkout routes work, or the service offers a working alternative. |
+| <span id="baskets-and-checkout-01"></span> Add two items. Use keyboard and a supported screen reader to identify and edit each quantity. Remove the focused item, then remove the last item. | Each action identifies its item. Totals reflect accepted changes. Focus stays usable and the empty basket gives a next step. |
+| <span id="baskets-and-checkout-02"></span> Try a discount that fails. Then change delivery or make an item unavailable between review and payment. | The basket stays intact after the discount error. Material changes are explained and the person can review the current order before committing. |
+| <span id="baskets-and-checkout-03"></span> Complete guest checkout where offered. Use Back and the review page’s change links to edit an address or delivery choice. | The guest route is findable. Valid details remain available and the person can return to review without re-entering them unnecessarily. |
+| <span id="baskets-and-checkout-04"></span> Complete payment using keyboard and a supported screen reader, including any external step. Then simulate a decline, timeout or uncertain result and retry through the offered route. | Payment outcomes are distinguishable. The result provides an appropriate next action and a retry creates no duplicate order or charge. |
+| <span id="baskets-and-checkout-05"></span> Enlarge text, then test narrow width, forced colours and blocked scripts in separate runs. | Item actions, summary and focus remain visible. The baseline basket and checkout routes work, or the service offers a working alternative. |
 
 ### Related W3C ACT rules
 

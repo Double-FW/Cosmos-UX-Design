@@ -15,7 +15,9 @@ description: "Specify and verify the Call to Action pattern in the host interfac
 
 Build Call to Action to help people recognise and use the next step in a journey. Use a call to action (CTA) when people need to spot an important next step, such as starting an application, viewing an offer or completing an order. Make it clear what will happen before they activate it. A prominent control can still be hard to find if its purpose is unclear, it appears too late in reading order or its focus indicator disappears.
 
-Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [QA matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/testing-matrix/Design%20Patterns.md#L40) to select additional checks.
+Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Call to Action matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Call to Action
@@ -62,7 +64,7 @@ Feature: Call to Action
 - [Markup](../Call%20to%20Action.md#markup) — which structure and relationships does the variant need?
 - [Layout](../Call%20to%20Action.md#layout) — which visual states and reading order need to survive display changes?
 - [Behaviour](../Call%20to%20Action.md#behaviour) — which transitions apply to this host?
-- [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Call%20to%20Action.md#reference-implementation) — inspect dependencies and starting state when translating the example.
+- [Original example (historical)](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Call%20to%20Action.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Call%20to%20Action.md#sources) — check the scope of each technical claim.
 
 ## Verification and acceptance
@@ -71,10 +73,10 @@ Apply the native link check to destinations and the native button check to comma
 
 Check link vs button role, visible name, keyboard activation and actual pointer target. Automated checks can collect Role, computed name and click target geometry. For agent-assisted review retain before and after observations. Human judgement: Can the person predict the next step and distinguish it from neighbouring actions?
 
-- `CALL-TO-ACTION-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Call%20to%20Action.md#L87)
-- `CALL-TO-ACTION-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Call%20to%20Action.md#L88)
-- `CALL-TO-ACTION-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Call%20to%20Action.md#L89)
-- `CALL-TO-ACTION-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Call%20to%20Action.md#L90)
-- `CALL-TO-ACTION-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Call%20to%20Action.md#L91)
+- `CALL-TO-ACTION-01` · [Guide procedure and expected result](../Call%20to%20Action.md#call-to-action-01)
+- `CALL-TO-ACTION-02` · [Guide procedure and expected result](../Call%20to%20Action.md#call-to-action-02)
+- `CALL-TO-ACTION-03` · [Guide procedure and expected result](../Call%20to%20Action.md#call-to-action-03)
+- `CALL-TO-ACTION-04` · [Guide procedure and expected result](../Call%20to%20Action.md#call-to-action-04)
+- `CALL-TO-ACTION-05` · [Guide procedure and expected result](../Call%20to%20Action.md#call-to-action-05)
 
 Use the [manual and ACT procedures](../Call%20to%20Action.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

@@ -89,11 +89,11 @@ Test the supported variants. Record the method, browser and assistive technology
 
 | Method and action | Expected result |
 | --- | --- |
-| Find the main action visually and then through keyboard or screen reader navigation. Read its label and the preceding context. | The action is easy to locate and its wording distinguishes it from nearby choices. Conditions, deadlines and consequences needed for a decision are available before activation. |
-| Inspect the role and accessible name. Use Enter on a link and Enter and Space on a button. | The visible wording is included in the name. The role and keys match the behaviour, and activation reaches the stated destination or performs the stated action. |
-| Increase text size and test a narrow viewport separately. Turn on forced colours and Tab to the CTA. | The label, any boundary needed to identify the control and its focus indicator remain visible. The action stays in a meaningful order relative to the information it needs. |
-| Measure the actual pointer target and, where needed, check adjacent targets against the spacing exception. Try the supported touch and pointer inputs. | The target meets the applicable criterion and people can activate it without accidentally selecting a neighbouring control. |
-| Complete an action, then test an ineligible or failed attempt where relevant. | The result matches the promise made by the label. Failure explains what happened and how to continue. |
+| <span id="call-to-action-01"></span> Find the main action visually and then through keyboard or screen reader navigation. Read its label and the preceding context. | The action is easy to locate and its wording distinguishes it from nearby choices. Conditions, deadlines and consequences needed for a decision are available before activation. |
+| <span id="call-to-action-02"></span> Inspect the role and accessible name. Use Enter on a link and Enter and Space on a button. | The visible wording is included in the name. The role and keys match the behaviour, and activation reaches the stated destination or performs the stated action. |
+| <span id="call-to-action-03"></span> Increase text size and test a narrow viewport separately. Turn on forced colours and Tab to the CTA. | The label, any boundary needed to identify the control and its focus indicator remain visible. The action stays in a meaningful order relative to the information it needs. |
+| <span id="call-to-action-04"></span> Measure the actual pointer target and, where needed, check adjacent targets against the spacing exception. Try the supported touch and pointer inputs. | The target meets the applicable criterion and people can activate it without accidentally selecting a neighbouring control. |
+| <span id="call-to-action-05"></span> Complete an action, then test an ineligible or failed attempt where relevant. | The result matches the promise made by the label. Failure explains what happened and how to continue. |
 
 ### Supplied QA scripts
 

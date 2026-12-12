@@ -15,7 +15,9 @@ description: "Specify and verify the Data Tables pattern in the host interface."
 
 Build Data Tables to keep headers and values associated when people compare or sort data. Use a data table when people need to compare values or look up information by row and column. A value can be hard to interpret if its header is missing or if the layout moves the value under a different header at a narrow width. Preserve the relationships in the markup and on screen.
 
-Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [QA matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/testing-matrix/Design%20Patterns.md#L27) to select additional checks.
+Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Data Tables matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Data Tables
@@ -79,7 +81,7 @@ Feature: Data Tables
 - [Markup](../Data%20Tables.md#markup) — which structure and relationships does the variant need?
 - [Layout](../Data%20Tables.md#layout) — which visual states and reading order need to survive display changes?
 - [Behaviour](../Data%20Tables.md#behaviour) — which transitions apply to this host?
-- [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Data%20Tables.md#reference-implementation) — inspect dependencies and starting state when translating the example.
+- [Original example (historical)](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Data%20Tables.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Data%20Tables.md#sources) — check the scope of each technical claim.
 
 ### Variant and interaction decisions
@@ -93,13 +95,13 @@ Use the header association checks for native and custom data tables. Apply the s
 
 Check actual header associations while reading and sorting and test keyboard scrolling at narrow widths. Automated checks can collect Header associations in supported fixtures and scroll position. For agent-assisted review retain before and after observations. Human judgement: Can the person compare values without losing the associated headers?
 
-- `DATA-TABLES-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Data%20Tables.md#L114)
-- `DATA-TABLES-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Data%20Tables.md#L115)
-- `DATA-TABLES-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Data%20Tables.md#L116)
-- `DATA-TABLES-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Data%20Tables.md#L117)
-- `DATA-TABLES-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Data%20Tables.md#L121)
-- `DATA-TABLES-06` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Data%20Tables.md#L122)
-- `DATA-TABLES-07` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Data%20Tables.md#L123)
-- `DATA-TABLES-08` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Data%20Tables.md#L124)
+- `DATA-TABLES-01` · [Guide procedure and expected result](../Data%20Tables.md#data-tables-01)
+- `DATA-TABLES-02` · [Guide procedure and expected result](../Data%20Tables.md#data-tables-02)
+- `DATA-TABLES-03` · [Guide procedure and expected result](../Data%20Tables.md#data-tables-03)
+- `DATA-TABLES-04` · [Guide procedure and expected result](../Data%20Tables.md#data-tables-04)
+- `DATA-TABLES-05` · [Guide procedure and expected result](../Data%20Tables.md#data-tables-05)
+- `DATA-TABLES-06` · [Guide procedure and expected result](../Data%20Tables.md#data-tables-06)
+- `DATA-TABLES-07` · [Guide procedure and expected result](../Data%20Tables.md#data-tables-07)
+- `DATA-TABLES-08` · [Guide procedure and expected result](../Data%20Tables.md#data-tables-08)
 
 Use the [manual and ACT procedures](../Data%20Tables.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

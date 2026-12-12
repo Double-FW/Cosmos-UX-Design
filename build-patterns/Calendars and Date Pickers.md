@@ -15,7 +15,9 @@ description: "Specify and verify the Calendars and Date Pickers pattern in the h
 
 Build Calendars and Date Pickers to date entry, calendar selection and availability. Choose a date input based on what the person knows. Someone entering their date of birth should be able to type it directly. Someone booking an appointment may need to compare dates, see availability and understand which dates are unavailable.
 
-Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [QA matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/testing-matrix/Design%20Patterns.md#L26) to select additional checks.
+Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Calendars and Date Pickers matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Calendars and Date Pickers
@@ -72,7 +74,7 @@ Feature: Calendars and Date Pickers
 - [Markup](../Calendars%20and%20Date%20Pickers.md#markup) — which structure and relationships does the variant need?
 - [Layout](../Calendars%20and%20Date%20Pickers.md#layout) — which visual states and reading order need to survive display changes?
 - [Behaviour](../Calendars%20and%20Date%20Pickers.md#behaviour) — which transitions apply to this host?
-- [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Calendars%20and%20Date%20Pickers.md#reference-implementation) — inspect dependencies and starting state when translating the example.
+- [Original example (historical)](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Calendars%20and%20Date%20Pickers.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Calendars%20and%20Date%20Pickers.md#sources) — check the scope of each technical claim.
 
 ### Variant and interaction decisions
@@ -87,11 +89,11 @@ Run the calendar grid keyboard contract only on the custom dialog variant. Verif
 
 Enter a date by typing, navigate the calendar, select, close and recover from an unavailable or invalid date. Automated checks can collect Selected date, focus and validation state. For agent-assisted review retain before and after observations. Human judgement: Can the person recognise the format and choose a valid date through either route?
 
-- `CALENDARS-AND-DATE-PICKERS-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Calendars%20and%20Date%20Pickers.md#L108)
-- `CALENDARS-AND-DATE-PICKERS-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Calendars%20and%20Date%20Pickers.md#L109)
-- `CALENDARS-AND-DATE-PICKERS-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Calendars%20and%20Date%20Pickers.md#L110)
-- `CALENDARS-AND-DATE-PICKERS-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Calendars%20and%20Date%20Pickers.md#L111)
-- `CALENDARS-AND-DATE-PICKERS-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Calendars%20and%20Date%20Pickers.md#L112)
-- `CALENDARS-AND-DATE-PICKERS-06` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Calendars%20and%20Date%20Pickers.md#L113)
+- `CALENDARS-AND-DATE-PICKERS-01` · [Guide procedure and expected result](../Calendars%20and%20Date%20Pickers.md#calendars-and-date-pickers-01)
+- `CALENDARS-AND-DATE-PICKERS-02` · [Guide procedure and expected result](../Calendars%20and%20Date%20Pickers.md#calendars-and-date-pickers-02)
+- `CALENDARS-AND-DATE-PICKERS-03` · [Guide procedure and expected result](../Calendars%20and%20Date%20Pickers.md#calendars-and-date-pickers-03)
+- `CALENDARS-AND-DATE-PICKERS-04` · [Guide procedure and expected result](../Calendars%20and%20Date%20Pickers.md#calendars-and-date-pickers-04)
+- `CALENDARS-AND-DATE-PICKERS-05` · [Guide procedure and expected result](../Calendars%20and%20Date%20Pickers.md#calendars-and-date-pickers-05)
+- `CALENDARS-AND-DATE-PICKERS-06` · [Guide procedure and expected result](../Calendars%20and%20Date%20Pickers.md#calendars-and-date-pickers-06)
 
 Use the [manual and ACT procedures](../Calendars%20and%20Date%20Pickers.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

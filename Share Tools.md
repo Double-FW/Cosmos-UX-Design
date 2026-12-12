@@ -82,13 +82,13 @@ Use a page with a control after the share tools. Test the panel and copy button 
 
 | Method and action | Expected result |
 | --- | --- |
-| Use a supported screen reader and keyboard to reach the group and move through each service link. Activate each link. | The group and links have clear names. Any new tab is identified before activation. The destination receives the intended page address. |
-| Tab to ‘Skip sharing’, activate it and press Tab again. Repeat for each group if there are several. | The link is visible on focus. It moves focus past its own group, and the next Tab reaches the next control after it. |
-| Open the sharing panel from its button. Close it with Close and Escape in separate runs. Reopen and Tab onward. | The expanded state and visible contents agree. Closing from inside restores focus to the opener. Closed controls are skipped and Tab can continue beyond the panel. |
-| Tab into the address field, then select all and copy using the platform shortcut. Repeat using touch selection on a supported device. Paste into a text editor. | Focusing the field leaves the clipboard alone. Manual copying gives the full address from the field. |
-| Activate ‘Copy link’ with the keyboard. Paste into a text editor. Then repeat with clipboard access blocked. | Focus stays on the button. The success message follows a successful copy. On failure, visible and announced instructions explain how to copy manually. |
-| Block scripts and reload. Try the service link and copy the address manually. | The baseline sharing options are usable. Enhancement controls that cannot work are unavailable. |
-| Enable forced colours. Tab through the tools. Increase text size, then separately narrow the viewport. | Labels, controls and focus remain visible. Tools wrap without hiding content or changing the tab order. |
+| <span id="share-tools-01"></span> Use a supported screen reader and keyboard to reach the group and move through each service link. Activate each link. | The group and links have clear names. Any new tab is identified before activation. The destination receives the intended page address. |
+| <span id="share-tools-02"></span> Tab to ‘Skip sharing’, activate it and press Tab again. Repeat for each group if there are several. | The link is visible on focus. It moves focus past its own group, and the next Tab reaches the next control after it. |
+| <span id="share-tools-03"></span> Open the sharing panel from its button. Close it with Close and Escape in separate runs. Reopen and Tab onward. | The expanded state and visible contents agree. Closing from inside restores focus to the opener. Closed controls are skipped and Tab can continue beyond the panel. |
+| <span id="share-tools-04"></span> Tab into the address field, then select all and copy using the platform shortcut. Repeat using touch selection on a supported device. Paste into a text editor. | Focusing the field leaves the clipboard alone. Manual copying gives the full address from the field. |
+| <span id="share-tools-05"></span> Activate ‘Copy link’ with the keyboard. Paste into a text editor. Then repeat with clipboard access blocked. | Focus stays on the button. The success message follows a successful copy. On failure, visible and announced instructions explain how to copy manually. |
+| <span id="share-tools-06"></span> Block scripts and reload. Try the service link and copy the address manually. | The baseline sharing options are usable. Enhancement controls that cannot work are unavailable. |
+| <span id="share-tools-07"></span> Enable forced colours. Tab through the tools. Increase text size, then separately narrow the viewport. | Labels, controls and focus remain visible. Tools wrap without hiding content or changing the tab order. |
 
 ### Related W3C ACT rules
 

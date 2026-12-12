@@ -15,7 +15,7 @@ description: "Specify and verify Progress Indicators in the host interface."
 
 Use progress for work that takes time, such as uploading a file. Show a measured value when the total and work done are known. Show an indeterminate state when they are unknown. A short status message can be enough for a brief wait. A list of steps in a journey has a different purpose and needs its own navigation and labels.
 
-Confirm the relevant variants, host constraints, browsers, input modes and supported assistive technology. Fill in the [Component Semantics Contract](../Component%20Semantics%20Contract.md#contract-template) for each variant and attach evidence from the rendered interface.
+Confirm the relevant variants, host constraints, browsers, input modes and supported assistive technology. Fill in the [Component Semantics Contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template) for each variant and attach evidence from the rendered interface.
 
 Use native `progress` for a passive bar and give it a visible associated label. Use `value` and a positive `max` for known progress. Omit `value` when progress is indeterminate. If a host needs a custom progress bar, give it a name and expose its range and value when known. For indeterminate progress omit `aria-valuenow`.
 
@@ -24,6 +24,8 @@ Keep status text and operable controls outside the progress bar. Use separate na
 Keep the task name and stage clear. If the total becomes known, update the display and exposed value together. Announce meaningful changes such as the start, an important milestone, a delay, completion or failure. Avoid speaking every value change. Treat announcements and the current value as separate information.
 
 Use the actual task result to confirm completion. If the work stalls or fails, explain what happened and offer the relevant retry, cancel or support action. Retain recoverable input where practical. If starting a task makes its original button unavailable, leave the person with a usable focus position and a way to find the feedback.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Progress Indicators

@@ -15,7 +15,7 @@ description: "Specify and verify Switches and Toggle Buttons in the host interfa
 
 Use a switch when someone is turning a setting on or off, such as email notifications. Use a toggle button when the pressed state matters, such as a Bold tool. Use a checkbox when people select options for a later submission, and an ordinary action button when its name describes the next action, such as Play or Pause. Use a choice group for settings with more than two options.
 
-Confirm the relevant variants, host constraints, browsers, input modes and supported assistive technology. Fill in the [Component Semantics Contract](../Component%20Semantics%20Contract.md#contract-template) for each variant and attach evidence from the rendered interface.
+Confirm the relevant variants, host constraints, browsers, input modes and supported assistive technology. Fill in the [Component Semantics Contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template) for each variant and attach evidence from the rendered interface.
 
 Use a visible name that stays stable for a switch or toggle button. A switch can use a native checkbox with switch semantics and its native checked state, or a button with `role="switch"` and an explicit `aria-checked` state. A toggle button uses a native button with `aria-pressed`. For a changing action such as Play or Pause, set the ordinary button name to its current action and leave off the pressed state.
 
@@ -25,7 +25,9 @@ Use native button activation with Enter and Space, or Space for a native checkbo
 
 If saving is asynchronous, show pending state separately from confirmed success. On failure, either keep the old confirmed state or restore it in the optimistic variant. Explain the failed change and make retry available. If the setting should persist beyond the page, reopen or reload the view and verify that it reflects the stored choice.
 
-Use [Colour, Contrast and Meaning](../Colour%2C%20Contrast%20and%20Meaning.md) for a theme choice with System, Light and Dark. Use [Video Controls](../Video%20Controls.md) for changing media commands.
+Use [Colour, Contrast and Meaning](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Colour%2C%20Contrast%20and%20Meaning.md) for a theme choice with System, Light and Dark. Use [Video Controls](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Video%20Controls.md) for changing media commands.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Switches and Toggle Buttons

@@ -85,14 +85,14 @@ Test the supported variants. Record the method, browser and assistive technology
 
 ### Checkpoints for modal dialogs
 
-1. Before opening, the dialog is hidden visually and from assistive technology.
-2. The trigger has a clear name and works with the keyboard. When the dialog opens, focus moves to a useful element inside it, and the screen reader announces its role and name.
-3. Tab and Shift+Tab can reach all relevant modal controls without moving focus onto the underlying page. The underlying page is unavailable to pointer interaction and screen reader browsing.
-4. A visible backdrop or equivalent treatment indicates that the underlying page is inactive. Check that page scrolling does not interfere with reading or operating the modal.
-5. The content and controls remain usable when text is resized and at narrow widths. Use the [resize and reflow checks](Typography.md#responsiveness).
-6. The visible close or cancel control closes the modal. Verify Escape and outside-click behaviour against the native `closedby` value (or the custom implementation's equivalent); an interaction inside the dialog must not trigger light dismissal.
-7. After closing, the underlying page is usable again and focus returns to the trigger or the next logical location.
-8. With the enhancement script blocked, verify that the user can reach any essential information or action by the documented fallback.
+1. <span id="modal-dialogs-01"></span> Before opening, the dialog is hidden visually and from assistive technology.
+2. <span id="modal-dialogs-02"></span> The trigger has a clear name and works with the keyboard. When the dialog opens, focus moves to a useful element inside it, and the screen reader announces its role and name.
+3. <span id="modal-dialogs-03"></span> Tab and Shift+Tab can reach all relevant modal controls without moving focus onto the underlying page. The underlying page is unavailable to pointer interaction and screen reader browsing.
+4. <span id="modal-dialogs-04"></span> A visible backdrop or equivalent treatment indicates that the underlying page is inactive. Check that page scrolling does not interfere with reading or operating the modal.
+5. <span id="modal-dialogs-05"></span> The content and controls remain usable when text is resized and at narrow widths. Use the [resize and reflow checks](Typography.md#responsiveness).
+6. <span id="modal-dialogs-06"></span> The visible close or cancel control closes the modal. Verify Escape and outside-click behaviour against the native `closedby` value (or the custom implementation's equivalent); an interaction inside the dialog must not trigger light dismissal.
+7. <span id="modal-dialogs-07"></span> After closing, the underlying page is usable again and focus returns to the trigger or the next logical location.
+8. <span id="modal-dialogs-08"></span> With the enhancement script blocked, verify that the user can reach any essential information or action by the documented fallback.
 
 ## Interrupting a task
 
@@ -102,9 +102,9 @@ Use a heading that identifies the decision and label each action with its conseq
 
 ### Checkpoints for the tester
 
-1. Open the dialog from a control midway through a page.
-2. Check initial focus, read the heading and choices, cancel, and resume at the trigger.
-3. If a choice leads to another page, check that it is a link and opens the intended destination. If a choice performs an action, check that it is a button and that the expected action completes.
+1. <span id="modal-dialogs-09"></span> Open the dialog from a control midway through a page.
+2. <span id="modal-dialogs-10"></span> Check initial focus, read the heading and choices, cancel, and resume at the trigger.
+3. <span id="modal-dialogs-11"></span> If a choice leads to another page, check that it is a link and opens the intended destination. If a choice performs an action, check that it is a button and that the expected action completes.
 
 ### Supplied QA scripts
 

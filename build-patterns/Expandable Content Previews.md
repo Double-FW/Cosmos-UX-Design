@@ -15,7 +15,9 @@ description: "Specify and verify the Expandable Content Previews pattern in the 
 
 Build Expandable Content Previews to let people reveal more content and resume reading where the preview ended. Use an expandable preview when a short opening section helps people decide whether to read the rest of a long article. Place the preview in the main landmark so people can reach it using the page’s skip link. Keep essential instructions visible. Use Disclosure for supplementary information within a section, or Load More when the service fetches additional results on demand.
 
-Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [QA matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/testing-matrix/Design%20Patterns.md#L18) to select additional checks.
+Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Expandable Content Previews matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Expandable Content Previews
@@ -63,7 +65,7 @@ Feature: Expandable Content Previews
 - [Markup](../Expandable%20Content%20Previews.md#markup) — which structure and relationships does the variant need?
 - [Layout](../Expandable%20Content%20Previews.md#layout) — which visual states and reading order need to survive display changes?
 - [Behaviour](../Expandable%20Content%20Previews.md#behaviour) — which transitions apply to this host?
-- [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Expandable%20Content%20Previews.md#reference-implementation) — inspect dependencies and starting state when translating the example.
+- [Original example (historical)](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Expandable%20Content%20Previews.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Expandable%20Content%20Previews.md#sources) — check the scope of each technical claim.
 
 ## Verification and acceptance
@@ -72,10 +74,10 @@ Reuse the disclosure state and exposure checks where both patterns agree. For a 
 
 Start with a link on each side of the preview boundary. Check the collapsed reading and tab order, expand, inspect focus at the continuation marker, then collapse. Repeat with the supported screen reader. Resize while a link near a responsive boundary has focus; check forced colours and a separate run with CSS disabled. Block scripts and check the complete article remains available. Ask a reviewer whether the continuation marker makes the reading position clear.
 
-- `EXPANDABLE-CONTENT-PREVIEWS-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Expandable%20Content%20Previews.md#L121)
-- `EXPANDABLE-CONTENT-PREVIEWS-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Expandable%20Content%20Previews.md#L122)
-- `EXPANDABLE-CONTENT-PREVIEWS-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Expandable%20Content%20Previews.md#L123)
-- `EXPANDABLE-CONTENT-PREVIEWS-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Expandable%20Content%20Previews.md#L124)
-- `EXPANDABLE-CONTENT-PREVIEWS-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Expandable%20Content%20Previews.md#L125)
+- `EXPANDABLE-CONTENT-PREVIEWS-01` · [Guide procedure and expected result](../Expandable%20Content%20Previews.md#expandable-content-previews-01)
+- `EXPANDABLE-CONTENT-PREVIEWS-02` · [Guide procedure and expected result](../Expandable%20Content%20Previews.md#expandable-content-previews-02)
+- `EXPANDABLE-CONTENT-PREVIEWS-03` · [Guide procedure and expected result](../Expandable%20Content%20Previews.md#expandable-content-previews-03)
+- `EXPANDABLE-CONTENT-PREVIEWS-04` · [Guide procedure and expected result](../Expandable%20Content%20Previews.md#expandable-content-previews-04)
+- `EXPANDABLE-CONTENT-PREVIEWS-05` · [Guide procedure and expected result](../Expandable%20Content%20Previews.md#expandable-content-previews-05)
 
 Use the [manual and ACT procedures](../Expandable%20Content%20Previews.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

@@ -15,7 +15,9 @@ description: "Specify and verify the Rating Stars pattern in the host interface.
 
 Build Rating Stars to show the score and scale, or let people choose a rating. Use a star rating when people need to read an existing rating or give one of their own. In both cases, make the value and scale clear in text. If stars are the only cue, someone who cannot see or distinguish the filled shapes may miss the score or the value they selected.
 
-Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [QA matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/testing-matrix/Design%20Patterns.md#L29) to select additional checks.
+Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Rating Stars matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Rating Stars
@@ -69,7 +71,7 @@ Feature: Rating Stars
 - [Markup](../Rating%20Stars.md#markup) — which structure and relationships does the variant need?
 - [Layout](../Rating%20Stars.md#layout) — which visual states and reading order need to survive display changes?
 - [Behaviour](../Rating%20Stars.md#behaviour) — which transitions apply to this host?
-- [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Rating%20Stars.md#reference-implementation) — inspect dependencies and starting state when translating the example.
+- [Original example (historical)](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Rating%20Stars.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Rating%20Stars.md#sources) — check the scope of each technical claim.
 
 ### Variant and interaction decisions
@@ -84,11 +86,11 @@ Read-only ratings need a name, value and scale. Apply input, keyboard selection 
 
 Test read-only value and scale separately from interactive rating, keyboard selection and submission. Automated checks can collect Displayed value, checked state and group name. For agent-assisted review retain before and after observations. Human judgement: Can the person interpret the scale and correct an accidental rating?
 
-- `RATING-STARS-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Rating%20Stars.md#L120)
-- `RATING-STARS-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Rating%20Stars.md#L121)
-- `RATING-STARS-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Rating%20Stars.md#L122)
-- `RATING-STARS-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Rating%20Stars.md#L123)
-- `RATING-STARS-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Rating%20Stars.md#L124)
-- `RATING-STARS-06` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Rating%20Stars.md#L125)
+- `RATING-STARS-01` · [Guide procedure and expected result](../Rating%20Stars.md#rating-stars-01)
+- `RATING-STARS-02` · [Guide procedure and expected result](../Rating%20Stars.md#rating-stars-02)
+- `RATING-STARS-03` · [Guide procedure and expected result](../Rating%20Stars.md#rating-stars-03)
+- `RATING-STARS-04` · [Guide procedure and expected result](../Rating%20Stars.md#rating-stars-04)
+- `RATING-STARS-05` · [Guide procedure and expected result](../Rating%20Stars.md#rating-stars-05)
+- `RATING-STARS-06` · [Guide procedure and expected result](../Rating%20Stars.md#rating-stars-06)
 
 Use the [manual and ACT procedures](../Rating%20Stars.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

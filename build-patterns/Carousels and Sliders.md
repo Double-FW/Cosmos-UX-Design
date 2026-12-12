@@ -15,7 +15,9 @@ description: "Specify and verify the Carousels and Sliders pattern in the host i
 
 Build Carousels and Sliders to paged slides, scrolling lists and value inputs. Use a carousel when people benefit from browsing a short sequence of related content at their own pace. Slides add controls and can conceal information from people who scan, search the page or navigate by headings. Keep essential information and actions where people can find them directly.
 
-Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [QA matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/testing-matrix/Design%20Patterns.md#L16) to select additional checks.
+Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Carousels and Sliders matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Carousels and Sliders
@@ -84,7 +86,7 @@ Feature: Carousels and Sliders
 - [Markup](../Carousels%20and%20Sliders.md#markup) — which structure and relationships does the variant need?
 - [Layout](../Carousels%20and%20Sliders.md#layout) — which visual states and reading order need to survive display changes?
 - [Behaviour](../Carousels%20and%20Sliders.md#behaviour) — which transitions apply to this host?
-- [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Carousels%20and%20Sliders.md#reference-implementation) — inspect dependencies and starting state when translating the example.
+- [Original example (historical)](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Carousels%20and%20Sliders.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Carousels%20and%20Sliders.md#sources) — check the scope of each technical claim.
 
 ### Variant and interaction decisions
@@ -100,13 +102,13 @@ Apply the supplied carousel suite to paged slides. Use the scroll-list checks fo
 
 Test slide boundaries, hidden controls, announcements and rotation separately from scroll lists and range inputs. Automated checks can collect Visible slide selection and focused descendant. For agent-assisted review retain before and after observations. Human judgement: Can the person find a later item, stop motion and continue reading without losing their place?
 
-- `CAROUSELS-AND-SLIDERS-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Carousels%20and%20Sliders.md#L151)
-- `CAROUSELS-AND-SLIDERS-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Carousels%20and%20Sliders.md#L152)
-- `CAROUSELS-AND-SLIDERS-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Carousels%20and%20Sliders.md#L153)
-- `CAROUSELS-AND-SLIDERS-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Carousels%20and%20Sliders.md#L154)
-- `CAROUSELS-AND-SLIDERS-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Carousels%20and%20Sliders.md#L155)
-- `CAROUSELS-AND-SLIDERS-06` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Carousels%20and%20Sliders.md#L156)
-- `CAROUSELS-AND-SLIDERS-07` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Carousels%20and%20Sliders.md#L157)
-- `CAROUSELS-AND-SLIDERS-08` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Carousels%20and%20Sliders.md#L158)
+- `CAROUSELS-AND-SLIDERS-01` · [Guide procedure and expected result](../Carousels%20and%20Sliders.md#carousels-and-sliders-01)
+- `CAROUSELS-AND-SLIDERS-02` · [Guide procedure and expected result](../Carousels%20and%20Sliders.md#carousels-and-sliders-02)
+- `CAROUSELS-AND-SLIDERS-03` · [Guide procedure and expected result](../Carousels%20and%20Sliders.md#carousels-and-sliders-03)
+- `CAROUSELS-AND-SLIDERS-04` · [Guide procedure and expected result](../Carousels%20and%20Sliders.md#carousels-and-sliders-04)
+- `CAROUSELS-AND-SLIDERS-05` · [Guide procedure and expected result](../Carousels%20and%20Sliders.md#carousels-and-sliders-05)
+- `CAROUSELS-AND-SLIDERS-06` · [Guide procedure and expected result](../Carousels%20and%20Sliders.md#carousels-and-sliders-06)
+- `CAROUSELS-AND-SLIDERS-07` · [Guide procedure and expected result](../Carousels%20and%20Sliders.md#carousels-and-sliders-07)
+- `CAROUSELS-AND-SLIDERS-08` · [Guide procedure and expected result](../Carousels%20and%20Sliders.md#carousels-and-sliders-08)
 
 Use the [manual and ACT procedures](../Carousels%20and%20Sliders.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

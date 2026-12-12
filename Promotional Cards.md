@@ -89,20 +89,20 @@ Rule identifier: `gel-components-promos`
 
 Run these checks on the link-led variant. Apply image, media, description and metadata checks where those features appear. For a card with an embedded player or another in-place action, use the [Cards checks](Cards.md#act-style-checks) and the additional checks below.
 
-1. Follow the headline link. Check that it contains text and that its wording identifies the same content as the destination page title and main heading.
-2. Inspect the source order. Only the optional image and its media indicator may precede the headline link. Check that any description follows the headline and precedes any metadata.
-3. Check the image alternative against the information the image adds. Read the promo with a screen reader. A decorative image is skipped. A meaningful image before the headline is described before the link. Check that the image has no separate link.
-4. For a media indicator, check that the icon is hidden from assistive technology and that the headline link conveys the same format and any displayed duration. Listen to the link on its own to confirm the information is available once.
+1. <span id="promotional-cards-01"></span> Follow the headline link. Check that it contains text and that its wording identifies the same content as the destination page title and main heading.
+2. <span id="promotional-cards-02"></span> Inspect the source order. Only the optional image and its media indicator may precede the headline link. Check that any description follows the headline and precedes any metadata.
+3. <span id="promotional-cards-03"></span> Check the image alternative against the information the image adds. Read the promo with a screen reader. A decorative image is skipped. A meaningful image before the headline is described before the link. Check that the image has no separate link.
+4. <span id="promotional-cards-04"></span> For a media indicator, check that the icon is hidden from assistive technology and that the headline link conveys the same format and any displayed duration. Listen to the link on its own to confirm the information is available once.
 
 ### Checkpoints for the tester
 
-1. Tab through the promo. Check that the primary destination has one tab stop, that focus is visible and that any secondary link has its own visible focus indicator. Repeat with forced colours enabled and check that the card boundary remains visible.
-2. Use the headline link’s browser menu to open the destination in a new tab. If the pointer target extends across the card, activate its surface. Then activate any secondary link. Check that each opens its intended destination.
-3. Narrow the viewport until the promo stacks. Read it again and check that the sequence is unchanged, the image keeps its proportions and the content remains readable.
+1. <span id="promotional-cards-05"></span> Tab through the promo. Check that the primary destination has one tab stop, that focus is visible and that any secondary link has its own visible focus indicator. Repeat with forced colours enabled and check that the card boundary remains visible.
+2. <span id="promotional-cards-06"></span> Use the headline link’s browser menu to open the destination in a new tab. If the pointer target extends across the card, activate its surface. Then activate any secondary link. Check that each opens its intended destination.
+3. <span id="promotional-cards-07"></span> Narrow the viewport until the promo stacks. Read it again and check that the sequence is unchanged, the image keeps its proportions and the content remains readable.
 
-4. For a card linking to a video, activate its headline and check that it opens the named destination. Confirm that the still image or media indicator adds no separate tab stop and that the link name conveys the format.
-5. For a card with a video and CTA, Tab through the player and activate the CTA separately. Repeat with a pointer. Playback starts only when requested. The CTA remains available while the video is paused, playing and finished. Neither action triggers the other, and focus stays visible.
-6. Read the CTA on its own with a screen reader. Check that the role matches its behaviour, the name identifies the action or destination, and any conditions needed to decide are available before activation.
+4. <span id="promotional-cards-08"></span> For a card linking to a video, activate its headline and check that it opens the named destination. Confirm that the still image or media indicator adds no separate tab stop and that the link name conveys the format.
+5. <span id="promotional-cards-09"></span> For a card with a video and CTA, Tab through the player and activate the CTA separately. Repeat with a pointer. Playback starts only when requested. The CTA remains available while the video is paused, playing and finished. Neither action triggers the other, and focus stays visible.
+6. <span id="promotional-cards-10"></span> Read the CTA on its own with a screen reader. Check that the role matches its behaviour, the name identifies the action or destination, and any conditions needed to decide are available before activation.
 
 ### Supplied QA scripts
 

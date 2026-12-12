@@ -86,12 +86,12 @@ Test with the supported browsers and screen readers. Include enough results to l
 
 | Method and action | Expected result |
 | --- | --- |
-| Block scripts and follow the pagination links with the keyboard. Check the first, intermediate and final page where available. | The URLs load the expected results and retain the query, filters and sort. The current page is identifiable. Unavailable links are absent and the skip link can reach the main content. |
-| Activate Load more with the keyboard. Delay the response and try activating it again. | The loading message is visible and available to assistive technology. The first batch remains usable and only one request appends the next batch. |
-| Let the request complete, read forward from the marker and press Tab. Repeat by moving focus away from the button while a request is pending. | The new results follow the earlier ones. Focus moves to the range marker when the keyboard user is still waiting on the button. If focus has moved, it stays at its new destination and the range is announced separately. |
-| Force a failed response, then retry or follow the fallback link. If filters or sort are available, change them while a request is pending. | Earlier results remain available after failure. Retry loads the intended batch once. An earlier response cannot add results to a newer selection. |
-| Load the final batch. Repeat with a response that returns no further items. | The interface communicates that there are no more results. Focus remains usable and the person can reach content after the results. |
-| Narrow the viewport and repeat at increased zoom. Test loading with reduced motion enabled. | Pagination and feedback remain usable. Visible text communicates progress even when animation is reduced. |
+| <span id="load-more-01"></span> Block scripts and follow the pagination links with the keyboard. Check the first, intermediate and final page where available. | The URLs load the expected results and retain the query, filters and sort. The current page is identifiable. Unavailable links are absent and the skip link can reach the main content. |
+| <span id="load-more-02"></span> Activate Load more with the keyboard. Delay the response and try activating it again. | The loading message is visible and available to assistive technology. The first batch remains usable and only one request appends the next batch. |
+| <span id="load-more-03"></span> Let the request complete, read forward from the marker and press Tab. Repeat by moving focus away from the button while a request is pending. | The new results follow the earlier ones. Focus moves to the range marker when the keyboard user is still waiting on the button. If focus has moved, it stays at its new destination and the range is announced separately. |
+| <span id="load-more-04"></span> Force a failed response, then retry or follow the fallback link. If filters or sort are available, change them while a request is pending. | Earlier results remain available after failure. Retry loads the intended batch once. An earlier response cannot add results to a newer selection. |
+| <span id="load-more-05"></span> Load the final batch. Repeat with a response that returns no further items. | The interface communicates that there are no more results. Focus remains usable and the person can reach content after the results. |
+| <span id="load-more-06"></span> Narrow the viewport and repeat at increased zoom. Test loading with reduced motion enabled. | Pagination and feedback remain usable. Visible text communicates progress even when animation is reduced. |
 
 ### Supplied QA scripts
 

@@ -76,11 +76,11 @@ Test with the project’s supported browsers and screen readers. Include a link 
 
 | Method and action | Expected result |
 | --- | --- |
-| Start collapsed. Read through the preview with a screen reader. Tab from the final visible link. | The hidden content is skipped in both reading and tab order. Focus reaches the expansion button, whose name and collapsed state identify what can be opened. |
-| Activate the expansion button. Read forward from the focus target, then press Tab. | Focus moves to the visible continuation marker immediately before the revealed content. Reading continues at the boundary and Tab reaches the next link or control. |
-| Reach the collapse control and activate it. | Focus stays on the control. Its name and state reflect the collapsed preview. The remainder leaves visual, reading and focus order. |
-| Increase text size, then test a narrow viewport separately. If the boundary adapts, resize while a link near it has focus. | No text or controls are partly hidden. Resizing leaves focus on usable content. The button, boundary and continuation focus indicator remain clear in forced colours. |
-| Block scripts and reload. Then enable scripts and disable CSS in a separate run. | With scripts blocked the full content is readable. With CSS disabled, the working control and reading order remain available. |
+| <span id="expandable-content-previews-01"></span> Start collapsed. Read through the preview with a screen reader. Tab from the final visible link. | The hidden content is skipped in both reading and tab order. Focus reaches the expansion button, whose name and collapsed state identify what can be opened. |
+| <span id="expandable-content-previews-02"></span> Activate the expansion button. Read forward from the focus target, then press Tab. | Focus moves to the visible continuation marker immediately before the revealed content. Reading continues at the boundary and Tab reaches the next link or control. |
+| <span id="expandable-content-previews-03"></span> Reach the collapse control and activate it. | Focus stays on the control. Its name and state reflect the collapsed preview. The remainder leaves visual, reading and focus order. |
+| <span id="expandable-content-previews-04"></span> Increase text size, then test a narrow viewport separately. If the boundary adapts, resize while a link near it has focus. | No text or controls are partly hidden. Resizing leaves focus on usable content. The button, boundary and continuation focus indicator remain clear in forced colours. |
+| <span id="expandable-content-previews-05"></span> Block scripts and reload. Then enable scripts and disable CSS in a separate run. | With scripts blocked the full content is readable. With CSS disabled, the working control and reading order remain available. |
 
 ### Supplied QA scripts
 
