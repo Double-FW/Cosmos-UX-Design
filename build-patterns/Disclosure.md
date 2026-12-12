@@ -15,7 +15,9 @@ The worked contract uses a paragraph. Its example cannot exercise the next-Tab r
 
 Make the enhanced trigger a non-submit button (type="button") so activating it never submits an enclosing form. If the host adds motion when the panel opens or closes, honour the person's reduced-motion preference by removing or minimising it.
 
-Use native HTML where it supplies the behaviour. Use host components and brand tokens where they preserve these outcomes. Before coding, copy the [Cosmos semantics contract template](../Component%20Semantics%20Contract.md#contract-template) for each materially different variant. Record names, roles, states, relationships, focus, keyboard commands, feedback, fallback, recovery and the supported environments. Mark unresolved host decisions. Deliver the implementation, the contract reconciled against the rendered interface, and evidence against the [Disclosure matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/testing-matrix/Design%20Patterns.md#L17). Accept each applicable scenario only with observed evidence. Record pass, fail, not applicable, not run or cannot tell and explain exclusions and gaps.
+Use native HTML where it supplies the behaviour. Use host components and brand tokens where they preserve these outcomes. Before coding, copy the [Cosmos semantics contract template](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template) for each materially different variant. Record names, roles, states, relationships, focus, keyboard commands, feedback, fallback, recovery and the supported environments. Mark unresolved host decisions. Deliver the implementation, the contract reconciled against the rendered interface, and evidence against the [Disclosure matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md). Accept each applicable scenario only with observed evidence. Record pass, fail, not applicable, not run or cannot tell and explain exclusions and gaps.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Disclosure
@@ -68,17 +70,17 @@ Scenario IDs map to the following checks in scenario order. disclosure-state-syn
 | Retrieve | Question or decision |
 | --- | --- |
 | [Owning guide, behaviour](../Disclosure.md#behaviour) | Which focus, feedback and recovery decisions apply to this variant? |
-| [Original implementation](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Disclosure.md#reference-implementation) | Which details belong to the illustrative markup? The worked contract uses a paragraph. Its example cannot exercise the next-Tab requirement. Include an interactive descendant in a test fixture. The native relationship comes from containment. For the custom variant use a button, synchronise aria-expanded and hidden, and link aria-controls to the panel. Keep decorative state marks out of the name. |
+| [Original implementation (historical)](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Disclosure.md#reference-implementation) | Which details belong to the illustrative markup? The worked contract uses a paragraph. Its example cannot exercise the next-Tab requirement. Include an interactive descendant in a test fixture. The native relationship comes from containment. For the custom variant use a button, synchronise aria-expanded and hidden, and link aria-controls to the panel. Keep decorative state marks out of the name. |
 | [Contract template](../Component%20Semantics%20Contract.md#contract-template) | Which states, transitions and evidence fields must travel with the implementation? |
-| [Pinned matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/testing-matrix/Design%20Patterns.md#L17) | Which canonical IDs apply and which outcomes require the owning guide? |
-| [Visually Hidden Content](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Visually%20Hidden%20Content.md#choose-the-intended-visibility) | Decide whether closed content should be read or reached. |
-| [Component Semantics Contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Component%20Semantics%20Contract.md#worked-example-custom-disclosure) | Identify the three existing check IDs for the enhanced button. |
-| [DISC-01](https://github.com/Double-FW/QA_Accessibility_Testing/blob/9cddf3a1ed3def130ff78bcc4592d5cc49b0c2ca/Accessibility_ACT-Style_Test_System.md#L249) | Exercise keyboard toggle and check spoken state. |
-| [DISC-02](https://github.com/Double-FW/QA_Accessibility_Testing/blob/9cddf3a1ed3def130ff78bcc4592d5cc49b0c2ca/Accessibility_ACT-Style_Test_System.md#L257) | Inspect visible focus. |
-| [DISC-03](https://github.com/Double-FW/QA_Accessibility_Testing/blob/9cddf3a1ed3def130ff78bcc4592d5cc49b0c2ca/Accessibility_ACT-Style_Test_System.md#L265) | Check forced colours, scaling and script fallback. |
-| [Summary element has non-empty accessible name (2t702h)](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/qa/w3c-act/2t702h.md) | Formal W3C ACT rule, proposed in the baseline. Apply its applicability and expectation only to matching elements. |
-| [Button has non-empty accessible name (97a4e1)](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/qa/w3c-act/97a4e1.md) | Formal W3C ACT rule, proposed in the baseline. Apply its applicability and expectation only to matching elements. |
-| [Element with aria-hidden has no content in sequential focus navigation (6cfa84)](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/qa/w3c-act/6cfa84.md) | Formal W3C ACT rule, proposed in the baseline. Apply its applicability and expectation only to matching elements. |
+| [Disclosure matrix row](../testing-matrix/Design%20Patterns.md) | Which canonical IDs apply and which outcomes require the owning guide? |
+| [Visually Hidden Content](../Visually%20Hidden%20Content.md#choose-the-intended-visibility) | Decide whether closed content should be read or reached. |
+| [Component Semantics Contract](../Component%20Semantics%20Contract.md#worked-example-custom-disclosure) | Identify the three existing check IDs for the enhanced button. |
+| [DISC-01](https://github.com/Double-FW/QA_Accessibility_Testing/blob/main/Accessibility_ACT-Style_Test_System.md#test-disc-01--keyboard-toggle-and-state) | Exercise keyboard toggle and check spoken state. |
+| [DISC-02](https://github.com/Double-FW/QA_Accessibility_Testing/blob/main/Accessibility_ACT-Style_Test_System.md#test-disc-02--focus-visibility-and-contrast) | Inspect visible focus. |
+| [DISC-03](https://github.com/Double-FW/QA_Accessibility_Testing/blob/main/Accessibility_ACT-Style_Test_System.md#test-disc-03--high-contrast-scaling-and-no-js-fallback) | Check forced colours, scaling and script fallback. |
+| [Summary element has non-empty accessible name (2t702h)](../qa/w3c-act/2t702h.md) | Formal W3C ACT rule, proposed in the baseline. Apply its applicability and expectation only to matching elements. |
+| [Button has non-empty accessible name (97a4e1)](../qa/w3c-act/97a4e1.md) | Formal W3C ACT rule, proposed in the baseline. Apply its applicability and expectation only to matching elements. |
+| [Element with aria-hidden has no content in sequential focus navigation (6cfa84)](../qa/w3c-act/6cfa84.md) | Formal W3C ACT rule, proposed in the baseline. Apply its applicability and expectation only to matching elements. |
 | [WHATWG HTML Living Standard](https://html.spec.whatwg.org/multipage/interactive-elements.html#the-details-element) | Checked 28 November 2026. Disclosure widget, open state and summary activation. |
 
 ## C. Verification plan
@@ -96,7 +98,7 @@ Run each row from its Given state using its When action. Compare with the comple
 | DISC-P2-07 | None yet | Automated. Run when the enhanced trigger sits inside a form. | The panel toggles and the form is not submitted. | Browser assertion trace with before and after state. |
 | DISC-P2-08 | None yet | Automated. Run when the host adds motion and reduced motion is requested through browser emulation or system settings. | The panel changes state without non-essential movement and the state cues stay the same. | Browser assertion trace with before and after state. |
 
-Use the [manual procedures](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/qa/supplied/disclosure.md) to assess spoken state, voice activation by label and focus visibility. These are Cosmos or supplied checks. The proposed W3C ACT rules above cover narrower element-level expectations.
+Use the [manual procedures](../qa/supplied/disclosure.md) to assess spoken state, voice activation by label and focus visibility. These are Cosmos or supplied checks. The proposed W3C ACT rules above cover narrower element-level expectations.
 
 ## D. Definition of done
 

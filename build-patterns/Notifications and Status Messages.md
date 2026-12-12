@@ -15,7 +15,9 @@ description: "Specify and verify the Notifications and Status Messages pattern i
 
 Build Notifications and Status Messages to make updates noticeable, actionable and available to revisit. Keep important feedback where people can find it. Someone may miss a short-lived toast while reading another part of the page, using magnification or listening to a screen reader. Put feedback about the current task near that task. Give people a notification centre for updates they may need to review later.
 
-Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [QA matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/testing-matrix/Design%20Patterns.md#L35) to select additional checks.
+Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Notifications and Status Messages matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Notifications and Status Messages
@@ -82,7 +84,7 @@ Feature: Notifications and Status Messages
 - [Markup](../Notifications%20and%20Status%20Messages.md#markup) — which structure and relationships does the variant need?
 - [Layout](../Notifications%20and%20Status%20Messages.md#layout) — which visual states and reading order need to survive display changes?
 - [Behaviour](../Notifications%20and%20Status%20Messages.md#behaviour) — which transitions apply to this host?
-- [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Notifications%20and%20Status%20Messages.md#reference-implementation) — inspect dependencies and starting state when translating the example.
+- [Original example (historical)](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Notifications%20and%20Status%20Messages.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Notifications%20and%20Status%20Messages.md#sources) — check the scope of each technical claim.
 
 ### Variant and interaction decisions
@@ -95,12 +97,12 @@ Apply the progress suite only to progress displays. Its sequential keyboard focu
 
 Trigger success, repeated updates and failure and verify appropriate announcements, persistence and review where offered. Automated checks can collect Message visibility, live region changes and focus. For agent-assisted review retain before and after observations. Human judgement: Can the person understand what happened and find the message later?
 
-- `NOTIFICATIONS-AND-STATUS-MESSAGES-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Notifications%20and%20Status%20Messages.md#L116)
-- `NOTIFICATIONS-AND-STATUS-MESSAGES-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Notifications%20and%20Status%20Messages.md#L117)
-- `NOTIFICATIONS-AND-STATUS-MESSAGES-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Notifications%20and%20Status%20Messages.md#L118)
-- `NOTIFICATIONS-AND-STATUS-MESSAGES-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Notifications%20and%20Status%20Messages.md#L119)
-- `NOTIFICATIONS-AND-STATUS-MESSAGES-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Notifications%20and%20Status%20Messages.md#L120)
-- `NOTIFICATIONS-AND-STATUS-MESSAGES-06` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Notifications%20and%20Status%20Messages.md#L121)
-- `NOTIFICATIONS-AND-STATUS-MESSAGES-07` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Notifications%20and%20Status%20Messages.md#L122)
+- `NOTIFICATIONS-AND-STATUS-MESSAGES-01` · [Guide procedure and expected result](../Notifications%20and%20Status%20Messages.md#notifications-and-status-messages-01)
+- `NOTIFICATIONS-AND-STATUS-MESSAGES-02` · [Guide procedure and expected result](../Notifications%20and%20Status%20Messages.md#notifications-and-status-messages-02)
+- `NOTIFICATIONS-AND-STATUS-MESSAGES-03` · [Guide procedure and expected result](../Notifications%20and%20Status%20Messages.md#notifications-and-status-messages-03)
+- `NOTIFICATIONS-AND-STATUS-MESSAGES-04` · [Guide procedure and expected result](../Notifications%20and%20Status%20Messages.md#notifications-and-status-messages-04)
+- `NOTIFICATIONS-AND-STATUS-MESSAGES-05` · [Guide procedure and expected result](../Notifications%20and%20Status%20Messages.md#notifications-and-status-messages-05)
+- `NOTIFICATIONS-AND-STATUS-MESSAGES-06` · [Guide procedure and expected result](../Notifications%20and%20Status%20Messages.md#notifications-and-status-messages-06)
+- `NOTIFICATIONS-AND-STATUS-MESSAGES-07` · [Guide procedure and expected result](../Notifications%20and%20Status%20Messages.md#notifications-and-status-messages-07)
 
 Use the [manual and ACT procedures](../Notifications%20and%20Status%20Messages.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

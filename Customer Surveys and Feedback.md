@@ -87,12 +87,12 @@ Use representative routes, including at least one where the person cannot finish
 
 | Method and action | Expected result |
 | --- | --- |
-| Find feedback after success, from a failure or exit point and before sign-in where relevant. Decline an invitation and continue. | Feedback is reachable without completing the service. Declining leaves the task and its outcomes available. |
-| Use a screen reader and keyboard to find the form, choose a rating and submit. Repeat with a comment only and then by touch. | The question, scale, selected value and optional status are clear. Either answer can be sent and the result is available in text. |
-| Submit without an answer. Then enter a response, simulate failure, correct or retry, and attempt a second submission after success. | Instructions explain what to do. Failure preserves answers and exposes a retry. Success follows acceptance and repetition does not duplicate it. |
-| Increase text size to 200%, then separately test reflow at a narrow width. Repeat in forced colours. | Questions, labels, controls, visible focus and feedback remain usable. |
-| Try the real service with scripts blocked or the external survey unavailable. Follow the help or complaints route. | An accessible feedback route remains available. The service explains which route provides help or a reply. |
-| Review invitations and responses from a sample across outcome and channel. | Reports show who was invited and whose experience is missing where that is known. Skips and non-applicable responses stay distinct from ratings. |
+| <span id="customer-surveys-and-feedback-01"></span> Find feedback after success, from a failure or exit point and before sign-in where relevant. Decline an invitation and continue. | Feedback is reachable without completing the service. Declining leaves the task and its outcomes available. |
+| <span id="customer-surveys-and-feedback-02"></span> Use a screen reader and keyboard to find the form, choose a rating and submit. Repeat with a comment only and then by touch. | The question, scale, selected value and optional status are clear. Either answer can be sent and the result is available in text. |
+| <span id="customer-surveys-and-feedback-03"></span> Submit without an answer. Then enter a response, simulate failure, correct or retry, and attempt a second submission after success. | Instructions explain what to do. Failure preserves answers and exposes a retry. Success follows acceptance and repetition does not duplicate it. |
+| <span id="customer-surveys-and-feedback-04"></span> Increase text size to 200%, then separately test reflow at a narrow width. Repeat in forced colours. | Questions, labels, controls, visible focus and feedback remain usable. |
+| <span id="customer-surveys-and-feedback-05"></span> Try the real service with scripts blocked or the external survey unavailable. Follow the help or complaints route. | An accessible feedback route remains available. The service explains which route provides help or a reply. |
+| <span id="customer-surveys-and-feedback-06"></span> Review invitations and responses from a sample across outcome and channel. | Reports show who was invited and whose experience is missing where that is known. Skips and non-applicable responses stay distinct from ratings. |
 
 ### Related W3C ACT rules
 

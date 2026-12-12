@@ -70,9 +70,9 @@ Test the supported variants. Record the method, browser and assistive technology
 
 | Method and action | Expected result |
 | --- | --- |
-| Start where a customer manages the service and follow the cancellation route by keyboard and screen reader. Compare it with the route for starting the service. | The cancellation route is findable and operable. Any additional effort has a clear purpose and a usable route through it. |
-| Decline an optional offer, revisit the task, and cancel or go back from any confirmation dialog. | The refusal stays in effect while applicable. Going back preserves the task state and restores focus to a usable location. |
-| Complete cancellation, then test a failed or pending request. | The result and effective date are clear when confirmed. A failure or pending request is distinguishable and provides the next step. |
+| <span id="refusal-cancellation-and-exit-01"></span> Start where a customer manages the service and follow the cancellation route by keyboard and screen reader. Compare it with the route for starting the service. | The cancellation route is findable and operable. Any additional effort has a clear purpose and a usable route through it. |
+| <span id="refusal-cancellation-and-exit-02"></span> Decline an optional offer, revisit the task, and cancel or go back from any confirmation dialog. | The refusal stays in effect while applicable. Going back preserves the task state and restores focus to a usable location. |
+| <span id="refusal-cancellation-and-exit-03"></span> Complete cancellation, then test a failed or pending request. | The result and effective date are clear when confirmed. A failure or pending request is distinguishable and provides the next step. |
 
 See [Alternatives to Deceptive Patterns](Alternatives%20to%20Deceptive%20Patterns.md) for related journey checks.
 

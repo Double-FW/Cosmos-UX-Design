@@ -15,7 +15,9 @@ description: "Specify and verify the Refusal, Cancellation and Exit pattern in t
 
 Build Refusal, Cancellation and Exit to let people decline an offer, leave a task or cancel a service. Give people a way to decline an optional invitation, leave an unfinished task and cancel an ongoing service. Use wording that distinguishes these outcomes. ‘Leave application’ can mean saving a draft, while ‘Cancel subscription’ changes an ongoing arrangement.
 
-Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [QA matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/testing-matrix/Design%20Patterns.md#L41) to select additional checks.
+Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Refusal, Cancellation and Exit matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Refusal, Cancellation and Exit
@@ -49,7 +51,7 @@ Feature: Refusal, Cancellation and Exit
 - [Markup](../Refusal%2C%20Cancellation%20and%20Exit.md#markup) — which structure and relationships does the variant need?
 - [Layout](../Refusal%2C%20Cancellation%20and%20Exit.md#layout) — which visual states and reading order need to survive display changes?
 - [Behaviour](../Refusal%2C%20Cancellation%20and%20Exit.md#behaviour) — which transitions apply to this host?
-- [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Refusal%2C%20Cancellation%20and%20Exit.md#reference-implementation) — inspect dependencies and starting state when translating the example.
+- [Original example (historical)](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Refusal%2C%20Cancellation%20and%20Exit.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Refusal%2C%20Cancellation%20and%20Exit.md#sources) — check the scope of each technical claim.
 
 ### Variant and interaction decisions
@@ -64,8 +66,8 @@ Verify optional refusal, stopping before commitment and stopping a service separ
 
 Decline, cancel or leave without confirmation side effects and verify cancellation state and return. Automated checks can collect Cancellation state and destination. For agent-assisted review retain before and after observations. Human judgement: Can the person find and complete refusal as readily as acceptance?
 
-- `REFUSAL-CANCELLATION-AND-EXIT-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Refusal%2C%20Cancellation%20and%20Exit.md#L62)
-- `REFUSAL-CANCELLATION-AND-EXIT-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Refusal%2C%20Cancellation%20and%20Exit.md#L63)
-- `REFUSAL-CANCELLATION-AND-EXIT-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Refusal%2C%20Cancellation%20and%20Exit.md#L64)
+- `REFUSAL-CANCELLATION-AND-EXIT-01` · [Guide procedure and expected result](../Refusal%2C%20Cancellation%20and%20Exit.md#refusal-cancellation-and-exit-01)
+- `REFUSAL-CANCELLATION-AND-EXIT-02` · [Guide procedure and expected result](../Refusal%2C%20Cancellation%20and%20Exit.md#refusal-cancellation-and-exit-02)
+- `REFUSAL-CANCELLATION-AND-EXIT-03` · [Guide procedure and expected result](../Refusal%2C%20Cancellation%20and%20Exit.md#refusal-cancellation-and-exit-03)
 
 Use the [manual and ACT procedures](../Refusal%2C%20Cancellation%20and%20Exit.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

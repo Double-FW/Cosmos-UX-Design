@@ -15,7 +15,9 @@ description: "Specify and verify the Accordion pattern in the host interface."
 
 Build Accordion to let people expand and scan related sections. Use an accordion to help people scan two or more related sections and open the ones they need. Collapsing sections can reduce scrolling, but it can also hide information people need to finish a task. Keep essential instructions visible. Use a single Disclosure for one section. For cross-cutting guidance on hidden states, focus and accessibility-tree exposure, see Visually Hidden Content and ARIA and Screen Reader Usability.
 
-Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [QA matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/testing-matrix/Design%20Patterns.md#L14) to select additional checks.
+Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Accordion matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Accordion
@@ -102,7 +104,7 @@ Feature: Accordion
 - [Markup](../Accordion.md#markup) — which structure and relationships does the variant need?
 - [Layout](../Accordion.md#layout) — which visual states and reading order need to survive display changes?
 - [Behaviour](../Accordion.md#behaviour) — which transitions apply to this host?
-- [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Accordion.md#reference-implementation) — inspect dependencies and starting state when translating the example.
+- [Original example (historical)](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Accordion.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Accordion.md#sources) — check the scope of each technical claim.
 
 ### Variant and interaction decisions
@@ -116,16 +118,16 @@ For native details, observe the expanded state exposed by the browser. Apply aut
 
 Test native and custom variants separately and verify state, associated content and exclusive behaviour where configured. Automated checks can collect Button state, native open state and reachable descendants. For agent-assisted review retain before and after observations. Human judgement: Can the person find a section and compare content where multiple panels can open?
 
-- `ACCORDION-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Accordion.md#L96)
-- `ACCORDION-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Accordion.md#L97)
-- `ACCORDION-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Accordion.md#L98)
-- `ACCORDION-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Accordion.md#L99)
-- `ACCORDION-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Accordion.md#L100)
-- `ACCORDION-06` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Accordion.md#L104)
-- `ACCORDION-07` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Accordion.md#L105)
-- `ACCORDION-08` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Accordion.md#L106)
-- `ACCORDION-09` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Accordion.md#L107)
-- `ACCORDION-10` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Accordion.md#L108)
-- `ACCORDION-11` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Accordion.md#L109)
+- `ACCORDION-01` · [Guide procedure and expected result](../Accordion.md#accordion-01)
+- `ACCORDION-02` · [Guide procedure and expected result](../Accordion.md#accordion-02)
+- `ACCORDION-03` · [Guide procedure and expected result](../Accordion.md#accordion-03)
+- `ACCORDION-04` · [Guide procedure and expected result](../Accordion.md#accordion-04)
+- `ACCORDION-05` · [Guide procedure and expected result](../Accordion.md#accordion-05)
+- `ACCORDION-06` · [Guide procedure and expected result](../Accordion.md#accordion-06)
+- `ACCORDION-07` · [Guide procedure and expected result](../Accordion.md#accordion-07)
+- `ACCORDION-08` · [Guide procedure and expected result](../Accordion.md#accordion-08)
+- `ACCORDION-09` · [Guide procedure and expected result](../Accordion.md#accordion-09)
+- `ACCORDION-10` · [Guide procedure and expected result](../Accordion.md#accordion-10)
+- `ACCORDION-11` · [Guide procedure and expected result](../Accordion.md#accordion-11)
 
 Use the [manual and ACT procedures](../Accordion.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

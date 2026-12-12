@@ -15,7 +15,9 @@ description: "Specify and verify the Reminders and Saved Actions pattern in the 
 
 Build Reminders and Saved Actions to optional reminders and a reliable route back. Help people save an action they intend to do later and find it again when they are ready. Someone may miss a reminder because their device suppresses it, their contact details change or delivery fails. Give them a stable route to the action inside the service.
 
-Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [QA matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/testing-matrix/Design%20Patterns.md#L42) to select additional checks.
+Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Reminders and Saved Actions matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Reminders and Saved Actions
@@ -72,7 +74,7 @@ Feature: Reminders and Saved Actions
 - [Markup](../Reminders%20and%20Saved%20Actions.md#markup) — which structure and relationships does the variant need?
 - [Layout](../Reminders%20and%20Saved%20Actions.md#layout) — which visual states and reading order need to survive display changes?
 - [Behaviour](../Reminders%20and%20Saved%20Actions.md#behaviour) — which transitions apply to this host?
-- [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Reminders%20and%20Saved%20Actions.md#reference-implementation) — inspect dependencies and starting state when translating the example.
+- [Original example (historical)](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Reminders%20and%20Saved%20Actions.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Reminders%20and%20Saved%20Actions.md#sources) — check the scope of each technical claim.
 
 ### Variant and interaction decisions
@@ -88,11 +90,11 @@ Treat saving and sending a reminder as separate events. Simulate time, permissio
 
 Opt in, edit, disable and return from a reminder or saved item and confirm no unintended opt-in. Automated checks can collect Preference persistence and scheduled-state changes. For agent-assisted review retain before and after observations. Human judgement: Can the person control reminders and understand what remains saved?
 
-- `REMINDERS-AND-SAVED-ACTIONS-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Reminders%20and%20Saved%20Actions.md#L82)
-- `REMINDERS-AND-SAVED-ACTIONS-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Reminders%20and%20Saved%20Actions.md#L83)
-- `REMINDERS-AND-SAVED-ACTIONS-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Reminders%20and%20Saved%20Actions.md#L84)
-- `REMINDERS-AND-SAVED-ACTIONS-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Reminders%20and%20Saved%20Actions.md#L85)
-- `REMINDERS-AND-SAVED-ACTIONS-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Reminders%20and%20Saved%20Actions.md#L86)
-- `REMINDERS-AND-SAVED-ACTIONS-06` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Reminders%20and%20Saved%20Actions.md#L87)
+- `REMINDERS-AND-SAVED-ACTIONS-01` · [Guide procedure and expected result](../Reminders%20and%20Saved%20Actions.md#reminders-and-saved-actions-01)
+- `REMINDERS-AND-SAVED-ACTIONS-02` · [Guide procedure and expected result](../Reminders%20and%20Saved%20Actions.md#reminders-and-saved-actions-02)
+- `REMINDERS-AND-SAVED-ACTIONS-03` · [Guide procedure and expected result](../Reminders%20and%20Saved%20Actions.md#reminders-and-saved-actions-03)
+- `REMINDERS-AND-SAVED-ACTIONS-04` · [Guide procedure and expected result](../Reminders%20and%20Saved%20Actions.md#reminders-and-saved-actions-04)
+- `REMINDERS-AND-SAVED-ACTIONS-05` · [Guide procedure and expected result](../Reminders%20and%20Saved%20Actions.md#reminders-and-saved-actions-05)
+- `REMINDERS-AND-SAVED-ACTIONS-06` · [Guide procedure and expected result](../Reminders%20and%20Saved%20Actions.md#reminders-and-saved-actions-06)
 
 Use the [manual and ACT procedures](../Reminders%20and%20Saved%20Actions.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

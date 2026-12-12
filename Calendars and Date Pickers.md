@@ -93,12 +93,12 @@ Use a fixture with dates on both sides of a month or year boundary, one unavaila
 
 | Method and action | Expected result |
 | --- | --- |
-| Enter a known date directly, then try an incomplete date, 31 April and a valid leap day in a permitted year. | The format and parts are clear. Impossible and incomplete dates get specific errors. Valid dates are retained and the error can be corrected without re-entry. |
-| On supported desktop and mobile browsers, use a screen reader to enter a date and operate any picker. Repeat with another supported locale. | The input name, format and chosen value are understandable. The submitted date matches the intended day even when the displayed format changes. |
-| For a custom dialog, open with a selected date and then with an empty field. Navigate across weeks and months with the documented keys. Select a date, reopen and cancel with Escape. | Focus starts in a useful place, day and month states are available, and focus returns predictably. Cancelling leaves the accepted value intact. |
-| Try an unavailable date through both the picker and direct entry or list. Then make a selected date unavailable before confirmation. | Availability agrees across routes. The service explains the change, preserves other valid entries and offers another choice. |
-| Where a range is supported, test the same day, reversed endpoints and boundary dates. | The result follows the stated range rules. Errors identify the affected field or combination and offer a correction. |
-| Enlarge text, then separately test a narrow viewport, forced colours and blocked scripts. | Dates, controls and states stay distinguishable. A usable route to enter or find dates remains available without the custom calendar. |
+| <span id="calendars-and-date-pickers-01"></span> Enter a known date directly, then try an incomplete date, 31 April and a valid leap day in a permitted year. | The format and parts are clear. Impossible and incomplete dates get specific errors. Valid dates are retained and the error can be corrected without re-entry. |
+| <span id="calendars-and-date-pickers-02"></span> On supported desktop and mobile browsers, use a screen reader to enter a date and operate any picker. Repeat with another supported locale. | The input name, format and chosen value are understandable. The submitted date matches the intended day even when the displayed format changes. |
+| <span id="calendars-and-date-pickers-03"></span> For a custom dialog, open with a selected date and then with an empty field. Navigate across weeks and months with the documented keys. Select a date, reopen and cancel with Escape. | Focus starts in a useful place, day and month states are available, and focus returns predictably. Cancelling leaves the accepted value intact. |
+| <span id="calendars-and-date-pickers-04"></span> Try an unavailable date through both the picker and direct entry or list. Then make a selected date unavailable before confirmation. | Availability agrees across routes. The service explains the change, preserves other valid entries and offers another choice. |
+| <span id="calendars-and-date-pickers-05"></span> Where a range is supported, test the same day, reversed endpoints and boundary dates. | The result follows the stated range rules. Errors identify the affected field or combination and offer a correction. |
+| <span id="calendars-and-date-pickers-06"></span> Enlarge text, then separately test a narrow viewport, forced colours and blocked scripts. | Dates, controls and states stay distinguishable. A usable route to enter or find dates remains available without the custom calendar. |
 
 ### Related W3C ACT rules
 

@@ -81,12 +81,12 @@ Test the supported variants. Record the method, browser and assistive technology
 
 <span id="checkpoints-for-the-tester"></span>
 
-1. The breadcrumbs list is contained within a `nav` HTML element.
-2. The containing `nav` HTML element has the HTML attribute of `aria-label="breadcrumb"` with a reasonable value (not necessarily "breadcrumb").
-3. The breadcrumb items are implemented as list items in an `ol` or `ul` HTML element.
-4. Ancestors are links. The current page is identified and is not a link.
-5. Only the breadcrumb list item representing the current page has an HTML attribute and value of `aria-current="page"`
-6. The visual separator used to divide each breadcrumb item is not read out by screen readers.
+1. <span id="breadcrumbs-01"></span> The breadcrumbs list is contained within a `nav` HTML element.
+2. <span id="breadcrumbs-02"></span> The containing `nav` HTML element has the HTML attribute of `aria-label="breadcrumb"` with a reasonable value (not necessarily "breadcrumb").
+3. <span id="breadcrumbs-03"></span> The breadcrumb items are implemented as list items in an `ol` or `ul` HTML element.
+4. <span id="breadcrumbs-04"></span> Ancestors are links. The current page is identified and is not a link.
+5. <span id="breadcrumbs-05"></span> Only the breadcrumb list item representing the current page has an HTML attribute and value of `aria-current="page"`
+6. <span id="breadcrumbs-06"></span> The visual separator used to divide each breadcrumb item is not read out by screen readers.
 
 ### Related W3C ACT rules
 

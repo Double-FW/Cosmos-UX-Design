@@ -88,15 +88,15 @@ Run the checks that match the implementation. For suggestions, use a query with 
 
 | Method and action | Expected result |
 | --- | --- |
-| Start with site-wide search closed. Tab to its opener and activate it. Tab to Close and activate it. | Focus enters the search field. Closing returns focus to the opener without submitting. Hidden controls and links are skipped. |
-| Open the screen reader’s landmark list on a page with both site-wide and local search. Navigate to each landmark and inspect the field and buttons. | The two search scopes are distinct. The field and each button have names that identify their purpose. The names agree with any visible text. |
-| With a screen reader running, type a query that returns suggestions. Wait for the update, then use Tab to reach a suggestion and Enter to open it. | The count is announced without moving focus from the input. Suggestions are grouped and named. The link opens the expected destination. |
-| Repeat the query with suggestions visible. Press Enter from the field. Repeat using the submit button. | Both routes submit the typed query and display results in the stated scope. |
-| Clear the query, enter a query with no suggestions, then simulate a delayed or failed response and type a different query. | Old suggestions become unavailable, late responses do not replace current suggestions and the form still submits. |
-| Block scripts and reload. Follow the header search link if present, then submit a query through the baseline form. | Search remains findable and the results match the query and scope. |
-| On a touchscreen, enter a query, tap a suggestion, then return and submit with the button. | Both paths work by touch and submission works even when the on-screen keyboard ignores the hint. |
-| Increase text size, then separately narrow the viewport. Use the field, buttons and suggestions by keyboard in each condition. | The controls and suggestions remain readable and operable. Focus stays visible as controls wrap. |
-| Enable reduced motion if the suggestions are animated. Enter a query with suggestions and then clear it. | Suggestions appear and disappear without the non-essential motion. |
+| <span id="search-01"></span> Start with site-wide search closed. Tab to its opener and activate it. Tab to Close and activate it. | Focus enters the search field. Closing returns focus to the opener without submitting. Hidden controls and links are skipped. |
+| <span id="search-02"></span> Open the screen reader’s landmark list on a page with both site-wide and local search. Navigate to each landmark and inspect the field and buttons. | The two search scopes are distinct. The field and each button have names that identify their purpose. The names agree with any visible text. |
+| <span id="search-03"></span> With a screen reader running, type a query that returns suggestions. Wait for the update, then use Tab to reach a suggestion and Enter to open it. | The count is announced without moving focus from the input. Suggestions are grouped and named. The link opens the expected destination. |
+| <span id="search-04"></span> Repeat the query with suggestions visible. Press Enter from the field. Repeat using the submit button. | Both routes submit the typed query and display results in the stated scope. |
+| <span id="search-05"></span> Clear the query, enter a query with no suggestions, then simulate a delayed or failed response and type a different query. | Old suggestions become unavailable, late responses do not replace current suggestions and the form still submits. |
+| <span id="search-06"></span> Block scripts and reload. Follow the header search link if present, then submit a query through the baseline form. | Search remains findable and the results match the query and scope. |
+| <span id="search-07"></span> On a touchscreen, enter a query, tap a suggestion, then return and submit with the button. | Both paths work by touch and submission works even when the on-screen keyboard ignores the hint. |
+| <span id="search-08"></span> Increase text size, then separately narrow the viewport. Use the field, buttons and suggestions by keyboard in each condition. | The controls and suggestions remain readable and operable. Focus stays visible as controls wrap. |
+| <span id="search-09"></span> Enable reduced motion if the suggestions are animated. Enter a query with suggestions and then clear it. | Suggestions appear and disappear without the non-essential motion. |
 
 ### Supplied QA scripts
 

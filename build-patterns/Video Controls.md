@@ -15,7 +15,9 @@ description: "Specify and verify the Video Controls pattern in the host interfac
 
 Build Video Controls to make playback, seeking, captions and audio description operable. Help people start, pause and seek through a video, control its sound and reach the available access services. Start with native browser controls. If you build a custom player, keep its most-used actions easy to find and preserve access when the enhancement fails. Use Accessible Interactive Media Control for broader media interaction and input guidance.
 
-Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [QA matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/testing-matrix/Design%20Patterns.md#L30) to select additional checks.
+Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Video Controls matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Video Controls
@@ -90,7 +92,7 @@ Feature: Video Controls
 - [Markup](../Video%20Controls.md#markup) — which structure and relationships does the variant need?
 - [Layout](../Video%20Controls.md#layout) — which visual states and reading order need to survive display changes?
 - [Behaviour](../Video%20Controls.md#behaviour) — which transitions apply to this host?
-- [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Video%20Controls.md#reference-implementation) — inspect dependencies and starting state when translating the example.
+- [Original example (historical)](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Video%20Controls.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Video%20Controls.md#sources) — check the scope of each technical claim.
 
 ### Variant and interaction decisions
@@ -105,14 +107,14 @@ Apply pressed-state checks only to stable-label toggles. For changing action lab
 
 Start, pause, seek and change tracks and verify fallback, captions and relevant visual information. Automated checks can collect Playback state, current time and track presence. For agent-assisted review retain before and after observations. Human judgement: Can the person find and retain control of playback and access the media’s meaning?
 
-- `VIDEO-CONTROLS-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Video%20Controls.md#L108)
-- `VIDEO-CONTROLS-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Video%20Controls.md#L109)
-- `VIDEO-CONTROLS-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Video%20Controls.md#L110)
-- `VIDEO-CONTROLS-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Video%20Controls.md#L111)
-- `VIDEO-CONTROLS-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Video%20Controls.md#L112)
-- `VIDEO-CONTROLS-06` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Video%20Controls.md#L113)
-- `VIDEO-CONTROLS-07` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Video%20Controls.md#L114)
-- `VIDEO-CONTROLS-08` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Video%20Controls.md#L115)
-- `VIDEO-CONTROLS-09` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Video%20Controls.md#L116)
+- `VIDEO-CONTROLS-01` · [Guide procedure and expected result](../Video%20Controls.md#video-controls-01)
+- `VIDEO-CONTROLS-02` · [Guide procedure and expected result](../Video%20Controls.md#video-controls-02)
+- `VIDEO-CONTROLS-03` · [Guide procedure and expected result](../Video%20Controls.md#video-controls-03)
+- `VIDEO-CONTROLS-04` · [Guide procedure and expected result](../Video%20Controls.md#video-controls-04)
+- `VIDEO-CONTROLS-05` · [Guide procedure and expected result](../Video%20Controls.md#video-controls-05)
+- `VIDEO-CONTROLS-06` · [Guide procedure and expected result](../Video%20Controls.md#video-controls-06)
+- `VIDEO-CONTROLS-07` · [Guide procedure and expected result](../Video%20Controls.md#video-controls-07)
+- `VIDEO-CONTROLS-08` · [Guide procedure and expected result](../Video%20Controls.md#video-controls-08)
+- `VIDEO-CONTROLS-09` · [Guide procedure and expected result](../Video%20Controls.md#video-controls-09)
 
 Use the [manual and ACT procedures](../Video%20Controls.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

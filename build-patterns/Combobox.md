@@ -13,19 +13,21 @@ description: "Specify and verify Combobox in the host interface."
 
 ## Standalone build prompt
 
-Use an editable combobox when people type to find a value and choose it from suggestions. Decide whether they can keep free text or must choose a supplied value. If people can scan a short, fixed list, start with a native select. When suggestions lead directly to other pages, use ordinary links and follow [Search](../Search.md#use-suggestions-or-submit-a-query).
+Use an editable combobox when people type to find a value and choose it from suggestions. Decide whether they can keep free text or must choose a supplied value. If people can scan a short, fixed list, start with a native select. When suggestions lead directly to other pages, use ordinary links and follow [Search](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Search.md#use-suggestions-or-submit-a-query).
 
-Confirm the relevant variants, host constraints, browsers, input modes and supported assistive technology. Fill in the [Component Semantics Contract](../Component%20Semantics%20Contract.md#contract-template) for each variant and attach evidence from the rendered interface.
+Confirm the relevant variants, host constraints, browsers, input modes and supported assistive technology. Fill in the [Component Semantics Contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template) for each variant and attach evidence from the rendered interface.
 
 Give the input a visible label. For an editable combobox with a listbox popup, use an input with `role="combobox"`, expose `aria-expanded` and associate the input with the popup through `aria-controls`. Set `aria-autocomplete` to reflect the suggestion behaviour. Give each option a stable ID. While DOM focus stays on the input, identify the active option using `aria-activedescendant`. Clear that reference when there is no active option or the list closes. Expose selection consistently with the chosen interaction model.
 
-Keep loading and empty feedback outside the option list so it cannot be mistaken for a choice. Associate any validation error with the input. Follow [Forms](../Forms.md#error-messages) for error feedback.
+Keep loading and empty feedback outside the option list so it cannot be mistaken for a choice. Associate any validation error with the input. Follow [Forms](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Forms.md#error-messages) for error feedback.
 
 Start with a manual selection model. Let people edit with the usual text keys. Down Arrow moves to a suggestion when the popup is available. Arrow keys move through options, Enter accepts the active option, Escape closes the popup without committing a different option, and Tab continues through the form. When the popup is closed, let the form handle Enter normally. Specify what happens when the popup is open with no active option. For the manual-selection variant used here, Enter with no active option follows normal form submission and validation.
 
 Selecting an option by click or tap commits the same value as keyboard selection. Baseline validation must agree with the input policy. Free-text variants keep the typed value. Constrained variants explain how to choose an allowed value and validate on submission.
 
 Discourage stale choices by clearing or replacing them when the query changes. Ignore replies for an earlier query. Provide a usable text or server-backed selection route if the suggestion service is unavailable. Preserve text editing and input-method composition.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Combobox

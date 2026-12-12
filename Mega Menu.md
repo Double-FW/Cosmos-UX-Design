@@ -72,12 +72,12 @@ Use the supported browsers and screen readers. Include a focusable control befor
 
 | Method and action | Expected result |
 | --- | --- |
-| Tab to each trigger and use Enter and Space in separate runs. Open a second panel after the first. | The trigger exposes its expanded state and shows a visible cue. Only one panel stays open. Open links follow their trigger and closed links leave the tab order and accessibility tree. |
-| Press Escape from a link inside the open panel. Then reopen the panel, move focus to a different navigation control without activating it and press Escape again. | The open panel closes in both cases. Focus returns to the opener in the first case and stays on the other control in the second. |
-| Tab or Shift+Tab out of the navigation. Repeat with an outside click on a focusable control and on plain content. | The panel closes. A new focus destination stays usable. If closing would hide the focused link, focus returns to the opener. |
-| For a multi-column panel, compare the visual, reading and focus sequences. Repeat at a narrow width and with increased text size and zoom. | The sequence remains predictable and every group label and link stays readable and reachable when the groups stack. |
-| Enable forced colours and operate both panels with the keyboard. | The open state, panel boundary and focus indicator are distinguishable. |
-| Block scripts and reload. In a separate run, restore scripts and disable CSS. | With scripts blocked, the group labels and all destinations are available. With CSS disabled, the triggers still operate and the screen reader can identify their states. |
+| <span id="mega-menu-01"></span> Tab to each trigger and use Enter and Space in separate runs. Open a second panel after the first. | The trigger exposes its expanded state and shows a visible cue. Only one panel stays open. Open links follow their trigger and closed links leave the tab order and accessibility tree. |
+| <span id="mega-menu-02"></span> Press Escape from a link inside the open panel. Then reopen the panel, move focus to a different navigation control without activating it and press Escape again. | The open panel closes in both cases. Focus returns to the opener in the first case and stays on the other control in the second. |
+| <span id="mega-menu-03"></span> Tab or Shift+Tab out of the navigation. Repeat with an outside click on a focusable control and on plain content. | The panel closes. A new focus destination stays usable. If closing would hide the focused link, focus returns to the opener. |
+| <span id="mega-menu-04"></span> For a multi-column panel, compare the visual, reading and focus sequences. Repeat at a narrow width and with increased text size and zoom. | The sequence remains predictable and every group label and link stays readable and reachable when the groups stack. |
+| <span id="mega-menu-05"></span> Enable forced colours and operate both panels with the keyboard. | The open state, panel boundary and focus indicator are distinguishable. |
+| <span id="mega-menu-06"></span> Block scripts and reload. In a separate run, restore scripts and disable CSS. | With scripts blocked, the group labels and all destinations are available. With CSS disabled, the triggers still operate and the screen reader can identify their states. |
 
 ### Supplied QA scripts
 

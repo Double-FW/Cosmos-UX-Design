@@ -15,7 +15,9 @@ description: "Specify and verify the Baskets and Checkout pattern in the host in
 
 Build Baskets and Checkout to basket editing, order review, payment and recovery. Help people check what they are buying, what they will pay and when they will receive it. Someone may need to change quantities, compare delivery options or recover after a payment interruption. Keep their choices available and show the next action at each stage.
 
-Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [QA matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/testing-matrix/Design%20Patterns.md#L39) to select additional checks.
+Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Baskets and Checkout matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Baskets and Checkout
@@ -73,7 +75,7 @@ Feature: Baskets and Checkout
 - [Markup](../Baskets%20and%20Checkout.md#markup) — which structure and relationships does the variant need?
 - [Layout](../Baskets%20and%20Checkout.md#layout) — which visual states and reading order need to survive display changes?
 - [Behaviour](../Baskets%20and%20Checkout.md#behaviour) — which transitions apply to this host?
-- [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Baskets%20and%20Checkout.md#reference-implementation) — inspect dependencies and starting state when translating the example.
+- [Original example (historical)](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Baskets%20and%20Checkout.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Baskets%20and%20Checkout.md#sources) — check the scope of each technical claim.
 
 ### Variant and interaction decisions
@@ -88,11 +90,11 @@ Use a payment sandbox for positive, uncertain, declined and failed outcomes. Che
 
 Edit quantities, review totals, attempt validation failure, return and verify payment outcome in a safe fixture. Automated checks can collect Totals, validation and test payment state. For agent-assisted review retain before and after observations. Human judgement: Can the person verify cost and recover from payment failure without paying twice?
 
-- `BASKETS-AND-CHECKOUT-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Baskets%20and%20Checkout.md#L126)
-- `BASKETS-AND-CHECKOUT-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Baskets%20and%20Checkout.md#L127)
-- `BASKETS-AND-CHECKOUT-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Baskets%20and%20Checkout.md#L128)
-- `BASKETS-AND-CHECKOUT-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Baskets%20and%20Checkout.md#L129)
-- `BASKETS-AND-CHECKOUT-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Baskets%20and%20Checkout.md#L130)
+- `BASKETS-AND-CHECKOUT-01` · [Guide procedure and expected result](../Baskets%20and%20Checkout.md#baskets-and-checkout-01)
+- `BASKETS-AND-CHECKOUT-02` · [Guide procedure and expected result](../Baskets%20and%20Checkout.md#baskets-and-checkout-02)
+- `BASKETS-AND-CHECKOUT-03` · [Guide procedure and expected result](../Baskets%20and%20Checkout.md#baskets-and-checkout-03)
+- `BASKETS-AND-CHECKOUT-04` · [Guide procedure and expected result](../Baskets%20and%20Checkout.md#baskets-and-checkout-04)
+- `BASKETS-AND-CHECKOUT-05` · [Guide procedure and expected result](../Baskets%20and%20Checkout.md#baskets-and-checkout-05)
 
 Use the [manual and ACT procedures](../Baskets%20and%20Checkout.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.
 

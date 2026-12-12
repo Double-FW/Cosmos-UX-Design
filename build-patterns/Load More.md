@@ -15,7 +15,9 @@ description: "Specify and verify the Load More pattern in the host interface."
 
 Build Load More to let people request another batch of results and continue from where they stopped. Use Load More when people are exploring a list and want to request more results without leaving the page. Automatic loading can move the reading position or make it hard to reach the content after the results. Give people a button to request each batch and provide working pagination as the baseline.
 
-Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [QA matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/testing-matrix/Design%20Patterns.md#L10) to select additional checks.
+Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Load More matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Load More
@@ -77,7 +79,7 @@ Feature: Load More
 - [Markup](../Load%20More.md#markup) — which structure and relationships does the variant need?
 - [Layout](../Load%20More.md#layout) — which visual states and reading order need to survive display changes?
 - [Behaviour](../Load%20More.md#behaviour) — which transitions apply to this host?
-- [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Load%20More.md#reference-implementation) — inspect dependencies and starting state when translating the example.
+- [Original example (historical)](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Load%20More.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Load%20More.md#sources) — check the scope of each technical claim.
 
 ### Variant and interaction decisions
@@ -91,12 +93,12 @@ Use paged-navigation checks only for the numbered fallback. Use the local append
 
 Append, fail, retry and exhaust results and check count, focus and continuation. Automated checks can collect Added items, retry state and active element. For agent-assisted review retain before and after observations. Human judgement: Can the person resume from the first new item without rereading the list?
 
-- `LOAD-MORE-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Load%20More.md#L100)
-- `LOAD-MORE-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Load%20More.md#L101)
-- `LOAD-MORE-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Load%20More.md#L102)
-- `LOAD-MORE-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Load%20More.md#L103)
-- `LOAD-MORE-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Load%20More.md#L104)
-- `LOAD-MORE-06` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Load%20More.md#L105)
+- `LOAD-MORE-01` · [Guide procedure and expected result](../Load%20More.md#load-more-01)
+- `LOAD-MORE-02` · [Guide procedure and expected result](../Load%20More.md#load-more-02)
+- `LOAD-MORE-03` · [Guide procedure and expected result](../Load%20More.md#load-more-03)
+- `LOAD-MORE-04` · [Guide procedure and expected result](../Load%20More.md#load-more-04)
+- `LOAD-MORE-05` · [Guide procedure and expected result](../Load%20More.md#load-more-05)
+- `LOAD-MORE-06` · [Guide procedure and expected result](../Load%20More.md#load-more-06)
 
 - `LOAD-MORE-07` · Delay the next batch, move focus to another control, then complete the response. Check that focus stays there and the result range is announced.
 

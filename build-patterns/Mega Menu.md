@@ -15,7 +15,9 @@ description: "Specify and verify the Mega Menu pattern in the host interface."
 
 Build Mega Menu to organise groups of navigation links in expandable panels. Use a mega menu when people need to browse several groups of destinations from a site’s main navigation. A panel can show multiple groups at once, provided people can follow their order with a keyboard or screen reader. For a simpler site hierarchy, see Site Menus.
 
-Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [QA matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/testing-matrix/Design%20Patterns.md#L11) to select additional checks.
+Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Mega Menu matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Mega Menu
@@ -76,7 +78,7 @@ Feature: Mega Menu
 - [Markup](../Mega%20Menu.md#markup) — which structure and relationships does the variant need?
 - [Layout](../Mega%20Menu.md#layout) — which visual states and reading order need to survive display changes?
 - [Behaviour](../Mega%20Menu.md#behaviour) — which transitions apply to this host?
-- [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Mega%20Menu.md#reference-implementation) — inspect dependencies and starting state when translating the example.
+- [Original example (historical)](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Mega%20Menu.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Mega%20Menu.md#sources) — check the scope of each technical claim.
 
 ### Variant and interaction decisions
@@ -89,12 +91,12 @@ Use the expanded-panel focus contract when applying the supplied menu suite. Aft
 
 Open panels and test Escape inside and outside, Tab out and outside click. Automated checks can collect Open panel count and active element. For agent-assisted review retain before and after observations. Human judgement: Can the person move between sections without losing their place?
 
-- `MEGA-MENU-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Mega%20Menu.md#L152)
-- `MEGA-MENU-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Mega%20Menu.md#L153)
-- `MEGA-MENU-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Mega%20Menu.md#L154)
-- `MEGA-MENU-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Mega%20Menu.md#L155)
-- `MEGA-MENU-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Mega%20Menu.md#L156)
-- `MEGA-MENU-06` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Mega%20Menu.md#L157)
+- `MEGA-MENU-01` · [Guide procedure and expected result](../Mega%20Menu.md#mega-menu-01)
+- `MEGA-MENU-02` · [Guide procedure and expected result](../Mega%20Menu.md#mega-menu-02)
+- `MEGA-MENU-03` · [Guide procedure and expected result](../Mega%20Menu.md#mega-menu-03)
+- `MEGA-MENU-04` · [Guide procedure and expected result](../Mega%20Menu.md#mega-menu-04)
+- `MEGA-MENU-05` · [Guide procedure and expected result](../Mega%20Menu.md#mega-menu-05)
+- `MEGA-MENU-06` · [Guide procedure and expected result](../Mega%20Menu.md#mega-menu-06)
 
 - `MEGA-MENU-07` · Open a panel, move focus to another navigation control and press Escape. Check that the panel closes without moving focus from that control.
 

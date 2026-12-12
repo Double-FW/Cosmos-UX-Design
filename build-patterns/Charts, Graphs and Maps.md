@@ -20,7 +20,9 @@ Build the views people need to understand a finding, compare values, find a plac
 - **Route maps.** Give people ordered directions alongside the map. Include the start, destination, relevant turns, landmarks, distances and access conditions. For indoor routes, include entrances and floors. Keep both views in step when conditions change and show a verified alternative when available. Give enough context for people to judge uncertainty.
 - **Shared interaction.** Use labelled native controls where possible. Keep details and actions available without hover or dragging. Preserve useful focus during updates and provide persistent feedback for loading, empty and failed states. Keep controls, focus and labels usable at narrow widths, with enlarged text and in forced colours.
 
-Record the [component semantics contract](../Component%20Semantics%20Contract.md#contract-template) for the interactive variants. Deliver the rendered interface, the contract checked against it and evidence for each applicable scenario.
+Record the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template) for the interactive variants. Deliver the rendered interface, the contract checked against it and evidence for each applicable scenario.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Charts, graphs and maps support equivalent tasks through structured alternatives

@@ -92,17 +92,17 @@ Run these checks on a standalone card and a collection with at least two cards. 
 
 | Method and action | Expected result |
 | --- | --- |
-| Inspect the collection structure. Navigate by headings and list items with a screen reader. | A descriptive collection heading precedes a `ul`. Each peer card is a `li`. Card headings share a level one below the collection heading. |
-| Inspect the markup and read from the start of each card with a screen reader. | Each card has a headline marked up as a heading. It is the first text encountered in the card, including text alternatives for media. |
-| Read the alternative text of an image that is central to the card. Compare it with the image and headline. | The alternative conveys the relevant information from the image without just repeating the headline. |
+| <span id="cards-01"></span> Inspect the collection structure. Navigate by headings and list items with a screen reader. | A descriptive collection heading precedes a `ul`. Each peer card is a `li`. Card headings share a level one below the collection heading. |
+| <span id="cards-02"></span> Inspect the markup and read from the start of each card with a screen reader. | Each card has a headline marked up as a heading. It is the first text encountered in the card, including text alternatives for media. |
+| <span id="cards-03"></span> Read the alternative text of an image that is central to the card. Compare it with the image and headline. | The alternative conveys the relevant information from the image without just repeating the headline. |
 
 ### Variant and fallback checks
 
-1. In a collection, use the keyboard to open and close the second card’s disclosure. Check that the label identifies the card, its panel is next in reading order and the other cards keep their state. When closed, the panel’s links and controls are skipped by Tab and screen reader navigation. If Escape is supported, press it from inside the open panel and check that focus returns to its trigger.
-2. Open a modal from one card using the keyboard. Check that the content and accessible name identify the selected item. Dismiss it and check that focus returns to the opener, unless the action takes the user to a new page or step. Repeat from a different card.
-3. Operate any save or share actions from two different cards. Verify that each action affects the intended item and that a toggle’s exposed pressed state matches its visible state. For cards with video, verify that playback waits for activation, captions are available for dialogue and the player controls can be reached and operated.
-4. Block scripts and verify that readers can reach supplementary information. In a separate run with CSS disabled, verify that each headline, its content and its actions can still be read in order.
-5. Increase text size and check for clipping or overlap. In a separate run, narrow the viewport. Check that cards fit, controls remain reachable and images retain their proportions. With forced colours enabled, check the focus indicator and any borders needed to distinguish cards or controls.
+1. <span id="cards-04"></span> In a collection, use the keyboard to open and close the second card’s disclosure. Check that the label identifies the card, its panel is next in reading order and the other cards keep their state. When closed, the panel’s links and controls are skipped by Tab and screen reader navigation. If Escape is supported, press it from inside the open panel and check that focus returns to its trigger.
+2. <span id="cards-05"></span> Open a modal from one card using the keyboard. Check that the content and accessible name identify the selected item. Dismiss it and check that focus returns to the opener, unless the action takes the user to a new page or step. Repeat from a different card.
+3. <span id="cards-06"></span> Operate any save or share actions from two different cards. Verify that each action affects the intended item and that a toggle’s exposed pressed state matches its visible state. For cards with video, verify that playback waits for activation, captions are available for dialogue and the player controls can be reached and operated.
+4. <span id="cards-07"></span> Block scripts and verify that readers can reach supplementary information. In a separate run with CSS disabled, verify that each headline, its content and its actions can still be read in order.
+5. <span id="cards-08"></span> Increase text size and check for clipping or overlap. In a separate run, narrow the viewport. Check that cards fit, controls remain reachable and images retain their proportions. With forced colours enabled, check the focus indicator and any borders needed to distinguish cards or controls.
 
 ### Supplied QA scripts
 

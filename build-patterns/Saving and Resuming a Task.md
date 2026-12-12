@@ -15,7 +15,9 @@ description: "Specify and verify the Saving and Resuming a Task pattern in the h
 
 Build Saving and Resuming a Task to draft feedback, return routes and recovery. Let people pause a task they cannot complete in one sitting and return to the right place. Show what has been saved and what remains to do. After an interruption, someone may remember their goal while needing a reminder of their last step, decisions or next action.
 
-Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [QA matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/testing-matrix/Design%20Patterns.md#L43) to select additional checks.
+Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Saving and Resuming a Task matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Saving and Resuming a Task
@@ -71,7 +73,7 @@ Feature: Saving and Resuming a Task
 - [Markup](../Saving%20and%20Resuming%20a%20Task.md#markup) — which structure and relationships does the variant need?
 - [Layout](../Saving%20and%20Resuming%20a%20Task.md#layout) — which visual states and reading order need to survive display changes?
 - [Behaviour](../Saving%20and%20Resuming%20a%20Task.md#behaviour) — which transitions apply to this host?
-- [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Saving%20and%20Resuming%20a%20Task.md#reference-implementation) — inspect dependencies and starting state when translating the example.
+- [Original example (historical)](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Saving%20and%20Resuming%20a%20Task.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Saving%20and%20Resuming%20a%20Task.md#sources) — check the scope of each technical claim.
 
 ### Variant and interaction decisions
@@ -86,11 +88,11 @@ Use controlled fixtures for session expiry, changed choices and draft conflicts.
 
 Save, abandon, reload, reauthenticate and resume after changes and verify restored state. Automated checks can collect Saved fields and resume destination. For agent-assisted review retain before and after observations. Human judgement: Can the person tell what was saved and reach the correct continuation point?
 
-- `SAVING-AND-RESUMING-A-TASK-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Saving%20and%20Resuming%20a%20Task.md#L88)
-- `SAVING-AND-RESUMING-A-TASK-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Saving%20and%20Resuming%20a%20Task.md#L89)
-- `SAVING-AND-RESUMING-A-TASK-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Saving%20and%20Resuming%20a%20Task.md#L90)
-- `SAVING-AND-RESUMING-A-TASK-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Saving%20and%20Resuming%20a%20Task.md#L91)
-- `SAVING-AND-RESUMING-A-TASK-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Saving%20and%20Resuming%20a%20Task.md#L92)
+- `SAVING-AND-RESUMING-A-TASK-01` · [Guide procedure and expected result](../Saving%20and%20Resuming%20a%20Task.md#saving-and-resuming-a-task-01)
+- `SAVING-AND-RESUMING-A-TASK-02` · [Guide procedure and expected result](../Saving%20and%20Resuming%20a%20Task.md#saving-and-resuming-a-task-02)
+- `SAVING-AND-RESUMING-A-TASK-03` · [Guide procedure and expected result](../Saving%20and%20Resuming%20a%20Task.md#saving-and-resuming-a-task-03)
+- `SAVING-AND-RESUMING-A-TASK-04` · [Guide procedure and expected result](../Saving%20and%20Resuming%20a%20Task.md#saving-and-resuming-a-task-04)
+- `SAVING-AND-RESUMING-A-TASK-05` · [Guide procedure and expected result](../Saving%20and%20Resuming%20a%20Task.md#saving-and-resuming-a-task-05)
 
 - `SAVING-AND-RESUMING-A-TASK-06` · Expire the session and make the saved draft unavailable in a controlled fixture. Sign in through the return route and check the explanation and available recovery, restart or support route.
 

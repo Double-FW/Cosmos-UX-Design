@@ -13,9 +13,9 @@ description: "Specify and verify Numbered Pagination in the host interface."
 
 ## Standalone build prompt
 
-Use numbered pagination for a collection where people benefit from opening a specific page, sharing their place or returning to it. Use [Load More](../Load%20More.md) for browsing that adds results in place. A service can provide both if the displayed routes and boundaries stay understandable.
+Use numbered pagination for a collection where people benefit from opening a specific page, sharing their place or returning to it. Use [Load More](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Load%20More.md) for browsing that adds results in place. A service can provide both if the displayed routes and boundaries stay understandable.
 
-Confirm the relevant variants, host constraints, browsers, input modes and supported assistive technology. Fill in the [Component Semantics Contract](../Component%20Semantics%20Contract.md#contract-template) for each variant and attach evidence from the rendered interface.
+Confirm the relevant variants, host constraints, browsers, input modes and supported assistive technology. Fill in the [Component Semantics Contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template) for each variant and attach evidence from the rendered interface.
 
 Place ordinary page links in a labelled navigation landmark. Build working URLs for numbered pages and Previous and Next. Mark exactly one current page within each displayed pagination set using `aria-current="page"`. Give numeric controls enough context, such as ‘Page 3’. If a page has more than one pagination set, name landmarks so people can identify the collection each set controls.
 
@@ -23,7 +23,9 @@ Use an ellipsis as text when it explains a gap in the numbers shown. Keep it out
 
 Give each page its own route. Preserve the query, applied filters and sort order across links. When a change produces a different result set, use the first page of that selection and make the result scope clear. Omit Previous on the first page and Next on the last page. If the person opens a page that no longer exists, explain what changed and give them a working route.
 
-For a full page load, provide the updated page title, results context and early skip route. For an in-place enhancement, apply the [client-side routing focus contract](../Client-side%20Routing.md#back-and-forward). Back and Forward should restore the expected query, page and usable reading position. If a request fails while updating in place, retain the last loaded results and current-page indicator, and let the person retry or use the working link.
+For a full page load, provide the updated page title, results context and early skip route. For an in-place enhancement, apply the [client-side routing focus contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Client-side%20Routing.md#back-and-forward). Back and Forward should restore the expected query, page and usable reading position. If a request fails while updating in place, retain the last loaded results and current-page indicator, and let the person retry or use the working link.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Numbered Pagination

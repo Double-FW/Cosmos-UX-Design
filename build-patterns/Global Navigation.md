@@ -15,7 +15,9 @@ description: "Specify and verify the Global Navigation pattern in the host inter
 
 Build Global Navigation to help people reach main destinations and shared services from the header. Use global navigation for destinations people need across a service. When the header changes at a narrow width or higher zoom, keep every destination available. A link that is visually clipped but still receives focus can leave keyboard users unable to see where they are.
 
-Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [QA matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/testing-matrix/Design%20Patterns.md#L9) to select additional checks.
+Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Global Navigation matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Global Navigation
@@ -80,7 +82,7 @@ Feature: Global Navigation
 - [Markup](../Global%20Navigation.md#markup) — which structure and relationships does the variant need?
 - [Layout](../Global%20Navigation.md#layout) — which visual states and reading order need to survive display changes?
 - [Behaviour](../Global%20Navigation.md#behaviour) — which transitions apply to this host?
-- [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Global%20Navigation.md#reference-implementation) — inspect dependencies and starting state when translating the example.
+- [Original example (historical)](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Global%20Navigation.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Global%20Navigation.md#sources) — check the scope of each technical claim.
 
 ### Variant and interaction decisions
@@ -94,13 +96,13 @@ Use the supplied navigation menu suite only where links expand or collapse. Test
 
 Check current link, collapsed links, focus on dismissal and bypass across pages. Automated checks can collect Expanded state and hidden focus targets. For agent-assisted review retain before and after observations. Human judgement: Can the person find a primary destination and recognise where they are?
 
-- `GLOBAL-NAVIGATION-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Global%20Navigation.md#L94)
-- `GLOBAL-NAVIGATION-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Global%20Navigation.md#L95)
-- `GLOBAL-NAVIGATION-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Global%20Navigation.md#L96)
-- `GLOBAL-NAVIGATION-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Global%20Navigation.md#L97)
-- `GLOBAL-NAVIGATION-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Global%20Navigation.md#L98)
-- `GLOBAL-NAVIGATION-06` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Global%20Navigation.md#L99)
-- `GLOBAL-NAVIGATION-07` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Global%20Navigation.md#L100)
-- `GLOBAL-NAVIGATION-08` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Global%20Navigation.md#L101)
+- `GLOBAL-NAVIGATION-01` · [Guide procedure and expected result](../Global%20Navigation.md#global-navigation-01)
+- `GLOBAL-NAVIGATION-02` · [Guide procedure and expected result](../Global%20Navigation.md#global-navigation-02)
+- `GLOBAL-NAVIGATION-03` · [Guide procedure and expected result](../Global%20Navigation.md#global-navigation-03)
+- `GLOBAL-NAVIGATION-04` · [Guide procedure and expected result](../Global%20Navigation.md#global-navigation-04)
+- `GLOBAL-NAVIGATION-05` · [Guide procedure and expected result](../Global%20Navigation.md#global-navigation-05)
+- `GLOBAL-NAVIGATION-06` · [Guide procedure and expected result](../Global%20Navigation.md#global-navigation-06)
+- `GLOBAL-NAVIGATION-07` · [Guide procedure and expected result](../Global%20Navigation.md#global-navigation-07)
+- `GLOBAL-NAVIGATION-08` · [Guide procedure and expected result](../Global%20Navigation.md#global-navigation-08)
 
 Use the [manual and ACT procedures](../Global%20Navigation.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

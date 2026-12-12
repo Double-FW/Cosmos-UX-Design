@@ -74,12 +74,12 @@ Run these checks in the supported browsers and screen readers. Include a focusab
 
 | Method and action | Expected result |
 | --- | --- |
-| Start with the enhanced panel closed. Tab to the trigger, listen to its name and state, then open with Enter and Space in separate runs. | The trigger is named and collapsed initially. Opening exposes its expanded state, moves focus to Close and makes the group name and content available. |
-| Close with the Close button, Escape and the opener in separate runs. | The panel is hidden, its contents leave tab and reading order, and focus is on the opener. |
-| Open the panel, Tab past its last control, then repeat by clicking an unrelated control. Also try clicking outside on plain content. | Focus can leave the panel and the page remains operable. Dismissal preserves a new focus destination or restores focus to the opener if the click leaves no usable target. |
-| If the panel overlays the page, test near both viewport edges. Increase text size, then narrow the viewport separately. Repeat in forced colours. | The panel and all controls remain visible and usable. The title, boundary and focus indication remain clear. |
-| If implemented with the native Popover API, test its configured Escape and outside-click behaviour with keyboard, pointer and touch. | It dismisses only in the intended cases; focus remains usable, and dismissal does not interrupt or lose the user's task. |
-| Block scripts and reload. | The supplementary content or its working destination is available, and enhancement controls do not appear in an unusable state. |
+| <span id="information-panels-01"></span> Start with the enhanced panel closed. Tab to the trigger, listen to its name and state, then open with Enter and Space in separate runs. | The trigger is named and collapsed initially. Opening exposes its expanded state, moves focus to Close and makes the group name and content available. |
+| <span id="information-panels-02"></span> Close with the Close button, Escape and the opener in separate runs. | The panel is hidden, its contents leave tab and reading order, and focus is on the opener. |
+| <span id="information-panels-03"></span> Open the panel, Tab past its last control, then repeat by clicking an unrelated control. Also try clicking outside on plain content. | Focus can leave the panel and the page remains operable. Dismissal preserves a new focus destination or restores focus to the opener if the click leaves no usable target. |
+| <span id="information-panels-04"></span> If the panel overlays the page, test near both viewport edges. Increase text size, then narrow the viewport separately. Repeat in forced colours. | The panel and all controls remain visible and usable. The title, boundary and focus indication remain clear. |
+| <span id="information-panels-05"></span> If implemented with the native Popover API, test its configured Escape and outside-click behaviour with keyboard, pointer and touch. | It dismisses only in the intended cases; focus remains usable, and dismissal does not interrupt or lose the user's task. |
+| <span id="information-panels-06"></span> Block scripts and reload. | The supplementary content or its working destination is available, and enhancement controls do not appear in an unusable state. |
 
 ### Supplied QA scripts
 

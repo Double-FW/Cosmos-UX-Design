@@ -74,10 +74,10 @@ Test the supported variants. Record the method, browser and assistive technology
 
 | Method and action | Expected result |
 | --- | --- |
-| Read the strip in context with a screen reader. Compare the publication time and duration with the visible values. | Each detail is heard once with its meaning and units. Decorative icons and separators add no extra speech. |
-| Navigate by lists or read the term–value pairs in order. Repeat with any list markers suppressed. | The list relationship or term–value order is clear. Each value can be matched to its label and the item it describes. |
-| Tab to any linked values. Inspect focus and link styling. Activate any link that opens a new tab. | Links are distinguishable without colour and their names identify their destinations. Any new-tab behaviour is indicated in advance. |
-| Increase text size, then narrow the viewport in a separate run. Check a long value and repeat with forced colours. | Entries can wrap without clipping or overlap, and the details, links and focus remain clear. |
+| <span id="metadata-strips-01"></span> Read the strip in context with a screen reader. Compare the publication time and duration with the visible values. | Each detail is heard once with its meaning and units. Decorative icons and separators add no extra speech. |
+| <span id="metadata-strips-02"></span> Navigate by lists or read the term–value pairs in order. Repeat with any list markers suppressed. | The list relationship or term–value order is clear. Each value can be matched to its label and the item it describes. |
+| <span id="metadata-strips-03"></span> Tab to any linked values. Inspect focus and link styling. Activate any link that opens a new tab. | Links are distinguishable without colour and their names identify their destinations. Any new-tab behaviour is indicated in advance. |
+| <span id="metadata-strips-04"></span> Increase text size, then narrow the viewport in a separate run. Check a long value and repeat with forced colours. | Entries can wrap without clipping or overlap, and the details, links and focus remain clear. |
 
 ### Related W3C ACT rules
 

@@ -82,12 +82,12 @@ Test the link or form variant in use with the supported browsers, keyboard and s
 
 | Method and action | Expected result |
 | --- | --- |
-| Start from a results URL with a query. Apply a filter, change the sort order and then change the filter again. | Only the intended criteria change. The results, current indicators and URL agree for navigation-based controls. The other choices and search query remain in effect. |
-| In a form, change a radio or checkbox with the keyboard, then apply the choices. | Labels and selection states are available. Where applying opens a new view, the explicit Apply action initiates navigation. |
-| At a narrow width, Tab to More filters and open it. Tab through the revealed links, then close the list. | Focus stays on the trigger when it opens. The first revealed link follows it. Each visible choice is reachable once. Hidden links are skipped after closing. |
-| Increase text size, then narrow the viewport while a filter link has focus. Check the current selection and repeat with forced colours. | The focused link stays usable, the current choice remains identifiable and the overflow control stays visible. |
-| Block scripts and reload, then apply a filter and sort. | Every choice in the baseline can still be reached and applied. A horizontal baseline brings focused links into view. |
-| Apply a filter that produces no matches. Where results update in place, repeat with a screen reader and a slow response. | The results state is clear, any waiting message is available where needed, and the person can revise or clear the choices. In-place updates leave focus usable. |
+| <span id="filter-and-sort-01"></span> Start from a results URL with a query. Apply a filter, change the sort order and then change the filter again. | Only the intended criteria change. The results, current indicators and URL agree for navigation-based controls. The other choices and search query remain in effect. |
+| <span id="filter-and-sort-02"></span> In a form, change a radio or checkbox with the keyboard, then apply the choices. | Labels and selection states are available. Where applying opens a new view, the explicit Apply action initiates navigation. |
+| <span id="filter-and-sort-03"></span> At a narrow width, Tab to More filters and open it. Tab through the revealed links, then close the list. | Focus stays on the trigger when it opens. The first revealed link follows it. Each visible choice is reachable once. Hidden links are skipped after closing. |
+| <span id="filter-and-sort-04"></span> Increase text size, then narrow the viewport while a filter link has focus. Check the current selection and repeat with forced colours. | The focused link stays usable, the current choice remains identifiable and the overflow control stays visible. |
+| <span id="filter-and-sort-05"></span> Block scripts and reload, then apply a filter and sort. | Every choice in the baseline can still be reached and applied. A horizontal baseline brings focused links into view. |
+| <span id="filter-and-sort-06"></span> Apply a filter that produces no matches. Where results update in place, repeat with a screen reader and a slow response. | The results state is clear, any waiting message is available where needed, and the person can revise or clear the choices. In-place updates leave focus usable. |
 
 ### Supplied QA scripts
 

@@ -82,13 +82,13 @@ Use a page with both global and site navigation where available. Test a top-leve
 
 | Method and action | Expected result |
 | --- | --- |
-| Use a screen reader to list the navigation landmarks and browse the site menu’s lists. | The site navigation has a distinct name and the child links are nested under the correct parent. The parent link and submenu button have distinct purposes. |
-| Start with a collapsed submenu. Open with Enter and then Space in separate runs. Tab through its links and onward. | Focus stays on the button on opening. The state changes and the first child link is next. Focus continues through the menu and into the page. |
-| From a child link, press Escape. Reopen and close with the button. | Focus returns to the controlling button after Escape. Closing updates the state and removes the links from keyboard and screen reader navigation. |
-| Load a page linked inside a submenu, then load a top-level destination. | The current destination is indicated visually and programmatically. Its containing submenu starts open when applicable. A parent link does not take the child’s current-page state. |
-| At a narrow width, test the whole-menu button if provided. Change width or zoom while a menu link has focus. | The menu remains operable. Focus stays on a visible target or moves to the control that can reveal it. Visual order matches tab order. |
-| Enable forced colours and tab from the current link to another link and a submenu button. | Current page, keyboard focus and expanded state are distinguishable. |
-| Block scripts and reload. In a separate run, restore scripts and disable CSS. | With scripts blocked, the destination links work and disclosure buttons remain hidden. With CSS disabled, the nesting and disclosure behaviour remain available. |
+| <span id="site-menus-01"></span> Use a screen reader to list the navigation landmarks and browse the site menu’s lists. | The site navigation has a distinct name and the child links are nested under the correct parent. The parent link and submenu button have distinct purposes. |
+| <span id="site-menus-02"></span> Start with a collapsed submenu. Open with Enter and then Space in separate runs. Tab through its links and onward. | Focus stays on the button on opening. The state changes and the first child link is next. Focus continues through the menu and into the page. |
+| <span id="site-menus-03"></span> From a child link, press Escape. Reopen and close with the button. | Focus returns to the controlling button after Escape. Closing updates the state and removes the links from keyboard and screen reader navigation. |
+| <span id="site-menus-04"></span> Load a page linked inside a submenu, then load a top-level destination. | The current destination is indicated visually and programmatically. Its containing submenu starts open when applicable. A parent link does not take the child’s current-page state. |
+| <span id="site-menus-05"></span> At a narrow width, test the whole-menu button if provided. Change width or zoom while a menu link has focus. | The menu remains operable. Focus stays on a visible target or moves to the control that can reveal it. Visual order matches tab order. |
+| <span id="site-menus-06"></span> Enable forced colours and tab from the current link to another link and a submenu button. | Current page, keyboard focus and expanded state are distinguishable. |
+| <span id="site-menus-07"></span> Block scripts and reload. In a separate run, restore scripts and disable CSS. | With scripts blocked, the destination links work and disclosure buttons remain hidden. With CSS disabled, the nesting and disclosure behaviour remain available. |
 
 ### Supplied QA scripts
 

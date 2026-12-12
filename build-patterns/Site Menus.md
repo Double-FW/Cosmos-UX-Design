@@ -15,7 +15,9 @@ description: "Specify and verify the Site Menus pattern in the host interface."
 
 Build Site Menus to help people find pages within a site or service. Use a site menu to help people find pages within the current site or service and see where they are in its hierarchy. Use Global Navigation for destinations and actions shared across the wider service. Use Mega Menu when one top-level destination needs a panel with several groups of links.
 
-Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [QA matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/testing-matrix/Design%20Patterns.md#L13) to select additional checks.
+Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Site Menus matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Site Menus
@@ -76,7 +78,7 @@ Feature: Site Menus
 - [Markup](../Site%20Menus.md#markup) — which structure and relationships does the variant need?
 - [Layout](../Site%20Menus.md#layout) — which visual states and reading order need to survive display changes?
 - [Behaviour](../Site%20Menus.md#behaviour) — which transitions apply to this host?
-- [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Site%20Menus.md#reference-implementation) — inspect dependencies and starting state when translating the example.
+- [Original example (historical)](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Site%20Menus.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Site%20Menus.md#sources) — check the scope of each technical claim.
 
 ### Variant and interaction decisions
@@ -91,12 +93,12 @@ Run disclosure state and Escape checks only for an expandable menu. Check destin
 
 Check nested links, disclosure state, current branch, Escape and script fallback. Automated checks can collect Expanded state and current link. For agent-assisted review retain before and after observations. Human judgement: Can the person identify the current branch and reach a neighbouring page?
 
-- `SITE-MENUS-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Site%20Menus.md#L127)
-- `SITE-MENUS-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Site%20Menus.md#L128)
-- `SITE-MENUS-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Site%20Menus.md#L129)
-- `SITE-MENUS-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Site%20Menus.md#L130)
-- `SITE-MENUS-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Site%20Menus.md#L131)
-- `SITE-MENUS-06` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Site%20Menus.md#L132)
-- `SITE-MENUS-07` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Site%20Menus.md#L133)
+- `SITE-MENUS-01` · [Guide procedure and expected result](../Site%20Menus.md#site-menus-01)
+- `SITE-MENUS-02` · [Guide procedure and expected result](../Site%20Menus.md#site-menus-02)
+- `SITE-MENUS-03` · [Guide procedure and expected result](../Site%20Menus.md#site-menus-03)
+- `SITE-MENUS-04` · [Guide procedure and expected result](../Site%20Menus.md#site-menus-04)
+- `SITE-MENUS-05` · [Guide procedure and expected result](../Site%20Menus.md#site-menus-05)
+- `SITE-MENUS-06` · [Guide procedure and expected result](../Site%20Menus.md#site-menus-06)
+- `SITE-MENUS-07` · [Guide procedure and expected result](../Site%20Menus.md#site-menus-07)
 
 Use the [manual and ACT procedures](../Site%20Menus.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

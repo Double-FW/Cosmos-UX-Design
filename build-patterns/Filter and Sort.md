@@ -15,7 +15,9 @@ description: "Specify and verify the Filter and Sort pattern in the host interfa
 
 Build Filter and Sort to help people narrow results and change their order. Use filters to help people narrow results to what matters to them. Use sorting to change the order of those results. Show the current choices and make it clear which results they affect, including when some choices move behind an overflow control.
 
-Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [QA matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/testing-matrix/Design%20Patterns.md#L8) to select additional checks.
+Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Filter and Sort matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
+
+Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
 Feature: Filter and Sort
@@ -74,7 +76,7 @@ Feature: Filter and Sort
 - [Markup](../Filter%20and%20Sort.md#markup) — which structure and relationships does the variant need?
 - [Layout](../Filter%20and%20Sort.md#layout) — which visual states and reading order need to survive display changes?
 - [Behaviour](../Filter%20and%20Sort.md#behaviour) — which transitions apply to this host?
-- [Original example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Filter%20and%20Sort.md#reference-implementation) — inspect dependencies and starting state when translating the example.
+- [Original example (historical)](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Filter%20and%20Sort.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](../Filter%20and%20Sort.md#sources) — check the scope of each technical claim.
 
 ### Variant and interaction decisions
@@ -88,11 +90,11 @@ Run the native field-state check on a filter form and the disclosure checks only
 
 Apply, clear and combine filters, sort, navigate back and repeat with zero results. Automated checks can collect Filter values, URL and item count. For agent-assisted review retain before and after observations. Human judgement: Can the person tell what changed and recover their results?
 
-- `FILTER-AND-SORT-01` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Filter%20and%20Sort.md#L99)
-- `FILTER-AND-SORT-02` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Filter%20and%20Sort.md#L100)
-- `FILTER-AND-SORT-03` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Filter%20and%20Sort.md#L101)
-- `FILTER-AND-SORT-04` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Filter%20and%20Sort.md#L102)
-- `FILTER-AND-SORT-05` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Filter%20and%20Sort.md#L103)
-- `FILTER-AND-SORT-06` · [Guide procedure and expected result](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Filter%20and%20Sort.md#L104)
+- `FILTER-AND-SORT-01` · [Guide procedure and expected result](../Filter%20and%20Sort.md#filter-and-sort-01)
+- `FILTER-AND-SORT-02` · [Guide procedure and expected result](../Filter%20and%20Sort.md#filter-and-sort-02)
+- `FILTER-AND-SORT-03` · [Guide procedure and expected result](../Filter%20and%20Sort.md#filter-and-sort-03)
+- `FILTER-AND-SORT-04` · [Guide procedure and expected result](../Filter%20and%20Sort.md#filter-and-sort-04)
+- `FILTER-AND-SORT-05` · [Guide procedure and expected result](../Filter%20and%20Sort.md#filter-and-sort-05)
+- `FILTER-AND-SORT-06` · [Guide procedure and expected result](../Filter%20and%20Sort.md#filter-and-sort-06)
 
 Use the [manual and ACT procedures](../Filter%20and%20Sort.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.
