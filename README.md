@@ -4,7 +4,7 @@
 
 - Order or harmony: A complex, self-contained, or well-arranged system.
 
-Cosmos helps people and AI agents turn user tasks into inclusive web patterns and service journeys. The guides explain the behaviour people need, build companions turn that behaviour into briefs and scenarios, and the QA material helps teams check the result. Start with [About Cosmos](About%20Cosmos.md) for a worked introduction to the method.
+Cosmos is an experimental design system governance framework that helps people and AI agents turn user tasks into inclusive web patterns and service journeys. The guides explain the behaviour people need, build companions turn that behaviour into briefs and scenarios, and the QA material helps teams check the result. Start with [About Cosmos](About%20Cosmos.md) for a worked introduction to the method.
 
 ## Guide index
 
