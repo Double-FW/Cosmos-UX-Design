@@ -85,6 +85,35 @@ Feature: Video Controls
     When the interruption occurs
     Then feedback is perceivable and the controls reflect the actual playback state
     And the available recovery action is clear
+
+  @VIDEO-CONTROLS-10
+  Scenario: Find the main playback and sound controls
+    Given a custom player offers Play/Pause and Mute/Unmute controls
+    When the person navigates through its controls
+    Then Play/Pause is first in the control sequence
+    And Mute/Unmute is next
+
+  @VIDEO-CONTROLS-11
+  Scenario: Mute the video
+    Given a custom player is playing video with sound and offers Mute
+    When the person activates Mute
+    Then the sound is muted
+    And the control identifies Unmute as the next action
+    And its visible label, accessible name and icon agree with the sound state
+
+  @VIDEO-CONTROLS-12
+  Scenario: Restore the sound
+    Given a custom player is playing muted video and offers Unmute
+    When the person activates Unmute
+    Then the sound is restored
+    And the control identifies Mute as the next action
+    And its visible label, accessible name and icon agree with the sound state
+
+  @VIDEO-CONTROLS-13
+  Scenario: Start informational video with reduced motion enabled
+    Given reduced motion is enabled and an informational video has not started automatically
+    When the person activates Play
+    Then the video starts
 ```
 
 ## Retrieval pack
@@ -116,5 +145,8 @@ Start, pause, seek and change tracks and verify fallback, captions and relevant 
 - `VIDEO-CONTROLS-07` · [Guide procedure and expected result](../Video%20Controls.md#video-controls-07)
 - `VIDEO-CONTROLS-08` · [Guide procedure and expected result](../Video%20Controls.md#video-controls-08)
 - `VIDEO-CONTROLS-09` · [Guide procedure and expected result](../Video%20Controls.md#video-controls-09)
+- `VIDEO-CONTROLS-10` · Check the visual and keyboard order in a custom player. [Playback and sound](../Video%20Controls.md#playback-and-sound)
+- `VIDEO-CONTROLS-11` and `VIDEO-CONTROLS-12` · Mute and unmute a clip with audible sound. Check the sound, visible label, accessible name and icon after each action. [Playback and sound](../Video%20Controls.md#playback-and-sound)
+- `VIDEO-CONTROLS-13` · With reduced motion enabled, reload an informational video, confirm it does not start automatically, then activate Play and confirm that it starts. [Playback and sound](../Video%20Controls.md#playback-and-sound)
 
 Use the [manual and ACT procedures](../Video%20Controls.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

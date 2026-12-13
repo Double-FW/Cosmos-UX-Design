@@ -15,6 +15,8 @@ description: "Specify and verify the Global Navigation pattern in the host inter
 
 Build Global Navigation to help people reach main destinations and shared services from the header. Use global navigation for destinations people need across a service. When the header changes at a narrow width or higher zoom, keep every destination available. A link that is visually clipped but still receives focus can leave keyboard users unable to see where they are.
 
+For adjacent targets in the enhanced header, aim for 44 × 44 CSS pixels. Apply the text and meaningful non-text contrast criteria in [Colour, Contrast and Meaning](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Colour%2C%20Contrast%20and%20Meaning.md).
+
 Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Global Navigation matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
 
 Record the Cosmos commit SHA used when copying or adapting this prompt.
@@ -71,10 +73,12 @@ Feature: Global Navigation
     Then The header, focus and controls remain distinguishable. Opening the panel remains usable without motion.
 
   @GLOBAL-NAVIGATION-08
-  Scenario: For the enhanced header’s design target, aim for 44 × 44 CSS pixels
+  Scenario: Assess the enhanced header's targets and contrast
     Given the enhanced header contains adjacent targets and branded text or state cues
-    When Measure target sizes and contrast in the enhanced header.
-    Then For the enhanced header’s design target, aim for 44 × 44 CSS pixels. Apply the text and meaningful non-text contrast criteria in the colour guide.
+    When the enhanced header is presented
+    Then target sizes are assessed against the documented design aim
+    And the text contrast criteria are applied
+    And the meaningful non-text contrast criteria are applied
 ```
 
 ## Retrieval pack
@@ -103,6 +107,6 @@ Check current link, collapsed links, focus on dismissal and bypass across pages.
 - `GLOBAL-NAVIGATION-05` · [Guide procedure and expected result](../Global%20Navigation.md#global-navigation-05)
 - `GLOBAL-NAVIGATION-06` · [Guide procedure and expected result](../Global%20Navigation.md#global-navigation-06)
 - `GLOBAL-NAVIGATION-07` · [Guide procedure and expected result](../Global%20Navigation.md#global-navigation-07)
-- `GLOBAL-NAVIGATION-08` · [Guide procedure and expected result](../Global%20Navigation.md#global-navigation-08)
+- `GLOBAL-NAVIGATION-08` · Measure targets in the enhanced header, aiming for 44 × 44 CSS pixels as a design target. Apply the text and meaningful non-text contrast criteria in the [colour guide](../Colour%2C%20Contrast%20and%20Meaning.md). [Guide procedure and expected result](../Global%20Navigation.md#global-navigation-08)
 
 Use the [manual and ACT procedures](../Global%20Navigation.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

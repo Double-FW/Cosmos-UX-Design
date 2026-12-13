@@ -67,6 +67,13 @@ Feature: Calendars and Date Pickers
     Then dates, controls and states remain distinguishable
     When scripts are blocked
     Then a usable route to enter or find dates remains available
+
+  @CALENDARS-AND-DATE-PICKERS-07
+  Scenario: Navigate to another month
+    Given a person is using the custom calendar dialog
+    When the person navigates to another month
+    Then the meaningful month change is available through a concise announcement
+    And the entire grid is not announced
 ```
 
 ## Retrieval pack
@@ -95,5 +102,6 @@ Enter a date by typing, navigate the calendar, select, close and recover from an
 - `CALENDARS-AND-DATE-PICKERS-04` · [Guide procedure and expected result](../Calendars%20and%20Date%20Pickers.md#calendars-and-date-pickers-04)
 - `CALENDARS-AND-DATE-PICKERS-05` · [Guide procedure and expected result](../Calendars%20and%20Date%20Pickers.md#calendars-and-date-pickers-05)
 - `CALENDARS-AND-DATE-PICKERS-06` · [Guide procedure and expected result](../Calendars%20and%20Date%20Pickers.md#calendars-and-date-pickers-06)
+- `CALENDARS-AND-DATE-PICKERS-07` · With a supported screen reader, navigate across a month boundary and listen for the month change. Check that the whole grid is not announced. [Browse and select in a calendar](../Calendars%20and%20Date%20Pickers.md#browse-and-select-in-a-calendar)
 
 Use the [manual and ACT procedures](../Calendars%20and%20Date%20Pickers.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.
