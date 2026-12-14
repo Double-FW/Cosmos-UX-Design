@@ -23,13 +23,11 @@ Record the Cosmos commit SHA used when copying or adapting this prompt.
 Feature: Search
 
   @SEARCH-01
-  Scenario: Focus enters the search field
+  Scenario: Open inline search
     Given a site-wide inline search panel is closed and its opener is in the header
     When the person activates the opener using Enter
-    Then the search panel opens and focus moves to the search field
-    When the person activates Close
-    Then the panel closes without submitting and focus returns to the opener
-    And hidden controls and suggestions are skipped in keyboard navigation.
+    Then the search panel opens
+    And focus moves to the search field
 
   @SEARCH-02
   Scenario: Distinguish search scopes
@@ -67,22 +65,50 @@ Feature: Search
     Then search remains findable and the results match the query and scope
 
   @SEARCH-07
-  Scenario: Both paths work by touch and submission works even when the on-screen keyboard ignores the hint
-    Given a touch device can open suggestions that lead to pages and can submit a typed query
-    When On a touchscreen, enter a query, tap a suggestion, then return and submit with the button.
-    Then Both paths work by touch and submission works even when the on-screen keyboard ignores the hint.
+  Scenario: Open a suggestion by touch
+    Given a touch device can open suggestions leading to pages and submit a typed query
+    When the person taps a suggestion for an entered query
+    Then the suggested destination opens
 
   @SEARCH-08
-  Scenario: The controls and suggestions remain readable and operable
-    Given the search form and visible linked suggestions share a narrow layout
-    When Increase text size, then separately narrow the viewport. Use the field, buttons and suggestions by keyboard in each condition.
-    Then The controls and suggestions remain readable and operable. Focus stays visible as controls wrap.
+  Scenario Outline: Use search in a changed layout
+    Given a search form and visible linked suggestions share a narrow layout
+    And <display condition> is in use
+    When the person uses the field, buttons and suggestions by keyboard
+    Then controls and suggestions remain readable and operable
+    And focus stays visible as controls wrap
+
+    Examples:
+      | display condition   |
+      | increased text size |
+      | a narrower viewport |
 
   @SEARCH-09
-  Scenario: Suggestions appear and disappear without the non-essential motion
-    Given the linked-suggestion panel uses a non-essential transition
-    When Enable reduced motion if the suggestions are animated. Enter a query with suggestions and then clear it.
-    Then Suggestions appear and disappear without the non-essential motion.
+  Scenario: Show suggestions with reduced motion
+    Given linked suggestions use a non-essential transition and reduced motion is enabled
+    When the person enters a query with suggestions
+    Then suggestions appear without non-essential motion
+
+
+  @SEARCH-10
+  Scenario: Close inline search
+    Given the inline search panel is open
+    When the person activates Close
+    Then the panel closes without submitting
+    And focus returns to the opener
+    And hidden controls and suggestions are skipped in keyboard navigation
+
+  @SEARCH-11
+  Scenario: Submit a query by touch
+    Given a touch device has a typed query ready to submit
+    When the person taps the submit button
+    Then submission works even if the on-screen keyboard ignores its hint
+
+  @SEARCH-12
+  Scenario: Clear suggestions with reduced motion
+    Given linked suggestions using a non-essential transition are visible and reduced motion is enabled
+    When the person clears the query
+    Then suggestions disappear without non-essential motion
 ```
 
 ## Retrieval pack
@@ -104,14 +130,20 @@ Use linked-suggestion scenarios only for items that open destinations. Verify th
 
 Type a query, navigate suggestions, dismiss, submit and handle no results. Automated checks can collect Query, active suggestion and results state. For agent-assisted review retain before and after observations. Human judgement: Can the person distinguish searching from selecting a suggestion and recover from no results?
 
-- `SEARCH-01` · [Guide procedure and expected result](../Search.md#search-01)
+- `SEARCH-01` · Open with Enter, close and check the following keyboard sequence in the same fixture.  [Guide procedure and expected result](../Search.md#search-01)
 - `SEARCH-02` · [Guide procedure and expected result](../Search.md#search-02)
 - `SEARCH-03` · [Guide procedure and expected result](../Search.md#search-03)
 - `SEARCH-04` · [Guide procedure and expected result](../Search.md#search-04)
 - `SEARCH-05` · [Guide procedure and expected result](../Search.md#search-05)
 - `SEARCH-06` · [Guide procedure and expected result](../Search.md#search-06)
-- `SEARCH-07` · [Guide procedure and expected result](../Search.md#search-07)
-- `SEARCH-08` · [Guide procedure and expected result](../Search.md#search-08)
-- `SEARCH-09` · [Guide procedure and expected result](../Search.md#search-09)
+- `SEARCH-07` · On the same touchscreen, enter a query, tap a suggestion, return and submit the typed query using the button. Check submission when the on-screen keyboard ignores the hint; if an applicable device or environment is unavailable, record that check as not run or blocked.  [Guide procedure and expected result](../Search.md#search-07)
+- `SEARCH-08` · Increase text size and separately narrow the viewport; use each control and suggestion by keyboard in each condition.  [Guide procedure and expected result](../Search.md#search-08)
+- `SEARCH-09` · Enable reduced motion where suggestions are animated; enter a query and then clear it in the same fixture.  [Guide procedure and expected result](../Search.md#search-09)
+
+- `SEARCH-10` · Use the verification sequence for `SEARCH-01` above.
+
+- `SEARCH-11` · Use the verification sequence for `SEARCH-07` above.
+
+- `SEARCH-12` · Use the verification sequence for `SEARCH-09` above.
 
 Use the [manual and ACT procedures](../Search.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.
