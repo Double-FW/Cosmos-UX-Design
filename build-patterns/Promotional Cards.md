@@ -23,64 +23,126 @@ Record the Cosmos commit SHA used when copying or adapting this prompt.
 Feature: Promotional Cards
 
   @PROMOTIONAL-CARDS-01
-  Scenario: its text identifies the same content as the destination title and main heading
-    Given the card has a headline link
-    When the person reads and follows it
-    Then its text identifies the same content as the destination title and main heading.
+  Scenario: Follow a promotional headline
+    Given a card has a headline link
+    When the person follows the link
+    Then its text identifies the same content as the destination title and main heading
 
   @PROMOTIONAL-CARDS-02
-  Scenario: only the optional image and media indicator precede the headline and the description precedes the metadata
-    Given the card contains an image, headline, description and metadata
-    When the person reads it in source order
-    Then only the optional image and media indicator precede the headline and the description precedes the metadata.
+  Scenario: Read promotional content in source order
+    Given a card contains an image, headline, description and metadata
+    When the person reads the card in source order
+    Then only the optional image and media indicator precede the headline
+    And the description precedes the metadata
 
   @PROMOTIONAL-CARDS-03
-  Scenario: a decorative image is skipped and a meaningful image is described before the headline
-    Given the card includes an image
-    When the person reads the card with a screen reader and navigates its links
-    Then a decorative image is skipped and a meaningful image is described before the headline. The image adds no separate link.
+  Scenario: Read a decorative promotional image
+    Given a promotional card includes a decorative image
+    When the person reads the card with a screen reader
+    Then the image is skipped
 
   @PROMOTIONAL-CARDS-04
-  Scenario: the name conveys the format and displayed duration once and the decorative icon is hidden from assistive technology
-    Given the card shows a media format and duration
+  Scenario: Read a media headline independently
+    Given a card shows a media format and duration
     When the person reads its headline link on its own with a screen reader
-    Then the name conveys the format and displayed duration once and the decorative icon is hidden from assistive technology.
+    Then the name conveys the format and displayed duration once
+    And the decorative icon is hidden from assistive technology
 
   @PROMOTIONAL-CARDS-05
-  Scenario: the primary destination has one tab stop and each focused link is apparent
-    Given the card contains primary and secondary links
-    When the person Tabs through it in normal and forced colours
-    Then the primary destination has one tab stop and each focused link is apparent. Any boundary needed to distinguish the card remains visible.
+  Scenario: Tab through promotional links
+    Given a card contains primary and secondary links
+    When the person tabs through the card
+    Then the primary destination has one tab stop
+    And each focused link is apparent
+    And any boundary needed to distinguish the card remains visible
 
   @PROMOTIONAL-CARDS-06
-  Scenario: each activation reaches its own destination
-    Given the card contains a headline link and a secondary link
-    When the person opens the headline in a new tab, uses any extended pointer target and follows the secondary link
-    Then each activation reaches its own destination.
+  Scenario: Open a promotional headline in a new tab
+    Given a card has a headline link and a secondary link
+    When the person opens the headline in a new tab
+    Then its intended destination opens
 
   @PROMOTIONAL-CARDS-07
-  Scenario: reading order is preserved, images keep their proportions and all content stays readable
+  Scenario: Stack a promotional card
     Given the card uses a wide layout
     When the person narrows the viewport until it stacks
-    Then reading order is preserved, images keep their proportions and all content stays readable.
+    Then reading order is preserved
+    And images keep their proportions
+    And all content stays readable
 
   @PROMOTIONAL-CARDS-08
-  Scenario: the named destination opens, the format is conveyed and the still image and indicator add no tab stop
+  Scenario: Follow a promotional video headline
     Given the headline leads to a video
-    When the person follows it and checks the link name and tab sequence
-    Then the named destination opens, the format is conveyed and the still image and indicator add no tab stop.
+    When the person follows the headline link
+    Then the named destination opens
+    And the link name conveys the format
 
   @PROMOTIONAL-CARDS-09
-  Scenario: playback starts on request, the action remains available before, during and after playback, neither control triggers the other and focus stays visible
-    Given the card includes an embedded video and a separate call to action
-    When the person operates them separately by keyboard and pointer
-    Then playback starts on request, the action remains available before, during and after playback, neither control triggers the other and focus stays visible.
+  Scenario: Start a promotional video
+    Given a card includes an embedded video and a separate call to action
+    When the person activates Play by keyboard or pointer
+    Then playback starts on request
+    And the call to action is not triggered
+    And focus stays visible
 
   @PROMOTIONAL-CARDS-10
-  Scenario: its role matches its behaviour, its name identifies the action or destination and relevant conditions are available before activation
+  Scenario: Read a promotional action on its own
     Given the card offers a call to action
     When the person reads the action independently with a screen reader
-    Then its role matches its behaviour, its name identifies the action or destination and relevant conditions are available before activation.
+    Then its role matches its behaviour
+    And its name identifies the action or destination
+    And relevant conditions are available before activation
+
+
+  @PROMOTIONAL-CARDS-11
+  Scenario: Read an informative promotional image
+    Given a promotional card includes a meaningful image
+    When the person reads the card with a screen reader
+    Then the image is described before the headline
+
+  @PROMOTIONAL-CARDS-12
+  Scenario: Navigate promotional card links
+    Given a promotional card includes an image
+    When the person navigates its links
+    Then the image adds no separate link
+
+  @PROMOTIONAL-CARDS-13
+  Scenario: Use an extended headline target
+    Given a card has a headline link with an extended pointer target
+    When the person activates that target
+    Then the headline's intended destination opens
+
+  @PROMOTIONAL-CARDS-14
+  Scenario: Follow a secondary promotional link
+    Given a card has a headline link and a secondary link
+    When the person follows the secondary link
+    Then the secondary link's intended destination opens
+
+  @PROMOTIONAL-CARDS-15
+  Scenario: Tab past a promotional video image
+    Given a promotional headline leads to a video
+    When the person tabs through the card
+    Then any still image or indicator adds no tab stop
+
+  @PROMOTIONAL-CARDS-16
+  Scenario: Activate a promotional call to action
+    Given a card includes an embedded video and a separate call to action
+    When the person activates the call to action by keyboard or pointer
+    Then the call to action does not trigger playback
+    And focus stays visible
+
+  @PROMOTIONAL-CARDS-17
+  Scenario Outline: Find the call to action during playback
+    Given a card includes an embedded video and a separate call to action
+    And playback is <state>
+    When the person reads the card controls
+    Then the action is available
+
+    Examples:
+      | state       |
+      | not started |
+      | playing     |
+      | finished    |
 ```
 
 ## Retrieval pack
@@ -95,15 +157,29 @@ Feature: Promotional Cards
 
 Check linked headline and media information for link-led promos and separately exercise play and secondary actions. Automated checks can collect Primary destination, play state and second action. For agent-assisted review retain before and after observations. Human judgement: Can the person tell whether activation plays a preview or takes them elsewhere?
 
-- `PROMOTIONAL-CARDS-01` · [Guide procedure and expected result](../Promotional%20Cards.md#promotional-cards-01)
-- `PROMOTIONAL-CARDS-02` · [Guide procedure and expected result](../Promotional%20Cards.md#promotional-cards-02)
-- `PROMOTIONAL-CARDS-03` · [Guide procedure and expected result](../Promotional%20Cards.md#promotional-cards-03)
-- `PROMOTIONAL-CARDS-04` · [Guide procedure and expected result](../Promotional%20Cards.md#promotional-cards-04)
-- `PROMOTIONAL-CARDS-05` · [Guide procedure and expected result](../Promotional%20Cards.md#promotional-cards-05)
-- `PROMOTIONAL-CARDS-06` · [Guide procedure and expected result](../Promotional%20Cards.md#promotional-cards-06)
-- `PROMOTIONAL-CARDS-07` · [Guide procedure and expected result](../Promotional%20Cards.md#promotional-cards-07)
-- `PROMOTIONAL-CARDS-08` · [Guide procedure and expected result](../Promotional%20Cards.md#promotional-cards-08)
-- `PROMOTIONAL-CARDS-09` · [Guide procedure and expected result](../Promotional%20Cards.md#promotional-cards-09)
-- `PROMOTIONAL-CARDS-10` · [Guide procedure and expected result](../Promotional%20Cards.md#promotional-cards-10)
+- `PROMOTIONAL-CARDS-01` · Read the headline, follow it, then compare its meaning with the destination title and main heading.  [Guide procedure and expected result](../Promotional%20Cards.md#promotional-cards-01)
+- `PROMOTIONAL-CARDS-02` · Inspect source and reading order for the applicable image and media-indicator variants.  [Guide procedure and expected result](../Promotional%20Cards.md#promotional-cards-02)
+- `PROMOTIONAL-CARDS-03` · Use decorative and meaningful image fixtures and a supported screen reader; navigate links separately.  [Guide procedure and expected result](../Promotional%20Cards.md#promotional-cards-03)
+- `PROMOTIONAL-CARDS-04` · Listen to the link on its own and inspect the decorative icon's exposure.  [Guide procedure and expected result](../Promotional%20Cards.md#promotional-cards-04)
+- `PROMOTIONAL-CARDS-05` · Repeat in normal and forced colours; check each link and any required boundary.  [Guide procedure and expected result](../Promotional%20Cards.md#promotional-cards-05)
+- `PROMOTIONAL-CARDS-06` · Exercise the extended target only where provided; use the same card to compare all destinations.  [Guide procedure and expected result](../Promotional%20Cards.md#promotional-cards-06)
+- `PROMOTIONAL-CARDS-07` · Compare order, image proportions and readability before and after the card stacks.  [Guide procedure and expected result](../Promotional%20Cards.md#promotional-cards-07)
+- `PROMOTIONAL-CARDS-08` · Check the link name, destination and tab sequence using the same card.  [Guide procedure and expected result](../Promotional%20Cards.md#promotional-cards-08)
+- `PROMOTIONAL-CARDS-09` · Use the same card to operate Play and the separate action by keyboard and pointer in separate runs. Observe the action before, during and after playback, including when stopped or interrupted where supported; check that neither control triggers the other and focus remains visible.  [Guide procedure and expected result](../Promotional%20Cards.md#promotional-cards-09)
+- `PROMOTIONAL-CARDS-10` · Check the appropriate link or button role, independent name and placement of material conditions.  [Guide procedure and expected result](../Promotional%20Cards.md#promotional-cards-10)
+
+- `PROMOTIONAL-CARDS-11` · Use the verification sequence for `PROMOTIONAL-CARDS-03` above.
+
+- `PROMOTIONAL-CARDS-12` · Use the verification sequence for `PROMOTIONAL-CARDS-03` above.
+
+- `PROMOTIONAL-CARDS-13` · Use the verification sequence for `PROMOTIONAL-CARDS-06` above.
+
+- `PROMOTIONAL-CARDS-14` · Use the verification sequence for `PROMOTIONAL-CARDS-06` above.
+
+- `PROMOTIONAL-CARDS-15` · Use the verification sequence for `PROMOTIONAL-CARDS-08` above.
+
+- `PROMOTIONAL-CARDS-16` · Use the verification sequence for `PROMOTIONAL-CARDS-09` above.
+
+- `PROMOTIONAL-CARDS-17` · Use the verification sequence for `PROMOTIONAL-CARDS-09` above.
 
 Use the [manual and ACT procedures](../Promotional%20Cards.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.
