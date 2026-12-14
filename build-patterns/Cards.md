@@ -42,34 +42,94 @@ Feature: Cards
     Then the alternative conveys the relevant information and adds to the headline instead of repeating it
 
   @CARDS-04
-  Scenario: the label identifies its card and the panel follows its trigger
-    Given a collection has two cards with disclosures
-    When the person opens and closes the second disclosure by keyboard
-    Then the label identifies its card and the panel follows its trigger. The first card keeps its state. Closed content is skipped by Tab and screen reader navigation. If Escape is supported, it closes the panel and returns focus to its trigger.
+  Scenario: Open a card's disclosure
+    Given a collection has two cards with disclosures and the second is closed
+    When the person opens the second disclosure by keyboard
+    Then its label identifies its card
+    And its panel follows its trigger
+    And the first card keeps its state
 
   @CARDS-05
-  Scenario: each dialog name and content identify its card and dismissal restores focus to its opener when the page remains active
+  Scenario: Open an item-specific card dialog
     Given two cards open item-specific modals
-    When the person opens and dismisses each modal by keyboard
-    Then each dialog name and content identify its card and dismissal restores focus to its opener when the page remains active.
+    When the person opens a card's dialog by keyboard
+    Then its name identifies that card
+    And its content identifies that card
 
   @CARDS-06
-  Scenario: each action affects its own item
-    Given two cards offer item actions and one includes a video
-    When the person uses each action and then operates the player
-    Then each action affects its own item. A toggle exposes the visible pressed state. Playback waits for activation, captions are available for dialogue and controls are operable.
+  Scenario: Use an action on a card
+    Given two cards offer item actions
+    When the person uses an item's action
+    Then the action affects its own item
 
   @CARDS-07
-  Scenario: there is a usable route to the supplementary information without scripts
-    Given a card has supplementary information
-    When the person blocks scripts and then separately disables CSS
-    Then there is a usable route to the supplementary information without scripts. Without CSS the headline, content and actions are readable in order.
+  Scenario: Reach card details without scripts
+    Given a card has supplementary information and scripts are blocked
+    When the person looks for that information
+    Then a usable route to it is available
 
   @CARDS-08
-  Scenario: content fits without clipping or overlap, controls remain reachable, images retain their proportions and essential boundaries and focus remain visible
-    Given the collection contains visible controls and images
-    When the person enlarges text, narrows the viewport and enables forced colours in separate runs
-    Then content fits without clipping or overlap, controls remain reachable, images retain their proportions and essential boundaries and focus remain visible.
+  Scenario Outline: Use cards with changed display settings
+    Given a collection contains visible controls and images
+    And <display condition> is in use
+    When the person uses the collection
+    Then content fits without clipping or overlap
+    And controls remain reachable
+    And images retain their proportions
+    And essential boundaries remain visible
+    And focus remains visible
+
+    Examples:
+      | display condition     |
+      | enlarged text         |
+      | a narrow viewport     |
+      | forced colours        |
+
+
+  @CARDS-09
+  Scenario: Close a card's disclosure
+    Given two cards have disclosures and the second card's disclosure is open
+    When the person closes it by keyboard
+    Then closed content is skipped by Tab and screen reader navigation
+    And the first card keeps its state
+
+  @CARDS-10
+  Scenario: Dismiss a card disclosure with Escape
+    Given two cards have disclosures and the second card's disclosure is open and supports Escape
+    When the person presses Escape
+    Then the panel closes
+    And focus returns to its trigger
+
+  @CARDS-11
+  Scenario: Dismiss an item-specific card dialog
+    Given an item-specific card dialog is open and the page remains active after dismissal
+    When the person dismisses the dialog by keyboard
+    Then focus returns to the dialog's opener
+
+  @CARDS-12
+  Scenario: Load media within a card
+    Given one of two cards contains a video player
+    When the card loads
+    Then playback waits for activation
+
+  @CARDS-14
+  Scenario: Operate a card's video player
+    Given one of two cards contains a video player
+    When the person operates the player
+    Then its controls are operable
+    And captions are available for dialogue
+
+  @CARDS-15
+  Scenario: Use a card toggle
+    Given a card has an action that is a toggle
+    When the person changes the toggle
+    Then its exposed pressed state matches its visible state
+
+  @CARDS-13
+  Scenario: Read a card without styles
+    Given a card has supplementary information and CSS is disabled
+    When the person reads the card
+    Then the headline, content and actions are readable in order
 ```
 
 ## Retrieval pack
@@ -93,10 +153,24 @@ Inspect reading order and heading and traverse primary and secondary controls th
 - `CARDS-01` · [Guide procedure and expected result](../Cards.md#cards-01)
 - `CARDS-02` · [Guide procedure and expected result](../Cards.md#cards-02)
 - `CARDS-03` · [Guide procedure and expected result](../Cards.md#cards-03)
-- `CARDS-04` · [Guide procedure and expected result](../Cards.md#cards-04)
-- `CARDS-05` · [Guide procedure and expected result](../Cards.md#cards-05)
-- `CARDS-06` · [Guide procedure and expected result](../Cards.md#cards-06)
-- `CARDS-07` · [Guide procedure and expected result](../Cards.md#cards-07)
-- `CARDS-08` · [Guide procedure and expected result](../Cards.md#cards-08)
+- `CARDS-04` · Use the same two cards. Open and close the second disclosure with the keyboard; inspect the label and panel order and the first card’s state. Where Escape is supported, test dismissal and focus return, including from inside the open panel as described by the guide. [Guide procedure and expected result](../Cards.md#cards-04)
+- `CARDS-05` · Open and dismiss each card's modal by keyboard. Check the name and content for each item and the focus return when the page remains active. [Guide procedure and expected result](../Cards.md#cards-05)
+- `CARDS-06` · Use the same two-card fixture: exercise each item action and then operate the video player. Check a toggle where present, playback before and after activation, captions for dialogue after operating the player, and player controls. [Guide procedure and expected result](../Cards.md#cards-06)
+- `CARDS-07` · Block scripts and separately disable CSS. Check the baseline details route and reading order. [Guide procedure and expected result](../Cards.md#cards-07)
+- `CARDS-08` · Run each display condition separately. Observe content, images, controls, boundaries and focus in each run. [Guide procedure and expected result](../Cards.md#cards-08)
+
+- `CARDS-09` · Use the verification sequence for `CARDS-04` above.
+
+- `CARDS-10` · Use the verification sequence for `CARDS-04` above.
+
+- `CARDS-11` · Use the verification sequence for `CARDS-05` above.
+
+- `CARDS-12` · Use the verification sequence for `CARDS-06` above.
+
+- `CARDS-13` · Use the verification sequence for `CARDS-07` above.
+
+- `CARDS-14` · Use the verification sequence for `CARDS-06` above.
+
+- `CARDS-15` · Use the verification sequence for `CARDS-06` above.
 
 Use the [manual and ACT procedures](../Cards.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.
