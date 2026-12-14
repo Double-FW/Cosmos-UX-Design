@@ -31,10 +31,10 @@ Feature: Data Tables
     And native header cells use th markup
 
   @DATA-TABLES-02
-  Scenario: A table is exposed as data when its cell relationships are meaningful to the task
-    Given the fixture contains a genuine data table and a legacy layout table
-    When Manually review the content and task supported by each `<table>`. Decide whether people need relationships across rows or columns to interpret or compare its values. Inspect the role exposed in the accessibility tree and the table’s reading order. Do not infer purpose from row, column or cell counts; width; borders or coloured rows; nested tables; embedded content; or the presence of `<caption>`, `<thead>`, `<tfoot>` or `<colgroup>` alone.
-    Then A table is exposed as data when its cell relationships are meaningful to the task. If it is used only to position content, CSS layout is preferred. If a legacy layout table remains, its semantics do not create misleading table navigation and its content order remains meaningful. If purpose and exposed semantics disagree or remain unclear, record the issue for review; do not add legacy heuristic markers to force a classification.
+    Scenario: Interpret relationships in a data table
+      Given a table contains relationships needed to interpret or compare its values
+      When the person navigates the table
+      Then the table is exposed as data
 
   @DATA-TABLES-03
   Scenario: Navigate a custom data table
@@ -44,36 +44,106 @@ Feature: Data Tables
     And each value has the correct header context
 
   @DATA-TABLES-04
-  Scenario: Read an overflowing table
+  Scenario: Read a table that overflows
     Given a table with distinct row and column labels overflows at a narrow width
-    When the person scrolls within the table to read its values
-    Then column headers remain above their data and row headers beside their data
+    When the person scrolls within the table
+    Then column headers stay above their data
+    And row headers stay beside their data
     And cells do not wrap into another row or column
-    And necessary two-dimensional scrolling stays within the table area while the surrounding page reflows
 
   @DATA-TABLES-05
-  Scenario: the overflow cue and focus are visible, every cell can be brought into view and focus can leave
+  Scenario: Scroll an overflowing table with a keyboard
     Given a table overflows at a narrow width
-    When the person Tabs to its scroll area, scrolls to the last column and Tabs onward
-    Then the overflow cue and focus are visible, every cell can be brought into view and focus can leave. Where the tab stop is conditional it tracks changes in overflow.
+    When the person scrolls its focused area to the last column
+    Then the overflow cue is visible
+    And focus is visible
+    And every cell can be brought into view
 
   @DATA-TABLES-06
-  Scenario: cells stay readable and associated with their headers
+  Scenario: Read enlarged table cells
     Given a long table uses associated headers and may include a sticky header
-    When the person enlarges text, then separately zooms, scrolls and focuses a nearby control
-    Then cells stay readable and associated with their headers. Any sticky header stays aligned and leaves controls and content readable and operable.
+    When the person enlarges text
+    Then cells stay readable
+    And cells remain associated with their headers
 
   @DATA-TABLES-07
-  Scenario: whole rows reorder, the visible and exposed directions agree, only the current header exposes sort direction and focus stays on the activated button
+  Scenario: Sort rows by a column
     Given at least two columns offer sorting
-    When the person activates one sort button twice and then activates another
-    Then whole rows reorder, the visible and exposed directions agree, only the current header exposes sort direction and focus stays on the activated button.
+    When the person activates one column's sort button
+    Then whole rows reorder
+    And visible and exposed directions agree
+    And only the current header exposes sort direction
+    And focus stays on the activated button
 
   @DATA-TABLES-08
-  Scenario: the initial table is readable, the overflow scrolls by keyboard and the baseline sort works where offered
-    Given an overflowing table has an initial order
-    When the person reloads with scripts blocked and tries the keyboard scroll and any baseline sort
-    Then the initial table is readable, the overflow scrolls by keyboard and the baseline sort works where offered.
+  Scenario: Read a table without scripts
+    Given an overflowing table has an initial order and scripts are blocked
+    When the person reloads the page
+    Then the initial table is readable
+
+
+  @DATA-TABLES-09
+    Scenario: Read content arranged with a legacy layout table
+      Given a legacy table is used only to position content
+      When the person reads its content
+      Then it does not create misleading table navigation
+      And its content order remains meaningful
+
+  @DATA-TABLES-10
+  Scenario: Reflow a page around an overflowing table
+    Given a table with distinct row and column labels overflows at a narrow width
+    When the page is displayed at that width
+    Then necessary two-dimensional scrolling stays within the table area
+    And the surrounding page reflows
+
+  @DATA-TABLES-11
+  Scenario: Leave an overflowing table
+    Given the table's scroll area has keyboard focus
+    When the person presses Tab
+    Then focus can leave the area
+
+  @DATA-TABLES-12
+  Scenario: Change a table's overflow
+    Given the table uses a conditional scroll-area tab stop
+    When its overflow changes
+    Then the tab stop tracks whether the table overflows
+
+  @DATA-TABLES-13
+  Scenario: Read a zoomed table while scrolling
+    Given a long table uses associated headers and may include a sticky header
+    And page zoom is increased
+    When the person scrolls the table
+    Then cells stay readable
+    And cells remain associated with their headers
+
+  @DATA-TABLES-17
+  Scenario: Focus a control near a sticky header
+    Given a long zoomed table has associated headers and a sticky header
+    When the person focuses a nearby control
+    Then the sticky header stays aligned
+    And it leaves controls and content readable and operable
+
+  @DATA-TABLES-14
+  Scenario: Change the sorted column
+    Given at least two columns offer sorting and one is sorted
+    When the person activates another column's sort button
+    Then whole rows reorder
+    And visible and exposed directions agree
+    And only the current header exposes sort direction
+    And focus stays on the activated button
+
+  @DATA-TABLES-15
+  Scenario: Scroll a baseline table by keyboard
+    Given an overflowing baseline table is displayed without scripts
+    When the person scrolls it with the keyboard
+    Then the table scrolls
+
+  @DATA-TABLES-16
+  Scenario: Sort a baseline table without scripts
+    Given an overflowing table has an initial order and offers baseline sorting
+    And scripts are blocked
+    When the person activates the baseline sort
+    Then the sort works
 ```
 
 ## Retrieval pack
@@ -96,12 +166,30 @@ Use the header association checks for native and custom data tables. Apply the s
 Check actual header associations while reading and sorting and test keyboard scrolling at narrow widths. Automated checks can collect Header associations in supported fixtures and scroll position. For agent-assisted review retain before and after observations. Human judgement: Can the person compare values without losing the associated headers?
 
 - `DATA-TABLES-01` · [Guide procedure and expected result](../Data%20Tables.md#data-tables-01)
-- `DATA-TABLES-02` · [Guide procedure and expected result](../Data%20Tables.md#data-tables-02)
+- `DATA-TABLES-02` · Use one fixture containing both a genuine data table and a legacy layout table; assess each separately. Manually determine purpose from the content and task, considering whether row or column relationships are needed to interpret or compare values. Inspect the role exposed in the accessibility tree and the reading order. Prefer CSS layout when content only needs positioning. If purpose and exposed semantics disagree or are unclear, record the issue for review. Do not add legacy heuristic markers to force classification. Do not infer purpose from row, column or cell counts; width; borders or coloured rows; nested tables; embedded content; or the presence of `<caption>`, `<thead>`, `<tfoot>` or `<colgroup>` alone.  [Guide procedure and expected result](../Data%20Tables.md#data-tables-02)
 - `DATA-TABLES-03` · [Guide procedure and expected result](../Data%20Tables.md#data-tables-03)
-- `DATA-TABLES-04` · [Guide procedure and expected result](../Data%20Tables.md#data-tables-04)
-- `DATA-TABLES-05` · [Guide procedure and expected result](../Data%20Tables.md#data-tables-05)
-- `DATA-TABLES-06` · [Guide procedure and expected result](../Data%20Tables.md#data-tables-06)
-- `DATA-TABLES-07` · [Guide procedure and expected result](../Data%20Tables.md#data-tables-07)
-- `DATA-TABLES-08` · [Guide procedure and expected result](../Data%20Tables.md#data-tables-08)
+- `DATA-TABLES-04` · Scroll the same table at narrow width and compare headers and cells; assess surrounding page reflow separately.  [Guide procedure and expected result](../Data%20Tables.md#data-tables-04)
+- `DATA-TABLES-05` · Tab to the area, scroll to the last column and Tab onward in the same fixture. Where the tab stop is conditional, widen and narrow the table again.  [Guide procedure and expected result](../Data%20Tables.md#data-tables-05)
+- `DATA-TABLES-06` · Use a long table with associated headers. Enlarge text, then in a separate run increase page zoom, scroll and focus a nearby control. Check cell readability and header associations with or without a sticky header. Where a sticky header exists, check alignment and that content and controls remain readable and operable during text enlargement and throughout zooming, scrolling and focus.  [Guide procedure and expected result](../Data%20Tables.md#data-tables-06)
+- `DATA-TABLES-07` · Activate one sort button twice and then a different column's button on the same table, checking each resulting state.  [Guide procedure and expected result](../Data%20Tables.md#data-tables-07)
+- `DATA-TABLES-08` · Establish whether baseline sorting is offered before blocking scripts. Reload with scripts blocked, then try keyboard scrolling and any offered baseline sort in the same fixture. Apply 16 only where baseline sort is offered.  [Guide procedure and expected result](../Data%20Tables.md#data-tables-08)
+
+- `DATA-TABLES-09` · Use the verification sequence for `DATA-TABLES-02` above.
+
+- `DATA-TABLES-10` · Use the verification sequence for `DATA-TABLES-04` above.
+
+- `DATA-TABLES-11` · Use the verification sequence for `DATA-TABLES-05` above.
+
+- `DATA-TABLES-12` · Use the verification sequence for `DATA-TABLES-05` above.
+
+- `DATA-TABLES-13` · Use the verification sequence for `DATA-TABLES-06` above.
+
+- `DATA-TABLES-14` · Use the verification sequence for `DATA-TABLES-07` above.
+
+- `DATA-TABLES-15` · Use the verification sequence for `DATA-TABLES-08` above.
+
+- `DATA-TABLES-16` · Use the verification sequence for `DATA-TABLES-08` above.
+
+- `DATA-TABLES-17` · Use the verification sequence for `DATA-TABLES-06` above.
 
 Use the [manual and ACT procedures](../Data%20Tables.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.
