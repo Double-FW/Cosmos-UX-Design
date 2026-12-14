@@ -31,12 +31,12 @@ Feature: Drawer
     And while closed, its controls are absent from keyboard and screen reader navigation
 
   @DRAWER-02
-  Scenario: Focus follows the documented order
+  Scenario: Open an in-flow drawer
     Given a closed in-flow non-modal drawer has focus on its opener and contains a link
-    When the person presses Enter to open the drawer and then presses Tab
-    Then the drawer opens and exposes its expanded state while focus stays on the opener
-    And the next Tab reaches the link in the drawer
-    And the person can continue to the page action without focused controls being obscured
+    When the person presses Enter
+    Then the drawer opens
+    And it exposes its expanded state
+    And focus stays on the opener
 
   @DRAWER-03
   Scenario: Use a modal drawer
@@ -47,13 +47,11 @@ Feature: Drawer
     Then focus stays inside and the underlying page is inactive to keyboard, pointer and screen reader interaction
 
   @DRAWER-04
-  Scenario: Dismiss a drawer and restore focus
+  Scenario: Close a drawer using its control
     Given a drawer is open and focus is inside it
-    When the person uses the visible Close control
-    Then the drawer closes without requiring a gesture or backdrop click
-    And focus returns to the opener or another logical visible control if the opener is gone
-    When the open drawer is modal and the person presses Escape
-    Then it closes and focus returns to an appropriate visible target
+    When the person uses its visible Close control
+    Then the drawer closes without a gesture or backdrop click
+    And focus returns to the opener or a logical visible control if the opener is gone
 
   @DRAWER-05
   Scenario: Apply or cancel drawer edits
@@ -77,6 +75,20 @@ Feature: Drawer
     Then boundaries and focus remain identifiable and non-essential motion is not needed
     When scripts or enhancement are unavailable
     Then the task remains reachable through the baseline route
+
+  @DRAWER-08
+  Scenario: Enter an opened in-flow drawer
+    Given an in-flow non-modal drawer is open with focus on its opener and contains a link
+    When the person presses Tab
+    Then focus reaches the link in the drawer
+    And the person can continue to the page action without focused controls being obscured
+
+  @DRAWER-09
+  Scenario: Dismiss a modal drawer with Escape
+    Given a modal drawer is open and focus is inside it
+    When the person presses Escape
+    Then it closes
+    And focus returns to an appropriate visible target
 ```
 
 ## Retrieval pack
@@ -100,11 +112,15 @@ Use the supplied modal suite for modal drawers. For a non-modal drawer, check th
 Check modal and non-modal variants separately and verify background access and return focus. Automated checks can collect Background operability and focus destination. For agent-assisted review retain before and after observations. Human judgement: Can the person close the drawer and continue their original task?
 
 - `DRAWER-01` · [Guide procedure and expected result](../Drawer.md#drawer-01)
-- `DRAWER-02` · [Guide procedure and expected result](../Drawer.md#drawer-02)
+- `DRAWER-02` · Press Enter and then Tab in the same drawer, then continue to the page action.  [Guide procedure and expected result](../Drawer.md#drawer-02)
 - `DRAWER-03` · [Guide procedure and expected result](../Drawer.md#drawer-03)
-- `DRAWER-04` · [Guide procedure and expected result](../Drawer.md#drawer-04)
+- `DRAWER-04` · Test the visible control and modal Escape in separate runs; include the removed-opener case.  [Guide procedure and expected result](../Drawer.md#drawer-04)
 - `DRAWER-05` · [Guide procedure and expected result](../Drawer.md#drawer-05)
 - `DRAWER-06` · [Guide procedure and expected result](../Drawer.md#drawer-06)
 - `DRAWER-07` · [Guide procedure and expected result](../Drawer.md#drawer-07)
+
+- `DRAWER-08` · Use the verification sequence for `DRAWER-02` above.
+
+- `DRAWER-09` · Use the verification sequence for `DRAWER-04` above.
 
 Use the [manual and ACT procedures](../Drawer.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

@@ -38,31 +38,34 @@ Feature: Site Menus
     Then focus reaches the first child link and can continue through the links and onward into the page
 
   @SITE-MENUS-03
-  Scenario: Close an open submenu
-    Given a submenu is open and a child link has keyboard focus
+  Scenario: Dismiss a submenu with Escape
+    Given a submenu is open and one child link has keyboard focus
     When the person presses Escape
-    Then the submenu closes and focus returns to its button
-    And the button exposes the collapsed state and the child links leave keyboard and screen reader navigation
-    When the person reopens the submenu and activates its button to close it
-    Then the state and hidden links update again
+    Then the submenu closes
+    And focus returns to its button
+    And the button exposes the collapsed state
+    And child links leave keyboard and screen reader navigation
 
   @SITE-MENUS-04
-  Scenario: The current destination is indicated visually and programmatically
-    Given a representative route can open from each of the top and child levels
-    When Load a page linked inside a submenu, then load a top-level destination.
-    Then The current destination is indicated visually and programmatically. Its containing submenu starts open when applicable. A parent link does not take the child’s current-page state.
+  Scenario: Open a child destination
+    Given a site menu has top-level and child destinations
+    When the person opens a page linked inside a submenu
+    Then the current destination is indicated visually and programmatically
+    And its containing submenu starts open when applicable
+    And the parent link does not take the child's current-page state
 
   @SITE-MENUS-05
-  Scenario: The menu remains operable
-    Given a responsive fixture has an optional whole-menu disclosure and initially visible links
-    When At a narrow width, test the whole-menu button if provided. Change width or zoom while a menu link has focus.
-    Then The menu remains operable. Focus stays on a visible target or moves to the control that can reveal it. Visual order matches tab order.
+  Scenario: Use a menu at a narrow width
+    Given a responsive menu has initially visible links and an optional whole-menu disclosure
+    When the person uses the menu at a narrow width
+    Then the menu remains operable
+    And visual order matches tab order
 
   @SITE-MENUS-06
-  Scenario: Current page, keyboard focus and expanded state are distinguishable
-    Given the menu shows a current link and an adjacent expandable submenu
-    When Enable forced colours and tab from the current link to another link and a submenu button.
-    Then Current page, keyboard focus and expanded state are distinguishable.
+  Scenario: Navigate a site menu in forced colours
+    Given a menu shows a current link and an adjacent expandable submenu
+    When the person tabs through the site menu in forced colours
+    Then current page, keyboard focus and expanded state are distinguishable
 
   @SITE-MENUS-07
   Scenario: Reach site destinations without scripts
@@ -71,6 +74,26 @@ Feature: Site Menus
     Then those links work and unavailable disclosure buttons are hidden
     When the enhancement runs without CSS
     Then the menu nesting and working disclosure controls remain available
+
+  @SITE-MENUS-08
+  Scenario: Close a submenu with its button
+    Given a submenu has been reopened
+    When the person activates its controlling button
+    Then the state and hidden links update again
+
+  @SITE-MENUS-09
+  Scenario: Open a top-level destination
+    Given a site menu has top-level and child destinations
+    When the person opens a top-level destination
+    Then the current destination is indicated visually and programmatically
+
+  @SITE-MENUS-10
+  Scenario: Resize while a menu link has focus
+    Given a responsive menu link has focus
+    When the person changes width or zoom
+    Then the menu remains operable
+    And focus stays on a visible target or moves to the control that can reveal it
+    And visual order matches tab order
 ```
 
 ## Retrieval pack
@@ -95,10 +118,16 @@ Check nested links, disclosure state, current branch, Escape and script fallback
 
 - `SITE-MENUS-01` · [Guide procedure and expected result](../Site%20Menus.md#site-menus-01)
 - `SITE-MENUS-02` · [Guide procedure and expected result](../Site%20Menus.md#site-menus-02)
-- `SITE-MENUS-03` · [Guide procedure and expected result](../Site%20Menus.md#site-menus-03)
-- `SITE-MENUS-04` · [Guide procedure and expected result](../Site%20Menus.md#site-menus-04)
-- `SITE-MENUS-05` · [Guide procedure and expected result](../Site%20Menus.md#site-menus-05)
-- `SITE-MENUS-06` · [Guide procedure and expected result](../Site%20Menus.md#site-menus-06)
+- `SITE-MENUS-03` · From a child link press Escape, reopen and close with the button in the same menu. Inspect state and keyboard and screen reader navigation.  [Guide procedure and expected result](../Site%20Menus.md#site-menus-03)
+- `SITE-MENUS-04` · Load a child destination and then a top-level destination, checking current-page state and submenu state.  [Guide procedure and expected result](../Site%20Menus.md#site-menus-04)
+- `SITE-MENUS-05` · At narrow width test the whole-menu button if provided; change width or zoom while a menu link has focus.  [Guide procedure and expected result](../Site%20Menus.md#site-menus-05)
+- `SITE-MENUS-06` · Enable forced colours and follow the specified keyboard sequence.  [Guide procedure and expected result](../Site%20Menus.md#site-menus-06)
 - `SITE-MENUS-07` · [Guide procedure and expected result](../Site%20Menus.md#site-menus-07)
+
+- `SITE-MENUS-08` · Use the verification sequence for `SITE-MENUS-03` above.
+
+- `SITE-MENUS-09` · Use the verification sequence for `SITE-MENUS-04` above.
+
+- `SITE-MENUS-10` · Use the verification sequence for `SITE-MENUS-05` above.
 
 Use the [manual and ACT procedures](../Site%20Menus.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.
