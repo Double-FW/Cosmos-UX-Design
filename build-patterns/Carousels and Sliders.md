@@ -23,14 +23,12 @@ Record the Cosmos commit SHA used when copying or adapting this prompt.
 Feature: Carousels and Sliders
 
   @CAROUSELS-AND-SLIDERS-01
-  Scenario: Navigate a finite carousel
+  Scenario: Change a carousel slide by keyboard
     Given a paged carousel has three slides and an inactive slide contains a link
-    When the person tabs into it and activates its direction controls with Enter or Space
-    Then the requested slide is shown and focus remains visible and predictable
+    When the person activates a direction control with Enter or Space
+    Then the requested slide is shown
+    And focus remains visible and predictable
     And controls in inactive slides are skipped
-    When the person reaches either end
-    Then unavailable directions are identified and do not change the slide
-    And Tab and Shift+Tab can continue through the page
 
   @CAROUSELS-AND-SLIDERS-02
   Scenario: Identify and operate a carousel
@@ -55,10 +53,13 @@ Feature: Carousels and Sliders
     And the content remains usable with reduced motion
 
   @CAROUSELS-AND-SLIDERS-05
-  Scenario: Text and controls remain usable
-    Given the tested variant presents long labels and a horizontal list includes focusable items
-    When Enlarge text to 200%, then separately narrow the viewport. Enable forced colours.
-    Then Text and controls remain usable. Focus and current position are distinguishable. A scrolling list reveals focused items.
+  Scenario: Use a collection with changed display settings
+    Given the variant has long labels and a horizontal list with focusable items
+    When the person navigates the collection
+    Then text and controls remain usable
+    And focus is distinguishable
+    And current position is distinguishable
+    And a scrolling list reveals focused items
 
   @CAROUSELS-AND-SLIDERS-06
   Scenario: Reach carousel content without enhancement
@@ -69,16 +70,47 @@ Feature: Carousels and Sliders
     Then the behaviour remains understandable and the person has a reliable way to find the items
 
   @CAROUSELS-AND-SLIDERS-07
-  Scenario: The collections are distinguishable
-    Given a page presents two named carousels alongside essential content
-    When Where several carousels are present, read and use the surrounding page, then operate each carousel.
-    Then The collections are distinguishable. Each control affects its own collection. Essential information stays available without traversing each sequence.
+  Scenario: Use multiple carousel collections
+    Given a page has two named carousels alongside essential content
+    When the person operates a carousel
+    Then the collections are distinguishable
+    And each control affects its own collection
+    And essential information is available without traversing each sequence
 
   @CAROUSELS-AND-SLIDERS-08
-  Scenario: Value, units and limits make sense
+  Scenario: Increase a volume range by keyboard
     Given a native volume range starts at 50 per cent with bounds of 0 and 100 and a step of 10
-    When Increase the volume once with the keyboard, then decrease it to its minimum and attempt another decrease. In a separate run, use a tap or other single-pointer alternative to set a valid value, such as 70 per cent. Read the value with a supported screen reader.
-    Then The value changes from 50 to 60 per cent after one increase and stays at 0 when the minimum is reached. The visual value and the value available to assistive technology match each selection, including the single-pointer change. Any alternate numeric control changes the same setting.
+    When the person increases the value once by keyboard
+    Then it changes to 60 per cent
+    And visual and assistive technology values match
+
+
+  @CAROUSELS-AND-SLIDERS-09
+  Scenario: Reach the end of a finite carousel
+    Given a finite carousel has three slides and an inactive slide contains a link
+    When the person reaches either end
+    Then the unavailable direction is identified
+    And the unavailable direction does not change the slide
+    And Tab and Shift+Tab can continue through the page
+
+  @CAROUSELS-AND-SLIDERS-10
+  Scenario: Decrease a volume range at its minimum
+    Given the same volume range is at its minimum of 0 per cent
+    When the person attempts another keyboard decrease
+    Then it stays at 0 per cent
+    And visual and assistive technology values match
+
+  @CAROUSELS-AND-SLIDERS-11
+  Scenario: Set a volume range with one pointer
+    Given the same native volume range is available
+    When the person sets a valid value such as 70 per cent by tap or another single-pointer action
+    Then visual and assistive technology values match the selection
+
+  @CAROUSELS-AND-SLIDERS-12
+  Scenario: Use an alternate volume control
+    Given an alternate numeric volume control is available
+    When the person changes its value
+    Then it changes the same volume setting
 ```
 
 ## Retrieval pack
@@ -102,13 +134,21 @@ Apply the supplied carousel suite to paged slides. Use the scroll-list checks fo
 
 Test slide boundaries, hidden controls, announcements and rotation separately from scroll lists and range inputs. Automated checks can collect Visible slide selection and focused descendant. For agent-assisted review retain before and after observations. Human judgement: Can the person find a later item, stop motion and continue reading without losing their place?
 
-- `CAROUSELS-AND-SLIDERS-01` · [Guide procedure and expected result](../Carousels%20and%20Sliders.md#carousels-and-sliders-01)
+- `CAROUSELS-AND-SLIDERS-01` · Tab into the same three-slide carousel. Operate both directions with Enter and Space in separate runs, reach each end and check the unavailable direction without assuming a disabled control can receive focus. Continue through the page with Tab and Shift+Tab.  [Guide procedure and expected result](../Carousels%20and%20Sliders.md#carousels-and-sliders-01)
 - `CAROUSELS-AND-SLIDERS-02` · [Guide procedure and expected result](../Carousels%20and%20Sliders.md#carousels-and-sliders-02)
 - `CAROUSELS-AND-SLIDERS-03` · [Guide procedure and expected result](../Carousels%20and%20Sliders.md#carousels-and-sliders-03)
 - `CAROUSELS-AND-SLIDERS-04` · [Guide procedure and expected result](../Carousels%20and%20Sliders.md#carousels-and-sliders-04)
-- `CAROUSELS-AND-SLIDERS-05` · [Guide procedure and expected result](../Carousels%20and%20Sliders.md#carousels-and-sliders-05)
+- `CAROUSELS-AND-SLIDERS-05` · Run with text enlarged to 200 per cent, then separately narrow the viewport. Enable forced colours and check the applicable display conditions. Observe the text, controls, focus, position and focused items in each run.  [Guide procedure and expected result](../Carousels%20and%20Sliders.md#carousels-and-sliders-05)
 - `CAROUSELS-AND-SLIDERS-06` · [Guide procedure and expected result](../Carousels%20and%20Sliders.md#carousels-and-sliders-06)
-- `CAROUSELS-AND-SLIDERS-07` · [Guide procedure and expected result](../Carousels%20and%20Sliders.md#carousels-and-sliders-07)
-- `CAROUSELS-AND-SLIDERS-08` · [Guide procedure and expected result](../Carousels%20and%20Sliders.md#carousels-and-sliders-08)
+- `CAROUSELS-AND-SLIDERS-07` · Read and use the surrounding page and operate both carousels; inspect the effect of each control separately.  [Guide procedure and expected result](../Carousels%20and%20Sliders.md#carousels-and-sliders-07)
+- `CAROUSELS-AND-SLIDERS-08` · Start at 50, increase once, then decrease to minimum and attempt another decrease. In a separate run, check that a tap or other single-pointer action can select a valid value without dragging; a missing alternative is a failure. After each selection, compare the visual value with the value read by a supported screen reader, including during the sequence of decreases. Check that any alternate numeric control changes the same setting.  [Guide procedure and expected result](../Carousels%20and%20Sliders.md#carousels-and-sliders-08)
+
+- `CAROUSELS-AND-SLIDERS-09` · Use the verification sequence for `CAROUSELS-AND-SLIDERS-01` above.
+
+- `CAROUSELS-AND-SLIDERS-10` · Use the verification sequence for `CAROUSELS-AND-SLIDERS-08` above.
+
+- `CAROUSELS-AND-SLIDERS-11` · Use the verification sequence for `CAROUSELS-AND-SLIDERS-08` above.
+
+- `CAROUSELS-AND-SLIDERS-12` · Use the verification sequence for `CAROUSELS-AND-SLIDERS-08` above.
 
 Use the [manual and ACT procedures](../Carousels%20and%20Sliders.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.
