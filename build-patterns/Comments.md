@@ -38,17 +38,10 @@ Feature: Comments
     Then they reach the available comment field or sign-in control
 
   @COMMENTS-03
-  Scenario: Submit a comment and recover from failure
+  Scenario: Submit an empty comment
     Given a comment form has a stated length limit and supports public posting or moderation
     When the person submits an empty comment
     Then validation explains what to correct
-    When the person edits a draft near the limit and submits it
-    Then the limit and remaining count are available
-    When validation or the submission fails
-    Then recovery instructions are available and the draft is retained
-    When the service accepts a submission
-    Then the draft clears and feedback distinguishes a public comment from one awaiting moderation
-    And focus remains usable and the public list and total reflect published comments
 
   @COMMENTS-04
   Scenario: Reply to the intended comment
@@ -61,26 +54,90 @@ Feature: Comments
     Then the published reply appears under the correct parent
 
   @COMMENTS-05
-  Scenario: Sort a discussion and recover if loading fails
-    Given a discussion offers two sort orders and retains replies under their parent comments
+  Scenario: Choose a discussion sort order
+    Given a discussion offers two sort orders and retains replies under their parents
     When the person chooses another order
-    Then focus remains on a usable control and any wait is communicated
-    When the new order loads
-    Then the selection and displayed order agree and replies remain with their parents
-    When loading fails
-    Then the failure and a recovery route are communicated
+    Then focus remains on a usable control
+    And any wait is communicated
 
   @COMMENTS-06
-  Scenario: Reaction labels stay stable, pressed states and totals agree, and selected states are visible without colour
-    Given the host offers optional reactions or an overflow actions menu
-    When Select, switch and withdraw reactions where supported. Open and close any overflow actions.
-    Then Reaction labels stay stable, pressed states and totals agree, and selected states are visible without colour. Overflow actions are reachable when open and skipped when collapsed.
+  Scenario: Change a comment reaction
+    Given the host offers optional reactions
+    When the person changes a reaction
+    Then reaction labels stay stable
+    And pressed states and totals agree
+    And selected states are visible without colour
 
   @COMMENTS-07
-  Scenario: The documented baseline is available
-    Given the baseline includes readable comments and essential contribution routes where available
-    When Block scripts and reload. In separate runs, narrow the viewport, increase text size and enable forced colours.
-    Then The documented baseline is available. The stream, reply structure, controls and keyboard focus remain visible and usable in the supported layouts.
+  Scenario: Read comments without scripts
+    Given the baseline includes readable comments and available essential contribution routes
+    When the person opens the page with scripts blocked
+    Then the documented baseline is available
+
+
+  @COMMENTS-08
+  Scenario: Edit a comment near its limit
+    Given the person has edited a comment draft near its stated length limit
+    When the person submits the draft
+    Then the limit and remaining count are available
+
+  @COMMENTS-09
+  Scenario: Recover from a failed comment submission
+    Given a person has a comment draft
+    When validation or submission fails
+    Then recovery instructions are available
+    And the draft is retained
+
+  @COMMENTS-10
+  Scenario: Receive a comment submission outcome
+    Given a comment draft has been submitted
+    When the service accepts it
+    Then the draft clears
+    And feedback distinguishes public posting from awaiting moderation
+    And focus remains usable
+    And the public list and total reflect published comments
+
+  @COMMENTS-11
+  Scenario: Receive sorted comments
+    Given a discussion sort request is pending
+    When the new order loads
+    Then the selection and displayed order agree
+    And replies remain with their parents
+
+  @COMMENTS-12
+  Scenario: Recover from a failed discussion sort
+    Given a discussion sort request is pending
+    When loading fails
+    Then the failure is communicated
+    And a recovery route is communicated
+
+  @COMMENTS-13
+  Scenario: Open comment overflow actions
+    Given the host offers a closed overflow actions menu
+    When the person opens it
+    Then its actions are reachable
+
+  @COMMENTS-15
+  Scenario: Close comment overflow actions
+    Given the host offers an open overflow actions menu
+    When the person closes it
+    Then its actions are skipped while collapsed
+
+  @COMMENTS-14
+  Scenario Outline: Use comments in changed display settings
+    Given a discussion stream includes reply structure and controls
+    And the supported layout is being checked under <display condition>
+    When the person uses the discussion
+    Then the stream remains visible and usable
+    And the reply structure remains visible and usable
+    And the controls remain visible and usable
+    And keyboard focus remains visible and usable
+
+    Examples:
+      | display condition    |
+      | narrow viewport      |
+      | increased text size  |
+      | forced colours       |
 ```
 
 ## Retrieval pack
@@ -105,10 +162,26 @@ Follow a reply, submit successfully and fail and check thread structure, feedbac
 
 - `COMMENTS-01` · [Guide procedure and expected result](../Comments.md#comments-01)
 - `COMMENTS-02` · [Guide procedure and expected result](../Comments.md#comments-02)
-- `COMMENTS-03` · [Guide procedure and expected result](../Comments.md#comments-03)
+- `COMMENTS-03` · Use a comment form with a stated length limit and public posting or moderation. Submit an empty comment, edit a draft near the limit and submit, simulate validation and request failures, then run accepted public and moderation outcomes where supported. Use the same near-limit draft through failure, recovery and accepted submission; check that it remains intact after each failure and clears after acceptance. Check focus and public counts.  [Guide procedure and expected result](../Comments.md#comments-03)
 - `COMMENTS-04` · [Guide procedure and expected result](../Comments.md#comments-04)
-- `COMMENTS-05` · [Guide procedure and expected result](../Comments.md#comments-05)
-- `COMMENTS-06` · [Guide procedure and expected result](../Comments.md#comments-06)
-- `COMMENTS-07` · [Guide procedure and expected result](../Comments.md#comments-07)
+- `COMMENTS-05` · With the same discussion, change order with the keyboard, observe a successful load, then exercise a subsequent failed load. Separately delay or fail the response. Inspect focus, wait, selection and parent/reply relationships.  [Guide procedure and expected result](../Comments.md#comments-05)
+- `COMMENTS-06` · Select, switch and withdraw reactions where supported; separately open and close overflow actions.  [Guide procedure and expected result](../Comments.md#comments-06)
+- `COMMENTS-07` · Block scripts and reload. In separate runs narrow the viewport, increase text size and enable forced colours. Check the documented baseline and the stream, reply structure, controls and focus with scripts blocked and in each supported display condition.  [Guide procedure and expected result](../Comments.md#comments-07)
+
+- `COMMENTS-08` · Use the verification sequence for `COMMENTS-03` above.
+
+- `COMMENTS-09` · Use the verification sequence for `COMMENTS-03` above.
+
+- `COMMENTS-10` · Use the verification sequence for `COMMENTS-03` above.
+
+- `COMMENTS-11` · Use the verification sequence for `COMMENTS-05` above.
+
+- `COMMENTS-12` · Use the verification sequence for `COMMENTS-05` above.
+
+- `COMMENTS-13` · Use the verification sequence for `COMMENTS-06` above.
+
+- `COMMENTS-14` · Use the verification sequence for `COMMENTS-07` above.
+
+- `COMMENTS-15` · Use the verification sequence for `COMMENTS-06` above.
 
 Use the [manual and ACT procedures](../Comments.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.
