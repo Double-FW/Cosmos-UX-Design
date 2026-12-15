@@ -51,16 +51,19 @@ Feature: Information Panels
     Then focus returns to the opener
 
   @INFORMATION-PANELS-04
-  Scenario: The panel and all controls remain visible and usable
-    Given an overlay variant opens near a viewport edge and contains readable text
-    When If the panel overlays the page, test near both viewport edges. Increase text size, then narrow the viewport separately. Repeat in forced colours.
-    Then The panel and all controls remain visible and usable. The title, boundary and focus indication remain clear.
+  Scenario: Use an information panel near a viewport edge
+    Given an overlay panel opens near a viewport edge and contains readable text
+    When the person uses the open panel
+    Then the panel and all controls remain visible and usable
+    And the title, boundary and focus indication remain clear
 
   @INFORMATION-PANELS-05
-  Scenario: It dismisses only in the intended cases; focus remains usable, and dismissal does not interrupt or lose the user's task
-    Given a native popover uses its configured light-dismiss behaviour
-    When If implemented with the native Popover API, test its configured Escape and outside-click behaviour with keyboard, pointer and touch.
-    Then It dismisses only in the intended cases; focus remains usable, and dismissal does not interrupt or lose the user's task.
+  Scenario: Dismiss a native information popover
+    Given a native popover has a documented light-dismiss policy
+    When the person requests dismissal
+    Then dismissal follows the configured policy
+    And focus remains usable
+    And dismissal does not interrupt or lose the person's task
 
   @INFORMATION-PANELS-06
   Scenario: Reach supplementary information without scripts
@@ -87,8 +90,8 @@ Test configured dismissal, reading order, normal page access and return only whe
 - `INFORMATION-PANELS-01` · [Guide procedure and expected result](../Information%20Panels.md#information-panels-01)
 - `INFORMATION-PANELS-02` · [Guide procedure and expected result](../Information%20Panels.md#information-panels-02)
 - `INFORMATION-PANELS-03` · [Guide procedure and expected result](../Information%20Panels.md#information-panels-03)
-- `INFORMATION-PANELS-04` · [Guide procedure and expected result](../Information%20Panels.md#information-panels-04)
-- `INFORMATION-PANELS-05` · [Guide procedure and expected result](../Information%20Panels.md#information-panels-05)
+- `INFORMATION-PANELS-04` · Test the overlay near both viewport edges. Increase text size; separately narrow the viewport and repeat in forced colours. Check panel, controls, title, boundary and focus indication in each applicable run.  [Guide procedure and expected result](../Information%20Panels.md#information-panels-04)
+- `INFORMATION-PANELS-05` · For a native Popover API variant, test its configured Escape and outside-click behaviour with keyboard, pointer and touch. Record which Escape and outside-click cases are intended for the chosen configuration; a human tester judges whether focus and the ongoing task remain usable.  [Guide procedure and expected result](../Information%20Panels.md#information-panels-05)
 - `INFORMATION-PANELS-06` · [Guide procedure and expected result](../Information%20Panels.md#information-panels-06)
 
 - `INFORMATION-PANELS-07` · With outside-click dismissal enabled, move focus to another usable page control and dismiss the open panel. Check that focus remains on that control.

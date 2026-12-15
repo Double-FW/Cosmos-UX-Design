@@ -32,10 +32,9 @@ Feature: Tooltips
   @TOOLTIPS-02
   Scenario: Read a trigger and its description
     Given a named trigger has a supplemental accessible description
-    When the person reaches the trigger by keyboard or supported screen reader navigation
-    Then its own name remains distinct from its associated description
+    When the person reaches it by keyboard or supported screen reader navigation
+    Then its name remains distinct from its associated description
     And the description is available using the supported screen reader's normal commands
-    And reading by browse cursor may expose the description without opening the visual tooltip
 
   @TOOLTIPS-03
   Scenario: Read a tooltip with a pointer
@@ -46,14 +45,10 @@ Feature: Tooltips
     Then the tooltip closes
 
   @TOOLTIPS-04
-  Scenario: Open and dismiss a tooltip with a keyboard
+  Scenario: Open a tooltip by keyboard
     Given a tooltip trigger is reachable by Tab and the pointer is elsewhere
     When the person tabs to the trigger
     Then the tooltip opens without moving focus
-    When the person presses Escape
-    Then the tooltip closes and stays closed while the same focus condition remains
-    When the person moves focus away without dismissing an open tooltip
-    Then it closes and Tab does not stop on the tooltip or its contents
 
   @TOOLTIPS-05
   Scenario: Resolve overlapping hover and focus
@@ -96,6 +91,19 @@ Feature: Tooltips
     Given the primary label and action are available in the baseline
     When the person opens the page without scripts or tooltip enhancement
     Then the control's name and all essential task information remain available
+
+  @TOOLTIPS-11
+  Scenario: Dismiss a focused tooltip
+    Given the tooltip is open and its trigger has focus
+    When the person presses Escape
+    Then the tooltip closes and stays closed while the same focus condition remains
+
+  @TOOLTIPS-12
+  Scenario: Leave an open tooltip
+    Given a tooltip is open on a focused trigger and has not been dismissed
+    When the person moves focus away
+    Then it closes
+    And Tab does not stop on the tooltip or its contents
 ```
 
 ## Retrieval pack
@@ -113,9 +121,9 @@ Use the Cosmos pointer, keyboard and description cases. Check the trigger’s co
 Run Cosmos hover/focus, Escape, description, touch and layout cases and apply field-label checks only to a relevant field trigger. Automated checks can collect Computed description, focus, Escape and visibility. For agent-assisted review retain before and after observations. Human judgement: Can a participant discover supplemental information and use the trigger without needing the tooltip?
 
 - `TOOLTIPS-01` · [Guide procedure and expected result](../Tooltips.md#tooltips-01)
-- `TOOLTIPS-02` · [Guide procedure and expected result](../Tooltips.md#tooltips-02)
+- `TOOLTIPS-02` · In separate runs use keyboard focus and, where supported, the screen reader browse cursor. Browse-cursor navigation may expose the description without opening the visual tooltip; do not treat the optional visual opening as required.  [Guide procedure and expected result](../Tooltips.md#tooltips-02)
 - `TOOLTIPS-03` · [Guide procedure and expected result](../Tooltips.md#tooltips-03)
-- `TOOLTIPS-04` · [Guide procedure and expected result](../Tooltips.md#tooltips-04)
+- `TOOLTIPS-04` · With pointer away, Tab to trigger, press Escape and wait, then Tab away. In a separate run move focus away without Escape.  [Guide procedure and expected result](../Tooltips.md#tooltips-04)
 - `TOOLTIPS-05` · [Guide procedure and expected result](../Tooltips.md#tooltips-05)
 - `TOOLTIPS-06` · [Guide procedure and expected result](../Tooltips.md#tooltips-06)
 - `TOOLTIPS-07` · [Guide procedure and expected result](../Tooltips.md#tooltips-07)
@@ -133,5 +141,9 @@ The imported procedures are preserved in the owning guide. Use this crosswalk wh
 | 4 · Single tooltip | 06 | 20–22 |
 | 5 · Touch | 07 | 23–24 |
 | 6 · Contrast and visibility | 08, 09 | 25–27 |
+
+- `TOOLTIPS-11` · Use the verification sequence for `TOOLTIPS-04` above.
+
+- `TOOLTIPS-12` · Use the verification sequence for `TOOLTIPS-04` above.
 
 Use the [manual and ACT procedures](../Tooltips.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

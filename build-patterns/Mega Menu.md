@@ -23,14 +23,14 @@ Record the Cosmos commit SHA used when copying or adapting this prompt.
 Feature: Mega Menu
 
   @MEGA-MENU-01
-  Scenario: Open one navigation group at a time
+  Scenario: Open a navigation group
     Given two named navigation groups are closed and each has a disclosure button
-    When the person focuses the first button and presses Enter or Space
-    Then its panel opens, the button exposes its expanded state and a visible cue indicates that it is open
+    And focus is on the first button
+    When the person activates the first button with Enter or Space
+    Then its panel opens
+    And its button exposes the expanded state
+    And a visible cue indicates it is open
     And its links follow the trigger in keyboard order
-    When the person opens the second group
-    Then the first panel closes and its links leave the keyboard and screen reader navigation order
-    And only the second panel is open
 
   @MEGA-MENU-02
   Scenario: The open panel closes in both cases
@@ -53,16 +53,17 @@ Feature: Mega Menu
     Then focus returns to the panel's opener
 
   @MEGA-MENU-04
-  Scenario: The sequence remains predictable and every group label and link stays readable and reachable when the groups stack
+  Scenario: Read a stacked navigation panel
     Given a panel presents several visual columns of navigation links
-    When For a multi-column panel, compare the visual, reading and focus sequences. Repeat at a narrow width and with increased text size and zoom.
-    Then The sequence remains predictable and every group label and link stays readable and reachable when the groups stack.
+    When the person navigates its groups
+    Then visual, reading and focus sequences remain predictable
+    And every group label and link stays readable and reachable when groups stack
 
   @MEGA-MENU-05
-  Scenario: The open state, panel boundary and focus indicator are distinguishable
-    Given the enhanced navigation has two panels with visible state and focus cues
-    When Enable forced colours and operate both panels with the keyboard.
-    Then The open state, panel boundary and focus indicator are distinguishable.
+  Scenario: Operate navigation panels in forced colours
+    Given enhanced navigation has two panels with visible state and focus cues
+    When the person operates a panel by keyboard in forced colours
+    Then the open state, panel boundary and focus indicator are distinguishable
 
   @MEGA-MENU-06
   Scenario: Reach destinations without enhancement
@@ -71,6 +72,14 @@ Feature: Mega Menu
     Then the group labels and all destination links are available and operable
     When the enhancement runs without CSS
     Then its controls still operate and expose their expanded or collapsed states
+
+  @MEGA-MENU-08
+  Scenario: Open another navigation group
+    Given one navigation panel is open and another group's panel is closed
+    When the person opens the second group
+    Then the first panel closes
+    And its links leave keyboard and screen reader navigation
+    And only the second panel is open
 ```
 
 ## Retrieval pack
@@ -91,13 +100,15 @@ Use the expanded-panel focus contract when applying the supplied menu suite. Aft
 
 Open panels and test Escape inside and outside, Tab out and outside click. Automated checks can collect Open panel count and active element. For agent-assisted review retain before and after observations. Human judgement: Can the person move between sections without losing their place?
 
-- `MEGA-MENU-01` · [Guide procedure and expected result](../Mega%20Menu.md#mega-menu-01)
+- `MEGA-MENU-01` · Focus the first button and activate with Enter and Space in separate runs; then open the second group. Check state, cue, link order and exposure.  [Guide procedure and expected result](../Mega%20Menu.md#mega-menu-01)
 - `MEGA-MENU-02` · [Guide procedure and expected result](../Mega%20Menu.md#mega-menu-02)
 - `MEGA-MENU-03` · [Guide procedure and expected result](../Mega%20Menu.md#mega-menu-03)
-- `MEGA-MENU-04` · [Guide procedure and expected result](../Mega%20Menu.md#mega-menu-04)
-- `MEGA-MENU-05` · [Guide procedure and expected result](../Mega%20Menu.md#mega-menu-05)
+- `MEGA-MENU-04` · Compare visual, reading and focus sequences at a narrow width and with increased text size and zoom.  [Guide procedure and expected result](../Mega%20Menu.md#mega-menu-04)
+- `MEGA-MENU-05` · Enable forced colours and operate both panels with the keyboard; record the visible states.  [Guide procedure and expected result](../Mega%20Menu.md#mega-menu-05)
 - `MEGA-MENU-06` · [Guide procedure and expected result](../Mega%20Menu.md#mega-menu-06)
 
 - `MEGA-MENU-07` · Open a panel, move focus to another navigation control and press Escape. Check that the panel closes without moving focus from that control.
+
+- `MEGA-MENU-08` · Use the verification sequence for `MEGA-MENU-01` above.
 
 Use the [manual and ACT procedures](../Mega%20Menu.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.
