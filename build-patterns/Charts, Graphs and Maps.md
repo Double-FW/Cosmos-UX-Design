@@ -28,12 +28,11 @@ Record the Cosmos commit SHA used when copying or adapting this prompt.
 Feature: Charts, graphs and maps support equivalent tasks through structured alternatives
 
   @CGM-01
-  Scenario: Filter a chart and compare the results
+  Scenario: Filter related chart views
     Given a chart and table show data with an explicitly missing value
     When the person changes the applied filter
-    Then the chart, summary, table and any export reflect the same filter scope and values
+    Then chart, summary, table and any export reflect the same filter scope and values
     And the missing value remains distinguishable from zero
-    And the scale stays consistent where the views are intended for comparison
 
   @CGM-02
   Scenario: Search locations and select an area
@@ -69,6 +68,12 @@ Feature: Charts, graphs and maps support equivalent tasks through structured alt
     When the person enters the map, uses its zoom or location controls, dismisses any popup and continues to the next host control
     Then the frame and its controls are identifiable, keyboard focus stays visible and the person can leave the map
     And the location list remains usable if the embed is blocked
+
+  @CGM-07
+  Scenario: Compare chart scales after filtering
+    Given filtered chart views are intended for comparison
+    When the person compares those views
+    Then the scale stays consistent
 ```
 
 ## Retrieval pack
@@ -85,7 +90,8 @@ Apply the embedded-map check only where the provider map is interactive. Evaluat
 
 | Scenario | Check and evidence |
 | --- | --- |
-| CGM-01 | Compare the rendered values, units and filter state across views against a fixture. Ask a tester to answer the same comparison question from the chart and the structured alternative. |
+| CGM-01 | In the same fixture, filter and compare the chart, summary, table and any export; check any intended comparison views use consistent scales. Include an explicitly missing value.  Compare the rendered values, units and filter state across views against a fixture. Ask a tester to answer the same comparison question from the chart and the structured alternative. |
+| CGM-07 | Use the verification sequence for CGM-01 above. |
 | CGM-02 | Record the search, selected area, visible locations and cluster counts at each step. Verify keyboard and touch operation and follow a location action from the list. |
 | CGM-03 | Compare the route and directions before and after a simulated lift closure. Ask a tester to find the affected step and a usable alternative where one is available. |
 | CGM-04 | Block the applicable dependency in separate runs. Record the fallback content and whether someone can still complete the original task. |

@@ -38,13 +38,10 @@ Feature: Share Tools
     Then focus reaches the next control after the group
 
   @SHARE-TOOLS-03
-  Scenario: Open and close sharing options
+  Scenario: Open sharing options
     Given an enhanced sharing panel is closed and its controls are hidden
     When the person activates its button
     Then the panel opens and the button exposes the expanded state
-    When the person closes it from within using Close or Escape where supported
-    Then focus returns to the opener, its state is collapsed and the hidden controls leave keyboard and screen reader navigation
-    And the person can reopen the panel or continue beyond it
 
   @SHARE-TOOLS-04
   Scenario: Copy an address manually
@@ -70,10 +67,19 @@ Feature: Share Tools
     And enhancement controls that cannot work are unavailable
 
   @SHARE-TOOLS-07
-  Scenario: Labels, controls and focus remain visible
-    Given the group includes adjacent controls and visible keyboard focus styles
-    When Enable forced colours. Tab through the tools. Increase text size, then separately narrow the viewport.
-    Then Labels, controls and focus remain visible. Tools wrap without hiding content or changing the tab order.
+  Scenario: Use sharing tools in a changed layout
+    Given the sharing group includes adjacent controls and visible keyboard focus styles
+    When the person tabs through the tools
+    Then labels, controls and focus remain visible
+    And tools wrap without hiding content or changing the tab order
+
+  @SHARE-TOOLS-08
+  Scenario: Close sharing options
+    Given an enhanced sharing panel is open and focus is inside
+    When the person closes it using Close or Escape where supported
+    Then focus returns to the opener and its state is collapsed
+    And hidden controls leave keyboard and screen reader navigation
+    And the person can reopen the panel or continue beyond it
 ```
 
 ## Retrieval pack
@@ -98,10 +104,12 @@ Test share and copy paths including cancelled sharing and blocked clipboard. Aut
 
 - `SHARE-TOOLS-01` · [Guide procedure and expected result](../Share%20Tools.md#share-tools-01)
 - `SHARE-TOOLS-02` · [Guide procedure and expected result](../Share%20Tools.md#share-tools-02)
-- `SHARE-TOOLS-03` · [Guide procedure and expected result](../Share%20Tools.md#share-tools-03)
+- `SHARE-TOOLS-03` · Open the panel, then close using Close and Escape in separate runs where supported; reopen and Tab onward.  [Guide procedure and expected result](../Share%20Tools.md#share-tools-03)
 - `SHARE-TOOLS-04` · [Guide procedure and expected result](../Share%20Tools.md#share-tools-04)
 - `SHARE-TOOLS-05` · [Guide procedure and expected result](../Share%20Tools.md#share-tools-05)
 - `SHARE-TOOLS-06` · [Guide procedure and expected result](../Share%20Tools.md#share-tools-06)
-- `SHARE-TOOLS-07` · [Guide procedure and expected result](../Share%20Tools.md#share-tools-07)
+- `SHARE-TOOLS-07` · Enable forced colours and Tab through; increase text size, then separately narrow the viewport.  [Guide procedure and expected result](../Share%20Tools.md#share-tools-07)
+
+- `SHARE-TOOLS-08` · Use the verification sequence for `SHARE-TOOLS-03` above.
 
 Use the [manual and ACT procedures](../Share%20Tools.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

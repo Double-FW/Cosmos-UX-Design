@@ -60,10 +60,11 @@ Feature: Drag and Drop
     Then feedback explains the outcome and how to recover
 
   @DRAG-AND-DROP-05
-  Scenario: Move actions and focus remain visible
-    Given the move controls remain available in layout alternatives and a baseline route exists
-    When Enlarge text, then test narrow width and forced colours separately. Block scripts in another run.
-    Then Move actions and focus remain visible. The content stays available and essential editing has a working fallback.
+  Scenario: Use move controls with a changed display
+    Given move controls are available in layout alternatives
+    When the person uses the controls
+    Then move actions and focus remain visible
+    And the content stays available
 
   @DRAG-AND-DROP-06
   Scenario: Choose a file without dropping it
@@ -72,6 +73,13 @@ Feature: Drag and Drop
     Then the upload reaches the same outcome as dropping that file
     When the person chooses an unsupported file
     Then the error and a way to remove the file are usable without a dragging gesture
+
+  @DRAG-AND-DROP-07
+  Scenario: Edit without drag-and-drop enhancement
+    Given essential editing has a baseline route
+    When the person opens the page with scripts blocked
+    Then content remains available
+    And essential editing has a working fallback
 ```
 
 ## Retrieval pack
@@ -98,7 +106,9 @@ Move, reorder, cancel and undo using keyboard and a single pointer without dragg
 - `DRAG-AND-DROP-02` · [Guide procedure and expected result](../Drag%20and%20Drop.md#drag-and-drop-02)
 - `DRAG-AND-DROP-03` · [Guide procedure and expected result](../Drag%20and%20Drop.md#drag-and-drop-03)
 - `DRAG-AND-DROP-04` · [Guide procedure and expected result](../Drag%20and%20Drop.md#drag-and-drop-04)
-- `DRAG-AND-DROP-05` · [Guide procedure and expected result](../Drag%20and%20Drop.md#drag-and-drop-05)
+- `DRAG-AND-DROP-05` · Test enlarged text, narrow width and forced colours separately, then block scripts in another run.  [Guide procedure and expected result](../Drag%20and%20Drop.md#drag-and-drop-05)
 - `DRAG-AND-DROP-06` · [Guide procedure and expected result](../Drag%20and%20Drop.md#drag-and-drop-06)
+
+- `DRAG-AND-DROP-07` · Use the verification sequence for `DRAG-AND-DROP-05` above.
 
 Use the [manual and ACT procedures](../Drag%20and%20Drop.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

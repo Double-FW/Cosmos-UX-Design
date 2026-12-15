@@ -31,13 +31,11 @@ Feature: Saving and Resuming a Task
     Then the right task, retained valid answers and next action are available
 
   @SAVING-AND-RESUMING-A-TASK-02
-  Scenario: Recover from a delayed or failed save
+  Scenario: Wait for a save before leaving
     Given a draft has editable answers and its save can be delayed or fail
     When the person requests Save and leave
-    Then the interface does not claim success or leave unexpectedly while the save is pending or has failed
+    Then the interface does not claim success or leave unexpectedly while pending or failed
     And retained input remains usable for retry
-    When autosave runs while the person continues editing
-    Then focus does not move and repeated announcements do not interrupt the task
 
   @SAVING-AND-RESUMING-A-TASK-03
   Scenario: A valid draft reopens in context after sign-in
@@ -66,6 +64,13 @@ Feature: Saving and Resuming a Task
     When In a representative task, pause and return after a delay. Ask the person to continue without supplying the next step.
     Then the returned task identifies the draft and shows what was retained or changed
     And the person can continue or find a recovery route.
+
+  @SAVING-AND-RESUMING-A-TASK-07
+  Scenario: Continue editing during autosave
+    Given the person is editing a draft with autosave
+    When autosave runs
+    Then focus does not move
+    And repeated announcements do not interrupt the task
 ```
 
 ## Retrieval pack
@@ -89,11 +94,13 @@ Use controlled fixtures for session expiry, changed choices and draft conflicts.
 Save, abandon, reload, reauthenticate and resume after changes and verify restored state. Automated checks can collect Saved fields and resume destination. For agent-assisted review retain before and after observations. Human judgement: Can the person tell what was saved and reach the correct continuation point?
 
 - `SAVING-AND-RESUMING-A-TASK-01` · [Guide procedure and expected result](../Saving%20and%20Resuming%20a%20Task.md#saving-and-resuming-a-task-01)
-- `SAVING-AND-RESUMING-A-TASK-02` · [Guide procedure and expected result](../Saving%20and%20Resuming%20a%20Task.md#saving-and-resuming-a-task-02)
+- `SAVING-AND-RESUMING-A-TASK-02` · In the same editable draft, delay or fail Save and leave, check retained input and retry, then trigger autosave while continuing to edit. Check focus and announcements with a supported screen reader.  [Guide procedure and expected result](../Saving%20and%20Resuming%20a%20Task.md#saving-and-resuming-a-task-02)
 - `SAVING-AND-RESUMING-A-TASK-03` · [Guide procedure and expected result](../Saving%20and%20Resuming%20a%20Task.md#saving-and-resuming-a-task-03)
 - `SAVING-AND-RESUMING-A-TASK-04` · [Guide procedure and expected result](../Saving%20and%20Resuming%20a%20Task.md#saving-and-resuming-a-task-04)
 - `SAVING-AND-RESUMING-A-TASK-05` · [Guide procedure and expected result](../Saving%20and%20Resuming%20a%20Task.md#saving-and-resuming-a-task-05)
 
 - `SAVING-AND-RESUMING-A-TASK-06` · Expire the session and make the saved draft unavailable in a controlled fixture. Sign in through the return route and check the explanation and available recovery, restart or support route.
+
+- `SAVING-AND-RESUMING-A-TASK-07` · Use the verification sequence for `SAVING-AND-RESUMING-A-TASK-02` above.
 
 Use the [manual and ACT procedures](../Saving%20and%20Resuming%20a%20Task.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

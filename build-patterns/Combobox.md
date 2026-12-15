@@ -33,14 +33,11 @@ Record the Cosmos commit SHA used when copying or adapting this prompt.
 Feature: Combobox
 
   @COMBOBOX-01
-  Scenario: Enter a value using suggestions
+  Scenario: Move to a combobox suggestion
     Given an editable combobox has focus, matching listbox options and no active option
     When the person presses Down Arrow
-    Then the first option becomes active and visible while focus remains on the input
+    Then the first option becomes active and visible while focus stays on the input
     And the input identifies the active option through aria-activedescendant
-    When the person presses Enter
-    Then the active option's value appears in the input and the popup closes
-    And focus remains on the input and aria-expanded is false
 
   @COMBOBOX-02
   Scenario: Keep typed text on dismissal
@@ -70,6 +67,13 @@ Feature: Combobox
     Then only suggestions for the current query can be accepted
     When the current suggestion request fails
     Then the person can use the fallback while their typed input remains available
+
+  @COMBOBOX-06
+  Scenario: Accept the active combobox suggestion
+    Given an editable combobox input has focus and an active suggestion
+    When the person presses Enter
+    Then the active option's value appears in the input and the popup closes
+    And focus stays on the input and aria-expanded is false
 ```
 
 ## Retrieval pack
@@ -86,7 +90,8 @@ Use the local scenarios for the editable listbox variant. The current [Search te
 
 | Scenario | Verification and evidence |
 | --- | --- |
-| COMBOBOX-01 | Browser and screen reader. Record focus, exposed active option and entered value. |
+| COMBOBOX-01 | Press Down Arrow then Enter in the same combobox; record active option, focus, value and popup state.  Browser and screen reader. Record focus, exposed active option and entered value. |
+| COMBOBOX-06 | Use the verification sequence for COMBOBOX-01 above. |
 | COMBOBOX-02 | Browser. Record the input contents, focus and submitted value. |
 | COMBOBOX-03 | Browser and touch. Record selected value and observed activation. |
 | COMBOBOX-04 | Technical tester. Record the error, association, retained text and final value. |

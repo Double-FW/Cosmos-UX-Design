@@ -31,14 +31,12 @@ Feature: Video Controls
     Then the error is clear and any supplied alternative remains reachable
 
   @VIDEO-CONTROLS-02
-  Scenario: Play/Pause comes first and Mute/Unmute comes next where present
-    Given a custom player can start, pause and mute a short video and receives native state updates
-    When the person activates Play with the keyboard
-    Then playback starts and the control identifies Pause as the next action
-    And its visible label, accessible name and icon agree with the playback state
-    When the person activates Pause
-    Then playback pauses, the control identifies Play and focus remains visible
-    And the person can continue out of the player using the keyboard.
+    Scenario: Start a paused video
+      Given a custom player can start, pause and mute a short video and receives native state updates
+      When the person activates Play with the keyboard
+      Then playback starts
+      And the control identifies Pause as the next action
+      And its visible label, accessible name and icon agree with playback state
 
   @VIDEO-CONTROLS-03
   Scenario: Choose available caption and description services
@@ -56,28 +54,30 @@ Feature: Video Controls
     And ordinary playback does not repeatedly announce the changing time
 
   @VIDEO-CONTROLS-05
-  Scenario: Controls can be revealed without hover
+  Scenario: Return to faded video controls
     Given a custom player fades controls and can be revisited by keyboard and touch
-    When Wait for controls to fade, then return to the player by keyboard and touch. Enable forced colours and repeat. Check enlarged text and narrow layouts separately.
-    Then Controls can be revealed without hover. Focused controls stay visible. Labels, states, slider parts and focus remain distinguishable and targets stay usable.
+    When the person returns to the player by keyboard or touch
+    Then controls can be revealed without hover
+    And focused controls stay visible
 
   @VIDEO-CONTROLS-06
-  Scenario: The video stays paused and silent until Play is activated
-    Given autoplay is off and a paused video is in view
-    When With autoplay off, load the page, move the pointer across the video, Tab into its controls and scroll it out of view and back. Then activate Play.
-    Then The video stays paused and silent until Play is activated. Playback starts and the control reflects its state.
+  Scenario: Load a paused video
+    Given autoplay is off
+    When the page loads
+    Then the video stays paused and silent
 
   @VIDEO-CONTROLS-07
-  Scenario: Opted-in playback starts muted
-    Given the product offers opt-in autoplay and a persistent off setting
-    When If opt-in autoplay is supported, enable it and reload. Pause the video, move focus away and scroll away and back. Turn autoplay off and reload. In a separate run, reload with reduced motion enabled.
-    Then Opted-in playback starts muted. A paused video stays paused during navigation within the page. Turning autoplay off or enabling reduced motion prevents automatic starts on load. The Play control remains usable for informational video.
+  Scenario: Start opted-in autoplay
+    Given the product offers opt-in autoplay and a persistent off setting, and autoplay is enabled
+    When the person reloads
+    Then opted-in playback starts muted
 
   @VIDEO-CONTROLS-08
-  Scenario: The default is one play-through
-    Given a short video has optional loop or automatic next playback and both are initially off
-    When Let a clip finish with loop and auto-next off. Where those options exist, test them separately. Pause near the end or during any auto-next countdown. Turn auto-next off, navigate to another video and let it finish.
-    Then The default is one play-through. Each opted-in mode behaves as labelled. Pausing cancels any pending start. The next item waits for activation after opt-out, and focus remains usable throughout.
+  Scenario: Finish a video with automatic continuation off
+    Given a short video has optional loop or auto-next and both are initially off
+    When the clip finishes
+    Then the default is one play-through
+    And focus remains usable
 
   @VIDEO-CONTROLS-09
   Scenario: Respond to buffering or playback failure
@@ -114,6 +114,91 @@ Feature: Video Controls
     Given reduced motion is enabled and an informational video has not started automatically
     When the person activates Play
     Then the video starts
+
+  @VIDEO-CONTROLS-14
+    Scenario: Pause a playing video
+      Given the same custom player is playing after keyboard activation
+      When the person activates Pause
+      Then playback pauses
+      And the control identifies Play as the next action
+      And focus remains visible
+      And the person can continue out of the player using the keyboard
+
+  @VIDEO-CONTROLS-15
+  Scenario: Use video controls in changed display settings
+    Given a custom player has labels, states, slider parts and controls
+    When the person uses the player
+    Then labels, states, slider parts and focus remain distinguishable
+    And targets stay usable
+
+  @VIDEO-CONTROLS-24
+  Scenario: Move a pointer across a paused video
+    Given autoplay is off and a paused video is in view
+    When the person moves the pointer across the video
+    Then the video stays paused and silent
+
+  @VIDEO-CONTROLS-25
+  Scenario: Focus paused video controls
+    Given autoplay is off and a paused video is in view
+    When the person tabs into its controls
+    Then the video stays paused and silent
+
+  @VIDEO-CONTROLS-26
+  Scenario: Return to a paused video by scrolling
+    Given autoplay is off and a paused video was scrolled out of view
+    When the person scrolls it back into view
+    Then the video stays paused and silent
+
+  @VIDEO-CONTROLS-16
+  Scenario: Start a paused video
+    Given autoplay is off and the video is paused
+    When the person activates Play
+    Then playback starts and the control reflects its state
+
+  @VIDEO-CONTROLS-17
+  Scenario: Keep a video paused during navigation
+    Given the person has paused an opted-in video
+    When the person navigates away from and back to the video
+    Then the paused video stays paused
+
+  @VIDEO-CONTROLS-18
+  Scenario: Turn autoplay off
+    Given autoplay was enabled and the person has turned its persistent setting off
+    When the person reloads
+    Then playback does not start automatically on load
+
+  @VIDEO-CONTROLS-19
+  Scenario: Load video with reduced motion
+    Given autoplay is offered and reduced motion is enabled
+    When the person reloads the page
+    Then playback does not start automatically on load
+
+  @VIDEO-CONTROLS-20
+  Scenario: Start an informational video manually
+    Given an informational video has not started automatically
+    When the person activates Play
+    Then the informational video starts
+
+  @VIDEO-CONTROLS-21
+  Scenario: Use an opted-in playback mode
+    Given a video offers loop or automatic next playback and the person has opted in
+    When the active mode operates
+    Then the mode behaves as labelled
+    And focus remains usable
+
+  @VIDEO-CONTROLS-22
+  Scenario: Pause a pending playback start
+    Given a video is near its end or an auto-next countdown is pending
+    When the person pauses
+    Then any pending start is cancelled
+    And focus remains usable
+
+  @VIDEO-CONTROLS-23
+  Scenario: Finish another video after auto-next is turned off
+    Given auto-next was turned off and the person navigated to another video
+    When that video finishes
+    Then the next item waits for activation
+    And focus remains usable
 ```
 
 ## Retrieval pack
@@ -137,16 +222,42 @@ Apply pressed-state checks only to stable-label toggles. For changing action lab
 Start, pause, seek and change tracks and verify fallback, captions and relevant visual information. Automated checks can collect Playback state, current time and track presence. For agent-assisted review retain before and after observations. Human judgement: Can the person find and retain control of playback and access the media’s meaning?
 
 - `VIDEO-CONTROLS-01` · [Guide procedure and expected result](../Video%20Controls.md#video-controls-01)
-- `VIDEO-CONTROLS-02` · [Guide procedure and expected result](../Video%20Controls.md#video-controls-02)
+- `VIDEO-CONTROLS-02` · Play and then Pause continuously on the same player using the keyboard; capture media state, labels, icon and focus after each action. Check that keyboard navigation can leave the player. Control order and mute/unmute are covered by the existing separate scenarios.  [Guide procedure and expected result](../Video%20Controls.md#video-controls-02)
 - `VIDEO-CONTROLS-03` · [Guide procedure and expected result](../Video%20Controls.md#video-controls-03)
 - `VIDEO-CONTROLS-04` · [Guide procedure and expected result](../Video%20Controls.md#video-controls-04)
-- `VIDEO-CONTROLS-05` · [Guide procedure and expected result](../Video%20Controls.md#video-controls-05)
-- `VIDEO-CONTROLS-06` · [Guide procedure and expected result](../Video%20Controls.md#video-controls-06)
-- `VIDEO-CONTROLS-07` · [Guide procedure and expected result](../Video%20Controls.md#video-controls-07)
-- `VIDEO-CONTROLS-08` · [Guide procedure and expected result](../Video%20Controls.md#video-controls-08)
+- `VIDEO-CONTROLS-05` · Wait for controls to fade; return by keyboard and touch. Repeat in forced colours and check enlarged text and narrow layouts separately.  [Guide procedure and expected result](../Video%20Controls.md#video-controls-05)
+- `VIDEO-CONTROLS-06` · On the same player with autoplay off, load the page, move the pointer across the video, Tab into controls, scroll out and back, then activate Play. Check paused and silent state until Play, followed by playback and control state.  [Guide procedure and expected result](../Video%20Controls.md#video-controls-06)
+- `VIDEO-CONTROLS-07` · On the same player enable opt-in autoplay and reload; pause, move focus and scroll away and back; turn autoplay off and reload. In a separate run reload with reduced motion. Check Play for informational video.  [Guide procedure and expected result](../Video%20Controls.md#video-controls-07)
+- `VIDEO-CONTROLS-08` · On the same player let a clip finish with loop and auto-next off. Test available modes separately, pause near the end or during a countdown, then turn auto-next off, navigate to another video and let it finish. Check focus throughout.  [Guide procedure and expected result](../Video%20Controls.md#video-controls-08)
 - `VIDEO-CONTROLS-09` · [Guide procedure and expected result](../Video%20Controls.md#video-controls-09)
 - `VIDEO-CONTROLS-10` · Check the visual and keyboard order in a custom player. [Playback and sound](../Video%20Controls.md#playback-and-sound)
 - `VIDEO-CONTROLS-11` and `VIDEO-CONTROLS-12` · Mute and unmute a clip with audible sound. Check the sound, visible label, accessible name and icon after each action. [Playback and sound](../Video%20Controls.md#playback-and-sound)
 - `VIDEO-CONTROLS-13` · With reduced motion enabled, reload an informational video, confirm it does not start automatically, then activate Play and confirm that it starts. [Playback and sound](../Video%20Controls.md#playback-and-sound)
+
+- `VIDEO-CONTROLS-14` · Use the verification sequence for `VIDEO-CONTROLS-02` above.
+
+- `VIDEO-CONTROLS-15` · Use the verification sequence for `VIDEO-CONTROLS-05` above.
+
+- `VIDEO-CONTROLS-24` · Use the verification sequence for `VIDEO-CONTROLS-06` above.
+
+- `VIDEO-CONTROLS-25` · Use the verification sequence for `VIDEO-CONTROLS-06` above.
+
+- `VIDEO-CONTROLS-26` · Use the verification sequence for `VIDEO-CONTROLS-06` above.
+
+- `VIDEO-CONTROLS-16` · Use the verification sequence for `VIDEO-CONTROLS-06` above.
+
+- `VIDEO-CONTROLS-17` · Use the verification sequence for `VIDEO-CONTROLS-07` above.
+
+- `VIDEO-CONTROLS-18` · Use the verification sequence for `VIDEO-CONTROLS-07` above.
+
+- `VIDEO-CONTROLS-19` · Use the verification sequence for `VIDEO-CONTROLS-07` above.
+
+- `VIDEO-CONTROLS-20` · Use the verification sequence for `VIDEO-CONTROLS-07` above.
+
+- `VIDEO-CONTROLS-21` · Use the verification sequence for `VIDEO-CONTROLS-08` above.
+
+- `VIDEO-CONTROLS-22` · Use the verification sequence for `VIDEO-CONTROLS-08` above.
+
+- `VIDEO-CONTROLS-23` · Use the verification sequence for `VIDEO-CONTROLS-08` above.
 
 Use the [manual and ACT procedures](../Video%20Controls.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

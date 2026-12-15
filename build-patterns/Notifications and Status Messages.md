@@ -46,13 +46,11 @@ Feature: Notifications and Status Messages
     And the named notification centre provides the relevant entry with understandable content and actions
 
   @NOTIFICATIONS-AND-STATUS-MESSAGES-04
-  Scenario: Mark and clear a notification
-    Given a notification centre contains an unread entry
-    When the person marks it as read and reopens the centre
-    Then its read state and the unread count agree and the entry remains available under the retention policy
-    When the person clears an entry where supported
-    Then focus moves to a logical position
-    And an empty or failed-loading state is clear and a failure has a recovery path
+  Scenario: Reopen a read notification
+    Given a notification was marked read
+    When the person reopens the centre
+    Then its read state and unread count agree
+    And the entry remains available under the retention policy
 
   @NOTIFICATIONS-AND-STATUS-MESSAGES-05
   Scenario: Respond to urgent feedback in a modal
@@ -69,14 +67,43 @@ Feature: Notifications and Status Messages
     Then the same information, material conditions and any action remain available in a persistent place
 
   @NOTIFICATIONS-AND-STATUS-MESSAGES-07
-  Scenario: Read a completed report notification
+  Scenario: Receive a completed report notification
     Given a background report can finish and its notification can be marked read
     When the report completes
     Then one unread entry is added and its count is updated
-    When the person opens the centre and marks the entry as read
-    Then a successful update reduces the count without removing the report entry
-    And a failed update leaves count and read state consistent and offers retry
-    And without scripts the entry and updated count are available on the next page load through a working link
+
+
+  @NOTIFICATIONS-AND-STATUS-MESSAGES-08
+  Scenario: Clear a notification
+    Given the notification centre supports clearing an entry
+    When the person clears an entry
+    Then focus moves to a logical position
+
+  @NOTIFICATIONS-AND-STATUS-MESSAGES-09
+  Scenario: Encounter an empty or failed notification centre
+    Given the notification centre supports clearing an entry
+    When the person clears an entry
+    Then the empty or failed-loading state is clear
+    And a failure has a recovery path
+
+  @NOTIFICATIONS-AND-STATUS-MESSAGES-10
+  Scenario: Mark a report notification read
+    Given the notification centre has an unread report entry
+    When the person marks the entry as read successfully
+    Then the unread count reduces without removing the report entry
+
+  @NOTIFICATIONS-AND-STATUS-MESSAGES-11
+  Scenario: Recover from a failed read update
+    Given the notification centre has an unread report entry
+    When marking the entry read fails
+    Then count and read state remain consistent
+    And the person has a way to retry
+
+  @NOTIFICATIONS-AND-STATUS-MESSAGES-12
+  Scenario: Find a report notification without scripts
+    Given a report has completed and scripts are blocked
+    When the next page loads
+    Then a working link provides access to the entry and updated count
 ```
 
 ## Retrieval pack
@@ -100,9 +127,19 @@ Trigger success, repeated updates and failure and verify appropriate announcemen
 - `NOTIFICATIONS-AND-STATUS-MESSAGES-01` · [Guide procedure and expected result](../Notifications%20and%20Status%20Messages.md#notifications-and-status-messages-01)
 - `NOTIFICATIONS-AND-STATUS-MESSAGES-02` · [Guide procedure and expected result](../Notifications%20and%20Status%20Messages.md#notifications-and-status-messages-02)
 - `NOTIFICATIONS-AND-STATUS-MESSAGES-03` · [Guide procedure and expected result](../Notifications%20and%20Status%20Messages.md#notifications-and-status-messages-03)
-- `NOTIFICATIONS-AND-STATUS-MESSAGES-04` · [Guide procedure and expected result](../Notifications%20and%20Status%20Messages.md#notifications-and-status-messages-04)
+- `NOTIFICATIONS-AND-STATUS-MESSAGES-04` · In one fixture, mark the unread entry as read, reopen the centre, and check state, count and retention. Clear an entry where supported; check focus, empty or failed-loading state and failure recovery.  [Guide procedure and expected result](../Notifications%20and%20Status%20Messages.md#notifications-and-status-messages-04)
 - `NOTIFICATIONS-AND-STATUS-MESSAGES-05` · [Guide procedure and expected result](../Notifications%20and%20Status%20Messages.md#notifications-and-status-messages-05)
 - `NOTIFICATIONS-AND-STATUS-MESSAGES-06` · [Guide procedure and expected result](../Notifications%20and%20Status%20Messages.md#notifications-and-status-messages-06)
-- `NOTIFICATIONS-AND-STATUS-MESSAGES-07` · [Guide procedure and expected result](../Notifications%20and%20Status%20Messages.md#notifications-and-status-messages-07)
+- `NOTIFICATIONS-AND-STATUS-MESSAGES-07` · Complete a report, open the centre, mark it read and inspect the count. In separate runs simulate a failed read update and block scripts.  [Guide procedure and expected result](../Notifications%20and%20Status%20Messages.md#notifications-and-status-messages-07)
+
+- `NOTIFICATIONS-AND-STATUS-MESSAGES-08` · Use the verification sequence for `NOTIFICATIONS-AND-STATUS-MESSAGES-04` above.
+
+- `NOTIFICATIONS-AND-STATUS-MESSAGES-09` · Use the verification sequence for `NOTIFICATIONS-AND-STATUS-MESSAGES-04` above.
+
+- `NOTIFICATIONS-AND-STATUS-MESSAGES-10` · Use the verification sequence for `NOTIFICATIONS-AND-STATUS-MESSAGES-07` above.
+
+- `NOTIFICATIONS-AND-STATUS-MESSAGES-11` · Use the verification sequence for `NOTIFICATIONS-AND-STATUS-MESSAGES-07` above.
+
+- `NOTIFICATIONS-AND-STATUS-MESSAGES-12` · Use the verification sequence for `NOTIFICATIONS-AND-STATUS-MESSAGES-07` above.
 
 Use the [manual and ACT procedures](../Notifications%20and%20Status%20Messages.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

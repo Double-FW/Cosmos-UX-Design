@@ -44,10 +44,12 @@ Feature: Metadata Strips
     And link styling does not depend on colour alone and any new tab is indicated before activation
 
   @METADATA-STRIPS-04
-  Scenario: Entries can wrap without clipping or overlap, and the details, links and focus remain clear
-    Given a strip includes a long metadata value and uses visible grouping cues
-    When Increase text size, then narrow the viewport in a separate run. Check a long value and repeat with forced colours.
-    Then Entries can wrap without clipping or overlap, and the details, links and focus remain clear.
+  Scenario: Read metadata in a changed layout
+    Given a strip has a long metadata value and visible grouping cues
+    When the person reads the strip
+    Then entries can wrap without clipping or overlap
+    And details, links and focus remain clear
+
 ```
 
 ## Retrieval pack
@@ -67,6 +69,6 @@ Inspect metadata reading order and equivalents, wrap labels and activate any lin
 - `METADATA-STRIPS-01` · [Guide procedure and expected result](../Metadata%20Strips.md#metadata-strips-01)
 - `METADATA-STRIPS-02` · [Guide procedure and expected result](../Metadata%20Strips.md#metadata-strips-02)
 - `METADATA-STRIPS-03` · [Guide procedure and expected result](../Metadata%20Strips.md#metadata-strips-03)
-- `METADATA-STRIPS-04` · [Guide procedure and expected result](../Metadata%20Strips.md#metadata-strips-04)
+- `METADATA-STRIPS-04` · Increase text size, test a narrow viewport separately and repeat with forced colours, including the long value.  [Guide procedure and expected result](../Metadata%20Strips.md#metadata-strips-04)
 
 Use the [manual and ACT procedures](../Metadata%20Strips.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

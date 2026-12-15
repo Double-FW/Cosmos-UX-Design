@@ -30,13 +30,12 @@ Feature: Expandable Content Previews
     And the expansion button identifies the content and exposes its collapsed state
 
   @EXPANDABLE-CONTENT-PREVIEWS-02
-  Scenario: Resume at the newly revealed content
-    Given an enhanced preview is collapsed and has a continuation marker before the hidden remainder
+  Scenario: Reveal the rest of a preview
+    Given an enhanced preview is collapsed with a continuation marker before the hidden remainder
     When the person activates its expansion button
-    Then the remainder becomes visible and available to assistive technology and the button exposes its expanded state
+    Then the remainder becomes visible and available to assistive technology
+    And the button exposes its expanded state
     And focus moves to the visible continuation marker
-    When the person reads forward and then presses Tab
-    Then reading continues into the revealed content and Tab reaches its next interactive element or the collapse control
 
   @EXPANDABLE-CONTENT-PREVIEWS-03
   Scenario: Collapse after reading
@@ -46,18 +45,30 @@ Feature: Expandable Content Previews
     And the marker and remainder leave visual, reading and keyboard focus order
 
   @EXPANDABLE-CONTENT-PREVIEWS-04
-  Scenario: Keep the focused content available as the layout changes
-    Given an enhanced preview uses a responsive cutoff and a link near the boundary has focus
+  Scenario: Resize a focused preview boundary
+    Given an enhanced preview uses a responsive cutoff and a link near it has focus
     When the person enlarges text or narrows the viewport
-    Then the cutoff remains at a complete block and does not partly hide text or controls
-    And content containing focus remains visible until the person moves on
-    And the expansion control and its boundary remain usable
+    Then the cutoff stays at a complete block without partly hiding text or controls
+    And focused content stays visible until the person moves on
+    And the expansion control and boundary remain usable
 
   @EXPANDABLE-CONTENT-PREVIEWS-05
   Scenario: Read the article when enhancement is unavailable
     Given the full article is available before the preview enhancement starts
     When the person opens the page with scripts blocked or the enhancement cannot initialise reliably
     Then the full article remains readable and no unusable expansion control is shown
+
+  @EXPANDABLE-CONTENT-PREVIEWS-06
+  Scenario: Continue reading after a preview
+    Given an expanded preview has focus on its visible continuation marker
+    When the person reads forward
+    Then reading continues into the revealed content
+
+  @EXPANDABLE-CONTENT-PREVIEWS-07
+  Scenario: Tab from the continuation marker
+    Given an expanded preview has focus on its visible continuation marker
+    When the person presses Tab
+    Then focus reaches its next interactive element or the collapse control
 ```
 
 ## Retrieval pack
@@ -75,9 +86,13 @@ Reuse the disclosure state and exposure checks where both patterns agree. For a 
 Start with a link on each side of the preview boundary. Check the collapsed reading and tab order, expand, inspect focus at the continuation marker, then collapse. Repeat with the supported screen reader. Resize while a link near a responsive boundary has focus; check forced colours and a separate run with CSS disabled. Block scripts and check the complete article remains available. Ask a reviewer whether the continuation marker makes the reading position clear.
 
 - `EXPANDABLE-CONTENT-PREVIEWS-01` · [Guide procedure and expected result](../Expandable%20Content%20Previews.md#expandable-content-previews-01)
-- `EXPANDABLE-CONTENT-PREVIEWS-02` · [Guide procedure and expected result](../Expandable%20Content%20Previews.md#expandable-content-previews-02)
+- `EXPANDABLE-CONTENT-PREVIEWS-02` · Activate the button, read forward from the continuation marker and then press Tab in the same fixture. Check that this subsequent Tab reaches the next interactive element or collapse control.  [Guide procedure and expected result](../Expandable%20Content%20Previews.md#expandable-content-previews-02)
 - `EXPANDABLE-CONTENT-PREVIEWS-03` · [Guide procedure and expected result](../Expandable%20Content%20Previews.md#expandable-content-previews-03)
-- `EXPANDABLE-CONTENT-PREVIEWS-04` · [Guide procedure and expected result](../Expandable%20Content%20Previews.md#expandable-content-previews-04)
+- `EXPANDABLE-CONTENT-PREVIEWS-04` · Enlarge text and narrow the viewport in separate runs with a link focused near the responsive boundary. Record the focused element and whether the control remains usable.  [Guide procedure and expected result](../Expandable%20Content%20Previews.md#expandable-content-previews-04)
 - `EXPANDABLE-CONTENT-PREVIEWS-05` · [Guide procedure and expected result](../Expandable%20Content%20Previews.md#expandable-content-previews-05)
+
+- `EXPANDABLE-CONTENT-PREVIEWS-06` · Use the verification sequence for `EXPANDABLE-CONTENT-PREVIEWS-02` above.
+
+- `EXPANDABLE-CONTENT-PREVIEWS-07` · Use the verification sequence for `EXPANDABLE-CONTENT-PREVIEWS-02` above.
 
 Use the [manual and ACT procedures](../Expandable%20Content%20Previews.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.
