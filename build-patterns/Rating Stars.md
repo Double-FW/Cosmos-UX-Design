@@ -45,25 +45,39 @@ Feature: Rating Stars
     And each target meets the size documented in the guide
 
   @RATING-STARS-04
-  Scenario: The selected value stays identifiable throughout
-    Given a rating can be selected before submission and uses a visible focus and selection treatment
-    When Change themes and enable forced colours separately. Select a value, Tab to the submit button and Shift+Tab back to the group.
-    Then The selected value stays identifiable throughout. The focus indicator identifies the focused control separately, without depending on colour alone.
+  Scenario: Return focus to a selected rating
+    Given a rating can be selected before submission and has visible focus and selection treatments
+    When the person returns focus to the group
+    Then the selected value stays identifiable
+    And focus identifies the focused control separately without depending on colour alone
 
   @RATING-STARS-05
-  Scenario: Submit or correct a rating without enhancement
+  Scenario: Submit a missing rating without scripts
     Given a required baseline rating form can submit and validate without scripts
-    When the person submits it without choosing a rating
-    Then the error identifies the missing value and the form remains available for correction
-    When the person selects a rating and submits again
-    Then the form can be submitted and the confirmation agrees with the selected value
-    And the display and form also remain usable when CSS is unavailable
+    When the person submits without choosing a rating
+    Then the error identifies the missing value
+    And the form remains available for correction
 
   @RATING-STARS-06
-  Scenario: Labels stay legible, groups can wrap and reading, visual and focus order remain meaningful
-    Given a rating fixture has meaningful labels and supports the locale’s text direction
-    When Increase text size to 200%, then test a narrow width and a right-to-left locale separately.
-    Then Labels stay legible, groups can wrap and reading, visual and focus order remain meaningful.
+  Scenario: Read ratings in a changed layout
+    Given a rating fixture has meaningful labels and supports the locale's text direction
+    When the person navigates the rating group
+    Then labels stay legible and groups can wrap
+    And reading, visual and focus order remain meaningful
+
+
+  @RATING-STARS-07
+  Scenario: Submit a corrected rating without scripts
+    Given the required rating form reported a missing value and the person selected a rating without scripts
+    When the person submits the form again
+    Then the form can be submitted
+    And confirmation agrees with the selected value
+
+  @RATING-STARS-08
+  Scenario: Use the rating form without CSS
+    Given a baseline rating form is displayed without CSS
+    When the person uses the form
+    Then the display and form remain usable
 ```
 
 ## Retrieval pack
@@ -89,8 +103,12 @@ Test read-only value and scale separately from interactive rating, keyboard sele
 - `RATING-STARS-01` · [Guide procedure and expected result](../Rating%20Stars.md#rating-stars-01)
 - `RATING-STARS-02` · [Guide procedure and expected result](../Rating%20Stars.md#rating-stars-02)
 - `RATING-STARS-03` · [Guide procedure and expected result](../Rating%20Stars.md#rating-stars-03)
-- `RATING-STARS-04` · [Guide procedure and expected result](../Rating%20Stars.md#rating-stars-04)
-- `RATING-STARS-05` · [Guide procedure and expected result](../Rating%20Stars.md#rating-stars-05)
-- `RATING-STARS-06` · [Guide procedure and expected result](../Rating%20Stars.md#rating-stars-06)
+- `RATING-STARS-04` · Change themes and enable forced colours separately. Select a value, Tab to the submit button and Shift+Tab back to the group. Check that the selected value stays identifiable at each stage, including while focus is on Submit.  [Guide procedure and expected result](../Rating%20Stars.md#rating-stars-04)
+- `RATING-STARS-05` · Block scripts, submit no rating, correct and resubmit. Test CSS disabled in a separate run.  [Guide procedure and expected result](../Rating%20Stars.md#rating-stars-05)
+- `RATING-STARS-06` · Increase text size to 200 per cent, then separately test a narrow width and a right-to-left locale.  [Guide procedure and expected result](../Rating%20Stars.md#rating-stars-06)
+
+- `RATING-STARS-07` · Use the verification sequence for `RATING-STARS-05` above.
+
+- `RATING-STARS-08` · Use the verification sequence for `RATING-STARS-05` above.
 
 Use the [manual and ACT procedures](../Rating%20Stars.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

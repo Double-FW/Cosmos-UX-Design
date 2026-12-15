@@ -49,20 +49,24 @@ Feature: Numbered Pagination
     Then page 1 of the new scope is shown and the previously chosen sort is retained where it still applies
 
   @PAGINATION-04
-  Scenario: Use restored history
-    Given the person has navigated from results page 1 to page 2 and then page 3 with a query and filter applied
-    And the in-place enhancement updates browser history
-    When the person activates Back
+  Scenario: Go back through results history
+    Given pages 1, 2 and 3 were visited with a query and filter and the enhancement updates history
+    When the person activates Back from page 3
     Then page 2 returns with the same query and filter
-    And focus or reading position follows the host's documented history restoration behaviour
-    When the person activates Forward
-    Then page 3 returns with the same query and filter and a usable reading position
+    And focus or reading position follows the host's documented restoration behaviour
 
   @PAGINATION-05
   Scenario: Recover from a failed request
     Given the current results are available and the next-page request can fail
     When the person follows Next, sees a failure and retries or follows the working baseline link
     Then the existing results and current page remain identifiable during failure and recovery reaches the requested page
+
+  @PAGINATION-06
+  Scenario: Go forward through results history
+    Given the person returned from page 3 to page 2 with a query and filter
+    When the person activates Forward
+    Then page 3 returns with the same query and filter
+    And the reading position is usable
 ```
 
 ## Retrieval pack
@@ -82,7 +86,8 @@ Use the [supplied Paged Navigation suite](../qa/supplied/paged-navigation.md) wi
 | PAGINATION-01 | Browser and screen reader. Compare URL, item IDs and exposed current state. |
 | PAGINATION-02 | Keyboard and browser. Record focus order and active links. |
 | PAGINATION-03 | Browser. Record applied criteria, URL, results and current-page state. |
-| PAGINATION-04 | Browser and screen reader. Record history route, current state and focus. |
+| PAGINATION-04 | Navigate pages 1, 2 and 3, use Back, then Forward in the same history session. Record the host restoration policy and positions.  Browser and screen reader. Record history route, current state and focus. |
+| PAGINATION-06 | Use the verification sequence for PAGINATION-04 above. |
 | PAGINATION-05 | Controlled fixture. Record failed state, retry route and loaded result IDs. |
 
 For each applicable scenario record the host build, fixture, expected and observed outcome, and evidence. Record exclusions and incomplete checks with a reason.

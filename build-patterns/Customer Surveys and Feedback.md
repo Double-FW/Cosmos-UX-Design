@@ -48,10 +48,10 @@ Feature: Customer Surveys and Feedback
     Then the interface confirms receipt and a repeated action does not create a duplicate submission
 
   @CUSTOMER-SURVEYS-AND-FEEDBACK-04
-  Scenario: Questions, labels, controls, visible focus and feedback remain usable
-    Given the form has several labelled options and enough content to reflow
-    When Increase text size to 200%, then separately test reflow at a narrow width. Repeat in forced colours.
-    Then Questions, labels, controls, visible focus and feedback remain usable.
+  Scenario: Use a feedback form with a changed display
+    Given a form has several labelled options and enough content to reflow
+    When the person uses the form
+    Then questions, labels, controls, visible focus and feedback remain usable
 
   @CUSTOMER-SURVEYS-AND-FEEDBACK-05
   Scenario: Find another feedback route
@@ -61,10 +61,12 @@ Feature: Customer Surveys and Feedback
     And the service explains which route provides help or a reply
 
   @CUSTOMER-SURVEYS-AND-FEEDBACK-06
-  Scenario: Reports show who was invited and whose experience is missing where that is known
+  Scenario: Interpret coverage of feedback responses
     Given an approved sample records invitation and response channels and task outcomes
-    When Review invitations and responses from a sample across outcome and channel.
-    Then Reports show who was invited and whose experience is missing where that is known. Skips and non-applicable responses stay distinct from ratings.
+    When the person reviews the report
+    Then it shows who was invited and whose experience is missing where known
+    And skips and non-applicable responses stay distinct from ratings
+
 ```
 
 ## Retrieval pack
@@ -90,8 +92,8 @@ Exercise optional invitation, skip, submit, correct and alternative channel. Aut
 - `CUSTOMER-SURVEYS-AND-FEEDBACK-01` · [Guide procedure and expected result](../Customer%20Surveys%20and%20Feedback.md#customer-surveys-and-feedback-01)
 - `CUSTOMER-SURVEYS-AND-FEEDBACK-02` · [Guide procedure and expected result](../Customer%20Surveys%20and%20Feedback.md#customer-surveys-and-feedback-02)
 - `CUSTOMER-SURVEYS-AND-FEEDBACK-03` · [Guide procedure and expected result](../Customer%20Surveys%20and%20Feedback.md#customer-surveys-and-feedback-03)
-- `CUSTOMER-SURVEYS-AND-FEEDBACK-04` · [Guide procedure and expected result](../Customer%20Surveys%20and%20Feedback.md#customer-surveys-and-feedback-04)
+- `CUSTOMER-SURVEYS-AND-FEEDBACK-04` · Increase text size to 200 per cent; separately check reflow at a narrow width. Repeat in forced colours. A human technical tester records whether each question, label, control, focus indicator and feedback can be found, read and used in each stated display setting; do not invent a numerical usability threshold.  [Guide procedure and expected result](../Customer%20Surveys%20and%20Feedback.md#customer-surveys-and-feedback-04)
 - `CUSTOMER-SURVEYS-AND-FEEDBACK-05` · [Guide procedure and expected result](../Customer%20Surveys%20and%20Feedback.md#customer-surveys-and-feedback-05)
-- `CUSTOMER-SURVEYS-AND-FEEDBACK-06` · [Guide procedure and expected result](../Customer%20Surveys%20and%20Feedback.md#customer-surveys-and-feedback-06)
+- `CUSTOMER-SURVEYS-AND-FEEDBACK-06` · Review invitations and responses across outcome and channel; record unknown coverage separately.  [Guide procedure and expected result](../Customer%20Surveys%20and%20Feedback.md#customer-surveys-and-feedback-06)
 
 Use the [manual and ACT procedures](../Customer%20Surveys%20and%20Feedback.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

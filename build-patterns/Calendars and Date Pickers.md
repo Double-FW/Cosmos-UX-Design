@@ -38,12 +38,11 @@ Feature: Calendars and Date Pickers
     And the submitted date matches the intended day when the displayed format changes
 
   @CALENDARS-AND-DATE-PICKERS-03
-  Scenario: Focus starts in a useful place, day and month states are available, and focus returns predictably
+  Scenario: Open a calendar for an accepted date
     Given a date field has an accepted value and its calendar dialog is closed
     When the person opens the calendar using its button
-    Then focus moves to the selected date in the named dialog and the date's state is available
-    When the person navigates to another date and presses Escape
-    Then the dialog closes, the accepted field value remains unchanged and focus returns to the calendar opener.
+    Then focus moves to the selected date in the named dialog
+    And the date's state is available
 
   @CALENDARS-AND-DATE-PICKERS-04
   Scenario: Recover when a date becomes unavailable
@@ -74,6 +73,13 @@ Feature: Calendars and Date Pickers
     When the person navigates to another month
     Then the meaningful month change is available through a concise announcement
     And the entire grid is not announced
+
+  @CALENDARS-AND-DATE-PICKERS-08
+  Scenario: Cancel a calendar date change
+    Given a calendar is open with an accepted field value and a different date navigated to
+    When the person presses Escape
+    Then the dialog closes without changing the accepted field value
+    And focus returns to the calendar opener
 ```
 
 ## Retrieval pack
@@ -98,10 +104,12 @@ Enter a date by typing, navigate the calendar, select, close and recover from an
 
 - `CALENDARS-AND-DATE-PICKERS-01` · [Guide procedure and expected result](../Calendars%20and%20Date%20Pickers.md#calendars-and-date-pickers-01)
 - `CALENDARS-AND-DATE-PICKERS-02` · [Guide procedure and expected result](../Calendars%20and%20Date%20Pickers.md#calendars-and-date-pickers-02)
-- `CALENDARS-AND-DATE-PICKERS-03` · [Guide procedure and expected result](../Calendars%20and%20Date%20Pickers.md#calendars-and-date-pickers-03)
+- `CALENDARS-AND-DATE-PICKERS-03` · Open the selected date, navigate to a different date and press Escape in the same fixture. Record focus, state and field value.  [Guide procedure and expected result](../Calendars%20and%20Date%20Pickers.md#calendars-and-date-pickers-03)
 - `CALENDARS-AND-DATE-PICKERS-04` · [Guide procedure and expected result](../Calendars%20and%20Date%20Pickers.md#calendars-and-date-pickers-04)
 - `CALENDARS-AND-DATE-PICKERS-05` · [Guide procedure and expected result](../Calendars%20and%20Date%20Pickers.md#calendars-and-date-pickers-05)
 - `CALENDARS-AND-DATE-PICKERS-06` · [Guide procedure and expected result](../Calendars%20and%20Date%20Pickers.md#calendars-and-date-pickers-06)
 - `CALENDARS-AND-DATE-PICKERS-07` · With a supported screen reader, navigate across a month boundary and listen for the month change. Check that the whole grid is not announced. [Browse and select in a calendar](../Calendars%20and%20Date%20Pickers.md#browse-and-select-in-a-calendar)
+
+- `CALENDARS-AND-DATE-PICKERS-08` · Use the verification sequence for `CALENDARS-AND-DATE-PICKERS-03` above.
 
 Use the [manual and ACT procedures](../Calendars%20and%20Date%20Pickers.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

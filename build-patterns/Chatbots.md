@@ -23,14 +23,11 @@ Record the Cosmos commit SHA used when copying or adapting this prompt.
 Feature: Chatbots
 
   @CHATBOTS-01
-  Scenario: Open and close chat
-    Given chat is closed and the page provides a named chat launcher
-    When the person finds and activates the launcher
-    Then chat opens with a usable focus position and the launcher exposes its state
-    When the person closes chat
-    Then focus returns to the opener or a useful replacement if closing would hide it
-    And hidden chat controls leave keyboard navigation
-    And an alternative support route is available when chat or scripts are unavailable
+  Scenario: Open chat from its launcher
+    Given chat is closed and the page provides a named launcher
+    When the person activates the launcher
+    Then chat opens with a usable focus position
+    And the launcher exposes its state
 
   @CHATBOTS-02
   Scenario: Compose a multiline message
@@ -42,11 +39,10 @@ Feature: Chatbots
     And any optional send shortcut does not interrupt input-method composition
 
   @CHATBOTS-03
-  Scenario: Receive a reply while working elsewhere in chat
-    Given a reply may arrive or stream while the person reads earlier messages or writes a new draft
+  Scenario: Receive a reply while using chat
+    Given a reply may arrive or stream while the person reads history or writes a draft
     When the reply arrives
     Then the draft and reading position remain usable
-    And progress and completion are communicated without repeating the transcript or announcing individual tokens
     And the person can choose to reach the latest reply and earlier messages
 
   @CHATBOTS-04
@@ -71,10 +67,12 @@ Feature: Chatbots
     And if the draft was not retained, the interface explains the loss.
 
   @CHATBOTS-05
-  Scenario: Chat and its support route stay operable
-    Given a chat panel is open and has controls near the touch keyboard or in a modal
-    When Increase text size, then separately test a narrow viewport, forced colours and the touch keyboard. If the host uses a modal, test focus containment and return.
-    Then Chat and its support route stay operable. The composer and chat panel do not hide focused controls. The modal variant follows the Modal Dialogs checks.
+  Scenario: Use chat with changed display settings
+    Given chat is open with controls near the touch keyboard or in a modal
+    When the person uses chat
+    Then chat and its support route remain operable
+    And the composer and panel do not hide focused controls
+    And a modal variant follows the Modal Dialogs checks
 
   @CHATBOTS-06
   Scenario: Take or decline a support handoff
@@ -83,6 +81,26 @@ Feature: Chatbots
     Then the service explains the available route, any wait and any proposed transfer of information
     When the person accepts or declines a proposed handoff
     Then the appropriate next step is clear and the person can continue safely
+
+  @CHATBOTS-09
+  Scenario: Close chat and return to the page
+    Given chat is open
+    When the person closes chat
+    Then focus returns to the opener or a useful replacement if closing would hide it
+    And hidden chat controls leave keyboard navigation
+
+  @CHATBOTS-10
+  Scenario: Find support when chat is unavailable
+    Given chat or scripts are unavailable
+    When the person seeks support
+    Then an alternative support route is available
+
+  @CHATBOTS-11
+  Scenario: Communicate reply progress
+    Given a chat reply may arrive or stream
+    When the response progress or completion state changes
+    Then progress and completion are communicated without repeating the transcript
+    And individual tokens are not announced
 ```
 
 ## Retrieval pack
@@ -105,14 +123,20 @@ Use modal focus checks only when chat blocks page interaction. Verify announceme
 
 Send, stream, interrupt, retry and hand off and test focus, ordered transcript and useful announcements. Automated checks can collect Message order, retry state and focus. For agent-assisted review retain before and after observations. Human judgement: Can the person review answers and reach human help without restarting?
 
-- `CHATBOTS-01` · [Guide procedure and expected result](../Chatbots.md#chatbots-01)
+- `CHATBOTS-01` · Find and activate the named launcher, then close chat in the same fixture. Check focus return and that hidden controls leave keyboard navigation on every close, including when focus starts outside chat. Test unavailable chat and scripts separately.  [Guide procedure and expected result](../Chatbots.md#chatbots-01)
 - `CHATBOTS-02` · [Guide procedure and expected result](../Chatbots.md#chatbots-02)
-- `CHATBOTS-03` · [Guide procedure and expected result](../Chatbots.md#chatbots-03)
+- `CHATBOTS-03` · Send a message; while the reply arrives, read earlier messages or type another draft in the same fixture. In each context check progress and completion with a supported screen reader without repeated transcript or token announcements. Repeat with streamed and rapid updates where offered.  [Guide procedure and expected result](../Chatbots.md#chatbots-03)
 - `CHATBOTS-04` · [Guide procedure and expected result](../Chatbots.md#chatbots-04)
-- `CHATBOTS-05` · [Guide procedure and expected result](../Chatbots.md#chatbots-05)
+- `CHATBOTS-05` · Increase text size, then separately test narrow width, forced colours and touch keyboard. For a modal, check focus containment and return.  [Guide procedure and expected result](../Chatbots.md#chatbots-05)
 - `CHATBOTS-06` · [Guide procedure and expected result](../Chatbots.md#chatbots-06)
 
 - `CHATBOTS-07` · In a controlled fixture, fail an accepted message's response and retry. Check the transcript for duplicate messages and review the retry outcome.
 - `CHATBOTS-08` · Enter an unsent draft, close and reopen chat. Check the draft or the explanation when it is not retained.
+
+- `CHATBOTS-09` · Use the verification sequence for `CHATBOTS-01` above.
+
+- `CHATBOTS-10` · Use the verification sequence for `CHATBOTS-01` above.
+
+- `CHATBOTS-11` · Use the verification sequence for `CHATBOTS-03` above.
 
 Use the [manual and ACT procedures](../Chatbots.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

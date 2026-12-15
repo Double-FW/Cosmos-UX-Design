@@ -39,16 +39,18 @@ Feature: Call to Action
     And each control exposes the role matching its behaviour and includes its visible wording in its accessible name
 
   @CALL-TO-ACTION-03
-  Scenario: The label, any boundary needed to identify the control and its focus indicator remain visible
-    Given the primary action appears near content that can wrap or obscure focus
-    When Increase text size and test a narrow viewport separately. Turn on forced colours and Tab to the CTA.
-    Then The label, any boundary needed to identify the control and its focus indicator remain visible. The action stays in a meaningful order relative to the information it needs.
+  Scenario: Find an action in a changed layout
+    Given the primary action is near content that can wrap or obscure focus
+    When the person tabs to the action
+    Then its label, necessary boundary and focus indicator are visible
+    And the action stays in a meaningful order relative to its supporting information
 
   @CALL-TO-ACTION-04
-  Scenario: The target meets the applicable criterion and people can activate it without accidentally selecting a neighbouring control
+  Scenario: Activate one of two nearby actions
     Given two nearby actions have measurable pointer areas
-    When Measure the actual pointer target and, where needed, check adjacent targets against the spacing exception. Try the supported touch and pointer inputs.
-    Then The target meets the applicable criterion and people can activate it without accidentally selecting a neighbouring control.
+    When the person activates one using supported touch or pointer input
+    Then the intended action is activated without selecting its neighbour
+    And its target meets the applicable criterion
 
   @CALL-TO-ACTION-05
   Scenario: Understand the result or recover from failure
@@ -75,8 +77,8 @@ Check link vs button role, visible name, keyboard activation and actual pointer 
 
 - `CALL-TO-ACTION-01` · [Guide procedure and expected result](../Call%20to%20Action.md#call-to-action-01)
 - `CALL-TO-ACTION-02` · [Guide procedure and expected result](../Call%20to%20Action.md#call-to-action-02)
-- `CALL-TO-ACTION-03` · [Guide procedure and expected result](../Call%20to%20Action.md#call-to-action-03)
-- `CALL-TO-ACTION-04` · [Guide procedure and expected result](../Call%20to%20Action.md#call-to-action-04)
+- `CALL-TO-ACTION-03` · Increase text size, test a narrow viewport separately, and enable forced colours. Tab to the action in each applicable condition.  [Guide procedure and expected result](../Call%20to%20Action.md#call-to-action-03)
+- `CALL-TO-ACTION-04` · Measure the actual pointer targets; where needed, check adjacent targets against the spacing exception. Repeat with supported touch and pointer inputs.  [Guide procedure and expected result](../Call%20to%20Action.md#call-to-action-04)
 - `CALL-TO-ACTION-05` · [Guide procedure and expected result](../Call%20to%20Action.md#call-to-action-05)
 
 Use the [manual and ACT procedures](../Call%20to%20Action.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

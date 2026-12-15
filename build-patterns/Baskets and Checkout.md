@@ -23,14 +23,11 @@ Record the Cosmos commit SHA used when copying or adapting this prompt.
 Feature: Baskets and Checkout
 
   @BASKETS-AND-CHECKOUT-01
-  Scenario: Edit and remove basket items
+  Scenario: Change an item's quantity
     Given a basket contains two named items with editable quantities
-    When the person changes the quantity of one item
-    Then the control identifies that item and the accepted quantity and total update together
-    When the person removes the focused item
-    Then focus moves to a usable remaining item or action
-    When the person removes the last item
-    Then the empty basket is identified and offers a next step
+    When the person changes one item's quantity
+    Then the control identifies that item
+    And its accepted quantity and the total update together
 
   @BASKETS-AND-CHECKOUT-02
   Scenario: Review a discount error and a changed order
@@ -68,6 +65,19 @@ Feature: Baskets and Checkout
     Then item actions, the order summary and keyboard focus remain visible and usable
     When scripts are unavailable
     Then the baseline basket and checkout routes work or the person can use the stated alternative
+
+  @BASKETS-AND-CHECKOUT-07
+  Scenario: Remove a focused basket item
+    Given a basket contains two named items and one item's removal control has focus
+    When the person removes the focused item
+    Then focus moves to a usable remaining item or action
+
+  @BASKETS-AND-CHECKOUT-08
+  Scenario: Remove the last basket item
+    Given a basket contains one remaining item
+    When the person removes that item
+    Then the empty basket is identified
+    And it offers a next step
 ```
 
 ## Retrieval pack
@@ -90,11 +100,15 @@ Use a payment sandbox for positive, uncertain, declined and failed outcomes. Che
 
 Edit quantities, review totals, attempt validation failure, return and verify payment outcome in a safe fixture. Automated checks can collect Totals, validation and test payment state. For agent-assisted review retain before and after observations. Human judgement: Can the person verify cost and recover from payment failure without paying twice?
 
-- `BASKETS-AND-CHECKOUT-01` · [Guide procedure and expected result](../Baskets%20and%20Checkout.md#baskets-and-checkout-01)
+- `BASKETS-AND-CHECKOUT-01` · Use one fixture to change an item, remove a focused item and then remove the last item. Check totals and focus after each accepted change.  [Guide procedure and expected result](../Baskets%20and%20Checkout.md#baskets-and-checkout-01)
 - `BASKETS-AND-CHECKOUT-02` · [Guide procedure and expected result](../Baskets%20and%20Checkout.md#baskets-and-checkout-02)
 - `BASKETS-AND-CHECKOUT-03` · [Guide procedure and expected result](../Baskets%20and%20Checkout.md#baskets-and-checkout-03)
 - `BASKETS-AND-CHECKOUT-04` · [Guide procedure and expected result](../Baskets%20and%20Checkout.md#baskets-and-checkout-04)
 - `BASKETS-AND-CHECKOUT-05` · [Guide procedure and expected result](../Baskets%20and%20Checkout.md#baskets-and-checkout-05)
+
+- `BASKETS-AND-CHECKOUT-07` · Use the verification sequence for `BASKETS-AND-CHECKOUT-01` above.
+
+- `BASKETS-AND-CHECKOUT-08` · Use the verification sequence for `BASKETS-AND-CHECKOUT-01` above.
 
 Use the [manual and ACT procedures](../Baskets%20and%20Checkout.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.
 
