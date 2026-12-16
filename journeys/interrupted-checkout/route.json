@@ -1,0 +1,79 @@
+{
+  "name": "Interrupted checkout",
+  "kind": "journey-route",
+  "task": "Return after interruption, establish payment status and complete or get help.",
+  "source_paths_before_migration": [],
+  "sources": [
+    {
+      "role": "journey-verification",
+      "path": "qa/journeys/interrupted-checkout.md",
+      "why": "Journey states, CHECKOUT-INT scenarios and evidence."
+    },
+    {
+      "role": "owning-guide",
+      "path": "journeys/baskets-and-checkout/guide.md",
+      "why": "Basket, payment and recovery guidance."
+    },
+    {
+      "role": "build-companion",
+      "path": "journeys/baskets-and-checkout/build.md",
+      "why": "Basket and checkout build scenarios and checks."
+    },
+    {
+      "role": "dependency",
+      "path": "journeys/authentication/guide.md",
+      "why": "Return and sign-in choices."
+    },
+    {
+      "role": "build-companion",
+      "path": "journeys/authentication/build.md",
+      "why": "Authentication scenarios and checks."
+    },
+    {
+      "role": "dependency",
+      "path": "journeys/saving-and-resuming-a-task/guide.md",
+      "why": "Retained information and recovery."
+    },
+    {
+      "role": "build-companion",
+      "path": "journeys/saving-and-resuming-a-task/build.md",
+      "why": "Save and return scenarios."
+    },
+    {
+      "role": "dependency",
+      "path": "journeys/showing-what-changed-before-confirmation/guide.md",
+      "why": "Review changed details before commitment."
+    },
+    {
+      "role": "build-companion",
+      "path": "journeys/showing-what-changed-before-confirmation/build.md",
+      "why": "Change review scenarios."
+    },
+    {
+      "role": "dependency",
+      "path": "journeys/support-escalation-and-handoffs/guide.md",
+      "why": "Support ownership and follow-up."
+    },
+    {
+      "role": "build-companion",
+      "path": "journeys/support-escalation-and-handoffs/build.md",
+      "why": "Support and handoff scenarios."
+    },
+    {
+      "role": "dependency",
+      "path": "patterns/notifications-and-status-messages/guide.md",
+      "why": "Persistent payment and task feedback."
+    },
+    {
+      "role": "verification",
+      "path": "testing-matrix/README.md",
+      "why": "Choose evidence and record execution status."
+    },
+    {
+      "role": "verification",
+      "path": "qa/Review.md",
+      "why": "Review applicability before selecting supplied checks."
+    }
+  ],
+  "status": "guidance; not execution evidence"
+}

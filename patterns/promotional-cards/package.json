@@ -1,0 +1,93 @@
+{
+  "name": "Promotional Cards",
+  "kind": "pattern",
+  "authority": "The guide and build companion in this package are authoritative together.",
+  "sections": {
+    "purpose": {
+      "path": "guide.md",
+      "heading": "Introduction"
+    },
+    "behaviour": {
+      "path": "guide.md",
+      "heading": "Behaviour"
+    },
+    "implementation": {
+      "path": "guide.md",
+      "heading": "Build this pattern"
+    },
+    "build_prompt": {
+      "path": "build.md",
+      "heading_candidates": [
+        "Standalone build prompt",
+        "A. Standalone build prompt"
+      ]
+    },
+    "scenarios": {
+      "path": "build.md",
+      "format": "gherkin",
+      "ids": [
+        "PROMOTIONAL-CARDS-01",
+        "PROMOTIONAL-CARDS-02",
+        "PROMOTIONAL-CARDS-03",
+        "PROMOTIONAL-CARDS-04",
+        "PROMOTIONAL-CARDS-05",
+        "PROMOTIONAL-CARDS-06",
+        "PROMOTIONAL-CARDS-07",
+        "PROMOTIONAL-CARDS-08",
+        "PROMOTIONAL-CARDS-09",
+        "PROMOTIONAL-CARDS-10",
+        "PROMOTIONAL-CARDS-11",
+        "PROMOTIONAL-CARDS-12",
+        "PROMOTIONAL-CARDS-13",
+        "PROMOTIONAL-CARDS-14",
+        "PROMOTIONAL-CARDS-15",
+        "PROMOTIONAL-CARDS-16",
+        "PROMOTIONAL-CARDS-17"
+      ]
+    },
+    "verification": {
+      "path": "build.md",
+      "heading_candidates": [
+        "Verification and acceptance",
+        "C. Verification plan"
+      ],
+      "additional_source": "guide.md#testing-approach-and-act-scripts"
+    },
+    "markup": {
+      "path": "guide.md",
+      "heading": "Markup"
+    },
+    "layout": {
+      "path": "guide.md",
+      "heading": "Layout"
+    },
+    "retrieval_pack": {
+      "path": "build.md",
+      "heading_candidates": [
+        "Retrieval pack",
+        "B. Retrieval pack"
+      ]
+    }
+  },
+  "guide_headings": [
+    "Contents",
+    "Introduction",
+    "Markup",
+    "Layout",
+    "Behaviour",
+    "Build this pattern",
+    "Testing Approach and ACT Scripts",
+    "Sources"
+  ],
+  "build_headings": [
+    "Contents",
+    "Standalone build prompt",
+    "Retrieval pack",
+    "Verification and acceptance"
+  ],
+  "source_paths_before_migration": [
+    "Promotional Cards.md",
+    "build-patterns/Promotional Cards.md"
+  ],
+  "status": "guidance; not execution evidence"
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Filter and Sort",
+  "kind": "pattern",
+  "authority": "The guide and build companion in this package are authoritative together.",
+  "sections": {
+    "purpose": {
+      "path": "guide.md",
+      "heading": "Introduction"
+    },
+    "behaviour": {
+      "path": "guide.md",
+      "heading": "Behaviour"
+    },
+    "implementation": {
+      "path": "guide.md",
+      "heading": "Build this pattern"
+    },
+    "build_prompt": {
+      "path": "build.md",
+      "heading_candidates": [
+        "Standalone build prompt",
+        "A. Standalone build prompt"
+      ]
+    },
+    "scenarios": {
+      "path": "build.md",
+      "format": "gherkin",
+      "ids": [
+        "FILTER-AND-SORT-01",
+        "FILTER-AND-SORT-02",
+        "FILTER-AND-SORT-03",
+        "FILTER-AND-SORT-04",
+        "FILTER-AND-SORT-05",
+        "FILTER-AND-SORT-06",
+        "FILTER-AND-SORT-08",
+        "FILTER-AND-SORT-09",
+        "FILTER-AND-SORT-10"
+      ]
+    },
+    "verification": {
+      "path": "build.md",
+      "heading_candidates": [
+        "Verification and acceptance",
+        "C. Verification plan"
+      ],
+      "additional_source": "guide.md#testing-approach-and-act-scripts"
+    },
+    "markup": {
+      "path": "guide.md",
+      "heading": "Markup"
+    },
+    "layout": {
+      "path": "guide.md",
+      "heading": "Layout"
+    },
+    "retrieval_pack": {
+      "path": "build.md",
+      "heading_candidates": [
+        "Retrieval pack",
+        "B. Retrieval pack"
+      ]
+    }
+  },
+  "guide_headings": [
+    "Contents",
+    "Introduction",
+    "Markup",
+    "Layout",
+    "Behaviour",
+    "Build this pattern",
+    "Testing Approach and ACT Scripts",
+    "Sources"
+  ],
+  "build_headings": [
+    "Contents",
+    "Standalone build prompt",
+    "Retrieval pack",
+    "Verification and acceptance"
+  ],
+  "source_paths_before_migration": [
+    "Filter and Sort.md",
+    "build-patterns/Filter and Sort.md"
+  ],
+  "status": "guidance; not execution evidence"
+}

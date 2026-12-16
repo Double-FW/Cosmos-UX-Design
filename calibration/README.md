@@ -5,6 +5,8 @@ description: "A repeatable trial for checking whether Cosmos helps an agent desi
 
 # Cosmos calibration trial
 
+For an agent or tool checking package structure, routing and preserved source information, start with [Machine calibration](machine-calibration.md). The deterministic checks complement the independent build trial below; neither substitutes for human or assistive technology evidence.
+
 ## Contents
 
 - [What this trial is for](#what-this-trial-is-for)

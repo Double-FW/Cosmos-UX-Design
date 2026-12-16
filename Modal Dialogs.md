@@ -1,134 +1,114 @@
----
-title: "Modal Dialogs"
-description: "A guide to making accessible modal dialogs."
----
+# This guidance has moved
 
-# Modal Dialogs
+The authoritative guidance is now at [patterns/modal-dialogs/guide.md](patterns/modal-dialogs/guide.md). The links below preserve existing section bookmarks.
 
-## Contents
+<span id="behaviour"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#behaviour)
 
-- [Introduction](#introduction)
-- [Markup](#markup)
-- [Layout](#layout)
-- [Behaviour](#behaviour)
-- [Build this pattern](#build-this-pattern)
-- [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
-- [Sources](#sources)
+<span id="build-this-pattern"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#build-this-pattern)
 
-## Introduction
+<span id="checkpoints-for-modal-dialogs"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#checkpoints-for-modal-dialogs)
+
+<span id="checkpoints-for-the-tester"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#checkpoints-for-the-tester)
+
+<span id="contents"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#contents)
+
+<span id="custom-modal-dialogs"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#custom-modal-dialogs)
+
+<span id="dismissal"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#dismissal)
+
+<span id="interrupting-a-task"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#interrupting-a-task)
+
+<span id="interrupting-a-task-1"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#interrupting-a-task-1)
+
+<span id="introduction"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#introduction)
+
+<span id="layout"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#layout)
+
+<span id="managing-focus"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#managing-focus)
+
+<span id="markup"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#markup)
 
 <span id="modal-dialog"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#modal-dialog)
 
-Use a modal dialog when the user needs to address a specific task or message before returning to the page. Prefer inline content or a dedicated page when people can continue their work without interruption. Avoid opening a modal automatically unless the interruption is necessary. For a non-modal contextual panel, see [Information Panels](Information%20Panels.md); for supplementary content revealed in place, see [Disclosure](Disclosure.md).
+<span id="modal-dialogs"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#modal-dialogs)
 
-<span id="recommended-markup"></span>
+<span id="modal-dialogs-01"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#modal-dialogs-01)
 
-## Markup
+<span id="modal-dialogs-02"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#modal-dialogs-02)
 
-### Roles and accessible names
+<span id="modal-dialogs-03"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#modal-dialogs-03)
 
-- Use native `<dialog>` with `showModal()` for ordinary modal dialogs.
-- Reserve `alertdialog` for a brief, urgent message that requires a response. Give it an accessible name and associate the message with `aria-describedby`.
-- Give every dialog an accessible name. Use `aria-labelledby` to reference the visible title. For longer or structured content, let users read it in context rather than announcing all of it as a description.
-- Use `show()` only for an explicitly non-modal dialog. The rest of the page remains available while it is open.
+<span id="modal-dialogs-04"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#modal-dialogs-04)
 
-### Custom modal dialogs
+<span id="modal-dialogs-05"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#modal-dialogs-05)
 
-Use the [W3C ARIA Authoring Practices Guide for modal dialogs](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/) if the native element cannot meet the supported environment or interaction requirements. A custom modal needs an appropriate role, an accessible name and `aria-modal="true"`. Implement initial focus, background inactivity, keyboard containment, dismissal and focus return. Markup alone cannot make the background inactive. Check both keyboard navigation and screen reader browse mode.
+<span id="modal-dialogs-06"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#modal-dialogs-06)
 
-<span id="recommended-layout"></span>
+<span id="modal-dialogs-07"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#modal-dialogs-07)
 
-## Layout
+<span id="modal-dialogs-08"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#modal-dialogs-08)
 
-Keep the dialog title and dismissal controls easy to find. Let content reflow and check that fixed actions leave focused controls visible.
+<span id="modal-dialogs-09"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#modal-dialogs-09)
+
+<span id="modal-dialogs-10"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#modal-dialogs-10)
+
+<span id="modal-dialogs-11"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#modal-dialogs-11)
 
 <span id="recommended-behaviour"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#recommended-behaviour)
 
-## Behaviour
+<span id="recommended-layout"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#recommended-layout)
 
-### Managing focus
-
-For shared focus indication and keyboard-order guidance, see [Focus](Focus.md) and [Keyboard Navigation](Keyboard%20Navigation.md).
-
-- Choose an initial focus target deliberately. For a short message this may be its close button. For long or structured content, consider a heading with `tabindex="-1"` and focus it when the modal opens. For a hard-to-reverse action, consider focusing the safer choice.
-- The browser restores focus when the native modal closes if the previous focus target is still available. If the opener was removed or the action starts a new step in the journey, move focus to the next logical control or heading.
-- Keep focus within the current modal when tabbing through page content. Reaching browser controls can be acceptable if users can return and the underlying page remains unavailable.
-
-### Dismissal
-
-Provide a visible, keyboard-operable close or cancel control. Usually allow Escape as a close request; backdrop dismissal is optional. For native `<dialog>`, the `closedby` attribute controls automatic dismissal: `closedby="closerequest"` allows close requests such as Escape; `closedby="any"` also allows light dismissal when the person clicks or taps outside; `closedby="none"` disables automatic closure from user actions, including Escape. The default is automatic behaviour based on whether the dialog is modal. Choose the least surprising behaviour for the task, and do not make outside dismissal the only way to close. If you choose `none`, retain a clear close or cancel control and provide a task-specific reason for suppressing Escape. If a step needs an explicit response, provide a clear keyboard-operable way to decline or cancel. Avoid automatic timeout dismissal. Use `method="dialog"` for controls that close a dialog without submitting data to a server, or call `close()` when the action has completed.
-
-Prefer one modal at a time. If dialogs are opened in sequence, test focus at each transition and on return to the page. If a workflow genuinely needs stacked dialogs, test that only the active dialog can be used and that focus returns to the appropriate layer. For the wider task flow around declining, cancelling or leaving, see [Refusal, Cancellation and Exit](Refusal%2C%20Cancellation%20and%20Exit.md).
-
-### Interrupting a task
-
-Use an action dialog when someone needs to make a decision before continuing their task. Use a button for a choice that performs an action, such as cancelling and closing the dialog. Use a link for a choice whose purpose is navigation, such as opening a sign-in page.
-
-Use a heading that identifies the decision and label each action with its consequence. Preserve access to the underlying task after cancellation. Keep the boundary of the dialog and its controls visible in forced colours.
+<span id="recommended-markup"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#recommended-markup)
 
 <span id="reference-implementation"></span>
-
-## Build this pattern
-
-[Build Modal Dialogs from the prompt and acceptance scenarios](build-patterns/Modal%20Dialogs.md).
-
-
-### Working with the native dialog HTML element
-
-The example is self-contained. The fallback link gives users an inline route to the same information when scripts or the native modal API are unavailable. In a real service, point the fallback at the information or task the user needs.
-
-[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Modal%20Dialogs.md#L69-L117)
-
-## Testing Approach and ACT Scripts
-
-Test the supported variants. Record the method, browser and assistive technology where relevant, and compare the observed result with the expected behaviour.
-
-### Checkpoints for modal dialogs
-
-1. <span id="modal-dialogs-01"></span> Before opening, the dialog is hidden visually and from assistive technology.
-2. <span id="modal-dialogs-02"></span> The trigger has a clear name and works with the keyboard. When the dialog opens, focus moves to a useful element inside it, and the screen reader announces its role and name.
-3. <span id="modal-dialogs-03"></span> Tab and Shift+Tab can reach all relevant modal controls without moving focus onto the underlying page. The underlying page is unavailable to pointer interaction and screen reader browsing.
-4. <span id="modal-dialogs-04"></span> A visible backdrop or equivalent treatment indicates that the underlying page is inactive. Check that page scrolling does not interfere with reading or operating the modal.
-5. <span id="modal-dialogs-05"></span> The content and controls remain usable when text is resized and at narrow widths. Use the [resize and reflow checks](Typography.md#responsiveness).
-6. <span id="modal-dialogs-06"></span> The visible close or cancel control closes the modal. Verify Escape and outside-click behaviour against the native `closedby` value (or the custom implementation's equivalent); an interaction inside the dialog must not trigger light dismissal.
-7. <span id="modal-dialogs-07"></span> After closing, the underlying page is usable again and focus returns to the trigger or the next logical location.
-8. <span id="modal-dialogs-08"></span> With the enhancement script blocked, verify that the user can reach any essential information or action by the documented fallback.
-
-## Interrupting a task
-
-Use an action dialog when continuing the current task depends on a decision. Use a button for an action that changes the current page and a link for a choice that takes the user to another page. For example, a sign-in link can lead to authentication while a Cancel button closes the dialog and returns the user to the original task.
-
-Use a heading that identifies the decision and label each action with its consequence. Preserve access to the underlying task after cancellation. Keep the boundary of the dialog and its controls visible in forced colours.
-
-### Checkpoints for the tester
-
-1. <span id="modal-dialogs-09"></span> Open the dialog from a control midway through a page.
-2. <span id="modal-dialogs-10"></span> Check initial focus, read the heading and choices, cancel, and resume at the trigger.
-3. <span id="modal-dialogs-11"></span> If a choice leads to another page, check that it is a link and opens the intended destination. If a choice performs an action, check that it is a button and that the expected action completes.
-
-### Supplied QA scripts
-
-- [Modal Dialog Test Criteria](qa/supplied/modal-dialog.md) — Run the multiple-dialog case only for an existing multi-dialog workflow. Prefer one modal at a time and test the actual return-focus path.
-
-Read the [applicability and review notes](qa/Review.md) before using these scripts for release decisions.
-
-### Related W3C ACT rules
-
-Apply these proposed rules where their applicability conditions are met. Use the pattern checks above to verify behaviour and outcomes beyond their scope.
-
-- [Button has non-empty accessible name (97a4e1)](qa/w3c-act/97a4e1.md)
-- [Element with aria-hidden has no content in sequential focus navigation (6cfa84)](qa/w3c-act/6cfa84.md)
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#reference-implementation)
 
 <span id="related-references"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#related-references)
 
-## Sources
+<span id="related-w3c-act-rules"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#related-w3c-act-rules)
 
-- [HTML Standard: dialog element and `closedby`](https://html.spec.whatwg.org/multipage/interactive-elements.html#the-dialog-element)
-- [Use high contrast mode in Windows](https://support.microsoft.com/en-gb/help/13862/windows-use-high-contrast-mode)
-- [Modal window (Wikipedia)](https://en.wikipedia.org/wiki/Modal_window)
-- [Visually hidden text example](https://gist.github.com/Heydon/c8d46c0dd18ce96b5833b3b564e9f472)
-- [Notifications (Inclusive Components blog)](https://inclusive-components.design/notifications/)
-- [The current state of modal dialog accessibility](https://developer.paciellogroup.com/blog/2018/06/the-current-state-of-modal-dialog-accessibility/)
-- [W3C APG: Modal Dialog Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/)
-- [Button has non-empty accessible name (97a4e1)](https://www.w3.org/WAI/standards-guidelines/act/rules/97a4e1/proposed/)
-- [Element with aria-hidden has no content in sequential focus navigation (6cfa84)](https://www.w3.org/WAI/standards-guidelines/act/rules/6cfa84/proposed/)
+<span id="roles-and-accessible-names"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#roles-and-accessible-names)
+
+<span id="sources"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#sources)
+
+<span id="supplied-qa-scripts"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#supplied-qa-scripts)
+
+<span id="testing-approach-and-act-scripts"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#testing-approach-and-act-scripts)
+
+<span id="working-with-the-native-dialog-html-element"></span>
+- [Open this section in its new location](patterns/modal-dialogs/guide.md#working-with-the-native-dialog-html-element)

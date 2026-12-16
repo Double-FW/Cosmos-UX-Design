@@ -4,7 +4,24 @@
 
 - Order or harmony: A complex, self-contained, or well-arranged system.
 
-Cosmos is an experimental design system governance framework that helps people and AI agents turn user tasks into inclusive web patterns and service journeys. The guides explain the behaviour people need, build companions turn that behaviour into briefs and scenarios, and the QA material helps teams check the result. Start with [About Cosmos](About%20Cosmos.md) for a worked introduction to the method.
+Cosmos is an experimental design system governance framework that helps people and AI agents turn user tasks into inclusive web patterns and service journeys. The guides explain the behaviour people need, build companions turn that behaviour into briefs and scenarios, and the QA material helps teams check the result. Start with [About Cosmos](governance/About%20Cosmos.md) for a worked introduction to the method.
+
+## Start as an agent or retrieval service
+
+Cosmos is organised for agents designing, building and verifying web patterns and journeys. Each package owns its guide, build prompt, scenarios and verification together. Its `package.json` provides machine-readable section pointers and existing scenario IDs; the Markdown sources remain authoritative. Shared practices are in `practices/`, cross-pattern flows are in `journeys/`, and QA material remains in `qa/` and `testing-matrix/`.
+
+```bash
+python3 -B scripts/cosmos_packages.py list
+python3 -B scripts/cosmos_packages.py get accordion
+python3 -B scripts/cosmos_packages.py get search
+python3 -B scripts/cosmos_packages.py journey interrupted-checkout
+```
+
+The JSON output provides source paths, exact sections, scenario IDs, verification and linked sources to inspect for applicability. Carry the original sequence in the verification notes when using split scenarios. Record the Cosmos revision used, distinguish planned from observed evidence, and seek human input or testing when the outcome requires it. This command is a local retrieval interface, not an MCP server. An MCP service can expose the same catalogue and package operations without changing their source of authority.
+
+Standalone prompts retain links to `main` so they work when copied. Those links can change after the prompt is copied: for a reproducible build, retrieve the linked guidance at the recorded Cosmos commit. The pattern coverage document is a historical snapshot; use the package manifests for the current scenario inventory.
+
+The former root and `build-patterns/` paths contain compatibility pages that link to the authoritative locations. [Path map](index/path-map.json) · [Machine calibration](calibration/machine-calibration.md) · [Export setup](huggingface/SETUP.md)
 
 ## Guide index
 
@@ -17,65 +34,65 @@ Reusable components and service journeys that help people complete a specific ta
 
 #### Navigation and finding content
 
-- [Breadcrumbs](Breadcrumbs.md) — show where the current page sits in the site hierarchy.
-- [Filter and Sort](Filter%20and%20Sort.md) — help people narrow results and change their order.
-- [Global Navigation](Global%20Navigation.md) — help people reach main destinations and shared services from the header.
-- [Load More](Load%20More.md) — let people request another batch of results and continue from where they stopped.
-- [Mega Menu](Mega%20Menu.md) — organise groups of navigation links in expandable panels.
-- [Numbered Pagination](Numbered%20Pagination.md) — let people open a known page of results and return without losing their query or filters.
-- [Search](Search.md) — label search by scope and make suggestions usable.
-- [Site Menus](Site%20Menus.md) — help people find pages within a site or service.
+- [Breadcrumbs](patterns/breadcrumbs/guide.md) — show where the current page sits in the site hierarchy.
+- [Filter and Sort](patterns/filter-and-sort/guide.md) — help people narrow results and change their order.
+- [Global Navigation](patterns/global-navigation/guide.md) — help people reach main destinations and shared services from the header.
+- [Load More](patterns/load-more/guide.md) — let people request another batch of results and continue from where they stopped.
+- [Mega Menu](patterns/mega-menu/guide.md) — organise groups of navigation links in expandable panels.
+- [Numbered Pagination](patterns/numbered-pagination/guide.md) — let people open a known page of results and return without losing their query or filters.
+- [Search](patterns/search/guide.md) — label search by scope and make suggestions usable.
+- [Site Menus](patterns/site-menus/guide.md) — help people find pages within a site or service.
 
 #### Browsing and revealing content
 
-- [Accordion](Accordion.md) — let people expand and scan related sections.
-- [Cards](Cards.md) — group related content and actions into items people can browse.
-- [Carousels and Sliders](Carousels%20and%20Sliders.md) — paged slides, scrolling lists and value inputs.
-- [Disclosure](Disclosure.md) — show and hide supplementary content in place.
-- [Expandable Content Previews](Expandable%20Content%20Previews.md) — let people reveal more content and resume reading where the preview ended.
-- [Metadata Strips](Metadata%20Strips.md) — show supporting details such as source, publication time and duration.
-- [Promotional Cards](Promotional%20Cards.md) — present featured content, a preview or a clear next action.
-- [Tabs](Tabs.md) — let people switch between related panels.
-- [Tooltips](Tooltips.md) — provide brief, non-interactive supplementary information without hiding labels.
+- [Accordion](patterns/accordion/guide.md) — let people expand and scan related sections.
+- [Cards](patterns/cards/guide.md) — group related content and actions into items people can browse.
+- [Carousels and Sliders](patterns/carousels-and-sliders/guide.md) — paged slides, scrolling lists and value inputs.
+- [Disclosure](patterns/disclosure/guide.md) — show and hide supplementary content in place.
+- [Expandable Content Previews](patterns/expandable-content-previews/guide.md) — let people reveal more content and resume reading where the preview ended.
+- [Metadata Strips](patterns/metadata-strips/guide.md) — show supporting details such as source, publication time and duration.
+- [Promotional Cards](patterns/promotional-cards/guide.md) — present featured content, a preview or a clear next action.
+- [Tabs](patterns/tabs/guide.md) — let people switch between related panels.
+- [Tooltips](patterns/tooltips/guide.md) — provide brief, non-interactive supplementary information without hiding labels.
 
 #### Panels and dialogs
 
-- [Drawer](Drawer.md) — non-modal side panels and modal drawers.
-- [Information Panels](Information%20Panels.md) — open and dismiss supplementary information without leaving the task.
-- [Modal Dialogs](Modal%20Dialogs.md) — manage focus, dismissal and return when a task requires a dialog.
+- [Drawer](patterns/drawer/guide.md) — non-modal side panels and modal drawers.
+- [Information Panels](patterns/information-panels/guide.md) — open and dismiss supplementary information without leaving the task.
+- [Modal Dialogs](patterns/modal-dialogs/guide.md) — manage focus, dismissal and return when a task requires a dialog.
 
 #### Data, input and media controls
 
-- [Calendars and Date Pickers](Calendars%20and%20Date%20Pickers.md) — date entry, calendar selection and availability.
-- [Data Tables](Data%20Tables.md) — keep headers and values associated when people compare or sort data.
-- [Combobox](Combobox.md) — help people choose a value from a list of suggestions while typing.
-- [Drag and Drop](Drag%20and%20Drop.md) — accessible moves, reordering and alternatives to dragging.
-- [Rating Stars](Rating%20Stars.md) — show the score and scale, or let people choose a rating.
-- [Video Controls](Video%20Controls.md) — make playback, seeking, captions and audio description operable.
+- [Calendars and Date Pickers](patterns/calendars-and-date-pickers/guide.md) — date entry, calendar selection and availability.
+- [Data Tables](patterns/data-tables/guide.md) — keep headers and values associated when people compare or sort data.
+- [Combobox](patterns/combobox/guide.md) — help people choose a value from a list of suggestions while typing.
+- [Drag and Drop](patterns/drag-and-drop/guide.md) — accessible moves, reordering and alternatives to dragging.
+- [Rating Stars](patterns/rating-stars/guide.md) — show the score and scale, or let people choose a rating.
+- [Video Controls](patterns/video-controls/guide.md) — make playback, seeking, captions and audio description operable.
 
-- [Switches and Toggle Buttons](Switches%20and%20Toggle%20Buttons.md) — help people distinguish an on or off setting, a pressed tool and a command whose action changes.
+- [Switches and Toggle Buttons](patterns/switches-and-toggle-buttons/guide.md) — help people distinguish an on or off setting, a pressed tool and a command whose action changes.
 
 #### Feedback, sharing and support
 
-- [Badge](Badge.md) — show a status, category or count alongside the item it describes.
-- [Chatbots](Chatbots.md) — conversation, announcements and alternative support.
-- [Comments](Comments.md) — help people read, navigate and contribute to a discussion.
-- [Customer Surveys and Feedback](Customer%20Surveys%20and%20Feedback.md) — accessible feedback throughout the customer journey.
-- [Notifications and Status Messages](Notifications%20and%20Status%20Messages.md) — make updates noticeable, actionable and available to revisit.
-- [Progress Indicators](Progress%20Indicators.md) — show whether a task is running, how far it has got when known, and what someone can do next.
-- [Share Tools](Share%20Tools.md) — let people share a page or copy its link.
-- [Support, Escalation and Handoffs](Support%2C%20Escalation%20and%20Handoffs.md) — help people reach support and understand who owns the next step.
+- [Badge](patterns/badge/guide.md) — show a status, category or count alongside the item it describes.
+- [Chatbots](patterns/chatbots/guide.md) — conversation, announcements and alternative support.
+- [Comments](patterns/comments/guide.md) — help people read, navigate and contribute to a discussion.
+- [Customer Surveys and Feedback](patterns/customer-surveys-and-feedback/guide.md) — accessible feedback throughout the customer journey.
+- [Notifications and Status Messages](patterns/notifications-and-status-messages/guide.md) — make updates noticeable, actionable and available to revisit.
+- [Progress Indicators](patterns/progress-indicators/guide.md) — show whether a task is running, how far it has got when known, and what someone can do next.
+- [Share Tools](patterns/share-tools/guide.md) — let people share a page or copy its link.
+- [Support, Escalation and Handoffs](journeys/support-escalation-and-handoffs/guide.md) — help people reach support and understand who owns the next step.
 
 #### Transactions, choices and returning to a task
 
-- [Authentication](Authentication.md) — sign-in, verification and account recovery.
-- [Baskets and Checkout](Baskets%20and%20Checkout.md) — basket editing, order review, payment and recovery.
-- [Form Error Recovery](Form%20Error%20Recovery.md) — help people find, correct and resubmit form errors without losing valid answers.
-- [Call to Action](Call%20to%20Action.md) — help people recognise and use the next step in a journey.
-- [Refusal, Cancellation and Exit](Refusal%2C%20Cancellation%20and%20Exit.md) — let people decline an offer, leave a task or cancel a service.
-- [Reminders and Saved Actions](Reminders%20and%20Saved%20Actions.md) — optional reminders and a reliable route back.
-- [Saving and Resuming a Task](Saving%20and%20Resuming%20a%20Task.md) — draft feedback, return routes and recovery.
-- [Showing What Changed Before Confirmation](Showing%20What%20Changed%20Before%20Confirmation.md) — review changed details before committing.
+- [Authentication](journeys/authentication/guide.md) — sign-in, verification and account recovery.
+- [Baskets and Checkout](journeys/baskets-and-checkout/guide.md) — basket editing, order review, payment and recovery.
+- [Form Error Recovery](journeys/form-error-recovery/guide.md) — help people find, correct and resubmit form errors without losing valid answers.
+- [Call to Action](patterns/call-to-action/guide.md) — help people recognise and use the next step in a journey.
+- [Refusal, Cancellation and Exit](journeys/refusal-cancellation-and-exit/guide.md) — let people decline an offer, leave a task or cancel a service.
+- [Reminders and Saved Actions](journeys/reminders-and-saved-actions/guide.md) — optional reminders and a reliable route back.
+- [Saving and Resuming a Task](journeys/saving-and-resuming-a-task/guide.md) — draft feedback, return routes and recovery.
+- [Showing What Changed Before Confirmation](journeys/showing-what-changed-before-confirmation/guide.md) — review changed details before committing.
 
 ### Design Practices
 
@@ -83,46 +100,46 @@ Principles and techniques that apply across components, pages and journeys.
 
 #### Page structure and navigation
 
-- [Anchors and Links](Anchors%20and%20Links.md) — make link destinations and behaviour clear.
-- [Client-side Routing](Client-side%20Routing.md) — update page context and focus when the route changes.
-- [Headings](Headings.md) — section labels, heading levels and heading navigation.
-- [Landmarks](Landmarks.md) — roles, names and landmark navigation checks.
-- [Layout](Layout.md) — keep visual, reading and keyboard order meaningful.
-- [Page Metadata](Page_Metadata.md) — declare the title, language, text direction and viewport.
-- [Page Structure](Page_Structure.md) — document titles, page markup and skip links.
+- [Anchors and Links](practices/anchors-and-links.md) — make link destinations and behaviour clear.
+- [Client-side Routing](practices/client-side-routing.md) — update page context and focus when the route changes.
+- [Headings](practices/headings.md) — section labels, heading levels and heading navigation.
+- [Landmarks](practices/landmarks.md) — roles, names and landmark navigation checks.
+- [Layout](practices/layout.md) — keep visual, reading and keyboard order meaningful.
+- [Page Metadata](practices/page-metadata.md) — declare the title, language, text direction and viewport.
+- [Page Structure](practices/page-structure.md) — document titles, page markup and skip links.
 
 #### Visual design and content
 
-- [Charts, Graphs and Maps](Charts%2C%20Graphs%20and%20Maps.md) — data visualisation, structured alternatives and routes.
-- [Colour, contrast and meaning](Colour%2C%20Contrast%20and%20Meaning.md) — communicate without relying on colour alone and support user display settings.
-- [Functional Alternative Text](Functional%20Alternative%20Text.md) — describe the purpose of an image in its context.
-- [Icons](Icons.md) — make icon meaning clear and support changes to display colours.
-- [Infographics](Infographics.md) — communicate a graphic’s main finding and make supporting information available.
-- [Motion and Animation](Motion%20and%20Animation.md) — keep motion optional and respect reduced-motion preferences.
-- [Typography](Typography.md) — support readable type, spacing and text resizing.
+- [Charts, Graphs and Maps](patterns/charts-graphs-and-maps/guide.md) — data visualisation, structured alternatives and routes.
+- [Colour, contrast and meaning](practices/colour-contrast-and-meaning.md) — communicate without relying on colour alone and support user display settings.
+- [Functional Alternative Text](practices/functional-alternative-text.md) — describe the purpose of an image in its context.
+- [Icons](practices/icons.md) — make icon meaning clear and support changes to display colours.
+- [Infographics](practices/infographics.md) — communicate a graphic’s main finding and make supporting information available.
+- [Motion and Animation](practices/motion-and-animation.md) — keep motion optional and respect reduced-motion preferences.
+- [Typography](practices/typography.md) — support readable type, spacing and text resizing.
 
 #### Interaction and changes
 
-- [Affordances, Signifiers and Design Conventions](Affordances%2C%20Signifiers%20and%20Design%20Conventions.md) — clues that help people recognise and predict actions.
-- [Dynamic Content](Dynamic%20Content.md) — update content, focus and announcements appropriately.
-- [Focus](Focus.md) — keep keyboard focus visible and manage where it moves.
-- [Keyboard Navigation](Keyboard%20Navigation.md) — make tasks operable with a keyboard or equivalent input.
-- [Progressive Enhancement](Progressive%20Enhancement.md) — keep essential content and actions usable when enhancements fail.
+- [Affordances, Signifiers and Design Conventions](practices/affordances-signifiers-and-design-conventions.md) — clues that help people recognise and predict actions.
+- [Dynamic Content](practices/dynamic-content.md) — update content, focus and announcements appropriately.
+- [Focus](practices/focus.md) — keep keyboard focus visible and manage where it moves.
+- [Keyboard Navigation](practices/keyboard-navigation.md) — make tasks operable with a keyboard or equivalent input.
+- [Progressive Enhancement](practices/progressive-enhancement.md) — keep essential content and actions usable when enhancements fail.
 
 #### Form design
 
-- [Forms](Forms.md) — help people enter information, correct errors and submit.
-- [HTML Form Elements](HTML%20Form%20Elements.md) — use native fields and associate them with labels and instructions.
-- [Labels](Labels.md) — give controls visible labels and meaningful accessible names.
+- [Forms](practices/forms.md) — help people enter information, correct errors and submit.
+- [HTML Form Elements](practices/html-form-elements.md) — use native fields and associate them with labels and instructions.
+- [Labels](practices/labels.md) — give controls visible labels and meaningful accessible names.
 
 #### Understanding and choice
 
-- [Alternatives to Deceptive Patterns](Alternatives%20to%20Deceptive%20Patterns.md) — find alternatives to designs that pressure, mislead or obstruct people.
-- [ARIA and Screen Reader Usability](ARIA%20and%20Screen%20Reader%20Usability.md) — use ARIA to fill real semantic gaps and review the complete screen reader experience.
-- [Visually Hidden Content](Visually%20Hidden%20Content.md) — choose how content is hidden and keep visibility, accessibility-tree exposure and focus behaviour consistent.
-- [Designing the Screen Reader Journey](Designing%20the%20Screen%20Reader%20Journey.md) — task-level review of reading, focus and feedback.
-- [Informed Choice and Preferences](Informed%20Choice%20and%20Preferences.md) — help people compare options, understand terms and control preferences.
-- [Making Important Information Stand Out](Making%20Important%20Information%20Stand%20Out.md) — visual emphasis and screen reader announcements.
+- [Alternatives to Deceptive Patterns](practices/alternatives-to-deceptive-patterns.md) — find alternatives to designs that pressure, mislead or obstruct people.
+- [ARIA and Screen Reader Usability](practices/aria-and-screen-reader-usability.md) — use ARIA to fill real semantic gaps and review the complete screen reader experience.
+- [Visually Hidden Content](practices/visually-hidden-content.md) — choose how content is hidden and keep visibility, accessibility-tree exposure and focus behaviour consistent.
+- [Designing the Screen Reader Journey](practices/designing-the-screen-reader-journey.md) — task-level review of reading, focus and feedback.
+- [Informed Choice and Preferences](practices/informed-choice-and-preferences.md) — help people compare options, understand terms and control preferences.
+- [Making Important Information Stand Out](practices/making-important-information-stand-out.md) — visual emphasis and screen reader announcements.
 
 ## Using the guides
 
@@ -131,9 +148,9 @@ Use a build companion to specify the behaviour you want, then use Cosmos QA to c
 ### Build a pattern
 
 1. **Start with the task.** Find the pattern in the [Design Patterns index](#design-patterns). Read its introduction, variants and recommended behaviour. Choose the variant that helps the person complete the task and note its dependencies. For a journey with several patterns, record the entry point, completion condition and recovery routes before choosing the components.
-2. **Open the build companion.** Follow **Build this pattern** in the guide or choose the matching file in [Build patterns](build-patterns/). Copy the standalone prompt, including its Gherkin scenarios, into your implementation brief or agent session. Add the host product, scope, supported inputs, browsers and assistive technology, and any service or design-system constraints.
+2. **Open the build companion.** Follow **Build this pattern** in the guide or use the package catalogue. Copy the standalone prompt, including its Gherkin scenarios, into your implementation brief or agent session. Add the host product, scope, supported inputs, browsers and assistive technology, and any service or design-system constraints.
 3. **Use the retrieval pack when a decision needs context.** Follow the named source sections to compare variants, find shared guidance or resolve an exception. Record the decision, source revision and any assumption that needs confirmation.
-4. **Write the contract before implementation.** Use the [Component Semantics Contract template](Component%20Semantics%20Contract.md#contract-template) for each variant with distinct behaviour. Capture labels, names, roles, states, relationships, focus, feedback, fallback and recovery as applicable. Use the scenario IDs to connect the contract to the build and tests. Reconcile the contract with the interface that actually renders.
+4. **Write the contract before implementation.** Use the [Component Semantics Contract template](contracts/Component%20Semantics%20Contract.md#contract-template) for each variant with distinct behaviour. Capture labels, names, roles, states, relationships, focus, feedback, fallback and recovery as applicable. Use the scenario IDs to connect the contract to the build and tests. Reconcile the contract with the interface that actually renders.
 
 ### Check the outcomes with Cosmos QA
 
@@ -143,27 +160,27 @@ Use a build companion to specify the behaviour you want, then use Cosmos QA to c
 4. **Choose who or what runs each check.** Use automation for repeatable assertions such as exposed state and focus destination. An agent can run those checks, collect evidence and flag discrepancies. Use human technical testing for actual assistive technology behaviour and judgements such as whether feedback is clear. Use representative tasks with users to assess discoverability, understanding and independent completion.
 5. **Record and act on the evidence.** Keep the scenario and test IDs, build revision, variant, environment, method, expected and observed results, evidence and owner. Use the matrix’s result states and explain exclusions, blockers and uncertainty. Fix failed outcomes and retest the affected states. Give pending checks and decisions a named owner so they remain visible at release review.
 
-For example, when building manual Tabs, check that the arrow keys move focus while selection stays put, Enter or Space changes the selected panel, and reverse keyboard entry reaches the selected tab. A browser test can assert those transitions. A tester using a supported screen reader can check whether the tab and panel are understandable during real navigation. [Tabs build companion](build-patterns/Tabs.md) · [Tabs guide and tests](Tabs.md#testing-approach-and-act-scripts)
+For example, when building manual Tabs, check that the arrow keys move focus while selection stays put, Enter or Space changes the selected panel, and reverse keyboard entry reaches the selected tab. A browser test can assert those transitions. A tester using a supported screen reader can check whether the tab and panel are understandable during real navigation. [Tabs build companion](patterns/tabs/build.md) · [Tabs guide and tests](patterns/tabs/guide.md#testing-approach-and-act-scripts)
 
 [Agent instructions for integrating Cosmos into delivery](AGENTS.md#integrate-cosmos-into-agent-led-delivery)
 
-To evaluate how an agent applies these guides, use the [Cosmos calibration trial](calibration/). It includes component and interrupted-journey prompts, assessor expectations and an evidence template. The calibration pack is maintained in the GitHub source repository and is not included in the curated Hugging Face export.
+To evaluate how an agent applies these guides, use the [Cosmos calibration trial](calibration). It includes component and interrupted-journey prompts, assessor expectations and an evidence template. The calibration pack is maintained in the GitHub source repository and is not included in the curated Hugging Face export.
 
 ## Shared implementation guidance
 
 | Topic | Implementation | Related checks or variations |
 | --- | --- | --- |
-| Dialogs | [Modal Dialogs](Modal%20Dialogs.md) — manage focus, dismissal and return when a task requires a dialog. | [Opening a dialog from a card](Cards.md#revealing-content-or-opening-a-dialog) — handle the transition from a card action into a dialog.<br>[Dynamic Content](Dynamic%20Content.md) — update content, focus and announcements appropriately. |
-| Disclosure | [Disclosure](Disclosure.md) — show and hide supplementary content in place. | [Accordion](Accordion.md) — let people expand and scan related sections.<br>[Mega Menu](Mega%20Menu.md) — organise groups of navigation links in expandable panels. |
-| Tooltips | [Tooltips](Tooltips.md) — show brief, non-interactive information associated with a trigger. | [Icons](Icons.md#tooltips) — keep icon-only control names available independently of a tooltip.<br>[Labels](Labels.md#icon-only-controls) — provide visible labels and accessible names. |
-| Screen reader semantics | [ARIA and Screen Reader Usability](ARIA%20and%20Screen%20Reader%20Usability.md) — use ARIA to express genuine semantic needs and review the full screen reader experience. | [Labels](Labels.md) — align visible labels and accessible names.<br>[Designing the Screen Reader Journey](Designing%20the%20Screen%20Reader%20Journey.md) — review task-level navigation, focus and feedback. |
-| Hidden content | [Visually Hidden Content](Visually%20Hidden%20Content.md) — choose the intended visual and accessibility-tree state and manage focus. | [ARIA and Screen Reader Usability](ARIA%20and%20Screen%20Reader%20Usability.md) — apply ARIA only to express a real semantic need.<br>[Focus](Focus.md) — keep keyboard focus visible and manage where it moves.<br>[Disclosure](Disclosure.md) — implement an interactive open or closed state. |
-| Search landmarks and controls | [Search](Search.md) — build a labelled search experience and manage suggestions and results. | [Page Structure](Page_Structure.md#search) — use a search landmark in page structure.<br>[Labels](Labels.md) — provide a persistent field label and meaningful control names. |
-| Forms | [HTML Form Elements](HTML%20Form%20Elements.md) — use native fields and associate them with labels and instructions. | [Forms](Forms.md) — form validation and error recovery.<br>[Labels](Labels.md) — visible labels and accessible names. |
-| Document titles, page markup and skip links | [Page Structure](Page_Structure.md) — organise the page with a title, landmarks and a skip link. | [Page Metadata](Page_Metadata.md) — declare the title, language, text direction and viewport.<br>[Keyboard Navigation](Keyboard%20Navigation.md) — make tasks operable with a keyboard or equivalent input. |
-| Heading wording, levels and navigation | [Headings](Headings.md) — use headings to give the page a meaningful outline. | [Page Structure](Page_Structure.md) — organise the page with a title, landmarks and a skip link. |
-| Landmark roles, names and navigation | [Landmarks](Landmarks.md) — identify the main page regions for navigation. | [Page Structure](Page_Structure.md) — organise the page with a title, landmarks and a skip link. |
-| Resize and reflow | [Typography](Typography.md#responsiveness) — text resizing, zoom and reflow. | [Progressive Enhancement](Progressive%20Enhancement.md) — keep essential content and actions usable when enhancements fail. |
+| Dialogs | [Modal Dialogs](patterns/modal-dialogs/guide.md) — manage focus, dismissal and return when a task requires a dialog. | [Opening a dialog from a card](patterns/cards/guide.md#revealing-content-or-opening-a-dialog) — handle the transition from a card action into a dialog.<br>[Dynamic Content](practices/dynamic-content.md) — update content, focus and announcements appropriately. |
+| Disclosure | [Disclosure](patterns/disclosure/guide.md) — show and hide supplementary content in place. | [Accordion](patterns/accordion/guide.md) — let people expand and scan related sections.<br>[Mega Menu](patterns/mega-menu/guide.md) — organise groups of navigation links in expandable panels. |
+| Tooltips | [Tooltips](patterns/tooltips/guide.md) — show brief, non-interactive information associated with a trigger. | [Icons](practices/icons.md#tooltips) — keep icon-only control names available independently of a tooltip.<br>[Labels](practices/labels.md#icon-only-controls) — provide visible labels and accessible names. |
+| Screen reader semantics | [ARIA and Screen Reader Usability](practices/aria-and-screen-reader-usability.md) — use ARIA to express genuine semantic needs and review the full screen reader experience. | [Labels](practices/labels.md) — align visible labels and accessible names.<br>[Designing the Screen Reader Journey](practices/designing-the-screen-reader-journey.md) — review task-level navigation, focus and feedback. |
+| Hidden content | [Visually Hidden Content](practices/visually-hidden-content.md) — choose the intended visual and accessibility-tree state and manage focus. | [ARIA and Screen Reader Usability](practices/aria-and-screen-reader-usability.md) — apply ARIA only to express a real semantic need.<br>[Focus](practices/focus.md) — keep keyboard focus visible and manage where it moves.<br>[Disclosure](patterns/disclosure/guide.md) — implement an interactive open or closed state. |
+| Search landmarks and controls | [Search](patterns/search/guide.md) — build a labelled search experience and manage suggestions and results. | [Page Structure](practices/page-structure.md#search) — use a search landmark in page structure.<br>[Labels](practices/labels.md) — provide a persistent field label and meaningful control names. |
+| Forms | [HTML Form Elements](practices/html-form-elements.md) — use native fields and associate them with labels and instructions. | [Forms](practices/forms.md) — form validation and error recovery.<br>[Labels](practices/labels.md) — visible labels and accessible names. |
+| Document titles, page markup and skip links | [Page Structure](practices/page-structure.md) — organise the page with a title, landmarks and a skip link. | [Page Metadata](practices/page-metadata.md) — declare the title, language, text direction and viewport.<br>[Keyboard Navigation](practices/keyboard-navigation.md) — make tasks operable with a keyboard or equivalent input. |
+| Heading wording, levels and navigation | [Headings](practices/headings.md) — use headings to give the page a meaningful outline. | [Page Structure](practices/page-structure.md) — organise the page with a title, landmarks and a skip link. |
+| Landmark roles, names and navigation | [Landmarks](practices/landmarks.md) — identify the main page regions for navigation. | [Page Structure](practices/page-structure.md) — organise the page with a title, landmarks and a skip link. |
+| Resize and reflow | [Typography](practices/typography.md#responsiveness) — text resizing, zoom and reflow. | [Progressive Enhancement](practices/progressive-enhancement.md) — keep essential content and actions usable when enhancements fail. |
 
 ## Related Double-FW guidance
 

@@ -1,91 +1,69 @@
----
-title: "Refusal, Cancellation and Exit"
-description: "Help people decline optional choices, leave a task or cancel an ongoing service."
----
+# This guidance has moved
 
-# Refusal, Cancellation and Exit
+The authoritative guidance is now at [journeys/refusal-cancellation-and-exit/guide.md](journeys/refusal-cancellation-and-exit/guide.md). The links below preserve existing section bookmarks.
 
-## Contents
+<span id="behaviour"></span>
+- [Open this section in its new location](journeys/refusal-cancellation-and-exit/guide.md#behaviour)
 
-- [Introduction](#introduction)
-- [Markup](#markup)
-- [Layout](#layout)
-- [Behaviour](#behaviour)
-- [Build this pattern](#build-this-pattern)
-- [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
-- [Sources](#sources)
-
-## Introduction
-
-Give people a way to decline an optional invitation, leave an unfinished task and cancel an ongoing service. Use wording that distinguishes these outcomes. ‘Leave application’ can mean saving a draft, while ‘Cancel subscription’ changes an ongoing arrangement.
-
-Follow [Saving and Resuming a Task](Saving%20and%20Resuming%20a%20Task.md) for draft states, resumption and recovery after an interruption.
-
-<span id="recommended-markup"></span>
-
-## Markup
-
-Use links for exit destinations and buttons for actions such as confirming cancellation. Name each action so the person can tell what it affects.
-
-<span id="recommended-layout"></span>
-
-## Layout
-
-Keep exit and cancellation routes visible near the task controls. Put any explanation of lost work or access near the action.
-
-<span id="recommended-behaviour"></span>
-
-## Behaviour
-
-### Show the route and the result
-
-Put the exit or cancellation route where people manage the task or service. Explain what will happen, when it takes effect and what the person can still access. If leaving may lose unsaved work, explain that consequence and offer a way to return to the task. Use a confirmation step when the consequence warrants one. Explain how to go back and keep a clear keyboard exit from any dialog. See [Modal Dialogs](Modal%20Dialogs.md) and [Call to Action](Call%20to%20Action.md).
-
-After cancellation, show what changed and when. Keep a confirmation or reference available to revisit. If cancellation fails or remains pending, say so and give a way to retry or get help. See [Notifications and Status Messages](Notifications%20and%20Status%20Messages.md).
-
-### Compare the effort
-
-Compare starting and ending the service from equivalent starting points. Record screens, repeated decisions, waits, verification and channel changes. Keep necessary safeguards proportionate and explain them in context. If a channel change is necessary, provide an accessible route and explain who takes the request forward. See [Support, Escalation and Handoffs](Support%2C%20Escalation%20and%20Handoffs.md).
-
-### Respect a refusal
-
-When someone declines an optional invitation, carry that decision forward while it applies. Keep any optional alternative offer easy to pass so it does not interrupt the exit. If circumstances change and a new decision is genuinely needed, explain the change before asking again.
-
-<span id="reference-implementation"></span>
-
-## Build this pattern
-
-[Build Refusal, Cancellation and Exit from the prompt and acceptance scenarios](build-patterns/Refusal%2C%20Cancellation%20and%20Exit.md).
-
-
-### Worked example
-
-A customer opens their subscription, chooses ‘Cancel subscription’ and reads when access will end. They can confirm or return to the subscription details. After confirmation, the subscription page shows the end date and a reference. Any offer to stay can be passed without losing the cancellation route.
-
-## Testing Approach and ACT Scripts
-
-Test the supported variants. Record the method, browser and assistive technology where relevant, and compare the observed result with the expected behaviour.
+<span id="build-this-pattern"></span>
+- [Open this section in its new location](journeys/refusal-cancellation-and-exit/guide.md#build-this-pattern)
 
 <span id="checkpoints-for-the-tester"></span>
+- [Open this section in its new location](journeys/refusal-cancellation-and-exit/guide.md#checkpoints-for-the-tester)
 
-| Method and action | Expected result |
-| --- | --- |
-| <span id="refusal-cancellation-and-exit-01"></span> Start where a customer manages the service and follow the cancellation route by keyboard and screen reader. Compare it with the route for starting the service. | The cancellation route is findable and operable. Any additional effort has a clear purpose and a usable route through it. |
-| <span id="refusal-cancellation-and-exit-02"></span> Decline an optional offer, revisit the task, and cancel or go back from any confirmation dialog. | The refusal stays in effect while applicable. Going back preserves the task state and restores focus to a usable location. |
-| <span id="refusal-cancellation-and-exit-03"></span> Complete cancellation, then test a failed or pending request. | The result and effective date are clear when confirmed. A failure or pending request is distinguishable and provides the next step. |
+<span id="compare-the-effort"></span>
+- [Open this section in its new location](journeys/refusal-cancellation-and-exit/guide.md#compare-the-effort)
 
-See [Alternatives to Deceptive Patterns](Alternatives%20to%20Deceptive%20Patterns.md) for related journey checks.
+<span id="contents"></span>
+- [Open this section in its new location](journeys/refusal-cancellation-and-exit/guide.md#contents)
 
-### Related W3C ACT rules
+<span id="introduction"></span>
+- [Open this section in its new location](journeys/refusal-cancellation-and-exit/guide.md#introduction)
 
-Apply these proposed rules where their applicability conditions are met. Use the pattern checks above to verify behaviour and outcomes beyond their scope.
+<span id="layout"></span>
+- [Open this section in its new location](journeys/refusal-cancellation-and-exit/guide.md#layout)
 
-- [Button has non-empty accessible name (97a4e1)](qa/w3c-act/97a4e1.md)
-- [Link has non-empty accessible name (c487ae)](qa/w3c-act/c487ae.md)
+<span id="markup"></span>
+- [Open this section in its new location](journeys/refusal-cancellation-and-exit/guide.md#markup)
 
-## Sources
+<span id="recommended-behaviour"></span>
+- [Open this section in its new location](journeys/refusal-cancellation-and-exit/guide.md#recommended-behaviour)
 
-- [Cosmos: Alternatives to Deceptive Patterns](Alternatives%20to%20Deceptive%20Patterns.md)
-- [Cosmos: Saving and Resuming a Task](Saving%20and%20Resuming%20a%20Task.md)
-- [Button has non-empty accessible name (97a4e1)](https://www.w3.org/WAI/standards-guidelines/act/rules/97a4e1/proposed/)
-- [Link has non-empty accessible name (c487ae)](https://www.w3.org/WAI/standards-guidelines/act/rules/c487ae/proposed/)
+<span id="recommended-layout"></span>
+- [Open this section in its new location](journeys/refusal-cancellation-and-exit/guide.md#recommended-layout)
+
+<span id="recommended-markup"></span>
+- [Open this section in its new location](journeys/refusal-cancellation-and-exit/guide.md#recommended-markup)
+
+<span id="reference-implementation"></span>
+- [Open this section in its new location](journeys/refusal-cancellation-and-exit/guide.md#reference-implementation)
+
+<span id="refusal-cancellation-and-exit"></span>
+- [Open this section in its new location](journeys/refusal-cancellation-and-exit/guide.md#refusal-cancellation-and-exit)
+
+<span id="refusal-cancellation-and-exit-01"></span>
+- [Open this section in its new location](journeys/refusal-cancellation-and-exit/guide.md#refusal-cancellation-and-exit-01)
+
+<span id="refusal-cancellation-and-exit-02"></span>
+- [Open this section in its new location](journeys/refusal-cancellation-and-exit/guide.md#refusal-cancellation-and-exit-02)
+
+<span id="refusal-cancellation-and-exit-03"></span>
+- [Open this section in its new location](journeys/refusal-cancellation-and-exit/guide.md#refusal-cancellation-and-exit-03)
+
+<span id="related-w3c-act-rules"></span>
+- [Open this section in its new location](journeys/refusal-cancellation-and-exit/guide.md#related-w3c-act-rules)
+
+<span id="respect-a-refusal"></span>
+- [Open this section in its new location](journeys/refusal-cancellation-and-exit/guide.md#respect-a-refusal)
+
+<span id="show-the-route-and-the-result"></span>
+- [Open this section in its new location](journeys/refusal-cancellation-and-exit/guide.md#show-the-route-and-the-result)
+
+<span id="sources"></span>
+- [Open this section in its new location](journeys/refusal-cancellation-and-exit/guide.md#sources)
+
+<span id="testing-approach-and-act-scripts"></span>
+- [Open this section in its new location](journeys/refusal-cancellation-and-exit/guide.md#testing-approach-and-act-scripts)
+
+<span id="worked-example"></span>
+- [Open this section in its new location](journeys/refusal-cancellation-and-exit/guide.md#worked-example)

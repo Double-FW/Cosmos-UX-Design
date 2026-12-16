@@ -81,9 +81,9 @@ Run the technical checks with the agreed host environments. If the provider or s
 
 ## Owning guidance
 
-- [Baskets and Checkout verification](../../Baskets%20and%20Checkout.md#testing-approach-and-act-scripts)
-- [Authentication verification](../../Authentication.md#testing-approach-and-act-scripts)
-- [Saving and Resuming a Task](../../Saving%20and%20Resuming%20a%20Task.md)
-- [Showing What Changed Before Confirmation](../../Showing%20What%20Changed%20Before%20Confirmation.md)
-- [Support, Escalation and Handoffs](../../Support%2C%20Escalation%20and%20Handoffs.md)
+- [Baskets and Checkout verification](../../journeys/baskets-and-checkout/guide.md#testing-approach-and-act-scripts)
+- [Authentication verification](../../journeys/authentication/guide.md#testing-approach-and-act-scripts)
+- [Saving and Resuming a Task](../../journeys/saving-and-resuming-a-task/guide.md)
+- [Showing What Changed Before Confirmation](../../journeys/showing-what-changed-before-confirmation/guide.md)
+- [Support, Escalation and Handoffs](../../journeys/support-escalation-and-handoffs/guide.md)
 - [Cosmos evidence recording](../../testing-matrix/README.md#record-and-reuse-evidence)

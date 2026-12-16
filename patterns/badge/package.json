@@ -1,0 +1,90 @@
+{
+  "name": "Badge",
+  "kind": "pattern",
+  "authority": "The guide and build companion in this package are authoritative together.",
+  "sections": {
+    "purpose": {
+      "path": "guide.md",
+      "heading": "Introduction"
+    },
+    "behaviour": {
+      "path": "guide.md",
+      "heading": "Behaviour"
+    },
+    "implementation": {
+      "path": "guide.md",
+      "heading": "Build this pattern"
+    },
+    "build_prompt": {
+      "path": "build.md",
+      "heading_candidates": [
+        "Standalone build prompt",
+        "A. Standalone build prompt"
+      ]
+    },
+    "scenarios": {
+      "path": "build.md",
+      "format": "gherkin",
+      "ids": [
+        "BADGE-01",
+        "BADGE-02",
+        "BADGE-03",
+        "BADGE-04",
+        "BADGE-05",
+        "BADGE-06",
+        "BADGE-07",
+        "BADGE-08",
+        "BADGE-09",
+        "BADGE-10",
+        "BADGE-11",
+        "BADGE-12",
+        "BADGE-13",
+        "BADGE-14"
+      ]
+    },
+    "verification": {
+      "path": "build.md",
+      "heading_candidates": [
+        "Verification and acceptance",
+        "C. Verification plan"
+      ],
+      "additional_source": "guide.md#testing-approach-and-act-scripts"
+    },
+    "markup": {
+      "path": "guide.md",
+      "heading": "Markup"
+    },
+    "layout": {
+      "path": "guide.md",
+      "heading": "Layout"
+    },
+    "retrieval_pack": {
+      "path": "build.md",
+      "heading_candidates": [
+        "Retrieval pack",
+        "B. Retrieval pack"
+      ]
+    }
+  },
+  "guide_headings": [
+    "Contents",
+    "Introduction",
+    "Markup",
+    "Layout",
+    "Behaviour",
+    "Build this pattern",
+    "Testing Approach and ACT Scripts",
+    "Sources"
+  ],
+  "build_headings": [
+    "Contents",
+    "Standalone build prompt",
+    "Retrieval pack",
+    "Verification and acceptance"
+  ],
+  "source_paths_before_migration": [
+    "Badge.md",
+    "build-patterns/Badge.md"
+  ],
+  "status": "guidance; not execution evidence"
+}

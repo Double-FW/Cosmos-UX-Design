@@ -1,89 +1,66 @@
----
-title: "Disclosure"
-description: "Show or hide supplementary content in place."
----
+# This guidance has moved
 
-# Disclosure
+The authoritative guidance is now at [patterns/disclosure/guide.md](patterns/disclosure/guide.md). The links below preserve existing section bookmarks.
 
-Read optional details in place and return to the same point. Prefer native details with a first summary. Use an enhanced button when the host needs custom behaviour. Keep the panel immediately after the trigger. A named region is optional. Confirm initial openness, meaningful label and whether the panel contains a control.
+<span id="behaviour"></span>
+- [Open this section in its new location](patterns/disclosure/guide.md#behaviour)
 
-## Contents
-
-- [Introduction](#introduction)
-- [Markup](#markup)
-- [Layout](#layout)
-- [Behaviour](#behaviour)
-- [Build this pattern](#build-this-pattern)
-- [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
-- [Sources](#sources)
-
-## Introduction
-
-<span id="disclosure-show-and-hide-content"></span>
-
-Use a disclosure when people can choose whether to read supplementary information in place. Give the control a label that identifies the content it reveals. Keep focus on the control when it opens or closes the panel. For grouped expandable sections, see [Accordion](Accordion.md); for switching among related panels, compare [Tabs](Tabs.md). For focus and announcements when content changes, see [Dynamic Content](Dynamic%20Content.md) and [Keyboard Navigation](Keyboard%20Navigation.md). For cross-cutting guidance on hidden states, focus and accessibility-tree exposure, see [Visually Hidden Content](Visually%20Hidden%20Content.md) and [ARIA and Screen Reader Usability](ARIA%20and%20Screen%20Reader%20Usability.md).
-
-<span id="recommended-markup"></span>
-
-## Markup
-
-### Native HTML
-
-Use native `details` with `summary` as its first child. Give the summary a label that identifies the content it opens and retain a visible state indicator. The browser exposes the open state and lets the control work without JavaScript.
-
-### Custom HTML
-
-Use a native `button type="button"` when the host needs custom behaviour. Associate the button with its panel and synchronise `aria-expanded` with whether the panel is visible. Make the content available until the enhanced control works.
-
-<span id="recommended-layout"></span>
-
-## Layout
-
-<span id="presentation"></span>
-
-Keep the control visible in both states. Provide a visible expanded or collapsed indicator, such as the native marker or an icon whose shape changes with the state. Keep the panel next in source order so users reach the revealed content predictably.
-
-<span id="recommended-behaviour"></span>
-
-## Behaviour
-
-Keep focus on the disclosure control when it opens or closes. After opening, let the next Tab reach the first interactive item in the panel if there is one.
-
-<span id="reference-implementation"></span>
-<span id="implementation"></span>
-
-## Build this pattern
-
-[Build Disclosure](build-patterns/Disclosure.md) using the prompt, retrieval pack and verification plan. [Original examples at the pilot baseline](https://github.com/Double-FW/Cosmos-UX-Design/blob/4925821776bbea3a5d837fac212581442a8c99e6/Disclosure.md#reference-implementation).
-
-## Testing Approach and ACT Scripts
-
-Test the supported variants. Record the method, browser and assistive technology where relevant, and compare the observed result with the expected behaviour.
+<span id="build-this-pattern"></span>
+- [Open this section in its new location](patterns/disclosure/guide.md#build-this-pattern)
 
 <span id="checkpoints-for-the-tester"></span>
+- [Open this section in its new location](patterns/disclosure/guide.md#checkpoints-for-the-tester)
 
-1. Tab to the control and use Enter and Space to open and close it.
-2. Check that the control has a clear name and that its expanded or collapsed state is visible and announced by the screen reader.
-3. Confirm the closed content is hidden visually and from assistive technology. After opening, check that any links or controls in the panel occur next in the keyboard sequence.
-4. Block JavaScript and confirm the native control still works or the custom panel content is available directly. In a separate test, disable CSS and confirm that the control and content remain usable.
+<span id="contents"></span>
+- [Open this section in its new location](patterns/disclosure/guide.md#contents)
 
-### Supplied QA scripts
+<span id="custom-html"></span>
+- [Open this section in its new location](patterns/disclosure/guide.md#custom-html)
 
-- [Disclosure Test Criteria](qa/supplied/disclosure.md).
+<span id="disclosure"></span>
+- [Open this section in its new location](patterns/disclosure/guide.md#disclosure)
 
-Read the [applicability and review notes](qa/Review.md) before using these scripts for release decisions.
+<span id="disclosure-show-and-hide-content"></span>
+- [Open this section in its new location](patterns/disclosure/guide.md#disclosure-show-and-hide-content)
 
-### Related W3C ACT rules
+<span id="implementation"></span>
+- [Open this section in its new location](patterns/disclosure/guide.md#implementation)
 
-Apply these proposed rules where their applicability conditions are met. Use the pattern checks above to verify behaviour and outcomes beyond their scope.
+<span id="introduction"></span>
+- [Open this section in its new location](patterns/disclosure/guide.md#introduction)
 
-- [Summary element has non-empty accessible name (2t702h)](qa/w3c-act/2t702h.md)
-- [Button has non-empty accessible name (97a4e1)](qa/w3c-act/97a4e1.md)
-- [Element with aria-hidden has no content in sequential focus navigation (6cfa84)](qa/w3c-act/6cfa84.md)
+<span id="layout"></span>
+- [Open this section in its new location](patterns/disclosure/guide.md#layout)
 
-## Sources
+<span id="markup"></span>
+- [Open this section in its new location](patterns/disclosure/guide.md#markup)
 
-- [ARIA Authoring Practices Guide: Disclosure pattern](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/)
-- [Summary element has non-empty accessible name (2t702h)](https://www.w3.org/WAI/standards-guidelines/act/rules/2t702h/proposed/)
-- [Button has non-empty accessible name (97a4e1)](https://www.w3.org/WAI/standards-guidelines/act/rules/97a4e1/proposed/)
-- [Element with aria-hidden has no content in sequential focus navigation (6cfa84)](https://www.w3.org/WAI/standards-guidelines/act/rules/6cfa84/proposed/)
+<span id="native-html"></span>
+- [Open this section in its new location](patterns/disclosure/guide.md#native-html)
+
+<span id="presentation"></span>
+- [Open this section in its new location](patterns/disclosure/guide.md#presentation)
+
+<span id="recommended-behaviour"></span>
+- [Open this section in its new location](patterns/disclosure/guide.md#recommended-behaviour)
+
+<span id="recommended-layout"></span>
+- [Open this section in its new location](patterns/disclosure/guide.md#recommended-layout)
+
+<span id="recommended-markup"></span>
+- [Open this section in its new location](patterns/disclosure/guide.md#recommended-markup)
+
+<span id="reference-implementation"></span>
+- [Open this section in its new location](patterns/disclosure/guide.md#reference-implementation)
+
+<span id="related-w3c-act-rules"></span>
+- [Open this section in its new location](patterns/disclosure/guide.md#related-w3c-act-rules)
+
+<span id="sources"></span>
+- [Open this section in its new location](patterns/disclosure/guide.md#sources)
+
+<span id="supplied-qa-scripts"></span>
+- [Open this section in its new location](patterns/disclosure/guide.md#supplied-qa-scripts)
+
+<span id="testing-approach-and-act-scripts"></span>
+- [Open this section in its new location](patterns/disclosure/guide.md#testing-approach-and-act-scripts)

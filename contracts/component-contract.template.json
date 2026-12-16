@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "component_id": null,
+  "variant_id": null,
+  "status": "draft",
+  "task": null,
+  "scope": {
+    "platform": "web",
+    "applies_when": null,
+    "dependencies": null,
+    "supported_environments": null
+  },
+  "sources": null,
+  "elements": null,
+  "initial_state": null,
+  "states": null,
+  "transitions": null,
+  "fallback": {
+    "scripts_unavailable": null,
+    "css_unavailable": null
+  },
+  "checks": null,
+  "review_notes": []
+}

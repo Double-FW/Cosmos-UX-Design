@@ -56,7 +56,7 @@ States: **pass**, **fail**, **not applicable**, **not run**, **blocked**, **cann
 ## Comparison and documentation checks
 
 - Run being compared, revisions and changes to prompts, tools, support matrix or assessor:
-- Complete `build-patterns/` inventory and substantive review coverage, including previously unchanged companions:
+- Complete `patterns/` and `journeys/` build-companion inventory and substantive review coverage, including previously unchanged companions:
 - Gherkin parse, identifier and verification-reference checks; link and cross-guide findings:
 - Local Hugging Face export check, source revision, command and result:
 - Remote workflow and destination status if separately checked, or **not checked**:

@@ -1,0 +1,137 @@
+#!/usr/bin/env python3
+"""Check migrated Cosmos sources and machine retrieval without inventing results."""
+
+import argparse
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from cosmos_packages import get_journey, get_package  # noqa: E402
+from check_links import anchors_from_text  # noqa: E402
+
+BASELINE_TREE = "306f3760dc327e8498d23372528df258692ac029"
+
+
+def source_at(ref, path):
+    return subprocess.check_output(["git", "-C", str(ROOT), "show", f"{ref}:{path}"], stderr=subprocess.PIPE).decode("utf-8")
+
+
+def without_link_targets(text):
+    """Compare source text while allowing Markdown destinations to change."""
+    result = []
+    fenced = False
+    for line in text.splitlines(keepends=True):
+        if re.match(r"^\s*(```|~~~)", line):
+            fenced = not fenced
+        elif not fenced:
+            line = re.sub(r"(\]\()([^\s)]+)(\))", r"\1<target>\3", line)
+        result.append(line)
+    return "".join(result)
+
+
+def scenario_tags(text):
+    in_gherkin = False
+    pending = []
+    result = []
+    for line in text.splitlines():
+        stripped = line.strip()
+        if stripped.startswith("```"):
+            in_gherkin = stripped == "```gherkin" if not in_gherkin else False
+            pending = []
+        elif in_gherkin and stripped.startswith("@"):
+            pending.extend(part[1:] for part in stripped.split() if part.startswith("@"))
+        elif in_gherkin and (stripped.startswith("Scenario:") or stripped.startswith("Scenario Outline:")):
+            result.extend(pending)
+            pending = []
+        elif in_gherkin and stripped.startswith("Feature:"):
+            pending = []
+    return result
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--baseline-ref", required=True)
+    args = parser.parse_args()
+    try:
+        tree = subprocess.check_output(["git", "-C", str(ROOT), "rev-parse", f"{args.baseline_ref}^{{tree}}"], stderr=subprocess.PIPE, text=True).strip()
+    except subprocess.CalledProcessError:
+        print(json.dumps({"status": "blocked", "reason": "Pinned baseline is not available locally."}))
+        return 1
+    if tree != BASELINE_TREE:
+        print(json.dumps({"status": "blocked", "reason": "Baseline tree does not match the approved source revision."}))
+        return 1
+    inventory = json.loads((ROOT / "index/path-map.json").read_text(encoding="utf-8"))
+    mapping = inventory["paths"]
+    errors = []
+    source_scenarios = []
+    for old, new in mapping.items():
+        try:
+            before = source_at(args.baseline_ref, old)
+            after = (ROOT / new).read_text(encoding="utf-8")
+            stub = (ROOT / old).read_text(encoding="utf-8")
+        except (OSError, subprocess.CalledProcessError) as error:
+            errors.append(f"Missing mapped source {old}: {error}")
+            continue
+        for change in inventory.get("intentional_wording_changes", []):
+            if change["path"] == old:
+                if before.count(change["old"]) != 1:
+                    errors.append(f"Intentional change is not uniquely located: {old}")
+                else:
+                    before = before.replace(change["old"], change["new"], 1)
+        if without_link_targets(before) != without_link_targets(after):
+            errors.append(f"Source wording differs: {old}")
+        for anchor in anchors_from_text(before):
+            if anchor not in anchors_from_text(stub):
+                errors.append(f"Missing old bookmark anchor {old}#{anchor}")
+        if scenario_tags(before) != scenario_tags(after):
+            errors.append(f"Scenario tags differ: {old}")
+        if old.startswith("build-patterns/"):
+            source_scenarios.extend(scenario_tags(before))
+    if len(source_scenarios) != len(set(source_scenarios)):
+        errors.append("Duplicate baseline scenario tags")
+    catalogue = json.loads((ROOT / "index/catalogue.json").read_text(encoding="utf-8"))["packages"]
+    package_scenarios = []
+    for entry in catalogue:
+        try:
+            package = get_package(entry["name"])
+            package_scenarios.extend(package["scenario_ids"])
+            for tag in package["scenario_ids"]:
+                if tag not in package["sections"]["verification"]["text"]:
+                    errors.append(f"Scenario missing verification reference: {tag}")
+        except (OSError, ValueError, KeyError) as error:
+            errors.append(f"Package {entry['name']}: {error}")
+    if sorted(source_scenarios) != sorted(package_scenarios):
+        errors.append("Package scenario tags do not match baseline build companions")
+    cases = json.loads((ROOT / "calibration/retrieval-cases.json").read_text(encoding="utf-8"))["cases"]
+    for case in cases:
+        try:
+            if "package" in case:
+                package = get_package(case["package"])
+                actual = set(package["scenario_ids"])
+                if any(not package["sections"].get(key, {}).get("text") for key in case["required_sections"]):
+                    errors.append(f"Missing retrieval section: {case['task']}")
+            else:
+                route = get_journey(case["journey_route"])
+                actual = {tag for doc in route["documents"] for tag in scenario_tags(doc["text"])}
+            missing = set(case["expected_scenarios"]) - actual
+            if missing:
+                errors.append(f"Missing retrieval scenarios for {case['task']}: {sorted(missing)}")
+        except (OSError, ValueError, KeyError) as error:
+            errors.append(f"Retrieval case {case['task']}: {error}")
+    result = {"status": "fail" if errors else "pass", "baseline_ref": args.baseline_ref,
+              "baseline_tree": tree, "mapped_sources": len(mapping), "packages": len(catalogue),
+              "build_scenarios": len(source_scenarios), "retrieval_cases": len(cases),
+              "intentional_wording_changes": inventory.get("intentional_wording_changes", []),
+              "retired_sources": inventory.get("retired", []),
+              "errors": errors, "semantic_equivalence": "not run", "real_agent_build": "not run",
+              "human_and_assistive_technology": "not run"}
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+    return 1 if errors else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
