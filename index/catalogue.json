@@ -1,0 +1,224 @@
+{
+  "packages": [
+    {
+      "name": "Accordion",
+      "kind": "pattern",
+      "manifest": "patterns/accordion/package.json"
+    },
+    {
+      "name": "Authentication",
+      "kind": "journey",
+      "manifest": "journeys/authentication/package.json"
+    },
+    {
+      "name": "Badge",
+      "kind": "pattern",
+      "manifest": "patterns/badge/package.json"
+    },
+    {
+      "name": "Baskets and Checkout",
+      "kind": "journey",
+      "manifest": "journeys/baskets-and-checkout/package.json"
+    },
+    {
+      "name": "Breadcrumbs",
+      "kind": "pattern",
+      "manifest": "patterns/breadcrumbs/package.json"
+    },
+    {
+      "name": "Calendars and Date Pickers",
+      "kind": "pattern",
+      "manifest": "patterns/calendars-and-date-pickers/package.json"
+    },
+    {
+      "name": "Call to Action",
+      "kind": "pattern",
+      "manifest": "patterns/call-to-action/package.json"
+    },
+    {
+      "name": "Cards",
+      "kind": "pattern",
+      "manifest": "patterns/cards/package.json"
+    },
+    {
+      "name": "Carousels and Sliders",
+      "kind": "pattern",
+      "manifest": "patterns/carousels-and-sliders/package.json"
+    },
+    {
+      "name": "Charts, Graphs and Maps",
+      "kind": "pattern",
+      "manifest": "patterns/charts-graphs-and-maps/package.json"
+    },
+    {
+      "name": "Chatbots",
+      "kind": "pattern",
+      "manifest": "patterns/chatbots/package.json"
+    },
+    {
+      "name": "Combobox",
+      "kind": "pattern",
+      "manifest": "patterns/combobox/package.json"
+    },
+    {
+      "name": "Comments",
+      "kind": "pattern",
+      "manifest": "patterns/comments/package.json"
+    },
+    {
+      "name": "Customer Surveys and Feedback",
+      "kind": "pattern",
+      "manifest": "patterns/customer-surveys-and-feedback/package.json"
+    },
+    {
+      "name": "Data Tables",
+      "kind": "pattern",
+      "manifest": "patterns/data-tables/package.json"
+    },
+    {
+      "name": "Disclosure",
+      "kind": "pattern",
+      "manifest": "patterns/disclosure/package.json"
+    },
+    {
+      "name": "Drag and Drop",
+      "kind": "pattern",
+      "manifest": "patterns/drag-and-drop/package.json"
+    },
+    {
+      "name": "Drawer",
+      "kind": "pattern",
+      "manifest": "patterns/drawer/package.json"
+    },
+    {
+      "name": "Expandable Content Previews",
+      "kind": "pattern",
+      "manifest": "patterns/expandable-content-previews/package.json"
+    },
+    {
+      "name": "Filter and Sort",
+      "kind": "pattern",
+      "manifest": "patterns/filter-and-sort/package.json"
+    },
+    {
+      "name": "Form Error Recovery",
+      "kind": "journey",
+      "manifest": "journeys/form-error-recovery/package.json"
+    },
+    {
+      "name": "Global Navigation",
+      "kind": "pattern",
+      "manifest": "patterns/global-navigation/package.json"
+    },
+    {
+      "name": "Information Panels",
+      "kind": "pattern",
+      "manifest": "patterns/information-panels/package.json"
+    },
+    {
+      "name": "Load More",
+      "kind": "pattern",
+      "manifest": "patterns/load-more/package.json"
+    },
+    {
+      "name": "Mega Menu",
+      "kind": "pattern",
+      "manifest": "patterns/mega-menu/package.json"
+    },
+    {
+      "name": "Metadata Strips",
+      "kind": "pattern",
+      "manifest": "patterns/metadata-strips/package.json"
+    },
+    {
+      "name": "Modal Dialogs",
+      "kind": "pattern",
+      "manifest": "patterns/modal-dialogs/package.json"
+    },
+    {
+      "name": "Notifications and Status Messages",
+      "kind": "pattern",
+      "manifest": "patterns/notifications-and-status-messages/package.json"
+    },
+    {
+      "name": "Numbered Pagination",
+      "kind": "pattern",
+      "manifest": "patterns/numbered-pagination/package.json"
+    },
+    {
+      "name": "Progress Indicators",
+      "kind": "pattern",
+      "manifest": "patterns/progress-indicators/package.json"
+    },
+    {
+      "name": "Promotional Cards",
+      "kind": "pattern",
+      "manifest": "patterns/promotional-cards/package.json"
+    },
+    {
+      "name": "Rating Stars",
+      "kind": "pattern",
+      "manifest": "patterns/rating-stars/package.json"
+    },
+    {
+      "name": "Refusal, Cancellation and Exit",
+      "kind": "journey",
+      "manifest": "journeys/refusal-cancellation-and-exit/package.json"
+    },
+    {
+      "name": "Reminders and Saved Actions",
+      "kind": "journey",
+      "manifest": "journeys/reminders-and-saved-actions/package.json"
+    },
+    {
+      "name": "Saving and Resuming a Task",
+      "kind": "journey",
+      "manifest": "journeys/saving-and-resuming-a-task/package.json"
+    },
+    {
+      "name": "Search",
+      "kind": "pattern",
+      "manifest": "patterns/search/package.json"
+    },
+    {
+      "name": "Share Tools",
+      "kind": "pattern",
+      "manifest": "patterns/share-tools/package.json"
+    },
+    {
+      "name": "Showing What Changed Before Confirmation",
+      "kind": "journey",
+      "manifest": "journeys/showing-what-changed-before-confirmation/package.json"
+    },
+    {
+      "name": "Site Menus",
+      "kind": "pattern",
+      "manifest": "patterns/site-menus/package.json"
+    },
+    {
+      "name": "Support, Escalation and Handoffs",
+      "kind": "journey",
+      "manifest": "journeys/support-escalation-and-handoffs/package.json"
+    },
+    {
+      "name": "Switches and Toggle Buttons",
+      "kind": "pattern",
+      "manifest": "patterns/switches-and-toggle-buttons/package.json"
+    },
+    {
+      "name": "Tabs",
+      "kind": "pattern",
+      "manifest": "patterns/tabs/package.json"
+    },
+    {
+      "name": "Tooltips",
+      "kind": "pattern",
+      "manifest": "patterns/tooltips/package.json"
+    },
+    {
+      "name": "Video Controls",
+      "kind": "pattern",
+      "manifest": "patterns/video-controls/package.json"
+    }
+  ]
+}

@@ -1,93 +1,72 @@
----
-title: "Metadata Strips"
-description: "Present supporting content details such as publication time, source, format and duration."
----
+# This guidance has moved
 
-# Metadata Strips
+The authoritative guidance is now at [patterns/metadata-strips/guide.md](patterns/metadata-strips/guide.md). The links below preserve existing section bookmarks.
 
-## Contents
+<span id="behaviour"></span>
+- [Open this section in its new location](patterns/metadata-strips/guide.md#behaviour)
 
-- [Introduction](#introduction)
-- [Markup](#markup)
-- [Layout](#layout)
-- [Behaviour](#behaviour)
-- [Build this pattern](#build-this-pattern)
-- [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
-- [Sources](#sources)
-
-## Introduction
-
-A metadata strip, also called a **content metadata row** or **supporting details**, groups short facts that help people decide whether to open or use an item. For example, a reader might use the publication date to judge whether an article is still relevant, or the duration to decide whether they have time to listen. Use the strip alongside the content it describes, such as a [Promotional Card](Promotional%20Cards.md).
-
-See [Metadata](Page_Metadata.md) for document-level information such as the page title and language. See [Badge](Badge.md) for a short status, category or count that needs to stand out.
-
-<span id="recommended-markup"></span>
-
-## Markup
-
-Use list markup to group related values. Use `time` where a machine-readable value helps and links for metadata that opens a destination.
-
-<span id="recommended-layout"></span>
-
-## Layout
-
-<span id="presentation"></span>
-
-Place the details near the content they describe and use a consistent reading order. Make each value understandable in context. For example, distinguish ‘Published 1 minute ago’ from ‘Duration 1 minute’. Prefer visible words for a label or unit when an abbreviation or icon would be ambiguous.
-
-Use spacing or a decorative border to separate entries. Avoid adding separator characters to the text that a screen reader reads. Let the group wrap at narrow widths and allow a long entry to wrap at high zoom or with enlarged text. Keep each label with its value in reading order.
-
-<span id="recommended-behaviour"></span>
-
-## Behaviour
-
-Most details are static. Where a value links somewhere, give the link wording that identifies its destination. Keep it distinguishable without colour, for example with an underline. If a link opens a new tab, give people advance notice. See [Anchors and Links](Anchors%20and%20Links.md#new-tabs) for new-tab behaviour and [Colour, Contrast and Meaning](Colour%2C%20Contrast%20and%20Meaning.md) for visual cues.
-
-<span id="reference-implementation"></span>
-
-## Build this pattern
-
-[Build Metadata Strips from the prompt and acceptance scenarios](build-patterns/Metadata%20Strips.md).
-
-
-<span id="implementation"></span>
-
-Use an unordered list for a set of short details. Use a description list for explicit term–value pairs, with a `dt` for the label and a `dd` for its value. Use `time` with a machine-readable `datetime` where useful. When showing a relative publication time, make the actual date available if people need it to assess the content.
-
-### Markup example
-
-This fragment shows three details for a recording. The date and destination are illustrative. Replace them with the content’s actual publication date and category URL. The example needs no script or stylesheet.
-
-[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Metadata%20Strips.md#L52-L61)
-
-### Compact variants
-
-Use a decorative clock icon only when the accompanying words convey the same information. Follow [Icons](Icons.md) for keeping a decorative SVG out of the accessibility tree and tab order. If a compact design needs a visibly abbreviated value, first check how it is read. Where it needs a separate text equivalent, hide the visual duplicate from assistive technology and use [visually hidden text](Anchors%20and%20Links.md#link-content) for the full wording. Keep links and other focusable elements out of the hidden subtree.
-
-If CSS removes list markers, verify that list semantics are still exposed in the supported browsers. Use wrapping and spacing to keep groups readable without relying on a border or a single line of text.
-
-## Testing Approach and ACT Scripts
-
-Test the supported variants. Record the method, browser and assistive technology where relevant, and compare the observed result with the expected behaviour.
+<span id="build-this-pattern"></span>
+- [Open this section in its new location](patterns/metadata-strips/guide.md#build-this-pattern)
 
 <span id="checkpoints-for-the-tester"></span>
+- [Open this section in its new location](patterns/metadata-strips/guide.md#checkpoints-for-the-tester)
 
-| Method and action | Expected result |
-| --- | --- |
-| <span id="metadata-strips-01"></span> Read the strip in context with a screen reader. Compare the publication time and duration with the visible values. | Each detail is heard once with its meaning and units. Decorative icons and separators add no extra speech. |
-| <span id="metadata-strips-02"></span> Navigate by lists or read the term–value pairs in order. Repeat with any list markers suppressed. | The list relationship or term–value order is clear. Each value can be matched to its label and the item it describes. |
-| <span id="metadata-strips-03"></span> Tab to any linked values. Inspect focus and link styling. Activate any link that opens a new tab. | Links are distinguishable without colour and their names identify their destinations. Any new-tab behaviour is indicated in advance. |
-| <span id="metadata-strips-04"></span> Increase text size, then narrow the viewport in a separate run. Check a long value and repeat with forced colours. | Entries can wrap without clipping or overlap, and the details, links and focus remain clear. |
+<span id="compact-variants"></span>
+- [Open this section in its new location](patterns/metadata-strips/guide.md#compact-variants)
 
-### Related W3C ACT rules
+<span id="contents"></span>
+- [Open this section in its new location](patterns/metadata-strips/guide.md#contents)
 
-Apply these proposed rules where their applicability conditions are met. Use the pattern checks above to verify behaviour and outcomes beyond their scope.
+<span id="implementation"></span>
+- [Open this section in its new location](patterns/metadata-strips/guide.md#implementation)
 
-- [Link has non-empty accessible name (c487ae)](qa/w3c-act/c487ae.md)
+<span id="introduction"></span>
+- [Open this section in its new location](patterns/metadata-strips/guide.md#introduction)
 
-## Sources
+<span id="layout"></span>
+- [Open this section in its new location](patterns/metadata-strips/guide.md#layout)
 
-- [Don't make every `<svg>` focusable](https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/8090208/)
-- [Accessibility chops: `hidden` and `aria-hidden`](https://developer.paciellogroup.com/blog/2012/05/html5-accessibility-chops-hidden-and-aria-hidden/)
-- [Understanding Success Criterion 1.4.1: Use of Color](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color)
-- [Link has non-empty accessible name (c487ae)](https://www.w3.org/WAI/standards-guidelines/act/rules/c487ae/proposed/)
+<span id="markup"></span>
+- [Open this section in its new location](patterns/metadata-strips/guide.md#markup)
+
+<span id="markup-example"></span>
+- [Open this section in its new location](patterns/metadata-strips/guide.md#markup-example)
+
+<span id="metadata-strips"></span>
+- [Open this section in its new location](patterns/metadata-strips/guide.md#metadata-strips)
+
+<span id="metadata-strips-01"></span>
+- [Open this section in its new location](patterns/metadata-strips/guide.md#metadata-strips-01)
+
+<span id="metadata-strips-02"></span>
+- [Open this section in its new location](patterns/metadata-strips/guide.md#metadata-strips-02)
+
+<span id="metadata-strips-03"></span>
+- [Open this section in its new location](patterns/metadata-strips/guide.md#metadata-strips-03)
+
+<span id="metadata-strips-04"></span>
+- [Open this section in its new location](patterns/metadata-strips/guide.md#metadata-strips-04)
+
+<span id="presentation"></span>
+- [Open this section in its new location](patterns/metadata-strips/guide.md#presentation)
+
+<span id="recommended-behaviour"></span>
+- [Open this section in its new location](patterns/metadata-strips/guide.md#recommended-behaviour)
+
+<span id="recommended-layout"></span>
+- [Open this section in its new location](patterns/metadata-strips/guide.md#recommended-layout)
+
+<span id="recommended-markup"></span>
+- [Open this section in its new location](patterns/metadata-strips/guide.md#recommended-markup)
+
+<span id="reference-implementation"></span>
+- [Open this section in its new location](patterns/metadata-strips/guide.md#reference-implementation)
+
+<span id="related-w3c-act-rules"></span>
+- [Open this section in its new location](patterns/metadata-strips/guide.md#related-w3c-act-rules)
+
+<span id="sources"></span>
+- [Open this section in its new location](patterns/metadata-strips/guide.md#sources)
+
+<span id="testing-approach-and-act-scripts"></span>
+- [Open this section in its new location](patterns/metadata-strips/guide.md#testing-approach-and-act-scripts)

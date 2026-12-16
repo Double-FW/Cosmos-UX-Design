@@ -1,0 +1,102 @@
+{
+  "name": "Video Controls",
+  "kind": "pattern",
+  "authority": "The guide and build companion in this package are authoritative together.",
+  "sections": {
+    "purpose": {
+      "path": "guide.md",
+      "heading": "Introduction"
+    },
+    "behaviour": {
+      "path": "guide.md",
+      "heading": "Behaviour"
+    },
+    "implementation": {
+      "path": "guide.md",
+      "heading": "Build this pattern"
+    },
+    "build_prompt": {
+      "path": "build.md",
+      "heading_candidates": [
+        "Standalone build prompt",
+        "A. Standalone build prompt"
+      ]
+    },
+    "scenarios": {
+      "path": "build.md",
+      "format": "gherkin",
+      "ids": [
+        "VIDEO-CONTROLS-01",
+        "VIDEO-CONTROLS-02",
+        "VIDEO-CONTROLS-03",
+        "VIDEO-CONTROLS-04",
+        "VIDEO-CONTROLS-05",
+        "VIDEO-CONTROLS-06",
+        "VIDEO-CONTROLS-07",
+        "VIDEO-CONTROLS-08",
+        "VIDEO-CONTROLS-09",
+        "VIDEO-CONTROLS-10",
+        "VIDEO-CONTROLS-11",
+        "VIDEO-CONTROLS-12",
+        "VIDEO-CONTROLS-13",
+        "VIDEO-CONTROLS-14",
+        "VIDEO-CONTROLS-15",
+        "VIDEO-CONTROLS-24",
+        "VIDEO-CONTROLS-25",
+        "VIDEO-CONTROLS-26",
+        "VIDEO-CONTROLS-16",
+        "VIDEO-CONTROLS-17",
+        "VIDEO-CONTROLS-18",
+        "VIDEO-CONTROLS-19",
+        "VIDEO-CONTROLS-20",
+        "VIDEO-CONTROLS-21",
+        "VIDEO-CONTROLS-22",
+        "VIDEO-CONTROLS-23"
+      ]
+    },
+    "verification": {
+      "path": "build.md",
+      "heading_candidates": [
+        "Verification and acceptance",
+        "C. Verification plan"
+      ],
+      "additional_source": "guide.md#testing-approach-and-act-scripts"
+    },
+    "markup": {
+      "path": "guide.md",
+      "heading": "Markup"
+    },
+    "layout": {
+      "path": "guide.md",
+      "heading": "Layout"
+    },
+    "retrieval_pack": {
+      "path": "build.md",
+      "heading_candidates": [
+        "Retrieval pack",
+        "B. Retrieval pack"
+      ]
+    }
+  },
+  "guide_headings": [
+    "Contents",
+    "Introduction",
+    "Markup",
+    "Layout",
+    "Behaviour",
+    "Build this pattern",
+    "Testing Approach and ACT Scripts",
+    "Sources"
+  ],
+  "build_headings": [
+    "Contents",
+    "Standalone build prompt",
+    "Retrieval pack",
+    "Verification and acceptance"
+  ],
+  "source_paths_before_migration": [
+    "Video Controls.md",
+    "build-patterns/Video Controls.md"
+  ],
+  "status": "guidance; not execution evidence"
+}

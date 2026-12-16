@@ -1,0 +1,88 @@
+{
+  "name": "Modal Dialogs",
+  "kind": "pattern",
+  "authority": "The guide and build companion in this package are authoritative together.",
+  "sections": {
+    "purpose": {
+      "path": "guide.md",
+      "heading": "Introduction"
+    },
+    "behaviour": {
+      "path": "guide.md",
+      "heading": "Behaviour"
+    },
+    "implementation": {
+      "path": "guide.md",
+      "heading": "Build this pattern"
+    },
+    "build_prompt": {
+      "path": "build.md",
+      "heading_candidates": [
+        "Standalone build prompt",
+        "A. Standalone build prompt"
+      ]
+    },
+    "scenarios": {
+      "path": "build.md",
+      "format": "gherkin",
+      "ids": [
+        "MODAL-DIALOGS-01",
+        "MODAL-DIALOGS-02",
+        "MODAL-DIALOGS-03",
+        "MODAL-DIALOGS-04",
+        "MODAL-DIALOGS-05",
+        "MODAL-DIALOGS-06",
+        "MODAL-DIALOGS-07",
+        "MODAL-DIALOGS-08",
+        "MODAL-DIALOGS-09",
+        "MODAL-DIALOGS-10",
+        "MODAL-DIALOGS-11"
+      ]
+    },
+    "verification": {
+      "path": "build.md",
+      "heading_candidates": [
+        "Verification and acceptance",
+        "C. Verification plan"
+      ],
+      "additional_source": "guide.md#testing-approach-and-act-scripts"
+    },
+    "markup": {
+      "path": "guide.md",
+      "heading": "Markup"
+    },
+    "layout": {
+      "path": "guide.md",
+      "heading": "Layout"
+    },
+    "retrieval_pack": {
+      "path": "build.md",
+      "heading_candidates": [
+        "Retrieval pack",
+        "B. Retrieval pack"
+      ]
+    }
+  },
+  "guide_headings": [
+    "Contents",
+    "Introduction",
+    "Markup",
+    "Layout",
+    "Behaviour",
+    "Build this pattern",
+    "Testing Approach and ACT Scripts",
+    "Interrupting a task",
+    "Sources"
+  ],
+  "build_headings": [
+    "Contents",
+    "Standalone build prompt",
+    "Retrieval pack",
+    "Verification and acceptance"
+  ],
+  "source_paths_before_migration": [
+    "Modal Dialogs.md",
+    "build-patterns/Modal Dialogs.md"
+  ],
+  "status": "guidance; not execution evidence"
+}

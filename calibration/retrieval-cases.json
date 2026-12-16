@@ -1,0 +1,55 @@
+{
+  "description": "Deterministic routing and coverage checks. These are not user tests or proof of an accessible implementation.",
+  "baseline_revision": "793c086e438804931e0a379816cbf7cacbf30aa0",
+  "cases": [
+    {
+      "task": "Find an accordion, open a panel and reach a link within it.",
+      "package": "Accordion",
+      "expected_scenarios": [
+        "ACCORDION-02",
+        "ACCORDION-05",
+        "ACCORDION-16"
+      ],
+      "required_sections": [
+        "purpose",
+        "behaviour",
+        "implementation",
+        "build_prompt",
+        "scenarios",
+        "verification",
+        "markup",
+        "layout",
+        "retrieval_pack"
+      ]
+    },
+    {
+      "task": "Enter a search query, select a linked suggestion and submit a query.",
+      "package": "Search",
+      "expected_scenarios": [
+        "SEARCH-03",
+        "SEARCH-04",
+        "SEARCH-07"
+      ],
+      "required_sections": [
+        "purpose",
+        "behaviour",
+        "implementation",
+        "build_prompt",
+        "scenarios",
+        "verification",
+        "markup",
+        "layout",
+        "retrieval_pack"
+      ]
+    },
+    {
+      "task": "Recover an interrupted checkout after a lost payment response.",
+      "journey_route": "interrupted-checkout",
+      "expected_scenarios": [
+        "CHECKOUT-INT-01",
+        "CHECKOUT-INT-02",
+        "CHECKOUT-INT-05"
+      ]
+    }
+  ]
+}

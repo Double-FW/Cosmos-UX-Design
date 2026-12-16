@@ -1,0 +1,100 @@
+{
+  "name": "Accordion",
+  "kind": "pattern",
+  "authority": "The guide and build companion in this package are authoritative together.",
+  "sections": {
+    "purpose": {
+      "path": "guide.md",
+      "heading": "Introduction"
+    },
+    "behaviour": {
+      "path": "guide.md",
+      "heading": "Behaviour"
+    },
+    "implementation": {
+      "path": "guide.md",
+      "heading": "Build this pattern"
+    },
+    "build_prompt": {
+      "path": "build.md",
+      "heading_candidates": [
+        "Standalone build prompt",
+        "A. Standalone build prompt"
+      ]
+    },
+    "scenarios": {
+      "path": "build.md",
+      "format": "gherkin",
+      "ids": [
+        "ACCORDION-01",
+        "ACCORDION-02",
+        "ACCORDION-03",
+        "ACCORDION-04",
+        "ACCORDION-05",
+        "ACCORDION-06",
+        "ACCORDION-07",
+        "ACCORDION-08",
+        "ACCORDION-09",
+        "ACCORDION-10",
+        "ACCORDION-11",
+        "ACCORDION-12",
+        "ACCORDION-13",
+        "ACCORDION-14",
+        "ACCORDION-15",
+        "ACCORDION-16",
+        "ACCORDION-17",
+        "ACCORDION-18",
+        "ACCORDION-19",
+        "ACCORDION-20",
+        "ACCORDION-21",
+        "ACCORDION-22",
+        "ACCORDION-23",
+        "ACCORDION-24"
+      ]
+    },
+    "verification": {
+      "path": "build.md",
+      "heading_candidates": [
+        "Verification and acceptance",
+        "C. Verification plan"
+      ],
+      "additional_source": "guide.md#testing-approach-and-act-scripts"
+    },
+    "markup": {
+      "path": "guide.md",
+      "heading": "Markup"
+    },
+    "layout": {
+      "path": "guide.md",
+      "heading": "Layout"
+    },
+    "retrieval_pack": {
+      "path": "build.md",
+      "heading_candidates": [
+        "Retrieval pack",
+        "B. Retrieval pack"
+      ]
+    }
+  },
+  "guide_headings": [
+    "Contents",
+    "Introduction",
+    "Markup",
+    "Layout",
+    "Behaviour",
+    "Build this pattern",
+    "Testing Approach and ACT Scripts",
+    "Sources"
+  ],
+  "build_headings": [
+    "Contents",
+    "Standalone build prompt",
+    "Retrieval pack",
+    "Verification and acceptance"
+  ],
+  "source_paths_before_migration": [
+    "Accordion.md",
+    "build-patterns/Accordion.md"
+  ],
+  "status": "guidance; not execution evidence"
+}

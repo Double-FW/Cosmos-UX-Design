@@ -1,106 +1,75 @@
----
-title: "Chatbots"
-description: "Help people start, read and control a text conversation and reach another support route."
----
+# This guidance has moved
 
-# Chatbots
+The authoritative guidance is now at [patterns/chatbots/guide.md](patterns/chatbots/guide.md). The links below preserve existing section bookmarks.
 
-## Contents
+<span id="behaviour"></span>
+- [Open this section in its new location](patterns/chatbots/guide.md#behaviour)
 
-- [Introduction](#introduction)
-- [Markup](#markup)
-- [Layout](#layout)
-- [Behaviour](#behaviour)
-- [Build this pattern](#build-this-pattern)
-- [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
-- [Sources](#sources)
+<span id="build-this-pattern"></span>
+- [Open this section in its new location](patterns/chatbots/guide.md#build-this-pattern)
 
-## Introduction
+<span id="chatbots"></span>
+- [Open this section in its new location](patterns/chatbots/guide.md#chatbots)
 
-Use a chatbot to help people complete a defined task or find support. Tell people they are using an automated service, what it can help with and how to get help another way. Keep the alternative available before and during chat. Someone who cannot use the conversation, or whose question is outside its scope, still needs a route to complete the task. See [Support, Escalation and Handoffs](Support%2C%20Escalation%20and%20Handoffs.md).
+<span id="chatbots-01"></span>
+- [Open this section in its new location](patterns/chatbots/guide.md#chatbots-01)
 
-<span id="recommended-markup"></span>
+<span id="chatbots-02"></span>
+- [Open this section in its new location](patterns/chatbots/guide.md#chatbots-02)
 
-## Markup
+<span id="chatbots-03"></span>
+- [Open this section in its new location](patterns/chatbots/guide.md#chatbots-03)
 
-- Use a native button to reveal a chat panel, with its expanded state and relationship to the panel exposed. Use a link to open a separate chat page. Give the panel a visible heading. Follow [Disclosure](Disclosure.md#custom-html) for an in-page non-modal panel or [Modal Dialogs](Modal%20Dialogs.md) if opening chat makes the page inactive.
-- Present messages in chronological source order under a conversation heading. Identify the sender in text and distinguish messages from status updates. Keep links and controls in replies operable through native semantics, with names that identify their purpose.
-- Give the message field a persistent visible label. Use a textarea and an explicit Send button. Let Enter insert a new line in the textarea. Keep optional shortcuts discoverable and compatible with text composition and assistive technology. See [Forms](Forms.md).
-- Choose one announcement route for each event. A named `role="log"` can announce newly appended messages in a short sequential chat. For long or streamed replies, consider an ordinary transcript with a separate polite status and a way to reach the latest reply. Follow [Notifications and Status Messages](Notifications%20and%20Status%20Messages.md#persistent-inline-feedback).
+<span id="chatbots-04"></span>
+- [Open this section in its new location](patterns/chatbots/guide.md#chatbots-04)
 
-<span id="recommended-layout"></span>
+<span id="chatbots-05"></span>
+- [Open this section in its new location](patterns/chatbots/guide.md#chatbots-05)
 
-## Layout
+<span id="chatbots-06"></span>
+- [Open this section in its new location](patterns/chatbots/guide.md#chatbots-06)
 
-Keep the conversation, composer, close control and alternative support route easy to find. Put a link to the latest reply near the composer when navigating the history would take time. Provide a route back to the composer when the transcript is long. Keep keyboard and visual order predictable.
+<span id="contents"></span>
+- [Open this section in its new location](patterns/chatbots/guide.md#contents)
 
-At narrow widths and high zoom, use an in-flow layout or a dedicated page if a floating panel would cover focused controls or essential content. Check sticky composers, the on-screen keyboard, visible focus, wrapping of long links and forced colours. If a transcript scrolls separately, keep its beginning and end reachable with the keyboard. See [Layout](Layout.md#visual-order-versus-tab-order) and [Focus](Focus.md#focus-indication).
+<span id="introduction"></span>
+- [Open this section in its new location](patterns/chatbots/guide.md#introduction)
+
+<span id="layout"></span>
+- [Open this section in its new location](patterns/chatbots/guide.md#layout)
+
+<span id="markup"></span>
+- [Open this section in its new location](patterns/chatbots/guide.md#markup)
+
+<span id="open-read-and-close"></span>
+- [Open this section in its new location](patterns/chatbots/guide.md#open-read-and-close)
+
+<span id="provide-another-route-and-protect-the-task"></span>
+- [Open this section in its new location](patterns/chatbots/guide.md#provide-another-route-and-protect-the-task)
 
 <span id="recommended-behaviour"></span>
+- [Open this section in its new location](patterns/chatbots/guide.md#recommended-behaviour)
 
-## Behaviour
+<span id="recommended-layout"></span>
+- [Open this section in its new location](patterns/chatbots/guide.md#recommended-layout)
 
-### Open, read and close
-
-Open chat on request. For an in-flow disclosure, focus can stay on the opener and proceed into the panel. If a floating panel deliberately moves focus on entry, choose and test a meaningful target. Keep the rest of the page operable in a non-modal design. When closing hides the focused element, return focus to the opener or a useful replacement. Check what happens to drafts and history on close, reopen and expiry, and explain any loss before people rely on the feature.
-
-### Send, wait and recover
-
-Keep focus and reading position stable when a reply arrives. Show when a response is being prepared, ready or interrupted. For streaming, avoid announcing every token. Decide whether to announce complete messages, meaningful chunks or a short completion notice. Test the choice with supported screen readers while someone is reading history or typing. Give people control over when to move to the latest reply.
-
-If a response can be interrupted, offer ‘Stop generating’. Where you retain partial output, identify it and make retry behaviour clear. If sending fails, retain the unsent message where possible and offer retry without repeating accepted messages. Avoid unnecessary time limits and make any expiry, available extension and recovery route clear.
-
-### Provide another route and protect the task
-
-Give concise replies and make next actions explicit. Identify whether a person will take over, when support is available and what information will be shared. Ask before transferring conversation details where handoff needs permission. Keep the alternative usable if chat fails or scripts are blocked. Use [Support, Escalation and Handoffs](Support%2C%20Escalation%20and%20Handoffs.md#carry-the-task-across-a-handoff) for the support journey. If the chatbot can perform consequential actions, show the details for review and obtain confirmation before acting.
+<span id="recommended-markup"></span>
+- [Open this section in its new location](patterns/chatbots/guide.md#recommended-markup)
 
 <span id="reference-implementation"></span>
+- [Open this section in its new location](patterns/chatbots/guide.md#reference-implementation)
 
-## Build this pattern
+<span id="related-w3c-act-rules"></span>
+- [Open this section in its new location](patterns/chatbots/guide.md#related-w3c-act-rules)
 
-[Build Chatbots from the prompt and acceptance scenarios](build-patterns/Chatbots.md).
+<span id="send-wait-and-recover"></span>
+- [Open this section in its new location](patterns/chatbots/guide.md#send-wait-and-recover)
 
+<span id="sources"></span>
+- [Open this section in its new location](patterns/chatbots/guide.md#sources)
 
-This standalone fixture demonstrates an in-flow panel, labelled composer, controlled announcement, stop action and latest-reply link. Copy it into an HTML file to try it. It generates a fixed local reply and keeps messages and drafts in memory until reload. The support link points to a local example section. Replace that section with working support for a real service. Use the production checks below for transport failures, streaming and handoff.
-
-[View the original code for this example](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Chatbots.md#L55-L180)
-
-The example announces status through a single region and leaves the transcript available through normal navigation. Render plain message text as text. If your product supports formatted replies, audit its renderer and let people use headings, lists, links and controls with the same semantics as on the rest of the site.
-
-## Testing Approach and ACT Scripts
-
-Test the supported variants. Record the method, browser and assistive technology where relevant, and compare the observed result with the expected behaviour.
+<span id="testing-approach-and-act-scripts"></span>
+- [Open this section in its new location](patterns/chatbots/guide.md#testing-approach-and-act-scripts)
 
 <span id="testing-notes"></span>
-
-Run these checks on the integrated host page. Record the supported browser, device, assistive technology and observed result. Use fictitious conversations and controlled responses to exercise delays and failures. Inspect names, relationships, hidden states, focus and retry behaviour with automated checks where possible. Observe actual announcements and usability manually.
-
-| Starting state and action | Expected result |
-| --- | --- |
-| <span id="chatbots-01"></span> Start with chat closed. Use Tab and a supported screen reader to find, open, navigate and close chat. In a separate run, block scripts. | The launcher identifies chat and exposes its state. Focus is usable after closing. Hidden controls are skipped and the alternative support route is available. |
-| <span id="chatbots-02"></span> Type multiple lines and send using the named button. Test any optional keyboard shortcut with input-method composition. | Enter allows a line break in the textarea and the message is sent only through the intended action. The composer has a clear name and remains usable. |
-| <span id="chatbots-03"></span> Send a message, begin a new draft or read earlier messages, then let the reply arrive. Repeat with streamed responses and rapid updates where offered. | The draft and reading location remain usable. Feedback identifies progress and completion without repeating the transcript or individual tokens. The latest reply and older messages can be reached on demand. |
-| <span id="chatbots-04"></span> Stop a pending response, retry after a failed request, and close and reopen with a draft. | Stop prevents further output for the cancelled response. Partial output is identified if retained. A retry does not duplicate an accepted message, and any draft loss is explained. |
-| <span id="chatbots-05"></span> Increase text size, then separately test a narrow viewport, forced colours and the touch keyboard. If the host uses a modal, test focus containment and return. | Chat and its support route stay operable. The composer and chat panel do not hide focused controls. The modal variant follows the [Modal Dialogs](Modal%20Dialogs.md) checks. |
-| <span id="chatbots-06"></span> Ask a question outside the tool’s scope and follow the human support or alternative route. If handoff is offered, try accepting and declining the transfer. | The service explains the route and any wait or data transfer. People can continue safely in either case. |
-
-Use the [Accessible Chatbot Testing Brief](https://github.com/Double-FW/Accessible-Chatbots/blob/c6da49d3bb35d51393898a5c117aa89cc5d6ed63/Accessible_Chatbot_Testing_Brief.md) for a fuller test matrix, including long histories, embeds, reauthentication, attachments and voice if supplied.
-
-### Related W3C ACT rules
-
-Apply these proposed rules where their applicability conditions are met. Use the pattern checks above to verify behaviour and outcomes beyond their scope.
-
-- [Button has non-empty accessible name (97a4e1)](qa/w3c-act/97a4e1.md)
-- [Form field has non-empty accessible name (e086e5)](qa/w3c-act/e086e5.md)
-- [Scrollable content can be reached with sequential focus navigation (0ssw9k)](qa/w3c-act/0ssw9k.md)
-
-## Sources
-
-- [Double-FW Inclusive Chatbot Interface Reference](https://github.com/Double-FW/Accessible-Chatbots/blob/c6da49d3bb35d51393898a5c117aa89cc5d6ed63/Inclusive_Chatbot_Interface_Reference.md) and [Accessible Chatbot Testing Brief](https://github.com/Double-FW/Accessible-Chatbots/blob/c6da49d3bb35d51393898a5c117aa89cc5d6ed63/Accessible_Chatbot_Testing_Brief.md)
-- [W3C technique ARIA23: Sequential information updates](https://www.w3.org/WAI/WCAG22/Techniques/aria/ARIA23)
-- [W3C Understanding Status Messages](https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html)
-- [W3C ARIA Authoring Practices Guide: Modal Dialog](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/)
-- [GOV.UK Service Manual: Using chatbots and webchat tools](https://www.gov.uk/guidance/using-chatbots-and-webchat-tools)
-- [Button has non-empty accessible name (97a4e1)](https://www.w3.org/WAI/standards-guidelines/act/rules/97a4e1/proposed/)
-- [Form field has non-empty accessible name (e086e5)](https://www.w3.org/WAI/standards-guidelines/act/rules/e086e5/proposed/)
-- [Scrollable content can be reached with sequential focus navigation (0ssw9k)](https://www.w3.org/WAI/standards-guidelines/act/rules/0ssw9k/proposed/)
+- [Open this section in its new location](patterns/chatbots/guide.md#testing-notes)
