@@ -1,0 +1,1063 @@
+{
+  "plan": {
+    "plan_id": "BTN-QA-01",
+    "pattern": "pat-button",
+    "guide_ref": "https://chatgpt.com/library?file_id=libfile_183508d672fc8191b8c78fd4d7b7616d&account_id=personal",
+    "variants": [
+      "text_submit",
+      "ordinary_action",
+      "text_with_icon",
+      "icon_only",
+      "primary_secondary",
+      "compact_full_width_floating",
+      "native_disabled",
+      "temporary_pending",
+      "failure_retry",
+      "consequential"
+    ],
+    "host": "Vanilla HTML/CSS/JavaScript browser fixture; host/browser version unconfirmed",
+    "target_build": null,
+    "assumptions": [
+      "Fixture demonstrates text submit, pending and failure/retry only.",
+      "BTN-06 is a proposed scenario for genuine native unavailability.",
+      "Planning only."
+    ],
+    "missing_inputs": [
+      "Target build and representative host variants",
+      "Browser, operating system, device, assistive technology and test tool versions",
+      "Organisation design, branding and framework context if applicable",
+      "Live user journey, approved telemetry and survey, baseline and candidate builds and decision owner"
+    ]
+  },
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Supplied Button review draft",
+      "exact_location": "https://chatgpt.com/library?file_id=libfile_183508d672fc8191b8c78fd4d7b7616d&account_id=personal",
+      "version": null,
+      "origin": "supplied",
+      "status": "review draft",
+      "referring_source_id": null
+    },
+    {
+      "source_id": "S02",
+      "title": "Double-FW Canonical Test Library",
+      "exact_location": "https://github.com/Double-FW/QA_Accessibility_Testing/blob/main/Canonical%20Test%20Library.md",
+      "version": "1.1",
+      "origin": "trusted",
+      "status": "canonical outcomes",
+      "referring_source_id": null
+    },
+    {
+      "source_id": "S03",
+      "title": "Double-FW Canonical WCAG relationship register",
+      "exact_location": "https://github.com/Double-FW/QA_Accessibility_Testing/blob/main/Canonical_WCAG_AA_Relationship_Register.md",
+      "version": "1.1",
+      "origin": "trusted",
+      "status": "canonical mappings",
+      "referring_source_id": null
+    },
+    {
+      "source_id": "S04",
+      "title": "BBC GEL Buttons and CTAs",
+      "exact_location": "https://bbc.github.io/gel/components/buttons-and-ctas/",
+      "version": "0.1.0",
+      "origin": "trusted",
+      "status": "published design example",
+      "referring_source_id": null
+    },
+    {
+      "source_id": "S05",
+      "title": "A11y Quest Call to Action Test Criteria",
+      "exact_location": "https://a11yquest.com/pro/tests/call-to-action/",
+      "version": null,
+      "origin": "supplementary",
+      "status": "publisher tests for link-based CTA",
+      "referring_source_id": null
+    },
+    {
+      "source_id": "S06",
+      "title": "W3C ACT Button has non-empty accessible name",
+      "exact_location": "https://www.w3.org/WAI/standards-guidelines/act/rules/97a4e1/",
+      "version": null,
+      "origin": "linked",
+      "status": "published atomic rule",
+      "referring_source_id": "S01"
+    },
+    {
+      "source_id": "S07",
+      "title": "axe button-name metadata",
+      "exact_location": "https://github.com/dequelabs/axe-core/blob/v4.10.3/lib/rules/button-name.json",
+      "version": "4.10.3",
+      "origin": "linked",
+      "status": "rule metadata",
+      "referring_source_id": "S01"
+    },
+    {
+      "source_id": "S08",
+      "title": "axe target-size metadata",
+      "exact_location": "https://github.com/dequelabs/axe-core/blob/v4.10.3/lib/rules/target-size.json",
+      "version": "4.10.3",
+      "origin": "supplementary",
+      "status": "disabled by default at this version",
+      "referring_source_id": null
+    },
+    {
+      "source_id": "S09",
+      "title": "axe color-contrast metadata",
+      "exact_location": "https://github.com/dequelabs/axe-core/blob/v4.10.3/lib/rules/color-contrast.json",
+      "version": "4.10.3",
+      "origin": "supplementary",
+      "status": "rule metadata",
+      "referring_source_id": null
+    },
+    {
+      "source_id": "S10",
+      "title": "WAI APG Button Pattern",
+      "exact_location": "https://www.w3.org/WAI/ARIA/apg/patterns/button/",
+      "version": null,
+      "origin": "linked",
+      "status": "informative interaction guidance",
+      "referring_source_id": "S01"
+    },
+    {
+      "source_id": "S11",
+      "title": "WCAG 2.2 Understanding Target Size (Minimum)",
+      "exact_location": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html",
+      "version": "WCAG 2.2",
+      "origin": "linked",
+      "status": "informative interpretation",
+      "referring_source_id": "S01"
+    },
+    {
+      "source_id": "S12",
+      "title": "NVDA User Guide",
+      "exact_location": "https://download.nvaccess.org/documentation/userGuide.html",
+      "version": "2026.3.1",
+      "origin": "supplementary",
+      "status": "vendor documentation",
+      "referring_source_id": null
+    },
+    {
+      "source_id": "S13",
+      "title": "Double-FW Persona-led reporting",
+      "exact_location": "https://github.com/Double-FW/QA_Accessibility_Testing/blob/main/Persona_Led_Reporting/README.md",
+      "version": "1.0",
+      "origin": "trusted",
+      "status": "practitioner guidance",
+      "referring_source_id": null
+    },
+    {
+      "source_id": "S14",
+      "title": "Accessible Thinking research kit",
+      "exact_location": "https://accessiblethinking.com/research/",
+      "version": null,
+      "origin": "supplied",
+      "status": "unavailable for verification",
+      "referring_source_id": null
+    },
+    {
+      "source_id": "S15",
+      "title": "EAA Annex I Section VII",
+      "exact_location": "https://www.legislation.gov.uk/eudr/2019/882/annex/I/section/VII/adopted",
+      "version": null,
+      "origin": "linked",
+      "status": "functional criteria inform optional segmentation",
+      "referring_source_id": "S13"
+    },
+    {
+      "source_id": "S16",
+      "title": "Project source policy",
+      "exact_location": "https://chatgpt.com/library?file_id=libfile_b28929a360d081918a3aa40b30bdf5cb&account_id=personal",
+      "version": "0.1",
+      "origin": "supplied",
+      "status": "review draft",
+      "referring_source_id": null
+    },
+    {
+      "source_id": "S17",
+      "title": "Project writing style",
+      "exact_location": "https://chatgpt.com/library?file_id=libfile_51d862f62b20819197fe89bb1d07a737&account_id=personal",
+      "version": "0.2",
+      "origin": "supplied",
+      "status": "review draft",
+      "referring_source_id": null
+    },
+    {
+      "source_id": "S18",
+      "title": "BBC GEL test documents",
+      "exact_location": "https://github.com/bbc/gel-test-docs/tree/master/act",
+      "version": null,
+      "origin": "linked",
+      "status": "work in progress; no Button-specific path discovered in repo tree",
+      "referring_source_id": "S04"
+    },
+    {
+      "source_id": "S19",
+      "title": "Double-FW deceptive patterns evaluation brief",
+      "exact_location": "https://github.com/Double-FW/Deceptive_Patterns_and-Inclusive_Experience_Evaluation/blob/main/Deceptive_Patterns_Repository_Development_Prompt.md",
+      "version": "1.0.0",
+      "origin": "linked",
+      "status": "project review framing",
+      "referring_source_id": "S01"
+    }
+  ],
+  "checks": [
+    {
+      "check_id": "BTN-Q01",
+      "scenario_ids": [
+        "BTN-01"
+      ],
+      "affected_variants": [
+        "text_submit",
+        "ordinary_action",
+        "text_with_icon",
+        "icon_only",
+        "primary_secondary",
+        "compact_full_width_floating",
+        "temporary_pending",
+        "failure_retry"
+      ],
+      "requirement_refs": [
+        "CTL-071",
+        "CTL-082",
+        "WCAG 4.1.2 (scope limited)"
+      ],
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S06",
+        "S07"
+      ],
+      "applicability": "Enabled control, rendered in context.",
+      "preconditions": [
+        "Enabled control, rendered in context."
+      ],
+      "expected_user_outcome": "Button role and meaningful non-empty name are exposed, including icon-only controls.",
+      "primary_method_id": "BTN-M02"
+    },
+    {
+      "check_id": "BTN-Q01A",
+      "scenario_ids": [
+        "BTN-01"
+      ],
+      "affected_variants": [
+        "text_submit",
+        "ordinary_action",
+        "text_with_icon",
+        "primary_secondary",
+        "compact_full_width_floating",
+        "temporary_pending",
+        "failure_retry"
+      ],
+      "requirement_refs": [
+        "CTL-073",
+        "WCAG 2.5.3"
+      ],
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S06"
+      ],
+      "applicability": "Rendered visible text label; icon-only case excluded.",
+      "preconditions": [
+        "Rendered visible text label; icon-only case excluded."
+      ],
+      "expected_user_outcome": "Visible label text is contained in the accessible name.",
+      "primary_method_id": "BTN-M02"
+    },
+    {
+      "check_id": "BTN-Q01B",
+      "scenario_ids": [
+        "BTN-01"
+      ],
+      "affected_variants": [
+        "text_submit",
+        "ordinary_action",
+        "text_with_icon",
+        "icon_only",
+        "primary_secondary",
+        "compact_full_width_floating",
+        "temporary_pending",
+        "failure_retry"
+      ],
+      "requirement_refs": [
+        "WCAG 2.4.3 (supports)"
+      ],
+      "source_ids": [
+        "S01",
+        "S04",
+        "S10"
+      ],
+      "applicability": "Start at previous focusable element.",
+      "preconditions": [
+        "Start at previous focusable element."
+      ],
+      "expected_user_outcome": "Tab reaches Save in the expected page sequence.",
+      "primary_method_id": "BTN-M03"
+    },
+    {
+      "check_id": "BTN-Q01C",
+      "scenario_ids": [
+        "BTN-01"
+      ],
+      "affected_variants": [
+        "text_submit",
+        "ordinary_action",
+        "text_with_icon",
+        "icon_only",
+        "primary_secondary",
+        "compact_full_width_floating",
+        "temporary_pending",
+        "failure_retry"
+      ],
+      "requirement_refs": [
+        "CTL-095",
+        "WCAG 2.4.7",
+        "WCAG 2.4.11 (supports)"
+      ],
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S05"
+      ],
+      "applicability": "Use deployed CSS, zoom and applicable overlays.",
+      "preconditions": [
+        "Use deployed CSS, zoom and applicable overlays."
+      ],
+      "expected_user_outcome": "Keyboard focus is visible and the focused control is not entirely hidden by author-created content.",
+      "primary_method_id": "BTN-M04"
+    },
+    {
+      "check_id": "BTN-Q01D",
+      "scenario_ids": [
+        "BTN-01"
+      ],
+      "affected_variants": [
+        "text_submit",
+        "ordinary_action",
+        "text_with_icon",
+        "icon_only",
+        "primary_secondary",
+        "compact_full_width_floating",
+        "temporary_pending",
+        "failure_retry"
+      ],
+      "requirement_refs": [
+        "CTL-110",
+        "WCAG 2.5.8"
+      ],
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S08",
+        "S11"
+      ],
+      "applicability": "Measure actual clickable area and nearby targets.",
+      "preconditions": [
+        "Measure actual clickable area and nearby targets."
+      ],
+      "expected_user_outcome": "The full target is operable and size or spacing meets applicable requirements.",
+      "primary_method_id": "BTN-M04"
+    },
+    {
+      "check_id": "BTN-Q01E",
+      "scenario_ids": [
+        "BTN-01"
+      ],
+      "affected_variants": [
+        "text_submit",
+        "ordinary_action",
+        "text_with_icon",
+        "icon_only",
+        "primary_secondary",
+        "compact_full_width_floating",
+        "temporary_pending",
+        "failure_retry"
+      ],
+      "requirement_refs": [
+        "WCAG 1.4.3",
+        "WCAG 1.4.4 (supports)",
+        "WCAG 1.4.11 where applicable"
+      ],
+      "source_ids": [
+        "S01",
+        "S09",
+        "S03"
+      ],
+      "applicability": "Enabled and pending, inspect host styles separately.",
+      "preconditions": [
+        "Enabled and pending, inspect host styles separately."
+      ],
+      "expected_user_outcome": "The label remains legible in applicable states and layouts.",
+      "primary_method_id": "BTN-M04"
+    },
+    {
+      "check_id": "BTN-Q02",
+      "scenario_ids": [
+        "BTN-02"
+      ],
+      "affected_variants": [
+        "text_submit",
+        "ordinary_action",
+        "text_with_icon",
+        "icon_only",
+        "primary_secondary",
+        "compact_full_width_floating"
+      ],
+      "requirement_refs": [
+        "CTL-093",
+        "WCAG 2.1.1 (supports)"
+      ],
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S10"
+      ],
+      "applicability": "Start enabled and focused; reset between inputs.",
+      "preconditions": [
+        "Start enabled and focused; reset between inputs."
+      ],
+      "expected_user_outcome": "Enter and Space each produce one intended action.",
+      "primary_method_id": "BTN-M03"
+    },
+    {
+      "check_id": "BTN-Q02A",
+      "scenario_ids": [
+        "BTN-02"
+      ],
+      "affected_variants": [
+        "text_submit",
+        "ordinary_action",
+        "text_with_icon",
+        "icon_only",
+        "primary_secondary",
+        "compact_full_width_floating"
+      ],
+      "requirement_refs": [
+        "WCAG 2.5.2 (only if cancellation conditions are assessed)"
+      ],
+      "source_ids": [
+        "S01",
+        "S04"
+      ],
+      "applicability": "Test separately on pointer and physical touch device.",
+      "preconditions": [
+        "Test separately on pointer and physical touch device."
+      ],
+      "expected_user_outcome": "Click and tap can independently trigger one action and the result is visible.",
+      "primary_method_id": "BTN-M04"
+    },
+    {
+      "check_id": "BTN-Q02B",
+      "scenario_ids": [
+        "BTN-02"
+      ],
+      "affected_variants": [
+        "text_submit",
+        "ordinary_action",
+        "text_with_icon",
+        "icon_only",
+        "primary_secondary",
+        "compact_full_width_floating"
+      ],
+      "requirement_refs": [
+        "CTL-073",
+        "WCAG 2.5.3 (supports label only)"
+      ],
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "applicability": "Supported speech tool and browser; record actual method.",
+      "preconditions": [
+        "Supported speech tool and browser; record actual method."
+      ],
+      "expected_user_outcome": "Speech input can locate and activate the intended control where supported.",
+      "primary_method_id": "BTN-M06"
+    },
+    {
+      "check_id": "BTN-Q02C",
+      "scenario_ids": [
+        "BTN-02"
+      ],
+      "affected_variants": [
+        "text_submit",
+        "temporary_pending"
+      ],
+      "requirement_refs": [
+        "CTL-151",
+        "WCAG 4.1.3 (supports)"
+      ],
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "applicability": "Use a true screen reader for spoken evidence.",
+      "preconditions": [
+        "Use a true screen reader for spoken evidence."
+      ],
+      "expected_user_outcome": "Completion feedback is visible and available to assistive technology without moving focus.",
+      "primary_method_id": "BTN-M05"
+    },
+    {
+      "check_id": "BTN-Q02D",
+      "scenario_ids": [
+        "BTN-02"
+      ],
+      "affected_variants": [
+        "text_submit",
+        "temporary_pending"
+      ],
+      "requirement_refs": [
+        "WCAG 2.4.3 (supports)"
+      ],
+      "source_ids": [
+        "S01",
+        "S10"
+      ],
+      "applicability": "Fixture or equivalent same-page save; test begins with keyboard focus on Save.",
+      "preconditions": [
+        "Fixture or equivalent same-page save; test begins with keyboard focus on Save."
+      ],
+      "expected_user_outcome": "Keyboard focus remains on Save after completion and the next Tab reaches Help.",
+      "primary_method_id": "BTN-M03"
+    },
+    {
+      "check_id": "BTN-Q03",
+      "scenario_ids": [
+        "BTN-03"
+      ],
+      "affected_variants": [
+        "temporary_pending"
+      ],
+      "requirement_refs": [
+        "Project behaviour"
+      ],
+      "source_ids": [
+        "S01"
+      ],
+      "applicability": "Exercise before the controlled timer resolves.",
+      "preconditions": [
+        "Exercise before the controlled timer resolves."
+      ],
+      "expected_user_outcome": "Repeated button activation and submission via the form cannot create a second accepted operation while pending.",
+      "primary_method_id": "BTN-M03"
+    },
+    {
+      "check_id": "BTN-Q03A",
+      "scenario_ids": [
+        "BTN-03"
+      ],
+      "affected_variants": [
+        "temporary_pending"
+      ],
+      "requirement_refs": [
+        "WCAG 4.1.2 and 4.1.3 (supports)"
+      ],
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "applicability": "Use controlled dwell and natural timing separately.",
+      "preconditions": [
+        "Use controlled dwell and natural timing separately."
+      ],
+      "expected_user_outcome": "Pending state and subsequent availability are exposed and understandable.",
+      "primary_method_id": "BTN-M05"
+    },
+    {
+      "check_id": "BTN-Q04",
+      "scenario_ids": [
+        "BTN-04"
+      ],
+      "affected_variants": [
+        "failure_retry"
+      ],
+      "requirement_refs": [
+        "CTL-151",
+        "WCAG 4.1.3 (supports)"
+      ],
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "applicability": "Select simulated failure and enter a distinct value. This is a save failure, not a field validation error.",
+      "preconditions": [
+        "Select simulated failure and enter a distinct value. This is a save failure, not a field validation error."
+      ],
+      "expected_user_outcome": "Failure feedback is discoverable visually and by screen reader without losing edits.",
+      "primary_method_id": "BTN-M05"
+    },
+    {
+      "check_id": "BTN-Q04A",
+      "scenario_ids": [
+        "BTN-04"
+      ],
+      "affected_variants": [
+        "failure_retry"
+      ],
+      "requirement_refs": [
+        "Project behaviour"
+      ],
+      "source_ids": [
+        "S01"
+      ],
+      "applicability": "Clear simulated failure and retry in the same form.",
+      "preconditions": [
+        "Clear simulated failure and retry in the same form."
+      ],
+      "expected_user_outcome": "After failure the button is available and a retry can complete once with the edit retained.",
+      "primary_method_id": "BTN-M03"
+    },
+    {
+      "check_id": "BTN-Q05",
+      "scenario_ids": [
+        "BTN-05"
+      ],
+      "affected_variants": [
+        "consequential"
+      ],
+      "requirement_refs": [
+        "Project inclusive choice review"
+      ],
+      "source_ids": [
+        "S01",
+        "S19"
+      ],
+      "applicability": "Use integrated staging and reversible simulated records.",
+      "preconditions": [
+        "Use integrated staging and reversible simulated records."
+      ],
+      "expected_user_outcome": "Label matches the consequence and refusal, cancellation or recovery is readily available where applicable.",
+      "primary_method_id": "BTN-M07"
+    },
+    {
+      "check_id": "BTN-Q06",
+      "scenario_ids": [
+        "BTN-06"
+      ],
+      "affected_variants": [
+        "native_disabled"
+      ],
+      "requirement_refs": [
+        "CTL-135 (repository best practice, where relevant)",
+        "WCAG 4.1.2 (state where exposed)"
+      ],
+      "source_ids": [
+        "S01",
+        "S03"
+      ],
+      "applicability": "Proposed scenario. Use an integrated native disabled variant; do not require a Tab stop.",
+      "preconditions": [
+        "Proposed scenario. Use an integrated native disabled variant; do not require a Tab stop."
+      ],
+      "expected_user_outcome": "A genuinely unavailable control does not execute the action and its reason or recovery path can be found.",
+      "primary_method_id": "BTN-M07"
+    }
+  ],
+  "methods": [
+    {
+      "method_id": "BTN-M01",
+      "check_ids": [
+        "BTN-Q01",
+        "BTN-Q01D",
+        "BTN-Q01E"
+      ],
+      "section": 1,
+      "method_type": "axe_scan",
+      "environment": "Actual configured browser and resolved axe-core",
+      "applicability": "Actual configured browser and resolved axe-core",
+      "prerequisites": [
+        "Actual configured browser and resolved axe-core",
+        "Applicable variant and inputs in the plan"
+      ],
+      "steps": [
+        "Scan ready, keyboard-focused, pending and error states; explicitly enable target-size, with full page context."
+      ],
+      "expected_result": "Review violations, incomplete and inapplicable by state and node.",
+      "evidence_to_capture": [
+        "Version, state, raw results and matching nodes"
+      ],
+      "limits": "Scope and colour calculation depend on rendered state; does not establish usable naming, focus, spacing exceptions or announcements.",
+      "script_ref": "Button_QA_Plan.md — Drafted Playwright script"
+    },
+    {
+      "method_id": "BTN-M02",
+      "check_ids": [
+        "BTN-Q01",
+        "BTN-Q01A"
+      ],
+      "section": 2,
+      "method_type": "act_and_semantics_review",
+      "environment": "Rendered markup and browser name/role evidence",
+      "applicability": "Rendered markup and browser name/role evidence",
+      "prerequisites": [
+        "Rendered markup and browser name/role evidence",
+        "Applicable variant and inputs in the plan"
+      ],
+      "steps": [
+        "Apply ACT 97a4e1 where applicable; compare computed name with visible label and intended action."
+      ],
+      "expected_result": "Button has a non-empty meaningful name; visible text is contained in it where present.",
+      "evidence_to_capture": [
+        "Role, computed name, visible label, rule outcome"
+      ],
+      "limits": "Visible label and meaningful purpose are separate from ACT non-emptiness.",
+      "script_ref": "Button_QA_Plan.md — ACT rules and project tests"
+    },
+    {
+      "method_id": "BTN-M03",
+      "check_ids": [
+        "BTN-Q01B",
+        "BTN-Q02",
+        "BTN-Q02D",
+        "BTN-Q03",
+        "BTN-Q03A",
+        "BTN-Q04",
+        "BTN-Q04A"
+      ],
+      "section": 3,
+      "method_type": "agent_browser_assertions",
+      "environment": "Local web fixture; Playwright or equivalent",
+      "applicability": "Local web fixture; Playwright or equivalent",
+      "prerequisites": [
+        "Local web fixture; Playwright or equivalent",
+        "Applicable variant and inputs in the plan"
+      ],
+      "steps": [
+        "Run fresh independent key cases, controlled pending sequence and failure retry. Capture focus, accepted count and state."
+      ],
+      "expected_result": "Focused keys produce one action; repeats are blocked while pending; successful continuation and retry work.",
+      "evidence_to_capture": [
+        "Assertions, count, trace or logs, build and browser"
+      ],
+      "limits": "DOM status or disabled attribute does not prove direct assistive technology output.",
+      "script_ref": "Button_QA_Plan.md — Drafted Playwright script and Agent prompt"
+    },
+    {
+      "method_id": "BTN-M04",
+      "check_ids": [
+        "BTN-Q01B",
+        "BTN-Q01C",
+        "BTN-Q01D",
+        "BTN-Q01E",
+        "BTN-Q02A",
+        "BTN-Q02C",
+        "BTN-Q04"
+      ],
+      "section": 4,
+      "method_type": "manual_no_at",
+      "environment": "Representative browsers, a physical touch device and integrated shell if available",
+      "applicability": "Representative browsers, a physical touch device and integrated shell if available",
+      "prerequisites": [
+        "Representative browsers, a physical touch device and integrated shell if available",
+        "Applicable variant and inputs in the plan"
+      ],
+      "steps": [
+        "Tab, inspect focus and legibility, measure targets, click, tap, and check visual feedback at zoom and in host layout."
+      ],
+      "expected_result": "Target, focus, visual outcome and continuation are clear in tested states.",
+      "evidence_to_capture": [
+        "Device, state, screenshot, target measurements and observed outcome"
+      ],
+      "limits": "Requires manual judgement and physical input; no spoken feedback evidence.",
+      "script_ref": "Button_QA_Plan.md — Manual without assistive technology"
+    },
+    {
+      "method_id": "BTN-M05",
+      "check_ids": [
+        "BTN-Q01",
+        "BTN-Q02C",
+        "BTN-Q03A",
+        "BTN-Q04"
+      ],
+      "section": 5,
+      "method_type": "manual_screen_reader",
+      "environment": "Provisional NVDA with Firefox on Windows",
+      "applicability": "Provisional NVDA with Firefox on Windows",
+      "prerequisites": [
+        "Provisional NVDA with Firefox on Windows",
+        "Applicable variant and inputs in the plan"
+      ],
+      "steps": [
+        "Use Tab, Enter and browse reading to check name, role, pending and terminal feedback, retained edits and continuation."
+      ],
+      "expected_result": "Purpose, available states and result are conveyed; errors can be found and retried.",
+      "evidence_to_capture": [
+        "Exact setup, focus and reading positions, actual speech or braille and timing"
+      ],
+      "limits": "A single combination and timing do not establish general support.",
+      "script_ref": "Button_QA_Plan.md — First screen reader walkthrough"
+    },
+    {
+      "method_id": "BTN-M06",
+      "check_ids": [
+        "BTN-Q02B"
+      ],
+      "section": 5,
+      "method_type": "manual_speech_input",
+      "environment": "Supported speech input tool and browser, pending confirmation",
+      "applicability": "Supported speech input tool and browser, pending confirmation",
+      "prerequisites": [
+        "Supported speech input tool and browser, pending confirmation",
+        "Applicable variant and inputs in the plan"
+      ],
+      "steps": [
+        "Use documented name or numbering navigation and activate once from ready state."
+      ],
+      "expected_result": "Intended control can be found and operated; visual or accessible result is available.",
+      "evidence_to_capture": [
+        "Tool and version, command, selected control and outcome"
+      ],
+      "limits": "Speech input is a separate method from screen reader output.",
+      "script_ref": "Button_QA_Plan.md — Speech input companion"
+    },
+    {
+      "method_id": "BTN-M07",
+      "check_ids": [
+        "BTN-Q05",
+        "BTN-Q06"
+      ],
+      "section": 4,
+      "method_type": "manual_host_review",
+      "environment": "Integrated staging with simulated effects",
+      "applicability": "Integrated staging with simulated effects",
+      "prerequisites": [
+        "Integrated staging with simulated effects",
+        "Applicable variant and inputs in the plan"
+      ],
+      "steps": [
+        "Compare consequence, refusal and recovery paths; inspect genuinely unavailable state and adjacent explanation."
+      ],
+      "expected_result": "People can tell what will happen, decline where applicable and understand unavailability.",
+      "evidence_to_capture": [
+        "Task paths, focus evidence, labels and outcomes"
+      ],
+      "limits": "Fixture lacks these variants; confirm with real host and separately repeat AT checks in that host.",
+      "script_ref": "Button_QA_Plan.md — Manual without assistive technology"
+    }
+  ],
+  "survey_measures": [
+    {
+      "measure_id": "BTN-S01",
+      "scenario_ids": [
+        "BTN-01"
+      ],
+      "dimension": "Navigation",
+      "measure_type": "rating",
+      "question_or_definition": "How easy or difficult was it to find where to save your changes?",
+      "scale_or_unit": "1 very difficult to 5 very easy",
+      "segment_basis": "Optional functional access needs; separate from observed or self-reported input method.",
+      "reporting_limits": "Include not applicable and prefer not to answer. Report counts and missingness."
+    },
+    {
+      "measure_id": "BTN-S02",
+      "scenario_ids": [
+        "BTN-02"
+      ],
+      "dimension": "Functionality",
+      "measure_type": "rating",
+      "question_or_definition": "How easy or difficult was it to use the save control?",
+      "scale_or_unit": "1 very difficult to 5 very easy",
+      "segment_basis": "Optional functional access needs; separate from observed or self-reported input method.",
+      "reporting_limits": "Include not applicable and prefer not to answer. Report counts and missingness."
+    },
+    {
+      "measure_id": "BTN-S03",
+      "scenario_ids": [
+        "BTN-02",
+        "BTN-04"
+      ],
+      "dimension": "Content Consumption",
+      "measure_type": "rating",
+      "question_or_definition": "How clear or unclear was the message after you tried to save?",
+      "scale_or_unit": "1 very unclear to 5 very clear",
+      "segment_basis": "Optional functional access needs; separate from observed or self-reported input method.",
+      "reporting_limits": "Include not applicable and prefer not to answer. Report counts and missingness."
+    },
+    {
+      "measure_id": "BTN-S04",
+      "scenario_ids": [
+        "BTN-02",
+        "BTN-04"
+      ],
+      "dimension": "Task Completion",
+      "measure_type": "rating",
+      "question_or_definition": "How confident are you that your changes were saved?",
+      "scale_or_unit": "1 not at all confident to 5 very confident",
+      "segment_basis": "Optional functional access needs; separate from observed or self-reported input method.",
+      "reporting_limits": "Include not applicable and prefer not to answer. Report counts and missingness."
+    },
+    {
+      "measure_id": "BTN-S05",
+      "scenario_ids": [
+        "BTN-02",
+        "BTN-04"
+      ],
+      "dimension": "Task Completion",
+      "measure_type": "observation",
+      "question_or_definition": "First-attempt success, success after retry or attempted but no confirmed save, among observed genuine attempts.",
+      "scale_or_unit": "category",
+      "segment_basis": "Optional functional access needs; separate from observed or self-reported input method.",
+      "reporting_limits": "Use approved events, denominators and observation limits; timing includes system and retry time."
+    },
+    {
+      "measure_id": "BTN-S06",
+      "scenario_ids": [
+        "BTN-02",
+        "BTN-03",
+        "BTN-04"
+      ],
+      "dimension": "Task Time",
+      "measure_type": "observation",
+      "question_or_definition": "Seconds from first save attempt to first confirmed save; report unsuccessful or censored attempts separately.",
+      "scale_or_unit": "seconds",
+      "segment_basis": "Optional functional access needs; separate from observed or self-reported input method.",
+      "reporting_limits": "Use approved events, denominators and observation limits; timing includes system and retry time."
+    },
+    {
+      "measure_id": "BTN-S07",
+      "scenario_ids": [
+        "BTN-01",
+        "BTN-02"
+      ],
+      "dimension": "User Preference Support",
+      "measure_type": "rating",
+      "question_or_definition": "How well did the page work with the way you chose to interact?",
+      "scale_or_unit": "1 very poorly to 5 very well",
+      "segment_basis": "Optional functional access needs; separate from observed or self-reported input method.",
+      "reporting_limits": "Include not applicable and prefer not to answer. Report counts and missingness."
+    }
+  ],
+  "experience_monitoring": {
+    "eligibility": "Existing customers, members and other genuine users attempting a real settings task; include unsuccessful attempts; no general panel.",
+    "invitation_channels": [
+      "Brief dismissible post-task invitation",
+      "Persistent accessible feedback link for stuck or unfinished journeys",
+      "Existing customer channels when appropriate"
+    ],
+    "accessibility_checks": [
+      "Entry, dismissal and focus return",
+      "Keyboard, screen reader, zoom and relevant device settings",
+      "Questions, errors, submission and optional reward claim"
+    ],
+    "incentive_policy": "Optional disclosed terms; reward independent of answers and service access. Record channel and incentive.",
+    "privacy_review": {
+      "status": "pending",
+      "candidate_kit": "S14",
+      "kit_status": "contents not verified",
+      "required": [
+        "Privacy notice, lawful basis and special category condition if applicable",
+        "Data minimisation, retention and access controls",
+        "Separate incentive contact details where feasible",
+        "Optional functional needs and small-cell protection"
+      ]
+    },
+    "rolling_reporting": {
+      "window": null,
+      "group_by": [
+        "build",
+        "variant",
+        "channel",
+        "functional segment"
+      ],
+      "report": [
+        "invitations and responses where measurable",
+        "ratings and observations separately",
+        "missingness, uncertainty and abandoned journey coverage"
+      ]
+    },
+    "release_comparison": {
+      "baseline": null,
+      "candidate": null,
+      "decision_owner": null,
+      "pre_release_checks": "Run applicable regression checks on every release. Candidate must pass applicable pre-release checks before exposure.",
+      "allocation": "Staged A/B for material change where feasible. Use stable random allocation and comparable tasks, survey and incentives.",
+      "decision_criteria": {
+        "primary_measures": [
+          "observed completion",
+          "reported clarity"
+        ],
+        "deterioration_margin": null,
+        "sample_needs": null
+      },
+      "stop_rules": "Escalate confirmed material accessibility barriers. Hold or roll back as agreed before rollout; do not average away group-specific regressions.",
+      "fallback": "Controlled rollout or comparable rolling evidence plus technical checks.",
+      "evidence_limits": "Sparse or inconclusive data is insufficient for non-regression. Research does not establish conformance."
+    }
+  },
+  "gaps": [
+    {
+      "affected_ids": [
+        "BTN-M01",
+        "BTN-M03"
+      ],
+      "reason": "No runner or browser versions supplied",
+      "action_needed": "Resolve and record the package versions and host matrix. Use the contained fixture first."
+    },
+    {
+      "affected_ids": [
+        "BTN-M04",
+        "BTN-M05",
+        "BTN-M06"
+      ],
+      "reason": "No supported browser, device, screen reader or speech input matrix supplied",
+      "action_needed": "Confirm supported combinations. NVDA with Firefox is a provisional first desktop candidate."
+    },
+    {
+      "affected_ids": [
+        "BTN-Q05",
+        "BTN-Q06"
+      ],
+      "reason": "Fixture lacks consequential and native disabled variants and organisation integration",
+      "action_needed": "Supply staging flows and affected variants. BTN-06 is proposed."
+    },
+    {
+      "affected_ids": [
+        "BTN-Q01",
+        "BTN-Q01E"
+      ],
+      "reason": "Icon and presentation variants are guidance only in supplied fixture",
+      "action_needed": "Supply actual variant fixtures and preserve theme, zoom and layout evidence."
+    },
+    {
+      "affected_ids": [
+        "BTN-Q03",
+        "BTN-Q03A"
+      ],
+      "reason": "700 ms pending period may coalesce spoken updates; customer effect unknown",
+      "action_needed": "Use a controlled dwell to inspect state, then report natural timing separately."
+    },
+    {
+      "affected_ids": [
+        "BTN-M02"
+      ],
+      "reason": "BBC GEL Button-specific ACT test not found; A11y Quest CTA expects a link",
+      "action_needed": "Map only transferable focus checks and use W3C ACT and local tests."
+    },
+    {
+      "affected_ids": [
+        "BTN-S01",
+        "BTN-S02",
+        "BTN-S03",
+        "BTN-S04",
+        "BTN-S05",
+        "BTN-S06",
+        "BTN-S07"
+      ],
+      "reason": "No live journey, survey instrument, sample or release pair supplied",
+      "action_needed": "Approve real-user sampling, privacy review, accessibility checks and pre-agreed release criteria before exposure."
+    }
+  ],
+  "execution_results": [],
+  "observed_issues": []
+}
