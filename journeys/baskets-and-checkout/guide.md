@@ -111,7 +111,7 @@ Apply these proposed rules where their applicability conditions are met. Use the
 
 ## Sources
 
-- [Double-FW: Accessibility Across the E-Commerce Customer Lifecycle](https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/main/E-Commerce%20Customer%20Lifecycle.md)
+- [Design Thinking: customer and commercial experience (draft for review)](https://github.com/Double-FW/Design_Thinking/blob/main/applications/customer-and-commercial-experience/whole-relationship.md)
 - [GOV.UK Design System: Check answers](https://design-system.service.gov.uk/patterns/check-answers/)
 - [GOV.UK Design System: Payment card details](https://design-system.service.gov.uk/patterns/payment-card-details/)
 - [W3C: Understanding Error Prevention (Legal, Financial, Data)](https://www.w3.org/WAI/WCAG22/Understanding/error-prevention-legal-financial-data.html)
