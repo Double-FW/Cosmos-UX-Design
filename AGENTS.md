@@ -28,6 +28,8 @@ Start pattern retrieval with `python3 -B scripts/cosmos_packages.py list` and `p
 
 Use these instructions at the Cosmos repository root and in its subdirectories, subject to any more specific instructions. Cosmos provides design guidance for web components, cross-cutting practices and service journeys. Use it to specify and verify accessible behaviour in the host product. Follow the user's authorised scope and the host repository's instructions when working elsewhere.
 
+[RAG ingestion and assurance package](RAG%20Server%20Documentation/README.md) provides the opt-in, review-only pinned passage corpus, exact scenario IDs, companion verification pointers, task routes and reproducible retrieval evaluations. Use it alongside the existing package interface, not as proof of implementation or test execution. Default production retrieval remains empty.
+
 ## Start with the task
 
 [About Cosmos](governance/About%20Cosmos.md) explains the method and shows how to carry a behavioural decision from the user task into a brief, Gherkin scenarios and evidence.

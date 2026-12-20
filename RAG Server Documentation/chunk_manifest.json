@@ -1,0 +1,3721 @@
+{
+  "chunker_version": "0.7.0",
+  "schema_version": "1.1.0",
+  "default_retrieval": false,
+  "review_only": true,
+  "source_repository": "Double-FW/Cosmos-UX-Design",
+  "source_revision": "1996e543314d428d57a0761ef6e5b8005f71b9c6",
+  "repository_licence_blob": "c81c9082482d8d8688d9f604a4194ca30a0320fd",
+  "parameters": {
+    "min_chars": 400,
+    "max_chars": 3200
+  },
+  "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
+  "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
+  "chunk_count": 1992,
+  "source_count": 127,
+  "char_count": {
+    "min": 7,
+    "median": 404,
+    "max": 4210
+  },
+  "chunks_below_min": 956,
+  "chunks_above_max": 2,
+  "sources_without_frontmatter": 11,
+  "frontmatter_keys_seen": [
+    "audiences",
+    "description",
+    "document_id",
+    "document_type",
+    "language",
+    "license",
+    "platform",
+    "related_guidance",
+    "related_guides",
+    "repository",
+    "repository_url",
+    "schema_version",
+    "scope",
+    "status",
+    "tags",
+    "title",
+    "version"
+  ],
+  "frontmatter_keys_carried_verbatim_only": [
+    "audiences",
+    "description",
+    "document_id",
+    "platform",
+    "related_guidance",
+    "related_guides",
+    "repository",
+    "repository_url",
+    "schema_version",
+    "scope",
+    "tags",
+    "version"
+  ],
+  "routing_rows": 73,
+  "scenario_count": 428,
+  "scenarios_missing_explicit_verification_binding": [
+    "TABS-HISTORY-11"
+  ],
+  "package_count": 44,
+  "routing_unresolved": 0,
+  "per_source": [
+    {
+      "source_id": "COS-S001",
+      "path": "contracts/Component Semantics Contract.md",
+      "chunks": 10,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence"
+      ],
+      "metadata": {
+        "title": "Component Semantics Contract",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "design_handover_template",
+        "language": "en-GB",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Component Semantics Contract",
+          "description": "Specify what a component exposes, how it behaves across states and how to verify each variant.",
+          "document_id": "cosmos-component-semantics-contract",
+          "document_type": "design_handover_template",
+          "schema_version": "1.0",
+          "language": "en-GB",
+          "platform": "web",
+          "audiences": [
+            "designers",
+            "engineers",
+            "QA testers",
+            "AI agents"
+          ],
+          "related_guides": [
+            "ARIA and Screen Reader Usability",
+            "Visually Hidden Content",
+            "Focus",
+            "Progressive Enhancement"
+          ]
+        }
+      }
+    },
+    {
+      "source_id": "COS-S002",
+      "path": "contracts/README.md",
+      "chunks": 1,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Component contract for agents",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "COS-S003",
+      "path": "governance/About Cosmos.md",
+      "chunks": 9,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence"
+      ],
+      "metadata": {
+        "title": "About Cosmos",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "methodology_guide",
+        "language": "en-GB",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "About Cosmos",
+          "description": "Learn how to turn a user task into an inclusive design pattern or service journey using a brief, Gherkin scenarios and evidence.",
+          "document_type": "methodology_guide",
+          "language": "en-GB"
+        }
+      }
+    },
+    {
+      "source_id": "COS-S004",
+      "path": "governance/Pattern coverage.md",
+      "chunks": 9,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Experimental pattern coverage",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "COS-S005",
+      "path": "journeys/authentication/build.md",
+      "chunks": 24,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Authentication",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "COS-S006",
+      "path": "journeys/authentication/guide.md",
+      "chunks": 13,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Authentication",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Authentication",
+          "description": "Help people sign in, verify their identity and recover access without avoidable barriers."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S007",
+      "path": "journeys/baskets-and-checkout/build.md",
+      "chunks": 14,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Baskets and Checkout",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Baskets and Checkout",
+          "description": "Specify and verify the Baskets and Checkout pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S008",
+      "path": "journeys/baskets-and-checkout/guide.md",
+      "chunks": 15,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Baskets and Checkout",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Baskets and Checkout",
+          "description": "Help people review what they intend to buy, correct it and complete payment with a clear outcome."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S009",
+      "path": "journeys/form-error-recovery/build.md",
+      "chunks": 10,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Form Error Recovery",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Form Error Recovery",
+          "description": "Specify and verify Form Error Recovery in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S010",
+      "path": "journeys/form-error-recovery/guide.md",
+      "chunks": 9,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Form Error Recovery",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Form Error Recovery",
+          "description": "Help people find, correct and resubmit form errors without losing valid answers."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S011",
+      "path": "journeys/refusal-cancellation-and-exit/build.md",
+      "chunks": 9,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Refusal, Cancellation and Exit",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Refusal, Cancellation and Exit",
+          "description": "Specify and verify the Refusal, Cancellation and Exit pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S012",
+      "path": "journeys/refusal-cancellation-and-exit/guide.md",
+      "chunks": 14,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Refusal, Cancellation and Exit",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Refusal, Cancellation and Exit",
+          "description": "Help people decline optional choices, leave a task or cancel an ongoing service."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S013",
+      "path": "journeys/reminders-and-saved-actions/build.md",
+      "chunks": 12,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Reminders and Saved Actions",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Reminders and Saved Actions",
+          "description": "Specify and verify the Reminders and Saved Actions pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S014",
+      "path": "journeys/reminders-and-saved-actions/guide.md",
+      "chunks": 14,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Reminders and Saved Actions",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Reminders and Saved Actions",
+          "description": "Help people remember a future action and find it even when a reminder is missed."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S015",
+      "path": "journeys/saving-and-resuming-a-task/build.md",
+      "chunks": 13,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Saving and Resuming a Task",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Saving and Resuming a Task",
+          "description": "Specify and verify the Saving and Resuming a Task pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S016",
+      "path": "journeys/saving-and-resuming-a-task/guide.md",
+      "chunks": 15,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Saving and Resuming a Task",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Saving and Resuming a Task",
+          "description": "Help people pause a task, recover their work and find the next action when they return."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S017",
+      "path": "journeys/showing-what-changed-before-confirmation/build.md",
+      "chunks": 11,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Showing What Changed Before Confirmation",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Showing What Changed Before Confirmation",
+          "description": "Specify and verify the Showing What Changed Before Confirmation pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S018",
+      "path": "journeys/showing-what-changed-before-confirmation/guide.md",
+      "chunks": 14,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Showing What Changed Before Confirmation",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Showing What Changed Before Confirmation",
+          "description": "Help people review material changes and confirm the details they intend."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S019",
+      "path": "journeys/support-escalation-and-handoffs/build.md",
+      "chunks": 9,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Support, Escalation and Handoffs",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Support, Escalation and Handoffs",
+          "description": "Specify and verify the Support, Escalation and Handoffs pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S020",
+      "path": "journeys/support-escalation-and-handoffs/guide.md",
+      "chunks": 14,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Support, Escalation and Handoffs",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Support, Escalation and Handoffs",
+          "description": "Help people reach support, know who owns the next step and recover if a transfer fails."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S021",
+      "path": "patterns/accordion/build.md",
+      "chunks": 31,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Accordion",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Accordion",
+          "description": "Specify and verify the Accordion pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S022",
+      "path": "patterns/accordion/guide.md",
+      "chunks": 17,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Accordion",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Accordion",
+          "description": "Help people find and expand relevant sections on the same page."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S023",
+      "path": "patterns/badge/build.md",
+      "chunks": 20,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Badge",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Badge",
+          "description": "Specify and verify the Badge pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S024",
+      "path": "patterns/badge/guide.md",
+      "chunks": 13,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Badge",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Badge",
+          "description": "Present a short status, category or count alongside the content it describes."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S025",
+      "path": "patterns/breadcrumbs/build.md",
+      "chunks": 11,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Breadcrumbs",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Breadcrumbs",
+          "description": "Specify and verify the Breadcrumbs pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S026",
+      "path": "patterns/breadcrumbs/guide.md",
+      "chunks": 14,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Breadcrumbs",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Breadcrumbs",
+          "description": "A navigational indicator for displaying the current location within a website or application."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S027",
+      "path": "patterns/calendars-and-date-pickers/build.md",
+      "chunks": 14,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Calendars and Date Pickers",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Calendars and Date Pickers",
+          "description": "Specify and verify the Calendars and Date Pickers pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S028",
+      "path": "patterns/calendars-and-date-pickers/guide.md",
+      "chunks": 15,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Calendars and Date Pickers",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Calendars and Date Pickers",
+          "description": "Help people enter known dates, find available dates and review the dates they choose."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S029",
+      "path": "patterns/call-to-action/build.md",
+      "chunks": 10,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Call to Action",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Call to Action",
+          "description": "Specify and verify the Call to Action pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S030",
+      "path": "patterns/call-to-action/guide.md",
+      "chunks": 13,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Call to Action",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Call to Action",
+          "description": "Help people find, understand and activate the next step in a journey."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S031",
+      "path": "patterns/cards/build.md",
+      "chunks": 21,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Cards",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Cards",
+          "description": "Specify and verify the Cards pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S032",
+      "path": "patterns/cards/guide.md",
+      "chunks": 17,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Cards",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Cards",
+          "description": "Help people browse related items and use content and actions within each card."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S033",
+      "path": "patterns/carousels-and-sliders/build.md",
+      "chunks": 19,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Carousels and Sliders",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Carousels and Sliders",
+          "description": "Specify and verify the Carousels and Sliders pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S034",
+      "path": "patterns/carousels-and-sliders/guide.md",
+      "chunks": 17,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Carousels and Sliders",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Carousels and Sliders",
+          "description": "Help people browse slides or scrolling content and distinguish those patterns from a value slider."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S035",
+      "path": "patterns/charts-graphs-and-maps/build.md",
+      "chunks": 12,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Charts, Graphs and Maps",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Charts, Graphs and Maps",
+          "description": "Specify and verify accessible charts, location maps and route maps in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S036",
+      "path": "patterns/charts-graphs-and-maps/guide.md",
+      "chunks": 15,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Charts, Graphs and Maps",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Charts, Graphs and Maps",
+          "description": "Help people find, compare and act on information presented in charts, graphs and maps."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S037",
+      "path": "patterns/chatbots/build.md",
+      "chunks": 17,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Chatbots",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Chatbots",
+          "description": "Specify and verify the Chatbots pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S038",
+      "path": "patterns/chatbots/guide.md",
+      "chunks": 13,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Chatbots",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Chatbots",
+          "description": "Help people start, read and control a text conversation and reach another support route."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S039",
+      "path": "patterns/combobox/build.md",
+      "chunks": 11,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Combobox",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Combobox",
+          "description": "Specify and verify Combobox in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S040",
+      "path": "patterns/combobox/guide.md",
+      "chunks": 9,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Combobox",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Combobox",
+          "description": "Help people choose a value from a list of suggestions while typing."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S041",
+      "path": "patterns/comments/build.md",
+      "chunks": 21,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Comments",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Comments",
+          "description": "Specify and verify the Comments pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S042",
+      "path": "patterns/comments/guide.md",
+      "chunks": 14,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Comments",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Comments",
+          "description": "Help people read, navigate and take part in a discussion."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S043",
+      "path": "patterns/customer-surveys-and-feedback/build.md",
+      "chunks": 12,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Customer Surveys and Feedback",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Customer Surveys and Feedback",
+          "description": "Specify and verify the Customer Surveys and Feedback pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S044",
+      "path": "patterns/customer-surveys-and-feedback/guide.md",
+      "chunks": 14,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Customer Surveys and Feedback",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Customer Surveys and Feedback",
+          "description": "Help every customer give feedback, including people who cannot start or finish the service."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S045",
+      "path": "patterns/data-tables/build.md",
+      "chunks": 24,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Data Tables",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Data Tables",
+          "description": "Specify and verify the Data Tables pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S046",
+      "path": "patterns/data-tables/guide.md",
+      "chunks": 16,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Data Tables",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Data Tables",
+          "description": "Help people compare values across rows and columns, including when a table needs to scroll."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S047",
+      "path": "patterns/disclosure/build.md",
+      "chunks": 15,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Disclosure",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "COS-S048",
+      "path": "patterns/disclosure/guide.md",
+      "chunks": 13,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Disclosure",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Disclosure",
+          "description": "Show or hide supplementary content in place."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S049",
+      "path": "patterns/drag-and-drop/build.md",
+      "chunks": 13,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Drag and Drop",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Drag and Drop",
+          "description": "Specify and verify the Drag and Drop pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S050",
+      "path": "patterns/drag-and-drop/guide.md",
+      "chunks": 14,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Drag and Drop",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Drag and Drop",
+          "description": "Help people move, reorder or drop items with controls they can use without dragging."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S051",
+      "path": "patterns/drawer/build.md",
+      "chunks": 15,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Drawer",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Drawer",
+          "description": "Specify and verify the Drawer pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S052",
+      "path": "patterns/drawer/guide.md",
+      "chunks": 16,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Drawer",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Drawer",
+          "description": "Help people use a panel at the edge of a page while keeping or pausing access to the main task."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S053",
+      "path": "patterns/expandable-content-previews/build.md",
+      "chunks": 12,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Expandable Content Previews",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Expandable Content Previews",
+          "description": "Specify and verify the Expandable Content Previews pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S054",
+      "path": "patterns/expandable-content-previews/guide.md",
+      "chunks": 13,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Expandable Content Previews",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Expandable Content Previews",
+          "description": "Let people reveal long content and resume reading at the point where the preview ended."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S055",
+      "path": "patterns/filter-and-sort/build.md",
+      "chunks": 15,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Filter and Sort",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Filter and Sort",
+          "description": "Specify and verify the Filter and Sort pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S056",
+      "path": "patterns/filter-and-sort/guide.md",
+      "chunks": 15,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Filter and Sort",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Filter and Sort",
+          "description": "Help people narrow a set of results and choose the order they appear in."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S057",
+      "path": "patterns/global-navigation/build.md",
+      "chunks": 18,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Global Navigation",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Global Navigation",
+          "description": "Specify and verify the Global Navigation pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S058",
+      "path": "patterns/global-navigation/guide.md",
+      "chunks": 13,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Global Navigation",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Global Navigation",
+          "description": "Help people reach the main areas of a service, search and manage their account from a consistent header."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S059",
+      "path": "patterns/information-panels/build.md",
+      "chunks": 12,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Information Panels",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Information Panels",
+          "description": "Specify and verify the Information Panels pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S060",
+      "path": "patterns/information-panels/guide.md",
+      "chunks": 12,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Information Panels",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Information Panels",
+          "description": "Let people open and dismiss supplementary information without leaving their current task."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S061",
+      "path": "patterns/load-more/build.md",
+      "chunks": 17,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Load More",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Load More",
+          "description": "Specify and verify the Load More pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S062",
+      "path": "patterns/load-more/guide.md",
+      "chunks": 14,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Load More",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Load More",
+          "description": "Help people request another batch of results and continue from where they stopped."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S063",
+      "path": "patterns/mega-menu/build.md",
+      "chunks": 14,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Mega Menu",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Mega Menu",
+          "description": "Specify and verify the Mega Menu pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S064",
+      "path": "patterns/mega-menu/guide.md",
+      "chunks": 13,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Mega Menu",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Mega Menu",
+          "description": "A navigation component used to display a large amount of content associated with a single menu item."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S065",
+      "path": "patterns/metadata-strips/build.md",
+      "chunks": 9,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Metadata Strips",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Metadata Strips",
+          "description": "Specify and verify the Metadata Strips pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S066",
+      "path": "patterns/metadata-strips/guide.md",
+      "chunks": 12,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Metadata Strips",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Metadata Strips",
+          "description": "Present supporting content details such as publication time, source, format and duration."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S067",
+      "path": "patterns/modal-dialogs/build.md",
+      "chunks": 17,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Modal Dialogs",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Modal Dialogs",
+          "description": "Specify and verify the Modal Dialogs pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S068",
+      "path": "patterns/modal-dialogs/guide.md",
+      "chunks": 20,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Modal Dialogs",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Modal Dialogs",
+          "description": "A guide to making accessible modal dialogs."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S069",
+      "path": "patterns/notifications-and-status-messages/build.md",
+      "chunks": 18,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Notifications and Status Messages",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Notifications and Status Messages",
+          "description": "Specify and verify the Notifications and Status Messages pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S070",
+      "path": "patterns/notifications-and-status-messages/guide.md",
+      "chunks": 16,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Notifications and Status Messages",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Notifications and Status Messages",
+          "description": "Give people feedback they can read at their own pace, act on and find again."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S071",
+      "path": "patterns/numbered-pagination/build.md",
+      "chunks": 11,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Numbered Pagination",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Numbered Pagination",
+          "description": "Specify and verify Numbered Pagination in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S072",
+      "path": "patterns/numbered-pagination/guide.md",
+      "chunks": 9,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Numbered Pagination",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Numbered Pagination",
+          "description": "Let people open a known page of results and return without losing their query or filters."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S073",
+      "path": "patterns/progress-indicators/build.md",
+      "chunks": 10,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Progress Indicators",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Progress Indicators",
+          "description": "Specify and verify Progress Indicators in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S074",
+      "path": "patterns/progress-indicators/guide.md",
+      "chunks": 9,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Progress Indicators",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Progress Indicators",
+          "description": "Show whether a task is running, how far it has got when known, and what someone can do next."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S075",
+      "path": "patterns/promotional-cards/build.md",
+      "chunks": 23,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Promotional Cards",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Promotional Cards",
+          "description": "Specify and verify the Promotional Cards pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S076",
+      "path": "patterns/promotional-cards/guide.md",
+      "chunks": 16,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Promotional Cards",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Promotional Cards",
+          "description": "Help people decide whether to explore featured content, play a preview or take the next step."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S077",
+      "path": "patterns/rating-stars/build.md",
+      "chunks": 14,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Rating Stars",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Rating Stars",
+          "description": "Specify and verify the Rating Stars pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S078",
+      "path": "patterns/rating-stars/guide.md",
+      "chunks": 19,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Rating Stars",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Rating Stars",
+          "description": "Display a rating or let people choose a value on a star scale."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S079",
+      "path": "patterns/search/build.md",
+      "chunks": 18,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Search",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Search",
+          "description": "Specify and verify the Search pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S080",
+      "path": "patterns/search/guide.md",
+      "chunks": 15,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Search",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Search",
+          "description": "Help people find content through site-wide or collection search."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S081",
+      "path": "patterns/share-tools/build.md",
+      "chunks": 14,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Share Tools",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Share Tools",
+          "description": "Specify and verify the Share Tools pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S082",
+      "path": "patterns/share-tools/guide.md",
+      "chunks": 14,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Share Tools",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Share Tools",
+          "description": "Help people share a page through a service or copy its link."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S083",
+      "path": "patterns/site-menus/build.md",
+      "chunks": 16,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Site Menus",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Site Menus",
+          "description": "Specify and verify the Site Menus pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S084",
+      "path": "patterns/site-menus/guide.md",
+      "chunks": 14,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Site Menus",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Site Menus",
+          "description": "Help people find pages within the current site or service."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S085",
+      "path": "patterns/switches-and-toggle-buttons/build.md",
+      "chunks": 11,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Switches and Toggle Buttons",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Switches and Toggle Buttons",
+          "description": "Specify and verify Switches and Toggle Buttons in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S086",
+      "path": "patterns/switches-and-toggle-buttons/guide.md",
+      "chunks": 9,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Switches and Toggle Buttons",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Switches and Toggle Buttons",
+          "description": "Help people distinguish an on or off setting, a pressed tool and a command whose action changes."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S087",
+      "path": "patterns/tabs/build.md",
+      "chunks": 20,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Tabs",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "COS-S088",
+      "path": "patterns/tabs/guide.md",
+      "chunks": 16,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Tabs",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Tabs",
+          "description": "Help people switch between related sections of content in one place."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S089",
+      "path": "patterns/tooltips/build.md",
+      "chunks": 17,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Tooltips",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Tooltips",
+          "description": "Specify and verify the Tooltips pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S090",
+      "path": "patterns/tooltips/guide.md",
+      "chunks": 43,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Tooltips",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Tooltips",
+          "description": "Provide brief, non-interactive supplementary information without hiding labels or essential task guidance."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S091",
+      "path": "patterns/video-controls/build.md",
+      "chunks": 33,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Build Video Controls",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Build Video Controls",
+          "description": "Specify and verify the Video Controls pattern in the host interface."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S092",
+      "path": "patterns/video-controls/guide.md",
+      "chunks": 18,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Video Controls",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Video Controls",
+          "description": "Help people operate web video and use its accessibility features."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S093",
+      "path": "practices/affordances-signifiers-and-design-conventions.md",
+      "chunks": 10,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Affordances, Signifiers and Design Conventions",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Affordances, Signifiers and Design Conventions",
+          "description": "Help people recognise available actions, predict what happens and verify the result."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S094",
+      "path": "practices/alternatives-to-deceptive-patterns.md",
+      "chunks": 5,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Alternatives to Deceptive Patterns",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Alternatives to Deceptive Patterns",
+          "description": "Find Cosmos guidance and journey checks for designs that pressure, mislead or obstruct people."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S095",
+      "path": "practices/anchors-and-links.md",
+      "chunks": 22,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Anchors and Links",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Anchors and Links",
+          "description": "Accessible web links prevent barriers for users who rely on assistive technologies such as screen readers to interact and navigate."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S096",
+      "path": "practices/aria-and-screen-reader-usability.md",
+      "chunks": 14,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "ARIA and Screen Reader Usability",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "ARIA and Screen Reader Usability",
+          "description": "Design and review ARIA as part of a coherent screen reader experience, starting with native HTML semantics."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S097",
+      "path": "practices/client-side-routing.md",
+      "chunks": 16,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Client-side Routing",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Client-side Routing",
+          "description": "Help people move between views and identify where they have arrived."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S098",
+      "path": "practices/colour-contrast-and-meaning.md",
+      "chunks": 14,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Colour, contrast and meaning",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Colour, contrast and meaning",
+          "description": "Choose colour combinations that people can read and use, including when they apply their own colours."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S099",
+      "path": "practices/designing-the-screen-reader-journey.md",
+      "chunks": 10,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Designing the Screen Reader Journey",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Designing the Screen Reader Journey",
+          "description": "Design and review how people using screen readers find, complete and recover a task."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S100",
+      "path": "practices/dynamic-content.md",
+      "chunks": 17,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Dynamic Content",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Dynamic Content",
+          "description": "Modify web page content dynamically."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S101",
+      "path": "practices/focus.md",
+      "chunks": 16,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Focus",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Focus",
+          "description": "Presenting and managing focus in an accessible way."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S102",
+      "path": "practices/forms.md",
+      "chunks": 17,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Forms",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Forms",
+          "description": "Help people enter information, correct errors and submit a web form."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S103",
+      "path": "practices/functional-alternative-text.md",
+      "chunks": 10,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Functional Alternative Text",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Functional Alternative Text",
+          "description": "Convey the information or purpose of an image in the context where people encounter it."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S104",
+      "path": "practices/headings.md",
+      "chunks": 19,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Headings",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Headings",
+          "description": "Define a logical outline using headings."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S105",
+      "path": "practices/html-form-elements.md",
+      "chunks": 13,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "HTML Form Elements",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "HTML Form Elements",
+          "description": "Using basic HTML form elements, applied accessibly, remove barriers for users as they interact and provide feedback using web forms."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S106",
+      "path": "practices/icons.md",
+      "chunks": 19,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Icons",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Icons",
+          "description": "When used judiciously, icons can improve usability and accessibility in webpages."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S107",
+      "path": "practices/infographics.md",
+      "chunks": 9,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Infographics",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Infographics",
+          "description": "Help people understand a graphic’s main finding and explore the information behind it."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S108",
+      "path": "practices/informed-choice-and-preferences.md",
+      "chunks": 8,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Informed Choice and Preferences",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Informed Choice and Preferences",
+          "description": "Help people understand the terms, compare options and control their preferences."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S109",
+      "path": "practices/keyboard-navigation.md",
+      "chunks": 10,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Keyboard Navigation",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Keyboard Navigation",
+          "description": "Help people complete tasks using a keyboard or equivalent input."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S110",
+      "path": "practices/labels.md",
+      "chunks": 8,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Labels",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Labels",
+          "description": "Help people identify and operate controls using visible labels and accessible names."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S111",
+      "path": "practices/landmarks.md",
+      "chunks": 7,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Landmarks",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Landmarks",
+          "description": "Help people find and move between the main areas of a web page."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S112",
+      "path": "practices/layout.md",
+      "chunks": 8,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Layout",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Layout",
+          "description": "Good webpage layout can make the content easier to navigate, understand, and interact with for people with disabilities."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S113",
+      "path": "practices/making-important-information-stand-out.md",
+      "chunks": 11,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Making Important Information Stand Out",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Making Important Information Stand Out",
+          "description": "Help people notice and act on material changes without competing visual cues or screen reader announcements."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S114",
+      "path": "practices/motion-and-animation.md",
+      "chunks": 13,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Motion and Animation",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Motion and Animation",
+          "description": "Use motion deliberately and let people read and operate the interface with less motion."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S115",
+      "path": "practices/page-metadata.md",
+      "chunks": 12,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Page Metadata",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Page Metadata",
+          "description": "Declare the page title, language, text direction, character encoding and viewport."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S116",
+      "path": "practices/page-structure.md",
+      "chunks": 16,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Page Structure",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Page Structure",
+          "description": "Organising a webpage to prevent barriers for users who scan and navigate content using assistive technologies."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S117",
+      "path": "practices/progressive-enhancement.md",
+      "chunks": 12,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Progressive Enhancement",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Progressive Enhancement",
+          "description": "Keep essential content and actions usable when an enhancement is unavailable or fails."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S118",
+      "path": "practices/typography.md",
+      "chunks": 33,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Typography",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Typography",
+          "description": "Communicate with type in ways that do not create barriers for people with visual impairments, learning difficulties, or other reading conditions."
+        }
+      }
+    },
+    {
+      "source_id": "COS-S119",
+      "path": "practices/visually-hidden-content.md",
+      "chunks": 15,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Visually Hidden Content",
+        "status": "draft",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "design_practice",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Visually Hidden Content",
+          "description": "Choose how content is hidden, keep visual and accessibility states consistent, and prevent focus, speech input and search barriers.",
+          "document_id": "cosmos-visually-hidden-content",
+          "document_type": "design_practice",
+          "schema_version": "1.0",
+          "version": "1.0",
+          "status": "draft",
+          "language": "en-GB",
+          "repository": "Double-FW/Cosmos-UX-Design",
+          "repository_url": "https://github.com/Double-FW/Cosmos-UX-Design",
+          "scope.platform": "web",
+          "scope.applies_to": [
+            "content hidden from everyone",
+            "content visually hidden but exposed to assistive technology",
+            "content visible but hidden from the accessibility tree"
+          ],
+          "scope.excludes": [
+            "component-specific disclosure, tab, dialog, popover and tooltip interaction contracts; use the owning pattern guide"
+          ],
+          "license": "MIT",
+          "audiences": [
+            "designers",
+            "developers",
+            "design system managers",
+            "QA engineers",
+            "AI agents"
+          ],
+          "related_guidance": [
+            "ARIA and Screen Reader Usability.md",
+            "Anchors and Links.md",
+            "Focus.md",
+            "Labels.md",
+            "Icons.md",
+            "Disclosure.md",
+            "Accordion.md",
+            "Page_Structure.md"
+          ],
+          "tags": [
+            "hidden content",
+            "visually hidden",
+            "accessibility tree",
+            "aria-hidden",
+            "focus",
+            "voice control",
+            "screen readers",
+            "progressive enhancement"
+          ]
+        }
+      }
+    },
+    {
+      "source_id": "COS-S120",
+      "path": "qa/README.md",
+      "chunks": 7,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Targeted accessibility QA",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "COS-S121",
+      "path": "qa/Review.md",
+      "chunks": 11,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Targeted QA coverage and review",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "COS-S122",
+      "path": "qa/journeys/interrupted-checkout.md",
+      "chunks": 11,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status",
+        "licence"
+      ],
+      "metadata": {
+        "title": "Interrupted checkout",
+        "status": "Planned checks",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "cosmos_journey_verification",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Interrupted checkout",
+          "description": "Verify that people can return to checkout, establish payment status and recover or reach support after an interruption.",
+          "document_type": "cosmos_journey_verification",
+          "language": "en-GB",
+          "status": "Planned checks"
+        }
+      }
+    },
+    {
+      "source_id": "COS-S123",
+      "path": "testing-matrix/Canonical References.md",
+      "chunks": 192,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Canonical QA references",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "COS-S124",
+      "path": "testing-matrix/Design Patterns.md",
+      "chunks": 18,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Design patterns testing matrix",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "COS-S125",
+      "path": "testing-matrix/Design Practices.md",
+      "chunks": 13,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Design practices testing matrix",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "COS-S126",
+      "path": "testing-matrix/README.md",
+      "chunks": 5,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status",
+        "licence"
+      ],
+      "metadata": {
+        "title": "Cosmos accessibility testing matrix",
+        "status": "Planning reference",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "qa_cross_reference",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Cosmos accessibility testing matrix",
+          "description": "Map Cosmos design patterns and practices to canonical QA tests, reproducible checks and usability evidence.",
+          "document_type": "qa_cross_reference",
+          "language": "en-GB",
+          "scope": "Indexed Cosmos web patterns and practices",
+          "status": "Planning reference"
+        }
+      }
+    },
+    {
+      "source_id": "COS-S127",
+      "path": "testing-matrix/Review.md",
+      "chunks": 7,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Cross-reference review",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    }
+  ],
+  "shards": [
+    {
+      "path": "chunks-001.jsonl.gz",
+      "decoded_sha256": "10bb2e259f264e6eeacfe667cdb6b0d2f611459519782fa38ec6f03fa424c7c3",
+      "bytes": 747719,
+      "records": 198
+    },
+    {
+      "path": "chunks-002.jsonl.gz",
+      "decoded_sha256": "89988be85268f41327bccfe92f55fbe78755d003fcbb94c3843b3965d9e4c784",
+      "bytes": 742765,
+      "records": 219
+    },
+    {
+      "path": "chunks-003.jsonl.gz",
+      "decoded_sha256": "23199e9c2f84ecf49c8fb0a63fffacec60fa8843c88b9cd688f4d442a3e5c6ad",
+      "bytes": 747572,
+      "records": 214
+    },
+    {
+      "path": "chunks-004.jsonl.gz",
+      "decoded_sha256": "bc97df86baf98554a126caf83076635ad35653d83a547a4531e2914a872e6614",
+      "bytes": 746282,
+      "records": 216
+    },
+    {
+      "path": "chunks-005.jsonl.gz",
+      "decoded_sha256": "9ff4cdf3d41b1f078c1332eeaa992ba88a679f5ae562cc641ce79b5be1230619",
+      "bytes": 747662,
+      "records": 221
+    },
+    {
+      "path": "chunks-006.jsonl.gz",
+      "decoded_sha256": "08dd35cc829326295580422fbc80dd195c2ec9f52eb8ab2fc50c603ccf669d55",
+      "bytes": 748058,
+      "records": 220
+    },
+    {
+      "path": "chunks-007.jsonl.gz",
+      "decoded_sha256": "bd6fdaada87f376db248c72869836df7d4d1c6af1d6bfd20fc5d84eecd0011bb",
+      "bytes": 746845,
+      "records": 221
+    },
+    {
+      "path": "chunks-008.jsonl.gz",
+      "decoded_sha256": "9a2c78569c59e0a9816282b9fa0b36d1834005c5fbcc40ed7df12b58fbaa22be",
+      "bytes": 748163,
+      "records": 217
+    },
+    {
+      "path": "chunks-009.jsonl.gz",
+      "decoded_sha256": "2887fe5984d2a137aa6557381f9d5fabd9d4f0042cfab90f50e419b5184ade19",
+      "bytes": 745345,
+      "records": 236
+    },
+    {
+      "path": "chunks-010.jsonl.gz",
+      "decoded_sha256": "f41b95802c1b369bbaaf26a3b278cf0926bd9c89862251b42353b4f69b58711a",
+      "bytes": 182692,
+      "records": 30
+    }
+  ],
+  "corpus_sha256": "bded70a5825733afe197bea2c82e04e6924053d86ac30bb29a4fd105ac5e89f8"
+}
