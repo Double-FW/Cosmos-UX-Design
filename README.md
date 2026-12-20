@@ -23,6 +23,8 @@ Standalone prompts retain links to `main` so they work when copied. Those links 
 
 The former root and `build-patterns/` paths contain compatibility pages that link to the authoritative locations. [Path map](index/path-map.json) · [Machine calibration](calibration/machine-calibration.md) · [Export setup](huggingface/SETUP.md)
 
+[RAG ingestion and assurance package](RAG%20Server%20Documentation/README.md) provides the opt-in, review-only pinned passage corpus, exact scenario IDs, companion verification pointers, task routes and reproducible retrieval evaluations. Use it alongside the existing package interface, not as proof of implementation or test execution. Default production retrieval remains empty.
+
 ## Guide index
 
 - [Design Patterns](#design-patterns) — reusable components and service journeys.

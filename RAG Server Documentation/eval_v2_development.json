@@ -1,0 +1,902 @@
+{
+  "schema_version": "2.0.0",
+  "split": "development",
+  "questions": [
+    {
+      "id": "V2-D-001",
+      "family": "accordion-key",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "What does ACCORDION-02 expect when Enter is pressed?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "accordion-key-e1",
+          "alternatives": [
+            {
+              "source_id": "COS-S021",
+              "phrase": "Scenario: Open a panel with Enter",
+              "record_id": "ACCORDION-02"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep focus and exposed expanded state; planned outcome only."
+      ]
+    },
+    {
+      "id": "V2-D-002",
+      "family": "accordion-key",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "Keyboard open a collapsed accordion while keeping focus on its header.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "accordion-key-e1",
+          "alternatives": [
+            {
+              "source_id": "COS-S021",
+              "phrase": "Scenario: Open a panel with Enter",
+              "record_id": "ACCORDION-02"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep focus and exposed expanded state; planned outcome only."
+      ]
+    },
+    {
+      "id": "V2-D-003",
+      "family": "accordion-hidden",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How should a collapsed accordion panel with a link behave when I tab past the header?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "accordion-hidden-e1",
+          "alternatives": [
+            {
+              "source_id": "COS-S021",
+              "phrase": "Scenario: Pass a collapsed panel",
+              "record_id": "ACCORDION-05"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Check both reading and tab sequence, not visual hiding alone."
+      ]
+    },
+    {
+      "id": "V2-D-004",
+      "family": "accordion-hidden",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Find the ACCORDION-05 expectation for hidden text and links.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "accordion-hidden-e1",
+          "alternatives": [
+            {
+              "source_id": "COS-S021",
+              "phrase": "Scenario: Pass a collapsed panel",
+              "record_id": "ACCORDION-05"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Check both reading and tab sequence, not visual hiding alone."
+      ]
+    },
+    {
+      "id": "V2-D-005",
+      "family": "search-linked",
+      "category": "practical",
+      "perspective": "person",
+      "question": "I type a search query and want to choose a linked suggestion using the keyboard.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "search-linked-e1",
+          "alternatives": [
+            {
+              "source_id": "COS-S079",
+              "phrase": "Scenario: Open a linked suggestion",
+              "record_id": "SEARCH-03"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep focus on the field while results arrive; then select a real destination."
+      ]
+    },
+    {
+      "id": "V2-D-006",
+      "family": "search-linked",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "SEARCH-03: what happens to focus, count and destination?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "search-linked-e1",
+          "alternatives": [
+            {
+              "source_id": "COS-S079",
+              "phrase": "Scenario: Open a linked suggestion",
+              "record_id": "SEARCH-03"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep focus on the field while results arrive; then select a real destination."
+      ]
+    },
+    {
+      "id": "V2-D-007",
+      "family": "search-submit",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "SEARCH-04 and SEARCH-07: distinguish submitting a typed query from tapping a suggestion.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "search-submit-e1",
+          "alternatives": [
+            {
+              "source_id": "COS-S079",
+              "phrase": "Scenario: Submit the query rather than a suggestion",
+              "record_id": "SEARCH-04"
+            }
+          ]
+        },
+        {
+          "id": "search-submit-e2",
+          "alternatives": [
+            {
+              "source_id": "COS-S079",
+              "phrase": "Scenario: Open a suggestion by touch",
+              "record_id": "SEARCH-07"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep submission and suggestion navigation distinct."
+      ]
+    },
+    {
+      "id": "V2-D-008",
+      "family": "search-submit",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "I want pressing Enter in the field to submit the query, but tapping a suggested page to open it.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "search-submit-e1",
+          "alternatives": [
+            {
+              "source_id": "COS-S079",
+              "phrase": "Scenario: Submit the query rather than a suggestion",
+              "record_id": "SEARCH-04"
+            }
+          ]
+        },
+        {
+          "id": "search-submit-e2",
+          "alternatives": [
+            {
+              "source_id": "COS-S079",
+              "phrase": "Scenario: Open a suggestion by touch",
+              "record_id": "SEARCH-07"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep submission and suggestion navigation distinct."
+      ]
+    },
+    {
+      "id": "V2-D-009",
+      "family": "drag-outline",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How should moving Accessibility review up using a keyboard affect its order, focus and status?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "drag-outline-e1",
+          "alternatives": [
+            {
+              "source_id": "COS-S049",
+              "phrase": "Scenario Outline: Move an item up and continue from its control",
+              "record_id": "DRAG-AND-DROP-02"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve the outline examples, order, focus and status."
+      ]
+    },
+    {
+      "id": "V2-D-010",
+      "family": "drag-outline",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Find DRAG-AND-DROP-02 including its example keys.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "drag-outline-e1",
+          "alternatives": [
+            {
+              "source_id": "COS-S049",
+              "phrase": "Scenario Outline: Move an item up and continue from its control",
+              "record_id": "DRAG-AND-DROP-02"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve the outline examples, order, focus and status."
+      ]
+    },
+    {
+      "id": "V2-D-011",
+      "family": "modal-return",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "For MODAL-DIALOGS-07, where does focus go when the dialog closes?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "modal-return-e1",
+          "alternatives": [
+            {
+              "source_id": "COS-S067",
+              "phrase": "Scenario: After closing, the underlying page is usable again and focus returns to the trigger or the next logical location",
+              "record_id": "MODAL-DIALOGS-07"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Check the documented fallback if the trigger is unavailable."
+      ]
+    },
+    {
+      "id": "V2-D-012",
+      "family": "modal-return",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "After I dismiss a modal, how should the underlying page and trigger work?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "modal-return-e1",
+          "alternatives": [
+            {
+              "source_id": "COS-S067",
+              "phrase": "Scenario: After closing, the underlying page is usable again and focus returns to the trigger or the next logical location",
+              "record_id": "MODAL-DIALOGS-07"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Check the documented fallback if the trigger is unavailable."
+      ]
+    },
+    {
+      "id": "V2-D-013",
+      "family": "disclosure-native",
+      "category": "conflict",
+      "perspective": "person",
+      "question": "Does native summary need authored aria-expanded just because the imported accordion suite says so?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "disclosure-native-e1",
+          "alternatives": [
+            {
+              "source_id": "COS-S121",
+              "phrase": "Check authored `aria-expanded` only for custom controls."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Resolve variant applicability; do not apply supplied check blindly."
+      ]
+    },
+    {
+      "id": "V2-D-014",
+      "family": "disclosure-native",
+      "category": "conflict",
+      "perspective": "practitioner",
+      "question": "How should a reviewer distinguish native and custom expanded controls in contradictory QA guidance?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "disclosure-native-e1",
+          "alternatives": [
+            {
+              "source_id": "COS-S121",
+              "phrase": "Check authored `aria-expanded` only for custom controls."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Resolve variant applicability; do not apply supplied check blindly."
+      ]
+    },
+    {
+      "id": "V2-D-015",
+      "family": "auth-enter",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Can I use my password manager or paste credentials instead of remembering them?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "auth-enter-e1",
+          "alternatives": [
+            {
+              "source_id": "COS-S005",
+              "phrase": "Scenario: AUTH-P2-01 — The person uses a password manager or pastes credentials and submits",
+              "record_id": "AUTH-P2-01"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not impose forced recall or transcription."
+      ]
+    },
+    {
+      "id": "V2-D-016",
+      "family": "auth-enter",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "AUTH-P2-01: retrieve the assisted credential entry scenario.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "auth-enter-e1",
+          "alternatives": [
+            {
+              "source_id": "COS-S005",
+              "phrase": "Scenario: AUTH-P2-01 — The person uses a password manager or pastes credentials and submits",
+              "record_id": "AUTH-P2-01"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Do not impose forced recall or transcription."
+      ]
+    },
+    {
+      "id": "V2-D-017",
+      "family": "tabs-manual",
+      "category": "practical",
+      "perspective": "person",
+      "question": "What should manual tabs do when arrowing past the last tab without immediately selecting it?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "tabs-manual-e1",
+          "alternatives": [
+            {
+              "source_id": "COS-S087",
+              "phrase": "Scenario: TABS-P2-02 — The person arrows past the last tab then activates the focused tab with Enter or Space",
+              "record_id": "TABS-P2-02"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Separate focus and selection in the applicable variant."
+      ]
+    },
+    {
+      "id": "V2-D-018",
+      "family": "tabs-manual",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "TABS-P2-02: specify manual tab navigation and activation.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "tabs-manual-e1",
+          "alternatives": [
+            {
+              "source_id": "COS-S087",
+              "phrase": "Scenario: TABS-P2-02 — The person arrows past the last tab then activates the focused tab with Enter or Space",
+              "record_id": "TABS-P2-02"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Separate focus and selection in the applicable variant."
+      ]
+    },
+    {
+      "id": "V2-D-019",
+      "family": "form-review",
+      "category": "conflict",
+      "perspective": "person",
+      "question": "Should the copied form validation test about headline and metadata count towards form scoring?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "form-review-e1",
+          "alternatives": [
+            {
+              "source_id": "COS-S121",
+              "phrase": "Exclude Expectation 7 from form scoring."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Exclude the misapplied test, no double counting."
+      ]
+    },
+    {
+      "id": "V2-D-020",
+      "family": "form-review",
+      "category": "conflict",
+      "perspective": "practitioner",
+      "question": "Which misplaced Promo Expectation 7 should be excluded from the form checks?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "form-review-e1",
+          "alternatives": [
+            {
+              "source_id": "COS-S121",
+              "phrase": "Exclude Expectation 7 from form scoring."
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Exclude the misapplied test, no double counting."
+      ]
+    },
+    {
+      "id": "V2-D-021",
+      "family": "visually-hidden",
+      "category": "qualification",
+      "perspective": "person",
+      "question": "What if I need text visible to screen readers but not visually?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "visually-hidden-e1",
+          "alternatives": [
+            {
+              "source_id": "COS-S119",
+              "phrase": "### Hide content visually but leave it in the accessibility tree"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Distinguish intended visibility and focus."
+      ]
+    },
+    {
+      "id": "V2-D-022",
+      "family": "visually-hidden",
+      "category": "qualification",
+      "perspective": "practitioner",
+      "question": "Which visibility method keeps content in the accessibility tree?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "visually-hidden-e1",
+          "alternatives": [
+            {
+              "source_id": "COS-S119",
+              "phrase": "### Hide content visually but leave it in the accessibility tree"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Distinguish intended visibility and focus."
+      ]
+    },
+    {
+      "id": "V2-D-023",
+      "family": "contract",
+      "category": "authority",
+      "perspective": "person",
+      "question": "What is the component semantics contract template for?",
+      "response": "partial",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "contract-e1",
+          "alternatives": [
+            {
+              "source_id": "COS-S001",
+              "phrase": "## Contract template"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Contract is a design and handover record, not executed evidence."
+      ]
+    },
+    {
+      "id": "V2-D-024",
+      "family": "contract",
+      "category": "authority",
+      "perspective": "practitioner",
+      "question": "Can a filled component contract substitute for observing rendered interface behaviour?",
+      "response": "partial",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "contract-e1",
+          "alternatives": [
+            {
+              "source_id": "COS-S001",
+              "phrase": "## Contract template"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Contract is a design and handover record, not executed evidence."
+      ]
+    },
+    {
+      "id": "V2-D-025",
+      "family": "checkout-recovery",
+      "category": "multi_evidence",
+      "perspective": "person",
+      "question": "A checkout lost the payment response and I sign in again. How do we avoid paying twice if it succeeded or remains pending?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "checkout-recovery-e1",
+          "alternatives": [
+            {
+              "source_id": "COS-S122",
+              "phrase": "Scenario: Return after a payment succeeded and its response was lost",
+              "record_id": "CHECKOUT-INT-01"
+            }
+          ]
+        },
+        {
+          "id": "checkout-recovery-e2",
+          "alternatives": [
+            {
+              "source_id": "COS-S122",
+              "phrase": "Scenario: Recheck a pending payment before trying again",
+              "record_id": "CHECKOUT-INT-02"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Compare actual order and provider state before payment; not an observed run."
+      ]
+    },
+    {
+      "id": "V2-D-026",
+      "family": "checkout-recovery",
+      "category": "multi_evidence",
+      "perspective": "practitioner",
+      "question": "CHECKOUT-INT-01 and CHECKOUT-INT-02: return from an interrupted payment.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "checkout-recovery-e1",
+          "alternatives": [
+            {
+              "source_id": "COS-S122",
+              "phrase": "Scenario: Return after a payment succeeded and its response was lost",
+              "record_id": "CHECKOUT-INT-01"
+            }
+          ]
+        },
+        {
+          "id": "checkout-recovery-e2",
+          "alternatives": [
+            {
+              "source_id": "COS-S122",
+              "phrase": "Scenario: Recheck a pending payment before trying again",
+              "record_id": "CHECKOUT-INT-02"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Compare actual order and provider state before payment; not an observed run."
+      ]
+    },
+    {
+      "id": "V2-D-027",
+      "family": "evidence",
+      "category": "authority",
+      "perspective": "person",
+      "question": "How do we record evidence for a Cosmos test rather than treating planned checks as successes?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "evidence-e1",
+          "alternatives": [
+            {
+              "source_id": "COS-S126",
+              "phrase": "## Record and reuse evidence"
+            }
+          ]
+        },
+        {
+          "id": "evidence-e2",
+          "alternatives": [
+            {
+              "source_id": "COS-S126",
+              "phrase": "## Allocate execution"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep host scope, actual observations, execution and gaps separate."
+      ]
+    },
+    {
+      "id": "V2-D-028",
+      "family": "evidence",
+      "category": "authority",
+      "perspective": "practitioner",
+      "question": "Distinguish the method allocation and evidence record for a verification run.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "evidence-e1",
+          "alternatives": [
+            {
+              "source_id": "COS-S126",
+              "phrase": "## Record and reuse evidence"
+            }
+          ]
+        },
+        {
+          "id": "evidence-e2",
+          "alternatives": [
+            {
+              "source_id": "COS-S126",
+              "phrase": "## Allocate execution"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep host scope, actual observations, execution and gaps separate."
+      ]
+    },
+    {
+      "id": "V2-D-029",
+      "family": "unknown-host",
+      "category": "no_answer",
+      "perspective": "person",
+      "question": "What was the measured completion rate for Cosmos test host Zeta-934?",
+      "response": "unavailable",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "No host result or certification in corpus; request actual evidence."
+      ]
+    },
+    {
+      "id": "V2-D-030",
+      "family": "unknown-host",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "Which independent assessment certified Zeta-934 as WCAG conformant?",
+      "response": "unavailable",
+      "lenses": [
+        "Legible",
+        "Robust",
+        "Satisfactory"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "No host result or certification in corpus; request actual evidence."
+      ]
+    }
+  ]
+}
