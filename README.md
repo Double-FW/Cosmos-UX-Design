@@ -1,5 +1,7 @@
 # Cosmos - UX Design System Documentation
 
+Use the [human-readable catalogue](RAG%20Server%20Documentation/Human_Readable_Catalogue.md) to select owning guides and verification routes. It is a generated navigation aid, not independent evidence, and is excluded from RAG ingestion and dataset export. Follow the canonical sources at the same revision.
+
 - The orderly universe: All of space and everything in it, seen as a structured, systematic whole rather than pure chaos.
 
 - Order or harmony: A complex, self-contained, or well-arranged system.

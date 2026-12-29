@@ -28,3 +28,6 @@ jobs:
       - name: Validate existing repository contracts
         run: |
           python scripts/sync_huggingface.py --mode check --dataset-id GarethFW/Cosmos_UX_Design
+
+      - name: Check human-readable catalogue drift
+        run: python3 "RAG Server Documentation/build_human_catalogue.py" --check
