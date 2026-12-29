@@ -24,6 +24,8 @@ tags: ["inclusive design","accessibility","design patterns","design practices","
 
 # AGENTS.md
 
+Use the [human-readable catalogue](RAG%20Server%20Documentation/Human_Readable_Catalogue.md) to select owning guides and verification routes. It is a generated navigation aid, not independent evidence, and is excluded from RAG ingestion and dataset export. Follow the canonical sources at the same revision.
+
 Start pattern retrieval with `python3 -B scripts/cosmos_packages.py list` and `python3 -B scripts/cosmos_packages.py get <pattern>`. For interrupted checkout use `python3 -B scripts/cosmos_packages.py journey interrupted-checkout`. Each package's guide and build companion are authoritative together. Inspect its linked sources and applicability; do not assume a link is a requirement for every variant. Carry scenario verification sequences with the scenario. `calibration/machine-calibration.md` describes deterministic checks and their evidence limits.
 
 Use these instructions at the Cosmos repository root and in its subdirectories, subject to any more specific instructions. Cosmos provides design guidance for web components, cross-cutting practices and service journeys. Use it to specify and verify accessible behaviour in the host product. Follow the user's authorised scope and the host repository's instructions when working elsewhere.
