@@ -31,3 +31,9 @@ jobs:
 
       - name: Check human-readable catalogue drift
         run: python3 "RAG Server Documentation/build_human_catalogue.py" --check
+
+      - name: Validate historical calibration and regression guards
+        run: |
+          python -B calibration/calibrate_architecture.py --baseline-ref 793c086e438804931e0a379816cbf7cacbf30aa0
+          python -B calibration/check_migrated_links.py --baseline-ref 793c086e438804931e0a379816cbf7cacbf30aa0
+          python -B -m unittest discover -s calibration -p 'test_*.py'

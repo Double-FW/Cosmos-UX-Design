@@ -1,0 +1,93 @@
+"""Exercise the historical calibration guards without editing repository guidance."""
+import contextlib
+import io
+import json
+from pathlib import Path
+import sys
+import unittest
+from unittest.mock import patch
+
+import calibrate_architecture as architecture
+import check_migrated_links as links
+
+BASELINE = "793c086e438804931e0a379816cbf7cacbf30aa0"
+ROOT = Path(__file__).resolve().parents[1]
+
+
+class CalibrationTests(unittest.TestCase):
+    def invoke(self, module, baseline=BASELINE):
+        output = io.StringIO()
+        with patch.object(sys, "argv", [module.__file__, "--baseline-ref", baseline]):
+            with contextlib.redirect_stdout(output):
+                code = module.main()
+        return code, output.getvalue()
+
+    def altered(self, module, relative, change):
+        original = Path.read_text
+        target = ROOT / relative
+
+        def read(path, *args, **kwargs):
+            text = original(path, *args, **kwargs)
+            return change(text) if path == target else text
+
+        with patch.object(Path, "read_text", read):
+            return self.invoke(module)
+
+    def test_current_architecture_and_historical_anchors(self):
+        code, output = self.invoke(architecture)
+        self.assertEqual(code, 0, output)
+        report = json.loads(output)
+        self.assertEqual(report["historical_stubs_checked"], report["mapped_sources"])
+        self.assertEqual(report["build_scenarios"], 390)
+
+    def test_current_links(self):
+        code, output = self.invoke(links)
+        self.assertEqual(code, 0, output)
+        self.assertIn("documented exceptions 2; problems 0", output)
+
+    def test_wrong_baseline_is_blocked(self):
+        for module in (architecture, links):
+            with self.subTest(module=module.__name__):
+                code, output = self.invoke(module, "HEAD")
+                self.assertNotEqual(code, 0)
+                self.assertIn("blocked", output)
+
+    def test_removed_scenario_is_rejected(self):
+        code, output = self.altered(
+            architecture, "patterns/accordion/build.md",
+            lambda text: text.replace("@ACCORDION-01", "@UNEXPECTED-01", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Scenario tags differ", output)
+
+    def test_unrelated_wording_is_rejected(self):
+        code, output = self.altered(
+            architecture, "patterns/accordion/guide.md",
+            lambda text: text + "\nUnapproved wording.\n")
+        self.assertNotEqual(code, 0)
+        self.assertIn("Source wording differs", output)
+
+    def test_unapproved_external_link_is_rejected(self):
+        code, output = self.altered(
+            links, "journeys/baskets-and-checkout/guide.md",
+            lambda text: text.replace(
+                "whole-relationship.md", "unapproved-destination.md", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Expected exactly one documented migration", output)
+
+    def test_missing_canonical_source_is_rejected(self):
+        original = Path.read_text
+        target = ROOT / "patterns/accordion/guide.md"
+
+        def read(path, *args, **kwargs):
+            if path == target:
+                raise FileNotFoundError(path)
+            return original(path, *args, **kwargs)
+
+        with patch.object(Path, "read_text", read):
+            code, output = self.invoke(architecture)
+        self.assertNotEqual(code, 0)
+        self.assertIn("Missing mapped source Accordion.md", output)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -11,6 +11,17 @@ from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parents[1]
 LINK = re.compile(r"\]\(([^\s)]+)\)")
+BASELINE_TREE = "306f3760dc327e8498d23372528df258692ac029"
+# Exact path, original destination and replacement destination. No wildcard
+# or prefix allowance for unrelated external link changes.
+EXPECTED_MIGRATIONS = {
+    ("Pattern coverage.md", ("community-experiment/README.md", ""), ("calibration/README.md", "")):
+        "Retired community experiment, replaced by calibration guidance",
+    ("Baskets and Checkout.md",
+     ("external", "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/main/E-Commerce%20Customer%20Lifecycle.md"),
+     ("external", "https://github.com/Double-FW/Design_Thinking/blob/main/applications/customer-and-commercial-experience/whole-relationship.md")):
+        "PR #143, 1996e543314d428d57a0761ef6e5b8005f71b9c6",
+}
 
 
 def destination(link, source, paths):
@@ -31,9 +42,17 @@ def main():
     args = parser.parse_args()
     data = json.loads((ROOT / "index/path-map.json").read_text(encoding="utf-8"))
     paths = data["paths"]
-    expected = ("Pattern coverage.md", "community-experiment/README.md", "calibration/README.md")
+    try:
+        tree = subprocess.check_output(["git", "-C", str(ROOT), "rev-parse", f"{args.baseline_ref}^{{tree}}"],
+                                       stderr=subprocess.PIPE, text=True).strip()
+    except subprocess.CalledProcessError:
+        print("blocked: pinned baseline is unavailable")
+        return 1
+    if tree != BASELINE_TREE:
+        print("blocked: baseline tree does not match approved source revision")
+        return 1
     checked = 0
-    exceptions = 0
+    exceptions = dict.fromkeys(EXPECTED_MIGRATIONS, 0)
     problems = []
     for old, new in paths.items():
         try:
@@ -50,15 +69,17 @@ def main():
             checked += 1
             old_dest, new_dest = destination(first, old, paths), destination(second, new, paths)
             if old_dest != new_dest:
-                if (old, old_dest[0], new_dest[0]) == expected and old_dest[1] == new_dest[1] == "":
-                    exceptions += 1
+                key = (old, old_dest, new_dest)
+                if key in exceptions:
+                    exceptions[key] += 1
                 else:
                     problems.append(f"{old} link {index}: {first} -> {second}")
-    if exceptions != 1:
-        problems.append(f"Expected one documented community-to-calibration exception, found {exceptions}")
+    for key, count in exceptions.items():
+        if count != 1:
+            problems.append(f"Expected exactly one documented migration ({EXPECTED_MIGRATIONS[key]}), found {count}")
     for problem in problems:
         print(problem)
-    print(f"checked {checked} migrated links; documented exceptions {exceptions}; problems {len(problems)}")
+    print(f"checked {checked} migrated links; documented exceptions {sum(exceptions.values())}; problems {len(problems)}")
     return 1 if problems or not checked else 0
 
 
