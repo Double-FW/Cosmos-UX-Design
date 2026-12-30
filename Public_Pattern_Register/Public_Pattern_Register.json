@@ -418,7 +418,18 @@
         "pat-skip-link--1-keyboard-only",
         "pat-skip-link--always-visible",
         "pat-skip-link--revealed-when-focused"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "practices/page-structure.md",
+            "title": "Page Structure",
+            "role": "guidance"
+          }
+        ],
+        "note": "Skip links and page structure."
+      }
     },
     {
       "id": "pat-link",
@@ -496,7 +507,23 @@
         "pat-link--standalone-with-icons",
         "pat-link--link",
         "pat-link--link-examples"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "practices/anchors-and-links.md",
+            "title": "Anchors and Links",
+            "role": "guidance"
+          },
+          {
+            "path": "practices/headings.md",
+            "title": "Headings",
+            "role": "guidance"
+          }
+        ],
+        "note": "Links and in-page anchors/fragment navigation."
+      }
     },
     {
       "id": "pat-breadcrumb",
@@ -565,7 +592,18 @@
         "pat-breadcrumb--base",
         "pat-breadcrumb--breadcrumb",
         "pat-breadcrumb--breadcrumb-design-pattern-example"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/breadcrumbs/guide.md",
+            "title": "Breadcrumbs",
+            "role": "guidance"
+          }
+        ],
+        "note": "Owning guide."
+      }
     },
     {
       "id": "pat-site-or-app-navigation",
@@ -675,7 +713,28 @@
         "pat-site-or-app-navigation--primary-nav-default",
         "pat-site-or-app-navigation--primary-nav-without-custom-element",
         "pat-site-or-app-navigation--primary-nav-mobile"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/global-navigation/guide.md",
+            "title": "Global Navigation",
+            "role": "guidance"
+          },
+          {
+            "path": "patterns/site-menus/guide.md",
+            "title": "Site Menus",
+            "role": "guidance"
+          },
+          {
+            "path": "patterns/mega-menu/guide.md",
+            "title": "Mega Menu",
+            "role": "guidance"
+          }
+        ],
+        "note": "Navigation links, submenu disclosure and navigation overflow; command overflow may need separate checks."
+      }
     },
     {
       "id": "pat-in-page-navigation",
@@ -693,7 +752,23 @@
       "variant_ids": [
         "pat-in-page-navigation--in-page-navigation-variants",
         "pat-in-page-navigation--engage-with-the-community"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "practices/anchors-and-links.md",
+            "title": "Anchors and Links",
+            "role": "guidance"
+          },
+          {
+            "path": "practices/headings.md",
+            "title": "Headings",
+            "role": "guidance"
+          }
+        ],
+        "note": "Links and in-page anchors/fragment navigation."
+      }
     },
     {
       "id": "pat-pagination",
@@ -751,7 +826,23 @@
         "pat-pagination--pagination-nav",
         "pat-pagination--truncated-page-links",
         "pat-pagination--previous-and-next-links"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/numbered-pagination/guide.md",
+            "title": "Numbered Pagination",
+            "role": "guidance"
+          },
+          {
+            "path": "patterns/load-more/guide.md",
+            "title": "Load More",
+            "role": "guidance"
+          }
+        ],
+        "note": "Numbered pagination and retained context."
+      }
     },
     {
       "id": "pat-load-more",
@@ -772,7 +863,18 @@
         "pat-load-more--default-default-with-accordion",
         "pat-load-more--default-default-with-text",
         "pat-load-more--truncated-truncated"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/load-more/guide.md",
+            "title": "Load More",
+            "role": "guidance"
+          }
+        ],
+        "note": "Owning guide."
+      }
     },
     {
       "id": "pat-search",
@@ -864,7 +966,18 @@
         "pat-search--single-search-without-button",
         "pat-search--fluid-search",
         "pat-search--search"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/search/guide.md",
+            "title": "Search",
+            "role": "guidance"
+          }
+        ],
+        "note": "Owning guide."
+      }
     },
     {
       "id": "pat-filtering",
@@ -884,7 +997,23 @@
         "pat-filtering--filter",
         "pat-filtering--1-keyboard-only",
         "pat-filtering--condition-builder"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/filter-and-sort/guide.md",
+            "title": "Filter and Sort",
+            "role": "guidance"
+          },
+          {
+            "path": "patterns/data-tables/guide.md",
+            "title": "Data Tables",
+            "role": "guidance"
+          }
+        ],
+        "note": "Filter and sort guidance; sorting in tables also addressed."
+      }
     },
     {
       "id": "pat-sorting",
@@ -896,7 +1025,24 @@
         "e0014",
         "e3668"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/filter-and-sort/guide.md",
+            "title": "Filter and Sort",
+            "role": "guidance"
+          },
+          {
+            "path": "patterns/data-tables/guide.md",
+            "title": "Data Tables",
+            "role": "guidance",
+            "fragment": "sorting"
+          }
+        ],
+        "note": "Filter and sort guidance; sorting in tables also addressed."
+      }
     },
     {
       "id": "pat-language-selection",
@@ -929,7 +1075,23 @@
         "pat-language-selection--selected-content",
         "pat-language-selection--three-or-more-languages",
         "pat-language-selection--two-languages"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "practices/page-metadata.md",
+            "title": "Page Metadata",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/anchors-and-links.md",
+            "title": "Anchors and Links",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Language declaration/translation links are not a complete multilingual selector and persistence contract."
+      }
     },
     {
       "id": "pat-app-launcher",
@@ -943,7 +1105,18 @@
       ],
       "variant_ids": [
         "pat-app-launcher--base"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "patterns/global-navigation/guide.md",
+            "title": "Global Navigation",
+            "role": "dependency"
+          }
+        ],
+        "note": "No app-launcher-specific contract."
+      }
     },
     {
       "id": "pat-page-and-app-shell",
@@ -1170,7 +1343,28 @@
         "pat-page-and-app-shell--header-state-agency-header-with-info-section",
         "pat-page-and-app-shell--header-maryland-famli-example-paidleave-maryland-gov",
         "pat-page-and-app-shell--header-state-agency-example-with-notifications"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "patterns/global-navigation/guide.md",
+            "title": "Global Navigation",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/page-structure.md",
+            "title": "Page Structure",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/landmarks.md",
+            "title": "Landmarks",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Header and page structure; app workspace shell composition needs more."
+      }
     },
     {
       "id": "pat-footer",
@@ -1226,7 +1420,23 @@
         "pat-footer--dark-with-content-section-first-and-link-lists",
         "pat-footer--dark-with-content-sections",
         "pat-footer--dark-without-family-logos"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "practices/page-structure.md",
+            "title": "Page Structure",
+            "role": "guidance"
+          },
+          {
+            "path": "practices/landmarks.md",
+            "title": "Landmarks",
+            "role": "guidance"
+          }
+        ],
+        "note": "Footer semantics and landmarks."
+      }
     },
     {
       "id": "pat-exit-page-quickly",
@@ -1241,7 +1451,18 @@
       ],
       "variant_ids": [
         "pat-exit-page-quickly--consider-what-to-do-with-user-session-data"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "journeys/refusal-cancellation-and-exit/guide.md",
+            "title": "Refusal, Cancellation and Exit",
+            "role": "dependency"
+          }
+        ],
+        "note": "Ordinary exit is not rapid safety exit with privacy/history considerations."
+      }
     },
     {
       "id": "pat-button",
@@ -1440,7 +1661,33 @@
         "pat-button--filled-tonal-button",
         "pat-button--outlined-button",
         "pat-button--text-button"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/call-to-action/guide.md",
+            "title": "Call to Action",
+            "role": "guidance"
+          },
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML form elements",
+            "role": "guidance"
+          },
+          {
+            "path": "Public_Pattern_Register/Design Patterns/Actions and selection/Button/Button_pat-button.md",
+            "title": "Button — register-local review guide",
+            "role": "review_draft"
+          },
+          {
+            "path": "Public_Pattern_Register/Design Patterns/Actions and selection/Button/Button_QA_Plan.md",
+            "title": "Button QA plan — review draft",
+            "role": "review_draft"
+          }
+        ],
+        "note": "Native button and activation guidance. A register-local Button guide and QA plan also exist; they are not an indexed package or evidence of execution."
+      }
     },
     {
       "id": "pat-button-group",
@@ -1494,7 +1741,23 @@
         "pat-button-group--list",
         "pat-button-group--row",
         "pat-button-group--button-set"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "patterns/call-to-action/guide.md",
+            "title": "Call to Action",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML form elements",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Grouped/split command semantics and keyboard interactions not specified."
+      }
     },
     {
       "id": "pat-split-button",
@@ -1512,7 +1775,23 @@
       "variant_ids": [
         "pat-split-button--combo-button-featureflag",
         "pat-split-button--combo-button"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "patterns/call-to-action/guide.md",
+            "title": "Call to Action",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML form elements",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Grouped/split command semantics and keyboard interactions not specified."
+      }
     },
     {
       "id": "pat-toggle-button",
@@ -1551,7 +1830,18 @@
         "pat-toggle-button--with-icon-icon-only",
         "pat-toggle-button--base",
         "pat-toggle-button--toggle-button-group"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/switches-and-toggle-buttons/guide.md",
+            "title": "Switches and Toggle Buttons",
+            "role": "guidance"
+          }
+        ],
+        "note": "Distinct pressed state and immediate on/off setting."
+      }
     },
     {
       "id": "pat-segmented-control",
@@ -1585,7 +1875,23 @@
         "pat-segmented-control--segmented-button",
         "pat-segmented-control--1-keyboard-only",
         "pat-segmented-control--content-switcher"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "patterns/switches-and-toggle-buttons/guide.md",
+            "title": "Switches and Toggle Buttons",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML form elements",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Peer selection semantics and focus model need explicit guidance."
+      }
     },
     {
       "id": "pat-menu",
@@ -1784,7 +2090,23 @@
         "pat-menu--system-menu-bar",
         "pat-menu--action-sheet",
         "pat-menu--menubar"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "patterns/site-menus/guide.md",
+            "title": "Site Menus",
+            "role": "dependency"
+          },
+          {
+            "path": "practices/keyboard-navigation.md",
+            "title": "Keyboard Navigation",
+            "role": "dependency"
+          }
+        ],
+        "note": "Ordinary site navigation is not an ARIA command menu or toolbar composite."
+      }
     },
     {
       "id": "pat-toolbar",
@@ -1818,7 +2140,23 @@
         "pat-toolbar--1-keyboard-only",
         "pat-toolbar--base",
         "pat-toolbar--toolbar-example"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "patterns/site-menus/guide.md",
+            "title": "Site Menus",
+            "role": "dependency"
+          },
+          {
+            "path": "practices/keyboard-navigation.md",
+            "title": "Keyboard Navigation",
+            "role": "dependency"
+          }
+        ],
+        "note": "Ordinary site navigation is not an ARIA command menu or toolbar composite."
+      }
     },
     {
       "id": "pat-checkbox",
@@ -1994,7 +2332,28 @@
         "pat-checkbox--checkbox-cards",
         "pat-checkbox--checkbox-two-state-example",
         "pat-checkbox--checkbox-mixed-state-example"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML form elements",
+            "role": "guidance"
+          },
+          {
+            "path": "practices/forms.md",
+            "title": "Forms",
+            "role": "guidance"
+          },
+          {
+            "path": "practices/labels.md",
+            "title": "Labels",
+            "role": "guidance"
+          }
+        ],
+        "note": "Native fields, visible labels, grouping and purpose-specific email/tel input; specialised formats or custom widgets may require more."
+      }
     },
     {
       "id": "pat-radio-group",
@@ -2161,7 +2520,28 @@
         "pat-radio-group--radio-group-example-using-aria-activedescendant",
         "pat-radio-group--rating-radio-group-example",
         "pat-radio-group--radio-tiles"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML form elements",
+            "role": "guidance"
+          },
+          {
+            "path": "practices/forms.md",
+            "title": "Forms",
+            "role": "guidance"
+          },
+          {
+            "path": "practices/labels.md",
+            "title": "Labels",
+            "role": "guidance"
+          }
+        ],
+        "note": "Native fields, visible labels, grouping and purpose-specific email/tel input; specialised formats or custom widgets may require more."
+      }
     },
     {
       "id": "pat-switch",
@@ -2255,7 +2635,18 @@
         "pat-switch--switch-example",
         "pat-switch--switch-example-using-html-button",
         "pat-switch--switch-example-using-html-checkbox-input"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/switches-and-toggle-buttons/guide.md",
+            "title": "Switches and Toggle Buttons",
+            "role": "guidance"
+          }
+        ],
+        "note": "Distinct pressed state and immediate on/off setting."
+      }
     },
     {
       "id": "pat-select",
@@ -2381,7 +2772,28 @@
         "pat-select--grid-presentation",
         "pat-select--with-combobox",
         "pat-select--pop-up-selection-button"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML form elements",
+            "role": "guidance"
+          },
+          {
+            "path": "practices/forms.md",
+            "title": "Forms",
+            "role": "guidance"
+          },
+          {
+            "path": "practices/labels.md",
+            "title": "Labels",
+            "role": "guidance"
+          }
+        ],
+        "note": "Native fields, visible labels, grouping and purpose-specific email/tel input; specialised formats or custom widgets may require more."
+      }
     },
     {
       "id": "pat-listbox",
@@ -2425,7 +2837,23 @@
         "pat-listbox--scrollable-listbox-example",
         "pat-listbox--example-listboxes-with-rearrangeable-options",
         "pat-listbox--listbox-example-with-grouped-options"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "patterns/combobox/guide.md",
+            "title": "Combobox",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML form elements",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Suggestion-list and native select guidance; standalone custom listbox selection model missing."
+      }
     },
     {
       "id": "pat-combobox",
@@ -2618,7 +3046,18 @@
         "pat-combobox--editable-combobox-with-grid-popup",
         "pat-combobox--date-picker-combobox",
         "pat-combobox--tag-picker"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/combobox/guide.md",
+            "title": "Combobox",
+            "role": "guidance"
+          }
+        ],
+        "note": "Owning guide."
+      }
     },
     {
       "id": "pat-dual-list-selector",
@@ -2637,7 +3076,23 @@
       "variant_ids": [
         "pat-dual-list-selector--base",
         "pat-dual-list-selector--inline-edit"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML form elements",
+            "role": "dependency"
+          },
+          {
+            "path": "patterns/drag-and-drop/guide.md",
+            "title": "Drag and Drop",
+            "role": "dependency"
+          }
+        ],
+        "note": "No dual-list transfer/selection contract."
+      }
     },
     {
       "id": "pat-slider",
@@ -2726,7 +3181,19 @@
         "pat-slider--media-seek-slider-example",
         "pat-slider--multiple-thumbs",
         "pat-slider--horizontal-multi-thumb-slider-example"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/carousels-and-sliders/guide.md",
+            "title": "Carousels and Sliders",
+            "role": "guidance",
+            "fragment": "value-sliders"
+          }
+        ],
+        "note": "Value slider section; distinct from carousel."
+      }
     },
     {
       "id": "pat-numeric-stepper",
@@ -2787,7 +3254,23 @@
         "pat-numeric-stepper--fluid-number-input",
         "pat-numeric-stepper--number-input",
         "pat-numeric-stepper--quantity-spin-button-example"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML form elements",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "journeys/baskets-and-checkout/guide.md",
+            "title": "Baskets and Checkout",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Native number and quantity edits; custom increment/decrement control needs a contract."
+      }
     },
     {
       "id": "pat-rating",
@@ -2858,7 +3341,18 @@
         "pat-rating--half-stars",
         "pat-rating--deselectable",
         "pat-rating--stars-and-labels"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/rating-stars/guide.md",
+            "title": "Rating Stars",
+            "role": "guidance"
+          }
+        ],
+        "note": "Read and enter a rating."
+      }
     },
     {
       "id": "pat-colour-selection",
@@ -2936,7 +3430,23 @@
         "pat-colour-selection--color-area",
         "pat-colour-selection--color-slider",
         "pat-colour-selection--color-wheel"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "practices/colour-contrast-and-meaning.md",
+            "title": "Colour, contrast and meaning",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML form elements",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Accessible colour presentation and basic inputs; colour picker operation not covered comprehensively."
+      }
     },
     {
       "id": "pat-visual-option-card",
@@ -2960,7 +3470,23 @@
         "pat-visual-option-card--non-coverable-content",
         "pat-visual-option-card--vertical",
         "pat-visual-option-card--options-tile"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "patterns/cards/guide.md",
+            "title": "Cards",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML form elements",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Cards and native choices; combined selectable-card semantics and states need explicit guidance."
+      }
     },
     {
       "id": "pat-drag-and-drop",
@@ -2973,7 +3499,18 @@
         "e3689",
         "e3778"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/drag-and-drop/guide.md",
+            "title": "Drag and Drop",
+            "role": "guidance"
+          }
+        ],
+        "note": "Move/reorder with alternative."
+      }
     },
     {
       "id": "pat-form",
@@ -3050,7 +3587,23 @@
         "pat-form--fluid-form",
         "pat-form--form",
         "pat-form--form-group"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "practices/forms.md",
+            "title": "Forms",
+            "role": "guidance"
+          },
+          {
+            "path": "journeys/form-error-recovery/guide.md",
+            "title": "Form Error Recovery",
+            "role": "guidance"
+          }
+        ],
+        "note": "Form markup, validation and correction."
+      }
     },
     {
       "id": "pat-text-field",
@@ -3172,7 +3725,28 @@
         "pat-text-field--fluid-text-input",
         "pat-text-field--password-input",
         "pat-text-field--text-input"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML form elements",
+            "role": "guidance"
+          },
+          {
+            "path": "practices/forms.md",
+            "title": "Forms",
+            "role": "guidance"
+          },
+          {
+            "path": "practices/labels.md",
+            "title": "Labels",
+            "role": "guidance"
+          }
+        ],
+        "note": "Native fields, visible labels, grouping and purpose-specific email/tel input; specialised formats or custom widgets may require more."
+      }
     },
     {
       "id": "pat-text-area",
@@ -3226,7 +3800,28 @@
         "pat-text-area--base",
         "pat-text-area--fluid-text-area",
         "pat-text-area--text-area"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML form elements",
+            "role": "guidance"
+          },
+          {
+            "path": "practices/forms.md",
+            "title": "Forms",
+            "role": "guidance"
+          },
+          {
+            "path": "practices/labels.md",
+            "title": "Labels",
+            "role": "guidance"
+          }
+        ],
+        "note": "Native fields, visible labels, grouping and purpose-specific email/tel input; specialised formats or custom widgets may require more."
+      }
     },
     {
       "id": "pat-password-field",
@@ -3284,7 +3879,18 @@
         "pat-password-field--entry",
         "pat-password-field--creation",
         "pat-password-field--show-or-hide"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "journeys/authentication/guide.md",
+            "title": "Authentication",
+            "role": "guidance"
+          }
+        ],
+        "note": "Password visibility, code entry, sign-in and recovery."
+      }
     },
     {
       "id": "pat-verification-code-input",
@@ -3297,7 +3903,18 @@
         "e3357",
         "e3497"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "journeys/authentication/guide.md",
+            "title": "Authentication",
+            "role": "guidance"
+          }
+        ],
+        "note": "Password visibility, code entry, sign-in and recovery."
+      }
     },
     {
       "id": "pat-specialised-input",
@@ -3334,7 +3951,23 @@
         "pat-specialised-input--date",
         "pat-specialised-input--price",
         "pat-specialised-input--price-alternative"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML form elements",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/forms.md",
+            "title": "Forms",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Native types, input purpose and format validation; specialised masks/units need variants."
+      }
     },
     {
       "id": "pat-character-count",
@@ -3357,7 +3990,23 @@
         "pat-character-count--engage-with-the-community",
         "pat-character-count--example-1-password-meter",
         "pat-character-count--example-2-character-meter"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "practices/forms.md",
+            "title": "Forms",
+            "role": "dependency"
+          },
+          {
+            "path": "patterns/progress-indicators/guide.md",
+            "title": "Progress Indicators",
+            "role": "dependency"
+          }
+        ],
+        "note": "No character-limit counter or upload lifecycle contract; progress is only a dependency."
+      }
     },
     {
       "id": "pat-file-upload",
@@ -3411,7 +4060,23 @@
         "pat-file-upload--file-uploader",
         "pat-file-upload--drop-zone",
         "pat-file-upload--native-file-chooser-trigger"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "practices/forms.md",
+            "title": "Forms",
+            "role": "dependency"
+          },
+          {
+            "path": "patterns/progress-indicators/guide.md",
+            "title": "Progress Indicators",
+            "role": "dependency"
+          }
+        ],
+        "note": "No character-limit counter or upload lifecycle contract; progress is only a dependency."
+      }
     },
     {
       "id": "pat-date-entry",
@@ -3434,7 +4099,18 @@
       "variant_ids": [
         "pat-date-entry--memorable-date-variants",
         "pat-date-entry--engage-with-the-community"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/calendars-and-date-pickers/guide.md",
+            "title": "Calendars and Date Pickers",
+            "role": "guidance"
+          }
+        ],
+        "note": "Both date entry and calendar selection."
+      }
     },
     {
       "id": "pat-date-picker",
@@ -3553,7 +4229,18 @@
         "pat-date-picker--single-date",
         "pat-date-picker--date-range",
         "pat-date-picker--range-calendar"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/calendars-and-date-pickers/guide.md",
+            "title": "Calendars and Date Pickers",
+            "role": "guidance"
+          }
+        ],
+        "note": "Both date entry and calendar selection."
+      }
     },
     {
       "id": "pat-time-picker",
@@ -3613,7 +4300,18 @@
         "pat-time-picker--fluid-time-picker",
         "pat-time-picker--time-picker",
         "pat-time-picker--time-picker-in-a-dialog"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "patterns/calendars-and-date-pickers/guide.md",
+            "title": "Calendars and Date Pickers",
+            "role": "dependency"
+          }
+        ],
+        "note": "Date guide does not establish time and combined date/time interactions."
+      }
     },
     {
       "id": "pat-date-and-time-picker",
@@ -3629,7 +4327,18 @@
       ],
       "variant_ids": [
         "pat-date-and-time-picker--base"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "patterns/calendars-and-date-pickers/guide.md",
+            "title": "Calendars and Date Pickers",
+            "role": "dependency"
+          }
+        ],
+        "note": "Date guide does not establish time and combined date/time interactions."
+      }
     },
     {
       "id": "pat-field-validation",
@@ -3654,7 +4363,23 @@
         "pat-field-validation--example-1",
         "pat-field-validation--hint-help-error",
         "pat-field-validation--1-keyboard-only"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "practices/forms.md",
+            "title": "Forms",
+            "role": "guidance"
+          },
+          {
+            "path": "journeys/form-error-recovery/guide.md",
+            "title": "Form Error Recovery",
+            "role": "guidance"
+          }
+        ],
+        "note": "Form markup, validation and correction."
+      }
     },
     {
       "id": "pat-form-error-summary",
@@ -3678,7 +4403,23 @@
         "pat-form-error-summary--variants-and-caveats",
         "pat-form-error-summary--example-1-server-side",
         "pat-form-error-summary--example-2-client-side"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "journeys/form-error-recovery/guide.md",
+            "title": "Form Error Recovery",
+            "role": "guidance"
+          },
+          {
+            "path": "practices/forms.md",
+            "title": "Forms",
+            "role": "guidance"
+          }
+        ],
+        "note": "Error summary and correction."
+      }
     },
     {
       "id": "pat-form-check-answers",
@@ -3694,7 +4435,23 @@
       ],
       "variant_ids": [
         "pat-form-check-answers--showing-rows-with-and-without-actions"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "journeys/showing-what-changed-before-confirmation/guide.md",
+            "title": "Showing What Changed Before Confirmation",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "journeys/baskets-and-checkout/guide.md",
+            "title": "Baskets and Checkout",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Specific changed-detail/order review; generic check-answers/edit-and-return journey needs a variant."
+      }
     },
     {
       "id": "pat-inline-edit",
@@ -3709,7 +4466,18 @@
       ],
       "variant_ids": [
         "pat-inline-edit--edit-in-place"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "practices/forms.md",
+            "title": "Forms",
+            "role": "dependency"
+          }
+        ],
+        "note": "No inline edit or rich-text editor interaction contract."
+      }
     },
     {
       "id": "pat-rich-text-editor",
@@ -3724,7 +4492,18 @@
       ],
       "variant_ids": [
         "pat-rich-text-editor--base"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "practices/forms.md",
+            "title": "Forms",
+            "role": "dependency"
+          }
+        ],
+        "note": "No inline edit or rich-text editor interaction contract."
+      }
     },
     {
       "id": "pat-address-entry",
@@ -3740,7 +4519,28 @@
       ],
       "variant_ids": [
         "pat-address-entry--identify-and-match-addresses-with-uprn-identifiers"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML form elements",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/forms.md",
+            "title": "Forms",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/informed-choice-and-preferences.md",
+            "title": "Informed Choice and Preferences",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Generic form and input-purpose coverage; field-specific formats, purpose, privacy and validation need explicit variants."
+      }
     },
     {
       "id": "pat-bank-detail-entry",
@@ -3751,7 +4551,28 @@
       "evidence": [
         "e0673"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML form elements",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/forms.md",
+            "title": "Forms",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/informed-choice-and-preferences.md",
+            "title": "Informed Choice and Preferences",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Generic form and input-purpose coverage; field-specific formats, purpose, privacy and validation need explicit variants."
+      }
     },
     {
       "id": "pat-email-entry",
@@ -3764,7 +4585,28 @@
         "e3261",
         "e3572"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML form elements",
+            "role": "guidance"
+          },
+          {
+            "path": "practices/forms.md",
+            "title": "Forms",
+            "role": "guidance"
+          },
+          {
+            "path": "practices/labels.md",
+            "title": "Labels",
+            "role": "guidance"
+          }
+        ],
+        "note": "Native fields, visible labels, grouping and purpose-specific email/tel input; specialised formats or custom widgets may require more."
+      }
     },
     {
       "id": "pat-equality-information-entry",
@@ -3777,7 +4619,28 @@
         "e3573",
         "e3577"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML form elements",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/forms.md",
+            "title": "Forms",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/informed-choice-and-preferences.md",
+            "title": "Informed Choice and Preferences",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Generic form and input-purpose coverage; field-specific formats, purpose, privacy and validation need explicit variants."
+      }
     },
     {
       "id": "pat-name-entry",
@@ -3790,7 +4653,28 @@
         "e3574",
         "e3585"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML form elements",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/forms.md",
+            "title": "Forms",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/informed-choice-and-preferences.md",
+            "title": "Informed Choice and Preferences",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Generic form and input-purpose coverage; field-specific formats, purpose, privacy and validation need explicit variants."
+      }
     },
     {
       "id": "pat-national-insurance-number-entry",
@@ -3802,7 +4686,28 @@
         "e0678",
         "e3575"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML form elements",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/forms.md",
+            "title": "Forms",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/informed-choice-and-preferences.md",
+            "title": "Informed Choice and Preferences",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Generic form and input-purpose coverage; field-specific formats, purpose, privacy and validation need explicit variants."
+      }
     },
     {
       "id": "pat-payment-card-entry",
@@ -3813,7 +4718,28 @@
       "evidence": [
         "e0680"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML form elements",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/forms.md",
+            "title": "Forms",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/informed-choice-and-preferences.md",
+            "title": "Informed Choice and Preferences",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Generic form and input-purpose coverage; field-specific formats, purpose, privacy and validation need explicit variants."
+      }
     },
     {
       "id": "pat-phone-entry",
@@ -3849,7 +4775,28 @@
         "pat-phone-entry--with-placeholder",
         "pat-phone-entry--with-supporting-text",
         "pat-phone-entry--with-top-countries"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML form elements",
+            "role": "guidance"
+          },
+          {
+            "path": "practices/forms.md",
+            "title": "Forms",
+            "role": "guidance"
+          },
+          {
+            "path": "practices/labels.md",
+            "title": "Labels",
+            "role": "guidance"
+          }
+        ],
+        "note": "Native fields, visible labels, grouping and purpose-specific email/tel input; specialised formats or custom widgets may require more."
+      }
     },
     {
       "id": "pat-contact-verification",
@@ -3864,7 +4811,18 @@
       "variant_ids": [
         "pat-contact-verification--phone-number",
         "pat-contact-verification--email-address"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "journeys/authentication/guide.md",
+            "title": "Authentication",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Verification/enrolment mentioned; standalone contact verification and account registration flow not fully specified."
+      }
     },
     {
       "id": "pat-account-creation",
@@ -3881,7 +4839,18 @@
       ],
       "variant_ids": [
         "pat-account-creation--engage-with-the-community"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "journeys/authentication/guide.md",
+            "title": "Authentication",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Verification/enrolment mentioned; standalone contact verification and account registration flow not fully specified."
+      }
     },
     {
       "id": "pat-authentication",
@@ -3898,7 +4867,18 @@
       ],
       "variant_ids": [
         "pat-authentication--engage-with-the-community"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "journeys/authentication/guide.md",
+            "title": "Authentication",
+            "role": "guidance"
+          }
+        ],
+        "note": "Password visibility, code entry, sign-in and recovery."
+      }
     },
     {
       "id": "pat-eligibility-check",
@@ -3909,7 +4889,18 @@
       "evidence": [
         "e0682"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "practices/informed-choice-and-preferences.md",
+            "title": "Informed Choice and Preferences",
+            "role": "dependency"
+          }
+        ],
+        "note": "No eligibility, service-start or task-list contract."
+      }
     },
     {
       "id": "pat-service-entry",
@@ -3926,7 +4917,18 @@
       ],
       "variant_ids": [
         "pat-service-entry--engage-with-the-community"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "practices/informed-choice-and-preferences.md",
+            "title": "Informed Choice and Preferences",
+            "role": "dependency"
+          }
+        ],
+        "note": "No eligibility, service-start or task-list contract."
+      }
     },
     {
       "id": "pat-task-list",
@@ -3960,7 +4962,18 @@
         "pat-task-list--task-list-default",
         "pat-task-list--task-list-all-statuses",
         "pat-task-list--task-list-translated"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "practices/informed-choice-and-preferences.md",
+            "title": "Informed Choice and Preferences",
+            "role": "dependency"
+          }
+        ],
+        "note": "No eligibility, service-start or task-list contract."
+      }
     },
     {
       "id": "pat-multi-step-journey",
@@ -3985,7 +4998,23 @@
         "pat-multi-step-journey--engage-with-the-community",
         "pat-multi-step-journey--asking-complex-questions-without-using-hint-text",
         "pat-multi-step-journey--base"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "journeys/saving-and-resuming-a-task/guide.md",
+            "title": "Saving and Resuming a Task",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "journeys/baskets-and-checkout/guide.md",
+            "title": "Baskets and Checkout",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Multi-step continuity and checkout examples; general step flow not complete."
+      }
     },
     {
       "id": "pat-service-feedback",
@@ -3997,7 +5026,18 @@
         "e0630",
         "e3698"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/customer-surveys-and-feedback/guide.md",
+            "title": "Customer Surveys and Feedback",
+            "role": "guidance"
+          }
+        ],
+        "note": "Owning guide."
+      }
     },
     {
       "id": "pat-contact-service-support",
@@ -4012,7 +5052,18 @@
       ],
       "variant_ids": [
         "pat-contact-service-support--ai-escalation"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "journeys/support-escalation-and-handoffs/guide.md",
+            "title": "Support, Escalation and Handoffs",
+            "role": "guidance"
+          }
+        ],
+        "note": "Owning journey."
+      }
     },
     {
       "id": "pat-accordion",
@@ -4144,7 +5195,18 @@
         "pat-accordion--accordion-with-plus-icons-right",
         "pat-accordion--accordion-with-plus-icons-right-without-custom-element",
         "pat-accordion--no-javascript-fallback"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/accordion/guide.md",
+            "title": "Accordion",
+            "role": "guidance"
+          }
+        ],
+        "note": "Grouped disclosure."
+      }
     },
     {
       "id": "pat-disclosure",
@@ -4214,7 +5276,23 @@
         "pat-disclosure--accordion-toggle-default",
         "pat-disclosure--accordion-toggle-custom-labels",
         "pat-disclosure--accordion-toggle-toggle-test"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/disclosure/guide.md",
+            "title": "Disclosure",
+            "role": "guidance"
+          },
+          {
+            "path": "patterns/expandable-content-previews/guide.md",
+            "title": "Expandable Content Previews",
+            "role": "guidance"
+          }
+        ],
+        "note": "In-place show/hide and expandable previews."
+      }
     },
     {
       "id": "pat-tabs",
@@ -4330,7 +5408,18 @@
         "pat-tabs--tabs-with-automatic-activation",
         "pat-tabs--tabs-with-manual-activation",
         "pat-tabs--no-javascript-fallback"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/tabs/guide.md",
+            "title": "Tabs",
+            "role": "guidance"
+          }
+        ],
+        "note": "In-context tab panels."
+      }
     },
     {
       "id": "pat-carousel",
@@ -4423,7 +5512,19 @@
         "pat-carousel--multiple-items",
         "pat-carousel--auto-rotating-image-carousel-with-buttons-for-slide-control",
         "pat-carousel--auto-rotating-image-carousel-with-tabs-for-slide-control"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/carousels-and-sliders/guide.md",
+            "title": "Carousels and Sliders",
+            "role": "guidance",
+            "fragment": "paged-carousel"
+          }
+        ],
+        "note": "Paged carousel and scroll list."
+      }
     },
     {
       "id": "pat-media-gallery",
@@ -4465,7 +5566,23 @@
         "pat-media-gallery--portrait-thumbnails",
         "pat-media-gallery--portrait-thumbnails-and-grid",
         "pat-media-gallery--portrait-with-media-controls"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "patterns/carousels-and-sliders/guide.md",
+            "title": "Carousels and Sliders",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/functional-alternative-text.md",
+            "title": "Functional Alternative Text",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Browsing/media alternatives; gallery-specific thumbnails, full-screen views and selection need contract."
+      }
     },
     {
       "id": "pat-card",
@@ -4713,7 +5830,23 @@
         "pat-card--fulfilment",
         "pat-card--promotional-cards",
         "pat-card--feature-card"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/cards/guide.md",
+            "title": "Cards",
+            "role": "guidance"
+          },
+          {
+            "path": "patterns/promotional-cards/guide.md",
+            "title": "Promotional Cards",
+            "role": "guidance"
+          }
+        ],
+        "note": "Cards and promotional variants."
+      }
     },
     {
       "id": "pat-disclosure-popover",
@@ -4829,7 +5962,24 @@
         "pat-disclosure-popover--walkthrough",
         "pat-disclosure-popover--warning",
         "pat-disclosure-popover--popover-featureflag"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/information-panels/guide.md",
+            "title": "Information Panels",
+            "role": "guidance",
+            "fragment": "native-popover-api-for-overlay-panels"
+          },
+          {
+            "path": "patterns/disclosure/guide.md",
+            "title": "Disclosure",
+            "role": "guidance"
+          }
+        ],
+        "note": "Opening/dismissing supplementary information, interactive content and native popover."
+      }
     },
     {
       "id": "pat-hover-card",
@@ -4848,7 +5998,23 @@
       "variant_ids": [
         "pat-hover-card--with-inset-content",
         "pat-hover-card--hovercard-disclosure"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "patterns/information-panels/guide.md",
+            "title": "Information Panels",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "patterns/tooltips/guide.md",
+            "title": "Tooltips",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Hover-triggered rich preview, persistent pointer/focus interaction and explicit touch route need verification."
+      }
     },
     {
       "id": "pat-tooltip",
@@ -4918,7 +6084,18 @@
         "pat-tooltip--definition-tooltip",
         "pat-tooltip--tooltip-featureflag",
         "pat-tooltip--tooltip"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/tooltips/guide.md",
+            "title": "Tooltips",
+            "role": "guidance"
+          }
+        ],
+        "note": "Non-interactive brief supplementary hints; not interactive popovers."
+      }
     },
     {
       "id": "pat-toggletip",
@@ -4957,7 +6134,23 @@
         "pat-toggletip--open-top",
         "pat-toggletip--toggletip-featureflag",
         "pat-toggletip--toggletip"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/information-panels/guide.md",
+            "title": "Information Panels",
+            "role": "guidance"
+          },
+          {
+            "path": "patterns/disclosure/guide.md",
+            "title": "Disclosure",
+            "role": "guidance"
+          }
+        ],
+        "note": "Opening/dismissing supplementary information, interactive content and native popover."
+      }
     },
     {
       "id": "pat-dialog",
@@ -5163,7 +6356,23 @@
         "pat-dialog--no-javascript-fallback",
         "pat-dialog--dialog-with-margins",
         "pat-dialog--full-screen-takeover"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "patterns/modal-dialogs/guide.md",
+            "title": "Modal Dialogs",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "patterns/information-panels/guide.md",
+            "title": "Information Panels",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Modal dialog fully covered; general non-modal dialog contract needs explicit boundary."
+      }
     },
     {
       "id": "pat-drawer-or-sheet",
@@ -5264,7 +6473,18 @@
         "pat-drawer-or-sheet--modal-sheet",
         "pat-drawer-or-sheet--secondary-side-panel",
         "pat-drawer-or-sheet--partially-expanded-bottom-sheet"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/drawer/guide.md",
+            "title": "Drawer",
+            "role": "guidance"
+          }
+        ],
+        "note": "Modal and non-modal drawer variants; sheet-specific host differences remain."
+      }
     },
     {
       "id": "pat-tour-or-coachmark",
@@ -5293,7 +6513,18 @@
         "pat-tour-or-coachmark--trailhead-connected",
         "pat-tour-or-coachmark--coachmark",
         "pat-tour-or-coachmark--card-nudge"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "patterns/information-panels/guide.md",
+            "title": "Information Panels",
+            "role": "dependency"
+          }
+        ],
+        "note": "No feature tour/onboarding sequence contract."
+      }
     },
     {
       "id": "pat-list",
@@ -5444,7 +6675,23 @@
         "pat-list--structured-list-featureflag",
         "pat-list--structured-list",
         "pat-list--unordered-list"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "practices/page-structure.md",
+            "title": "Page Structure",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML form elements",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Basic structure and grouped choices do not give general collection/list interaction guidance."
+      }
     },
     {
       "id": "pat-table",
@@ -5542,7 +6789,18 @@
         "pat-table--batch-actions",
         "pat-table--table-example",
         "pat-table--sortable-table-example"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/data-tables/guide.md",
+            "title": "Data Tables",
+            "role": "guidance"
+          }
+        ],
+        "note": "Tabular reading, sorting and scroll."
+      }
     },
     {
       "id": "pat-tree",
@@ -5575,7 +6833,23 @@
         "pat-tree--file-directory-treeview-example-using-computed-properties",
         "pat-tree--file-directory-treeview-example-using-declared-properties",
         "pat-tree--navigation-treeview-example"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "patterns/data-tables/guide.md",
+            "title": "Data Tables",
+            "role": "dependency"
+          },
+          {
+            "path": "practices/keyboard-navigation.md",
+            "title": "Keyboard Navigation",
+            "role": "dependency"
+          }
+        ],
+        "note": "Tree/treegrid composite navigation not specified."
+      }
     },
     {
       "id": "pat-tree-grid",
@@ -5594,7 +6868,23 @@
       "variant_ids": [
         "pat-tree-grid--base",
         "pat-tree-grid--e-mail-inbox-treegrid-example"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "patterns/data-tables/guide.md",
+            "title": "Data Tables",
+            "role": "dependency"
+          },
+          {
+            "path": "practices/keyboard-navigation.md",
+            "title": "Keyboard Navigation",
+            "role": "dependency"
+          }
+        ],
+        "note": "Tree/treegrid composite navigation not specified."
+      }
     },
     {
       "id": "pat-data-visualisation",
@@ -5617,7 +6907,18 @@
       "variant_ids": [
         "pat-data-visualisation--engage-with-the-community",
         "pat-data-visualisation--big-number"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/charts-graphs-and-maps/guide.md",
+            "title": "Charts, Graphs and Maps",
+            "role": "guidance"
+          }
+        ],
+        "note": "Chart and map content, structured alternatives and exploration."
+      }
     },
     {
       "id": "pat-hierarchy-heading",
@@ -5642,7 +6943,19 @@
       "variant_ids": [
         "pat-hierarchy-heading--heading",
         "pat-hierarchy-heading--1-keyboard-only"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "practices/headings.md",
+            "title": "Headings",
+            "role": "guidance",
+            "fragment": "purpose"
+          }
+        ],
+        "note": "Hierarchy and section navigation."
+      }
     },
     {
       "id": "pat-image-and-figure",
@@ -5684,7 +6997,23 @@
         "pat-image-and-figure--image",
         "pat-image-and-figure--figure",
         "pat-image-and-figure--base"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "practices/functional-alternative-text.md",
+            "title": "Functional Alternative Text",
+            "role": "guidance"
+          },
+          {
+            "path": "practices/infographics.md",
+            "title": "Infographics",
+            "role": "guidance"
+          }
+        ],
+        "note": "Meaningful content, decorative images and complex graphics; captions/figures should be checked as variants."
+      }
     },
     {
       "id": "pat-icon",
@@ -5746,7 +7075,18 @@
         "pat-icon--icon-indicator",
         "pat-icon--icons",
         "pat-icon--shape-indicator"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "practices/icons.md",
+            "title": "Icons",
+            "role": "guidance"
+          }
+        ],
+        "note": "Owning practice."
+      }
     },
     {
       "id": "pat-avatar",
@@ -5790,7 +7130,23 @@
         "pat-avatar--base",
         "pat-avatar--initials",
         "pat-avatar--user-avatar"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "practices/functional-alternative-text.md",
+            "title": "Functional Alternative Text",
+            "role": "dependency"
+          },
+          {
+            "path": "practices/icons.md",
+            "title": "Icons",
+            "role": "dependency"
+          }
+        ],
+        "note": "Avatar identity, fallback and group behaviour not specifically addressed."
+      }
     },
     {
       "id": "pat-badge-and-status-label",
@@ -5982,7 +7338,18 @@
         "pat-badge-and-status-label--with-link-to-accordion",
         "pat-badge-and-status-label--base",
         "pat-badge-and-status-label--status-light"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/badge/guide.md",
+            "title": "Badge",
+            "role": "guidance"
+          }
+        ],
+        "note": "Badge/count/status and updates."
+      }
     },
     {
       "id": "pat-tag-or-chip",
@@ -6099,7 +7466,23 @@
         "pat-tag-or-chip--listbox-of-pill-options",
         "pat-tag-or-chip--interactive-tag",
         "pat-tag-or-chip--tag"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "patterns/badge/guide.md",
+            "title": "Badge",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "patterns/filter-and-sort/guide.md",
+            "title": "Filter and Sort",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Tags can label/filter/remove; removal and selection interaction not fully addressed."
+      }
     },
     {
       "id": "pat-metadata-display",
@@ -6144,7 +7527,18 @@
         "pat-metadata-display--standard-suffix",
         "pat-metadata-display--standard-unit-of-measurement",
         "pat-metadata-display--standard-unit-of-measurement-and-price-per-unit"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/metadata-strips/guide.md",
+            "title": "Metadata Strips",
+            "role": "guidance"
+          }
+        ],
+        "note": "Owning guide."
+      }
     },
     {
       "id": "pat-code-example",
@@ -6162,7 +7556,18 @@
       "variant_ids": [
         "pat-code-example--variant",
         "pat-code-example--code-snippet"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "practices/typography.md",
+            "title": "Typography",
+            "role": "dependency"
+          }
+        ],
+        "note": "No code-block reading, wrapping and copy contract."
+      }
     },
     {
       "id": "pat-copy-control",
@@ -6177,7 +7582,18 @@
       ],
       "variant_ids": [
         "pat-copy-control--copy-button"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "patterns/share-tools/guide.md",
+            "title": "Share Tools",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Copy link addressed; general clipboard feedback and copied-value variants are missing."
+      }
     },
     {
       "id": "pat-quote-or-callout-text",
@@ -6199,7 +7615,23 @@
       "variant_ids": [
         "pat-quote-or-callout-text--summary-box-variants",
         "pat-quote-or-callout-text--engage-with-the-community"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "practices/making-important-information-stand-out.md",
+            "title": "Making Important Information Stand Out",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/typography.md",
+            "title": "Typography",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Emphasis and presentation; semantic quote/callout distinction needs guidance."
+      }
     },
     {
       "id": "pat-layout-panel-and-split-view",
@@ -6235,7 +7667,28 @@
         "pat-layout-panel-and-split-view--base",
         "pat-layout-panel-and-split-view--resizer",
         "pat-layout-panel-and-split-view--operable-pane-splitter"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "practices/layout.md",
+            "title": "Layout",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "patterns/drawer/guide.md",
+            "title": "Drawer",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/focus.md",
+            "title": "Focus",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Layout and focused content visibility; explicit resizing, scrolling and sticky region contracts need development."
+      }
     },
     {
       "id": "pat-scroll-region",
@@ -6263,7 +7716,28 @@
         "pat-scroll-region--1-keyboard-only",
         "pat-scroll-region--scrolling-container",
         "pat-scroll-region--scroll-gradient"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "practices/layout.md",
+            "title": "Layout",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "patterns/drawer/guide.md",
+            "title": "Drawer",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/focus.md",
+            "title": "Focus",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Layout and focused content visibility; explicit resizing, scrolling and sticky region contracts need development."
+      }
     },
     {
       "id": "pat-embedded-content",
@@ -6279,7 +7753,18 @@
       "variant_ids": [
         "pat-embedded-content--iframe",
         "pat-embedded-content--1-keyboard-only"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "patterns/charts-graphs-and-maps/guide.md",
+            "title": "Charts, Graphs and Maps",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Embedded maps addressed; general iframe title, navigation and fallback scope missing."
+      }
     },
     {
       "id": "pat-sticky-content",
@@ -6293,7 +7778,28 @@
       ],
       "variant_ids": [
         "pat-sticky-content--1-keyboard-only"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "practices/layout.md",
+            "title": "Layout",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "patterns/drawer/guide.md",
+            "title": "Drawer",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/focus.md",
+            "title": "Focus",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Layout and focused content visibility; explicit resizing, scrolling and sticky region contracts need development."
+      }
     },
     {
       "id": "pat-separator",
@@ -6322,7 +7828,18 @@
         "pat-separator--how-to-test-a-separator-horizontal-rule",
         "pat-separator--1-keyboard-only",
         "pat-separator--separator-horizontal-rule-misconceptions"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "practices/layout.md",
+            "title": "Layout",
+            "role": "dependency"
+          }
+        ],
+        "note": "No separator semantics/resize distinction."
+      }
     },
     {
       "id": "pat-product-detail-page",
@@ -6341,7 +7858,18 @@
         "pat-product-detail-page--3d-view",
         "pat-product-detail-page--360-view",
         "pat-product-detail-page--default"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "journeys/baskets-and-checkout/guide.md",
+            "title": "Baskets and Checkout",
+            "role": "dependency"
+          }
+        ],
+        "note": "Transaction guidance does not cover product inspection/wishlist price tracking."
+      }
     },
     {
       "id": "pat-wishlist-price-update",
@@ -6355,7 +7883,18 @@
       ],
       "variant_ids": [
         "pat-wishlist-price-update--standard"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "journeys/baskets-and-checkout/guide.md",
+            "title": "Baskets and Checkout",
+            "role": "dependency"
+          }
+        ],
+        "note": "Transaction guidance does not cover product inspection/wishlist price tracking."
+      }
     },
     {
       "id": "pat-map",
@@ -6371,7 +7910,18 @@
       ],
       "variant_ids": [
         "pat-map--base"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/charts-graphs-and-maps/guide.md",
+            "title": "Charts, Graphs and Maps",
+            "role": "guidance"
+          }
+        ],
+        "note": "Chart and map content, structured alternatives and exploration."
+      }
     },
     {
       "id": "pat-inline-notice",
@@ -6516,7 +8066,24 @@
         "pat-inline-notice--alert-alert-with-no-icon",
         "pat-inline-notice--ai-errors",
         "pat-inline-notice--alert-notification-example"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/notifications-and-status-messages/guide.md",
+            "title": "Notifications and Status Messages",
+            "role": "guidance",
+            "fragment": "persistent-inline-feedback"
+          },
+          {
+            "path": "practices/dynamic-content.md",
+            "title": "Dynamic Content",
+            "role": "guidance"
+          }
+        ],
+        "note": "Feedback family, notification centre, announcements and alternatives to transient toast; covered does not mean recommended."
+      }
     },
     {
       "id": "pat-page-notice",
@@ -6573,7 +8140,23 @@
         "pat-page-notice--service-wide",
         "pat-page-notice--contextual-page-banner",
         "pat-page-notice--promotional"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "patterns/notifications-and-status-messages/guide.md",
+            "title": "Notifications and Status Messages",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/dynamic-content.md",
+            "title": "Dynamic Content",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Service-wide banner is signposted, but not fully specified in Cosmos."
+      }
     },
     {
       "id": "pat-toast-or-snackbar",
@@ -6651,7 +8234,24 @@
         "pat-toast-or-snackbar--persistent-until-dismissal",
         "pat-toast-or-snackbar--auto-dismiss",
         "pat-toast-or-snackbar--non-modal-toast-dialog"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/notifications-and-status-messages/guide.md",
+            "title": "Notifications and Status Messages",
+            "role": "guidance",
+            "fragment": "why-avoid-toasts"
+          },
+          {
+            "path": "practices/dynamic-content.md",
+            "title": "Dynamic Content",
+            "role": "guidance"
+          }
+        ],
+        "note": "Feedback family, notification centre, announcements and alternatives to transient toast; covered does not mean recommended."
+      }
     },
     {
       "id": "pat-notification-centre",
@@ -6667,7 +8267,24 @@
       ],
       "variant_ids": [
         "pat-notification-centre--notifications-panel"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/notifications-and-status-messages/guide.md",
+            "title": "Notifications and Status Messages",
+            "role": "guidance",
+            "fragment": "notification-centre"
+          },
+          {
+            "path": "practices/dynamic-content.md",
+            "title": "Dynamic Content",
+            "role": "guidance"
+          }
+        ],
+        "note": "Feedback family, notification centre, announcements and alternatives to transient toast; covered does not mean recommended."
+      }
     },
     {
       "id": "pat-empty-state",
@@ -6681,7 +8298,23 @@
         "e3615",
         "e3792"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "patterns/notifications-and-status-messages/guide.md",
+            "title": "Notifications and Status Messages",
+            "role": "dependency"
+          },
+          {
+            "path": "practices/client-side-routing.md",
+            "title": "Client-side Routing",
+            "role": "dependency"
+          }
+        ],
+        "note": "No dedicated empty-state or service error page recovery contract."
+      }
     },
     {
       "id": "pat-service-error-page",
@@ -6705,7 +8338,23 @@
         "pat-service-error-page--page-not-found",
         "pat-service-error-page--service-unavailable",
         "pat-service-error-page--service-problem"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "patterns/notifications-and-status-messages/guide.md",
+            "title": "Notifications and Status Messages",
+            "role": "dependency"
+          },
+          {
+            "path": "practices/client-side-routing.md",
+            "title": "Client-side Routing",
+            "role": "dependency"
+          }
+        ],
+        "note": "No dedicated empty-state or service error page recovery contract."
+      }
     },
     {
       "id": "pat-confirmation-page",
@@ -6719,7 +8368,23 @@
         "e3772",
         "e3791"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "journeys/baskets-and-checkout/guide.md",
+            "title": "Baskets and Checkout",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "patterns/notifications-and-status-messages/guide.md",
+            "title": "Notifications and Status Messages",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Purchase confirmation/reference and revisitable outcomes; general submission record, download/print and next steps need explicit scope."
+      }
     },
     {
       "id": "pat-progress-bar-or-gauge",
@@ -6822,7 +8487,23 @@
         "pat-progress-bar-or-gauge--linearprogress",
         "pat-progress-bar-or-gauge--circularprogress",
         "pat-progress-bar-or-gauge--progress-circle"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/progress-indicators/guide.md",
+            "title": "Progress Indicators",
+            "role": "guidance"
+          },
+          {
+            "path": "practices/icons.md",
+            "title": "Icons",
+            "role": "guidance"
+          }
+        ],
+        "note": "Measured and indeterminate progress, spinner/status feedback."
+      }
     },
     {
       "id": "pat-step-indicator",
@@ -6859,7 +8540,23 @@
         "pat-step-indicator--base",
         "pat-step-indicator--wizard",
         "pat-step-indicator--progress-indicator"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "patterns/progress-indicators/guide.md",
+            "title": "Progress Indicators",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "journeys/baskets-and-checkout/guide.md",
+            "title": "Baskets and Checkout",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Step marker distinguished from progress bar; checkout current step only."
+      }
     },
     {
       "id": "pat-loading-feedback",
@@ -6929,7 +8626,23 @@
         "pat-loading-feedback--activity-indicator",
         "pat-loading-feedback--heads-up-display",
         "pat-loading-feedback--ai-processing"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/progress-indicators/guide.md",
+            "title": "Progress Indicators",
+            "role": "guidance"
+          },
+          {
+            "path": "practices/icons.md",
+            "title": "Icons",
+            "role": "guidance"
+          }
+        ],
+        "note": "Measured and indeterminate progress, spinner/status feedback."
+      }
     },
     {
       "id": "pat-skeleton-placeholder",
@@ -6984,7 +8697,18 @@
         "pat-skeleton-placeholder--skeleton-placeholder",
         "pat-skeleton-placeholder--skeleton-text",
         "pat-skeleton-placeholder--shimmer"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "patterns/progress-indicators/guide.md",
+            "title": "Progress Indicators",
+            "role": "dependency"
+          }
+        ],
+        "note": "No skeleton placeholder guidance; use loading family with specific hidden/announcement rules."
+      }
     },
     {
       "id": "pat-live-announcement",
@@ -7003,7 +8727,23 @@
         "pat-live-announcement--announcement",
         "pat-live-announcement--1-keyboard-only",
         "pat-live-announcement--aria-live"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/notifications-and-status-messages/guide.md",
+            "title": "Notifications and Status Messages",
+            "role": "guidance"
+          },
+          {
+            "path": "practices/dynamic-content.md",
+            "title": "Dynamic Content",
+            "role": "guidance"
+          }
+        ],
+        "note": "Feedback family, notification centre, announcements and alternatives to transient toast; covered does not mean recommended."
+      }
     },
     {
       "id": "pat-consent-and-cookie-preferences",
@@ -7020,7 +8760,23 @@
         "pat-consent-and-cookie-preferences--option-2-if-you-set-non-essential-cookies-for-users-with-or-without-javascript",
         "pat-consent-and-cookie-preferences--initial-consent-banner",
         "pat-consent-and-cookie-preferences--detailed-preferences-page"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "practices/informed-choice-and-preferences.md",
+            "title": "Informed Choice and Preferences",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "journeys/refusal-cancellation-and-exit/guide.md",
+            "title": "Refusal, Cancellation and Exit",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Informed choice and decline/revisit; cookie consent/banner interaction requires specific guidance."
+      }
     },
     {
       "id": "pat-chat-and-message-composer",
@@ -7049,7 +8805,23 @@
         "pat-chat-and-message-composer--past",
         "pat-chat-and-message-composer--ai-welcome",
         "pat-chat-and-message-composer--ai-small-talk"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/chatbots/guide.md",
+            "title": "Chatbots",
+            "role": "guidance"
+          },
+          {
+            "path": "patterns/comments/guide.md",
+            "title": "Comments",
+            "role": "guidance"
+          }
+        ],
+        "note": "Text conversation and composer; non-chatbot messages can reuse shared contract."
+      }
     },
     {
       "id": "pat-activity-feed-or-timeline",
@@ -7090,7 +8862,23 @@
         "pat-activity-feed-or-timeline--post",
         "pat-activity-feed-or-timeline--small-column",
         "pat-activity-feed-or-timeline--infinite-scrolling-feed-example"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "patterns/comments/guide.md",
+            "title": "Comments",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "patterns/notifications-and-status-messages/guide.md",
+            "title": "Notifications and Status Messages",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Discussion and notifications; general timeline chronology, updates and navigation not fully specified."
+      }
     },
     {
       "id": "pat-share-control",
@@ -7106,7 +8894,18 @@
       ],
       "variant_ids": [
         "pat-share-control--the-horizontal-list"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/share-tools/guide.md",
+            "title": "Share Tools",
+            "role": "guidance"
+          }
+        ],
+        "note": "Owning guide."
+      }
     },
     {
       "id": "pat-video-player-controls",
@@ -7122,7 +8921,19 @@
       ],
       "variant_ids": [
         "pat-video-player-controls--video"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/video-controls/guide.md",
+            "title": "Video Controls",
+            "role": "guidance",
+            "fragment": "playback-and-sound"
+          }
+        ],
+        "note": "Video playback and captions/audio description controls; available services vary."
+      }
     },
     {
       "id": "pat-audio-player-controls",
@@ -7136,7 +8947,19 @@
       ],
       "variant_ids": [
         "pat-audio-player-controls--audio"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "patterns/video-controls/guide.md",
+            "title": "Video Controls",
+            "role": "partial_guidance",
+            "fragment": "playback-and-sound"
+          }
+        ],
+        "note": "Shared playback/seek/volume covered; audio-only and transcript/alternative access contract needs explicit guidance."
+      }
     },
     {
       "id": "pat-media-accessibility-controls",
@@ -7151,7 +8974,19 @@
       "variant_ids": [
         "pat-media-accessibility-controls--video-audio",
         "pat-media-accessibility-controls--1-keyboard-only"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/video-controls/guide.md",
+            "title": "Video Controls",
+            "role": "guidance",
+            "fragment": "layout"
+          }
+        ],
+        "note": "Video playback and captions/audio description controls; available services vary."
+      }
     },
     {
       "id": "pat-ai-disclosure",
@@ -7167,7 +9002,18 @@
       "variant_ids": [
         "pat-ai-disclosure--ailabel",
         "pat-ai-disclosure--ai-disclaimers"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "patterns/chatbots/guide.md",
+            "title": "Chatbots",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Automated-service disclosure; wider AI-generated content and functionality transparency needs coverage."
+      }
     },
     {
       "id": "pat-tab-style-navigation",
@@ -7182,7 +9028,28 @@
       ],
       "variant_ids": [
         "pat-tab-style-navigation--example-1-horizontal-tabs"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/global-navigation/guide.md",
+            "title": "Global Navigation",
+            "role": "guidance"
+          },
+          {
+            "path": "patterns/site-menus/guide.md",
+            "title": "Site Menus",
+            "role": "guidance"
+          },
+          {
+            "path": "practices/anchors-and-links.md",
+            "title": "Anchors and Links",
+            "role": "guidance"
+          }
+        ],
+        "note": "Use ordinary links/current location for distinct pages; not ARIA tab panels."
+      }
     },
     {
       "id": "pat-link-disclosure-menu",
@@ -7200,7 +9067,28 @@
         "pat-link-disclosure-menu--example-1-links",
         "pat-link-disclosure-menu--example-2-buttons",
         "pat-link-disclosure-menu--example-3-links-and-buttons"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/global-navigation/guide.md",
+            "title": "Global Navigation",
+            "role": "guidance"
+          },
+          {
+            "path": "patterns/site-menus/guide.md",
+            "title": "Site Menus",
+            "role": "guidance"
+          },
+          {
+            "path": "patterns/mega-menu/guide.md",
+            "title": "Mega Menu",
+            "role": "guidance"
+          }
+        ],
+        "note": "Navigation links, submenu disclosure and navigation overflow; command overflow may need separate checks."
+      }
     },
     {
       "id": "pat-search-command-palette",
@@ -7217,7 +9105,28 @@
       "variant_ids": [
         "pat-search-command-palette--dialog-combobox-command-menu",
         "pat-search-command-palette--dialog-combobox-tab-command-menu"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "patterns/search/guide.md",
+            "title": "Search",
+            "role": "dependency"
+          },
+          {
+            "path": "patterns/combobox/guide.md",
+            "title": "Combobox",
+            "role": "dependency"
+          },
+          {
+            "path": "patterns/modal-dialogs/guide.md",
+            "title": "Modal Dialogs",
+            "role": "dependency"
+          }
+        ],
+        "note": "Search and dialog dependencies, but command execution/shortcut and focus contract missing."
+      }
     },
     {
       "id": "pat-overflow-controls",
@@ -7252,7 +9161,28 @@
         "pat-overflow-controls--with-overflow-item",
         "pat-overflow-controls--overflow-handler",
         "pat-overflow-controls--tag-overflow"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "patterns/global-navigation/guide.md",
+            "title": "Global Navigation",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "patterns/site-menus/guide.md",
+            "title": "Site Menus",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "patterns/mega-menu/guide.md",
+            "title": "Mega Menu",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Navigation overflow is specified; generic command/toolbar overflow is not."
+      }
     },
     {
       "id": "pat-content-region",
@@ -7285,7 +9215,23 @@
         "pat-content-region--complementary-landmark-example",
         "pat-content-region--form-landmark-example",
         "pat-content-region--region-landmark-example"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "practices/landmarks.md",
+            "title": "Landmarks",
+            "role": "guidance"
+          },
+          {
+            "path": "practices/page-structure.md",
+            "title": "Page Structure",
+            "role": "guidance"
+          }
+        ],
+        "note": "Regions and landmark labels."
+      }
     },
     {
       "id": "pat-field-label",
@@ -7309,7 +9255,23 @@
       "variant_ids": [
         "pat-field-label--form-label",
         "pat-field-label--label-with-explicit-help-trigger"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "practices/labels.md",
+            "title": "Labels",
+            "role": "guidance"
+          },
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML form elements",
+            "role": "guidance"
+          }
+        ],
+        "note": "Field labels and groups."
+      }
     },
     {
       "id": "pat-supplementary-notes",
@@ -7325,7 +9287,23 @@
       "variant_ids": [
         "pat-supplementary-notes--footnote",
         "pat-supplementary-notes--1-keyboard-only"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML form elements",
+            "role": "guidance"
+          },
+          {
+            "path": "practices/forms.md",
+            "title": "Forms",
+            "role": "guidance"
+          }
+        ],
+        "note": "Persistent hints/instructions linked to controls; non-field supplementary note may use information panels."
+      }
     },
     {
       "id": "pat-text-truncation",
@@ -7340,7 +9318,18 @@
       ],
       "variant_ids": [
         "pat-text-truncation--truncated-text"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/expandable-content-previews/guide.md",
+            "title": "Expandable Content Previews",
+            "role": "guidance"
+          }
+        ],
+        "note": "Reveal shortened content with reading continuity."
+      }
     },
     {
       "id": "pat-public-organisation-identifier",
@@ -7383,7 +9372,23 @@
         "pat-public-organisation-identifier--banner-espa-ol-mil",
         "pat-public-organisation-identifier--banner-custom-theme-example",
         "pat-public-organisation-identifier--banner-toggle-banner-test"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "patterns/global-navigation/guide.md",
+            "title": "Global Navigation",
+            "role": "dependency"
+          },
+          {
+            "path": "practices/functional-alternative-text.md",
+            "title": "Functional Alternative Text",
+            "role": "dependency"
+          }
+        ],
+        "note": "No official organisation identity/trust contract."
+      }
     },
     {
       "id": "pat-counter",
@@ -7415,7 +9420,18 @@
         "pat-counter--with-delete-icon",
         "pat-counter--with-error",
         "pat-counter--base"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "patterns/badge/guide.md",
+            "title": "Badge",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Count badges covered; standalone counters and input count changes need scope."
+      }
     },
     {
       "id": "pat-file-preview-and-management",
@@ -7430,7 +9446,18 @@
       ],
       "variant_ids": [
         "pat-file-preview-and-management--base"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "practices/forms.md",
+            "title": "Forms",
+            "role": "dependency"
+          }
+        ],
+        "note": "No existing-file management and preview lifecycle."
+      }
     },
     {
       "id": "pat-expression-builder",
@@ -7450,7 +9477,18 @@
         "pat-expression-builder--custom-logic",
         "pat-expression-builder--filters",
         "pat-expression-builder--formula"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "practices/forms.md",
+            "title": "Forms",
+            "role": "dependency"
+          }
+        ],
+        "note": "No expression builder contract."
+      }
     },
     {
       "id": "pat-documentation-page",
@@ -7464,7 +9502,28 @@
       ],
       "variant_ids": [
         "pat-documentation-page--engage-with-the-community"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "practices/page-structure.md",
+            "title": "Page Structure",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/headings.md",
+            "title": "Headings",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/anchors-and-links.md",
+            "title": "Anchors and Links",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Foundational structure only; documentation navigation/example composition needs scope."
+      }
     },
     {
       "id": "pat-interactive-grid",
@@ -7494,7 +9553,23 @@
         "pat-interactive-grid--grid-selection",
         "pat-interactive-grid--grid-drag-and-drop",
         "pat-interactive-grid--grid-inline-editing"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "patterns/data-tables/guide.md",
+            "title": "Data Tables",
+            "role": "dependency"
+          },
+          {
+            "path": "practices/keyboard-navigation.md",
+            "title": "Keyboard Navigation",
+            "role": "dependency"
+          }
+        ],
+        "note": "Interactive grid is not a normal table; roving focus/cell operations need a contract."
+      }
     },
     {
       "id": "pat-meter",
@@ -7513,7 +9588,18 @@
       ],
       "variant_ids": [
         "pat-meter--meter-example"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "patterns/progress-indicators/guide.md",
+            "title": "Progress Indicators",
+            "role": "dependency"
+          }
+        ],
+        "note": "Meter is a bounded measurement, not progress through a task."
+      }
     },
     {
       "id": "pat-token-field",
@@ -7529,7 +9615,23 @@
       ],
       "variant_ids": [
         "pat-token-field--text-input-with-tokens"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "patterns/combobox/guide.md",
+            "title": "Combobox",
+            "role": "dependency"
+          },
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML form elements",
+            "role": "dependency"
+          }
+        ],
+        "note": "Token insertion/removal and focus not covered."
+      }
     },
     {
       "id": "pat-kanban-board",
@@ -7540,7 +9642,23 @@
       "evidence": [
         "e3084"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "patterns/drag-and-drop/guide.md",
+            "title": "Drag and Drop",
+            "role": "dependency"
+          },
+          {
+            "path": "patterns/data-tables/guide.md",
+            "title": "Data Tables",
+            "role": "dependency"
+          }
+        ],
+        "note": "Board/record workflows and accessible CRUD operations not covered end-to-end."
+      }
     },
     {
       "id": "pat-record-management",
@@ -7553,7 +9671,23 @@
         "e3238",
         "e3248"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "patterns/drag-and-drop/guide.md",
+            "title": "Drag and Drop",
+            "role": "dependency"
+          },
+          {
+            "path": "patterns/data-tables/guide.md",
+            "title": "Data Tables",
+            "role": "dependency"
+          }
+        ],
+        "note": "Board/record workflows and accessible CRUD operations not covered end-to-end."
+      }
     },
     {
       "id": "pat-keyboard-shortcut-hint",
@@ -7564,7 +9698,18 @@
       "evidence": [
         "e3159"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "practices/keyboard-navigation.md",
+            "title": "Keyboard Navigation",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Shortcut discoverability and conflict guidance; standalone visual key hint semantics need a variant."
+      }
     },
     {
       "id": "pat-partial-service-availability",
@@ -7575,7 +9720,18 @@
       "evidence": [
         "e3195"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "patterns/notifications-and-status-messages/guide.md",
+            "title": "Notifications and Status Messages",
+            "role": "dependency"
+          }
+        ],
+        "note": "Partial outage/continuity contract not specified."
+      }
     },
     {
       "id": "pat-save-changes",
@@ -7586,7 +9742,23 @@
       "evidence": [
         "e3196"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "journeys/saving-and-resuming-a-task/guide.md",
+            "title": "Saving and Resuming a Task",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/forms.md",
+            "title": "Forms",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Draft saving covered; general edit/commit/discard and concurrent changes need explicit variants."
+      }
     },
     {
       "id": "pat-task-delegation",
@@ -7597,7 +9769,23 @@
       "evidence": [
         "e3197"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "journeys/support-escalation-and-handoffs/guide.md",
+            "title": "Support, Escalation and Handoffs",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "patterns/chatbots/guide.md",
+            "title": "Chatbots",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Human handoff and consequential confirmation; agent delegation ownership, status and revocation need explicit guidance."
+      }
     },
     {
       "id": "pat-pull-to-refresh",
@@ -7608,7 +9796,18 @@
       "evidence": [
         "e3226"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "practices/dynamic-content.md",
+            "title": "Dynamic Content",
+            "role": "dependency"
+          }
+        ],
+        "note": "Pull-to-refresh needs a non-gesture alternative and continuity contract."
+      }
     },
     {
       "id": "pat-dashboard",
@@ -7619,7 +9818,23 @@
       "evidence": [
         "e3256"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "patterns/charts-graphs-and-maps/guide.md",
+            "title": "Charts, Graphs and Maps",
+            "role": "dependency"
+          },
+          {
+            "path": "patterns/data-tables/guide.md",
+            "title": "Data Tables",
+            "role": "dependency"
+          }
+        ],
+        "note": "Dashboard/spreadsheet composition and editing/interaction models absent."
+      }
     },
     {
       "id": "pat-spreadsheet",
@@ -7630,7 +9845,23 @@
       "evidence": [
         "e3289"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "patterns/charts-graphs-and-maps/guide.md",
+            "title": "Charts, Graphs and Maps",
+            "role": "dependency"
+          },
+          {
+            "path": "patterns/data-tables/guide.md",
+            "title": "Data Tables",
+            "role": "dependency"
+          }
+        ],
+        "note": "Dashboard/spreadsheet composition and editing/interaction models absent."
+      }
     },
     {
       "id": "pat-nhs-number-entry",
@@ -7641,7 +9872,28 @@
       "evidence": [
         "e3303"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML form elements",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/forms.md",
+            "title": "Forms",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/informed-choice-and-preferences.md",
+            "title": "Informed Choice and Preferences",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Generic form and input-purpose coverage; field-specific formats, purpose, privacy and validation need explicit variants."
+      }
     },
     {
       "id": "pat-care-signposting",
@@ -7652,7 +9904,18 @@
       "evidence": [
         "e3306"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "journeys/support-escalation-and-handoffs/guide.md",
+            "title": "Support, Escalation and Handoffs",
+            "role": "dependency"
+          }
+        ],
+        "note": "Service support is not care triage/signposting; specialist domain guidance required."
+      }
     },
     {
       "id": "pat-sign-language-content-discovery",
@@ -7663,7 +9926,18 @@
       "evidence": [
         "e3307"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "patterns/video-controls/guide.md",
+            "title": "Video Controls",
+            "role": "dependency"
+          }
+        ],
+        "note": "Access services on a player are not sign-language content discovery."
+      }
     },
     {
       "id": "pat-content-currency-notice",
@@ -7674,7 +9948,18 @@
       "evidence": [
         "e3308"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "patterns/metadata-strips/guide.md",
+            "title": "Metadata Strips",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Dates/source metadata; currency, revision status and supersession need explicit treatment."
+      }
     },
     {
       "id": "pat-alphabetical-index-page",
@@ -7685,7 +9970,28 @@
       "evidence": [
         "e3309"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "patterns/global-navigation/guide.md",
+            "title": "Global Navigation",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/headings.md",
+            "title": "Headings",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/anchors-and-links.md",
+            "title": "Anchors and Links",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Navigation and headings are covered; alphabetical index/topic hub composition needs variants."
+      }
     },
     {
       "id": "pat-topic-hub",
@@ -7700,7 +10006,28 @@
       "variant_ids": [
         "pat-topic-hub--hub-page",
         "pat-topic-hub--mini-hub"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "patterns/global-navigation/guide.md",
+            "title": "Global Navigation",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/headings.md",
+            "title": "Headings",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "practices/anchors-and-links.md",
+            "title": "Anchors and Links",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Navigation and headings are covered; alphabetical index/topic hub composition needs variants."
+      }
     },
     {
       "id": "pat-system-quick-action",
@@ -7715,7 +10042,12 @@
       "variant_ids": [
         "pat-system-quick-action--home-screen-quick-actions",
         "pat-system-quick-action--app-shortcuts"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "scope_review",
+        "references": [],
+        "note": "OS-level patterns outside current web-centred Cosmos scope; identify specialist owner rather than promise web implementation."
+      }
     },
     {
       "id": "pat-window",
@@ -7726,7 +10058,12 @@
       "evidence": [
         "e3354"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "scope_review",
+        "references": [],
+        "note": "OS-level patterns outside current web-centred Cosmos scope; identify specialist owner rather than promise web implementation."
+      }
     },
     {
       "id": "pat-virtual-keyboard",
@@ -7737,7 +10074,12 @@
       "evidence": [
         "e3365"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "scope_review",
+        "references": [],
+        "note": "OS-level patterns outside current web-centred Cosmos scope; identify specialist owner rather than promise web implementation."
+      }
     },
     {
       "id": "pat-system-activity-surface",
@@ -7752,7 +10094,12 @@
       "variant_ids": [
         "pat-system-activity-surface--watch-complication",
         "pat-system-activity-surface--live-activity"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "scope_review",
+        "references": [],
+        "note": "OS-level patterns outside current web-centred Cosmos scope; identify specialist owner rather than promise web implementation."
+      }
     },
     {
       "id": "pat-system-notification",
@@ -7763,7 +10110,12 @@
       "evidence": [
         "e3374"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "scope_review",
+        "references": [],
+        "note": "OS-level patterns outside current web-centred Cosmos scope; identify specialist owner rather than promise web implementation."
+      }
     },
     {
       "id": "pat-system-widget",
@@ -7777,7 +10129,12 @@
       ],
       "variant_ids": [
         "pat-system-widget--tv-top-shelf"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "scope_review",
+        "references": [],
+        "note": "OS-level patterns outside current web-centred Cosmos scope; identify specialist owner rather than promise web implementation."
+      }
     },
     {
       "id": "pat-expandable-action-launcher",
@@ -7788,7 +10145,23 @@
       "evidence": [
         "e3443"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "patterns/call-to-action/guide.md",
+            "title": "Call to Action",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "patterns/disclosure/guide.md",
+            "title": "Disclosure",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Launcher expansion and actions reuse button/disclosure; focus, order and dismissal variant needed."
+      }
     },
     {
       "id": "pat-trace-waterfall",
@@ -7808,7 +10181,18 @@
         "pat-trace-waterfall--nested-spans",
         "pat-trace-waterfall--zoom",
         "pat-trace-waterfall--large-traces"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "patterns/charts-graphs-and-maps/guide.md",
+            "title": "Charts, Graphs and Maps",
+            "role": "dependency"
+          }
+        ],
+        "note": "Trace waterfall/timed expandable spans not addressed specifically."
+      }
     },
     {
       "id": "pat-caret-triggered-suggestions",
@@ -7828,7 +10212,18 @@
         "pat-caret-triggered-suggestions--loading-items",
         "pat-caret-triggered-suggestions--virtualized",
         "pat-caret-triggered-suggestions--undo"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "patterns/combobox/guide.md",
+            "title": "Combobox",
+            "role": "dependency"
+          }
+        ],
+        "note": "Caret-position editing and insertion, unlike ordinary combobox, need a contract."
+      }
     },
     {
       "id": "pat-image-cropper",
@@ -7846,7 +10241,18 @@
         "pat-image-cropper--aspect-ratio",
         "pat-image-cropper--frame-mode",
         "pat-image-cropper--rotate-and-flip"
-      ]
+      ],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "patterns/drag-and-drop/guide.md",
+            "title": "Drag and Drop",
+            "role": "dependency"
+          }
+        ],
+        "note": "Image crop selection, resize and keyboard alternative not covered."
+      }
     },
     {
       "id": "pat-keep-a-submission-record",
@@ -7857,7 +10263,23 @@
       "evidence": [
         "e3566"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "journeys/baskets-and-checkout/guide.md",
+            "title": "Baskets and Checkout",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "patterns/notifications-and-status-messages/guide.md",
+            "title": "Notifications and Status Messages",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Purchase confirmation/reference and revisitable outcomes; general submission record, download/print and next steps need explicit scope."
+      }
     },
     {
       "id": "pat-save-and-resume-a-task",
@@ -7869,7 +10291,18 @@
         "e3567",
         "e3702"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "journeys/saving-and-resuming-a-task/guide.md",
+            "title": "Saving and Resuming a Task",
+            "role": "guidance"
+          }
+        ],
+        "note": "Owning journey."
+      }
     },
     {
       "id": "pat-contact-preferences",
@@ -7880,7 +10313,18 @@
       "evidence": [
         "e3570"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "practices/informed-choice-and-preferences.md",
+            "title": "Informed Choice and Preferences",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Generic editable preferences; channel choice, permission and confirmation specifics missing."
+      }
     },
     {
       "id": "pat-password-reset",
@@ -7891,7 +10335,18 @@
       "evidence": [
         "e3586"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "journeys/authentication/guide.md",
+            "title": "Authentication",
+            "role": "guidance"
+          }
+        ],
+        "note": "Password visibility, code entry, sign-in and recovery."
+      }
     },
     {
       "id": "pat-shopping-basket",
@@ -7902,7 +10357,18 @@
       "evidence": [
         "e3693"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "journeys/baskets-and-checkout/guide.md",
+            "title": "Baskets and Checkout",
+            "role": "guidance"
+          }
+        ],
+        "note": "Basket and checkout variants."
+      }
     },
     {
       "id": "pat-checkout",
@@ -7913,7 +10379,18 @@
       "evidence": [
         "e3694"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "journeys/baskets-and-checkout/guide.md",
+            "title": "Baskets and Checkout",
+            "role": "guidance"
+          }
+        ],
+        "note": "Basket and checkout variants."
+      }
     },
     {
       "id": "pat-reminder-and-saved-action",
@@ -7924,7 +10401,18 @@
       "evidence": [
         "e3701"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "journeys/reminders-and-saved-actions/guide.md",
+            "title": "Reminders and Saved Actions",
+            "role": "guidance"
+          }
+        ],
+        "note": "Owning journey."
+      }
     },
     {
       "id": "pat-review-changed-details",
@@ -7935,7 +10423,18 @@
       "evidence": [
         "e3703"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "journeys/showing-what-changed-before-confirmation/guide.md",
+            "title": "Showing What Changed Before Confirmation",
+            "role": "guidance"
+          }
+        ],
+        "note": "Owning journey."
+      }
     },
     {
       "id": "pat-refusal-and-cancellation",
@@ -7946,7 +10445,18 @@
       "evidence": [
         "e3705"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "journeys/refusal-cancellation-and-exit/guide.md",
+            "title": "Refusal, Cancellation and Exit",
+            "role": "guidance"
+          }
+        ],
+        "note": "Owning journey."
+      }
     },
     {
       "id": "pat-review-before-delegated-action",
@@ -7957,7 +10467,23 @@
       "evidence": [
         "e3765"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "patterns/chatbots/guide.md",
+            "title": "Chatbots",
+            "role": "partial_guidance"
+          },
+          {
+            "path": "journeys/showing-what-changed-before-confirmation/guide.md",
+            "title": "Showing What Changed Before Confirmation",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Review and consent before action; delegated execution scope/state and revocation not fully specified."
+      }
     },
     {
       "id": "pat-conversational-fallback",
@@ -7968,7 +10494,23 @@
       "evidence": [
         "e3768"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/chatbots/guide.md",
+            "title": "Chatbots",
+            "role": "guidance"
+          },
+          {
+            "path": "journeys/support-escalation-and-handoffs/guide.md",
+            "title": "Support, Escalation and Handoffs",
+            "role": "guidance"
+          }
+        ],
+        "note": "Alternative route, failure and recovery."
+      }
     },
     {
       "id": "pat-conversational-clarification",
@@ -7979,7 +10521,18 @@
       "evidence": [
         "e3769"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "patterns/chatbots/guide.md",
+            "title": "Chatbots",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Clarification of ambiguous request before action requires explicit guidance."
+      }
     },
     {
       "id": "pat-multitasking",
@@ -7990,7 +10543,12 @@
       "evidence": [
         "e3782"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "scope_review",
+        "references": [],
+        "note": "OS-level patterns outside current web-centred Cosmos scope; identify specialist owner rather than promise web implementation."
+      }
     },
     {
       "id": "pat-print",
@@ -8001,7 +10559,12 @@
       "evidence": [
         "e3786"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [],
+        "note": "No print selection/preview/destination contract."
+      }
     },
     {
       "id": "pat-undo-and-redo",
@@ -8012,7 +10575,18 @@
       "evidence": [
         "e3789"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "gap",
+        "references": [
+          {
+            "path": "journeys/saving-and-resuming-a-task/guide.md",
+            "title": "Saving and Resuming a Task",
+            "role": "dependency"
+          }
+        ],
+        "note": "Draft recovery is not undo/redo state or history."
+      }
     },
     {
       "id": "pat-permission-request",
@@ -8023,7 +10597,18 @@
       "evidence": [
         "e3795"
       ],
-      "variant_ids": []
+      "variant_ids": [],
+      "guidance_coverage": {
+        "status": "partial",
+        "references": [
+          {
+            "path": "practices/informed-choice-and-preferences.md",
+            "title": "Informed Choice and Preferences",
+            "role": "partial_guidance"
+          }
+        ],
+        "note": "Optional permissions and revisitable choice; specific consent prompt, platform fallback, revocation not fully covered."
+      }
     }
   ],
   "variants": [
@@ -57717,5 +60302,24 @@
     "e3508"
   ],
   "dependencies": [],
-  "risk_register": "Public_Pattern_Risk_Register.md"
+  "risk_register": "Public_Pattern_Risk_Register.md",
+  "guidance_coverage_review": {
+    "schema_version": "1.0",
+    "review_date": "2026-12-30",
+    "reviewed_revision": "eb3c09d0745e06d71a54f80d287a6c6cac2ae3db",
+    "status": "review draft",
+    "scope": "Editorial review of core user task against Cosmos guidance; source evidence, variant records and conditional risks remain separate. Does not establish complete variant coverage, implementation, test execution or conformance.",
+    "statuses": {
+      "covered": "Substantive Cosmos guidance covers the core user task.",
+      "partial": "Relevant guidance covers part of the task or variants; a further contract is needed.",
+      "gap": "No substantive internal guidance was identified; any linked documents are dependencies only.",
+      "scope_review": "Ownership or platform applicability needs review."
+    },
+    "reference_roles": {
+      "guidance": "Substantive guidance for the core task; may be a package or shared practice.",
+      "partial_guidance": "Related guidance covering part of the task; read the note.",
+      "dependency": "Related foundation or prerequisite; not coverage of this task.",
+      "review_draft": "Register-local review material; not an approved indexed package or execution evidence."
+    }
+  }
 }
