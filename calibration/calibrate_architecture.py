@@ -14,6 +14,20 @@ from cosmos_packages import get_journey, get_package  # noqa: E402
 from check_links import anchors_from_text  # noqa: E402
 
 BASELINE_TREE = "306f3760dc327e8498d23372528df258692ac029"
+# PR #142 created compatibility stubs; subsequent commits retired them.
+# Preserve the original bookmark-anchor assertions at the actual historical
+# stub revision, not by requiring obsolete duplicate pages on main.
+STUB_REVISION = "f7d5b6a7538567ed6d62f13a2dbf9391d7b3c921"
+RETIREMENT_REVISION = "99a67768139ecd510ae489070d07874c113c2a42"
+
+# PR #143 (1996e543314d428d57a0761ef6e5b8005f71b9c6) changed one source label.
+# Exact and path-scoped: unrelated wording changes remain failures.
+MIGRATED_SOURCE_LABEL = {
+    "path": "Baskets and Checkout.md",
+    "old": "[Double-FW: Accessibility Across the E-Commerce Customer Lifecycle]",
+    "new": "[Design Thinking: customer and commercial experience (draft for review)]",
+    "reason": "PR #143 migrated the source to Design Thinking.",
+}
 
 
 def source_at(ref, path):
@@ -68,15 +82,33 @@ def main():
     mapping = inventory["paths"]
     errors = []
     source_scenarios = []
+    checked_historical_stubs = 0
+    try:
+        retired_tree = set(subprocess.check_output(
+            ["git", "-C", str(ROOT), "ls-tree", "-r", "--name-only", RETIREMENT_REVISION],
+            stderr=subprocess.PIPE, text=True).splitlines())
+        for older, newer in ((args.baseline_ref, STUB_REVISION),
+                             (STUB_REVISION, RETIREMENT_REVISION),
+                             (RETIREMENT_REVISION, "HEAD")):
+            subprocess.run(["git", "-C", str(ROOT), "merge-base", "--is-ancestor", older, newer],
+                           check=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+    except subprocess.CalledProcessError:
+        print(json.dumps({"status": "blocked", "reason": "Pinned compatibility history is unavailable or not ancestral."}))
+        return 1
+    wording_changes = [*inventory.get("intentional_wording_changes", []), MIGRATED_SOURCE_LABEL]
     for old, new in mapping.items():
         try:
             before = source_at(args.baseline_ref, old)
             after = (ROOT / new).read_text(encoding="utf-8")
-            stub = (ROOT / old).read_text(encoding="utf-8")
+            stub = source_at(STUB_REVISION, old)
         except (OSError, subprocess.CalledProcessError) as error:
             errors.append(f"Missing mapped source {old}: {error}")
             continue
-        for change in inventory.get("intentional_wording_changes", []):
+        if old in retired_tree:
+            errors.append(f"Legacy path not retired at pinned revision: {old}")
+        if (ROOT / old).exists():
+            errors.append(f"Retired compatibility path has been reintroduced: {old}")
+        for change in wording_changes:
             if change["path"] == old:
                 if before.count(change["old"]) != 1:
                     errors.append(f"Intentional change is not uniquely located: {old}")
@@ -84,9 +116,10 @@ def main():
                     before = before.replace(change["old"], change["new"], 1)
         if without_link_targets(before) != without_link_targets(after):
             errors.append(f"Source wording differs: {old}")
+        checked_historical_stubs += 1
         for anchor in anchors_from_text(before):
             if anchor not in anchors_from_text(stub):
-                errors.append(f"Missing old bookmark anchor {old}#{anchor}")
+                errors.append(f"Missing historical bookmark anchor {old}#{anchor}")
         if scenario_tags(before) != scenario_tags(after):
             errors.append(f"Scenario tags differ: {old}")
         if old.startswith("build-patterns/"):
@@ -125,7 +158,10 @@ def main():
     result = {"status": "fail" if errors else "pass", "baseline_ref": args.baseline_ref,
               "baseline_tree": tree, "mapped_sources": len(mapping), "packages": len(catalogue),
               "build_scenarios": len(source_scenarios), "retrieval_cases": len(cases),
-              "intentional_wording_changes": inventory.get("intentional_wording_changes", []),
+              "intentional_wording_changes": wording_changes,
+              "historical_stub_revision": STUB_REVISION,
+              "historical_stubs_checked": checked_historical_stubs,
+              "retirement_revision": RETIREMENT_REVISION,
               "retired_sources": inventory.get("retired", []),
               "errors": errors, "semantic_equivalence": "not run", "real_agent_build": "not run",
               "human_and_assistive_technology": "not run"}
