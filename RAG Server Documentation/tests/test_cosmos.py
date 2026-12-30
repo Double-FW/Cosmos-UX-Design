@@ -19,6 +19,19 @@ class Cosmos(unittest.TestCase):
         cls.by_id={x['chunk_id']:x for x in cls.chunks}
         cls.owners={x['canonical_record_id']:x for x in cls.chunks if x['canonical_record_id']}
         cls.routes=json.loads((P/'task_routing.json').read_text())
+    def test_public_pattern_register_current_routes(self):
+        import re
+        from urllib.parse import unquote
+        directory=P.parent/'Public_Pattern_Register'
+        prefix='https://github.com/Double-FW/Cosmos-UX-Design/blob/main/'
+        urls=[]
+        for name in ('Public_Pattern_Register.md','Public_Pattern_Register.json'):
+            for path in re.findall(re.escape(prefix)+r'([^"\s)]+\.md)', (directory/name).read_text()):
+                target=P.parent/unquote(path)
+                self.assertTrue(target.is_file(),path)
+                urls.append(path)
+        self.assertTrue(urls)
+        self.assertIn('# Cosmos public pattern register',(directory/'README.md').read_text())
     def test_current_package_contracts(self):
         catalogue=json.loads((P.parent/'index/catalogue.json').read_text())['packages']
         expected=set()

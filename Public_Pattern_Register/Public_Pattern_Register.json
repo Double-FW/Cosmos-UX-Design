@@ -56264,7 +56264,7 @@
       "id": "e3666",
       "source": "cosmos",
       "name": "Breadcrumbs",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Breadcrumbs.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/breadcrumbs/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-breadcrumb"
     },
@@ -56272,7 +56272,7 @@
       "id": "e3667",
       "source": "cosmos",
       "name": "Filter and Sort",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Filter%20and%20Sort.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/filter-and-sort/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-filtering"
     },
@@ -56280,7 +56280,7 @@
       "id": "e3668",
       "source": "cosmos",
       "name": "Filter and Sort",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Filter%20and%20Sort.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/filter-and-sort/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-sorting"
     },
@@ -56288,7 +56288,7 @@
       "id": "e3669",
       "source": "cosmos",
       "name": "Global Navigation",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Global%20Navigation.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/global-navigation/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-site-or-app-navigation"
     },
@@ -56296,7 +56296,7 @@
       "id": "e3670",
       "source": "cosmos",
       "name": "Load More",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Load%20More.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/load-more/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-load-more"
     },
@@ -56304,7 +56304,7 @@
       "id": "e3671",
       "source": "cosmos",
       "name": "Mega Menu",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Mega%20Menu.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/mega-menu/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-site-or-app-navigation"
     },
@@ -56312,7 +56312,7 @@
       "id": "e3672",
       "source": "cosmos",
       "name": "Search",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Search.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/search/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-search"
     },
@@ -56320,7 +56320,7 @@
       "id": "e3673",
       "source": "cosmos",
       "name": "Site Menus",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Site%20Menus.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/site-menus/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-site-or-app-navigation"
     },
@@ -56328,7 +56328,7 @@
       "id": "e3674",
       "source": "cosmos",
       "name": "Accordion",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Accordion.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/accordion/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-accordion"
     },
@@ -56336,7 +56336,7 @@
       "id": "e3675",
       "source": "cosmos",
       "name": "Cards",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Cards.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/cards/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-card"
     },
@@ -56344,7 +56344,7 @@
       "id": "e3676",
       "source": "cosmos",
       "name": "Carousels and Sliders",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Carousels%20and%20Sliders.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/carousels-and-sliders/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-carousel"
     },
@@ -56352,7 +56352,7 @@
       "id": "e3677",
       "source": "cosmos",
       "name": "Carousels and Sliders",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Carousels%20and%20Sliders.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/carousels-and-sliders/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-slider"
     },
@@ -56360,7 +56360,7 @@
       "id": "e3678",
       "source": "cosmos",
       "name": "Disclosure",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Disclosure.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/disclosure/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-disclosure"
     },
@@ -56368,7 +56368,7 @@
       "id": "e3679",
       "source": "cosmos",
       "name": "Expandable Content Previews",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Expandable%20Content%20Previews.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/expandable-content-previews/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-disclosure"
     },
@@ -56376,7 +56376,7 @@
       "id": "e3680",
       "source": "cosmos",
       "name": "Metadata Strips",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Metadata%20Strips.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/metadata-strips/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-metadata-display"
     },
@@ -56384,7 +56384,7 @@
       "id": "e3681",
       "source": "cosmos",
       "name": "Promotional Cards",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Promotional%20Cards.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/promotional-cards/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-card"
     },
@@ -56392,7 +56392,7 @@
       "id": "e3682",
       "source": "cosmos",
       "name": "Tabs",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Tabs.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/tabs/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-tabs"
     },
@@ -56400,7 +56400,7 @@
       "id": "e3683",
       "source": "cosmos",
       "name": "Tooltips",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Tooltips.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/tooltips/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-tooltip"
     },
@@ -56408,7 +56408,7 @@
       "id": "e3684",
       "source": "cosmos",
       "name": "Drawer",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Drawer.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/drawer/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-drawer-or-sheet"
     },
@@ -56416,7 +56416,7 @@
       "id": "e3685",
       "source": "cosmos",
       "name": "Information Panels",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Information%20Panels.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/information-panels/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-disclosure-popover"
     },
@@ -56424,7 +56424,7 @@
       "id": "e3686",
       "source": "cosmos",
       "name": "Modal Dialogs",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Modal%20Dialogs.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/modal-dialogs/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-dialog"
     },
@@ -56432,7 +56432,7 @@
       "id": "e3687",
       "source": "cosmos",
       "name": "Calendars and Date Pickers",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Calendars%20and%20Date%20Pickers.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/calendars-and-date-pickers/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-date-picker"
     },
@@ -56440,7 +56440,7 @@
       "id": "e3688",
       "source": "cosmos",
       "name": "Data Tables",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Data%20Tables.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/data-tables/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-table"
     },
@@ -56448,7 +56448,7 @@
       "id": "e3689",
       "source": "cosmos",
       "name": "Drag and Drop",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Drag%20and%20Drop.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/drag-and-drop/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-drag-and-drop"
     },
@@ -56456,7 +56456,7 @@
       "id": "e3690",
       "source": "cosmos",
       "name": "Video Controls",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Video%20Controls.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/video-controls/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-video-player-controls"
     },
@@ -56464,7 +56464,7 @@
       "id": "e3691",
       "source": "cosmos",
       "name": "Authentication",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Authentication.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/journeys/authentication/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-authentication"
     },
@@ -56472,7 +56472,7 @@
       "id": "e3692",
       "source": "cosmos",
       "name": "Badge",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Badge.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/badge/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-badge-and-status-label"
     },
@@ -56480,7 +56480,7 @@
       "id": "e3693",
       "source": "cosmos",
       "name": "Baskets and Checkout",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Baskets%20and%20Checkout.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/journeys/baskets-and-checkout/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-shopping-basket"
     },
@@ -56488,7 +56488,7 @@
       "id": "e3694",
       "source": "cosmos",
       "name": "Baskets and Checkout",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Baskets%20and%20Checkout.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/journeys/baskets-and-checkout/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-checkout"
     },
@@ -56496,7 +56496,7 @@
       "id": "e3695",
       "source": "cosmos",
       "name": "Call to Action",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Call%20to%20Action.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/call-to-action/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-button"
     },
@@ -56504,7 +56504,7 @@
       "id": "e3696",
       "source": "cosmos",
       "name": "Chatbots",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Chatbots.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/chatbots/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-chat-and-message-composer"
     },
@@ -56512,7 +56512,7 @@
       "id": "e3697",
       "source": "cosmos",
       "name": "Comments",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Comments.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/comments/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-activity-feed-or-timeline"
     },
@@ -56520,7 +56520,7 @@
       "id": "e3698",
       "source": "cosmos",
       "name": "Customer Surveys and Feedback",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Customer%20Surveys%20and%20Feedback.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/customer-surveys-and-feedback/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-service-feedback"
     },
@@ -56528,7 +56528,7 @@
       "id": "e3699",
       "source": "cosmos",
       "name": "Forms",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Forms.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/practices/forms.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-form"
     },
@@ -56536,7 +56536,7 @@
       "id": "e3700",
       "source": "cosmos",
       "name": "Rating Stars",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Rating%20Stars.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/rating-stars/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-rating"
     },
@@ -56544,7 +56544,7 @@
       "id": "e3701",
       "source": "cosmos",
       "name": "Reminders and Saved Actions",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Reminders%20and%20Saved%20Actions.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/journeys/reminders-and-saved-actions/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-reminder-and-saved-action"
     },
@@ -56552,7 +56552,7 @@
       "id": "e3702",
       "source": "cosmos",
       "name": "Saving and Resuming a Task",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Saving%20and%20Resuming%20a%20Task.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/journeys/saving-and-resuming-a-task/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-save-and-resume-a-task"
     },
@@ -56560,7 +56560,7 @@
       "id": "e3703",
       "source": "cosmos",
       "name": "Showing What Changed Before Confirmation",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Showing%20What%20Changed%20Before%20Confirmation.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/journeys/showing-what-changed-before-confirmation/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-review-changed-details"
     },
@@ -56568,7 +56568,7 @@
       "id": "e3704",
       "source": "cosmos",
       "name": "Support, Escalation and Handoffs",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Support%2C%20Escalation%20and%20Handoffs.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/journeys/support-escalation-and-handoffs/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-contact-service-support"
     },
@@ -56576,7 +56576,7 @@
       "id": "e3705",
       "source": "cosmos",
       "name": "Refusal, Cancellation and Exit",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Refusal%2C%20Cancellation%20and%20Exit.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/journeys/refusal-cancellation-and-exit/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-refusal-and-cancellation"
     },
@@ -56584,7 +56584,7 @@
       "id": "e3706",
       "source": "cosmos",
       "name": "Share Tools",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Share%20Tools.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/share-tools/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-share-control"
     },
@@ -56592,7 +56592,7 @@
       "id": "e3707",
       "source": "cosmos",
       "name": "Notifications and Status Messages",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Notifications%20and%20Status%20Messages.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/notifications-and-status-messages/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-inline-notice"
     },
@@ -56600,7 +56600,7 @@
       "id": "e3708",
       "source": "cosmos",
       "name": "Notifications and Status Messages",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Notifications%20and%20Status%20Messages.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/notifications-and-status-messages/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-live-announcement"
     },
@@ -56608,7 +56608,7 @@
       "id": "e3709",
       "source": "cosmos",
       "name": "Anchors and Links",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Anchors%20and%20Links.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/practices/anchors-and-links.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-link"
     },
@@ -56616,7 +56616,7 @@
       "id": "e3710",
       "source": "cosmos",
       "name": "Charts, Graphs and Maps",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Charts%2C%20Graphs%20and%20Maps.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/charts-graphs-and-maps/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-data-visualisation"
     },
@@ -56624,7 +56624,7 @@
       "id": "e3711",
       "source": "cosmos",
       "name": "Charts, Graphs and Maps",
-      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/Charts%2C%20Graphs%20and%20Maps.md",
+      "url": "https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/charts-graphs-and-maps/guide.md",
       "evidence_type": "repository guide",
       "pattern_id": "pat-map"
     },
