@@ -39,7 +39,7 @@ class CalibrationTests(unittest.TestCase):
         report = json.loads(output)
         self.assertEqual(report["historical_stubs_checked"], report["mapped_sources"])
         self.assertEqual(report["build_scenarios"], 390)
-        self.assertEqual(report["current_build_scenarios"], 394)
+        self.assertEqual(report["current_build_scenarios"], 398)
 
     def test_current_links(self):
         code, output = self.invoke(links)
@@ -93,6 +93,35 @@ class CalibrationTests(unittest.TestCase):
         from approved_revisions import approved_source
         with self.assertRaisesRegex(ValueError, "path mismatch"):
             approved_source("Video Controls.md", "patterns/accordion/guide.md")
+
+    def test_approved_progress_wording_still_guarded(self):
+        code, output = self.altered(
+            architecture, "patterns/progress-indicators/guide.md",
+            lambda text: text + "\nUnapproved loading wording.\n")
+        self.assertNotEqual(code, 0)
+        self.assertIn("Source wording differs: Progress Indicators.md", output)
+
+    def test_approved_new_progress_scenario_still_guarded(self):
+        code, output = self.altered(
+            architecture, "patterns/progress-indicators/build.md",
+            lambda text: text.replace("@PROGRESS-09", "@UNEXPECTED-09", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Scenario tags differ: build-patterns/Progress Indicators.md", output)
+
+    def test_approved_progress_link_still_guarded(self):
+        code, output = self.altered(
+            links, "patterns/progress-indicators/guide.md",
+            lambda text: text.replace("https://www.w3.org/TR/wai-aria-1.2/#aria-busy",
+                                      "https://example.invalid/unapproved", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Progress Indicators.md link", output)
+
+    def test_approved_visibility_wording_still_guarded(self):
+        code, output = self.altered(
+            architecture, "practices/visually-hidden-content.md",
+            lambda text: text + "\nUnapproved visibility wording.\n")
+        self.assertNotEqual(code, 0)
+        self.assertIn("Source wording differs: Visually Hidden Content.md", output)
 
     def test_unapproved_external_link_is_rejected(self):
         code, output = self.altered(

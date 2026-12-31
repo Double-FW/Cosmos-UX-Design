@@ -561,13 +561,13 @@ Family ID: `fam-confirmation-and-receipts`. Confirm an outcome, retain reference
 
 Family ID: `fam-progress-and-loading`. Understand whether work is running and how far it has progressed.
 
-**Boundary:** Measured/indeterminate work, spinner and skeleton are presentation and feedback variants; a step indicator or meter is not task progress.
+**Boundary:** Measured and indeterminate task progress, loading text, spinner and decorative skeleton variants share the Progress Indicators guide. A step indicator or bounded measurement (meter) is not task progress.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
 | <span id="pat-progress-bar-or-gauge"></span>[Progress bar or gauge](Public_Pattern_Register.md#pat-progress-bar-or-gauge) · `pat-progress-bar-or-gauge` | Behaviour variant | Covered | Progress bar; Progress ring (narrower) | [File upload](#pat-file-upload); [Loading feedback](#pat-loading-feedback); [Meter](#pat-meter); [Step indicator](#pat-step-indicator) |
 | <span id="pat-loading-feedback"></span>[Loading feedback](Public_Pattern_Register.md#pat-loading-feedback) · `pat-loading-feedback` | Behaviour variant | Covered | Spinner (narrower); Loading Indicator; ActivityIndicator (narrower) | [Progress bar or gauge](#pat-progress-bar-or-gauge); [Skeleton placeholder](#pat-skeleton-placeholder) |
-| <span id="pat-skeleton-placeholder"></span>[Skeleton placeholder](Public_Pattern_Register.md#pat-skeleton-placeholder) · `pat-skeleton-placeholder` | Behaviour variant | Guidance gap | Skeleton; Shimmer (narrower) | [Loading feedback](#pat-loading-feedback) |
+| <span id="pat-skeleton-placeholder"></span>[Skeleton placeholder](Public_Pattern_Register.md#pat-skeleton-placeholder) · `pat-skeleton-placeholder` | Behaviour variant | Covered | Skeleton; Shimmer (narrower) | [Loading feedback](#pat-loading-feedback) |
 
 <span id="fam-consent-and-preferences"></span>
 

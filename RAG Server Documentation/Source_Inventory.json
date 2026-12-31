@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
   "source_repository": "Double-FW/Cosmos-UX-Design",
-  "source_revision": "0857df7140a72b90127471abc49e1731ebbd5ce3",
+  "source_revision": "485846e421027abcef0c6cd53e5546017d261d16",
   "source_count": 127,
   "selection": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified.",
   "sources": [
@@ -1090,7 +1090,7 @@
         "companion_path": "patterns/progress-indicators/guide.md"
       },
       "source_map": "patterns/progress-indicators/package.json",
-      "git_blob": "25290d5498caa5fc48c8550b086a803fd9b5db9f"
+      "git_blob": "2dc3f24f43a7fe9159d56acfb464dbbe6c2d1970"
     },
     {
       "id": "COS-S074",
@@ -1105,7 +1105,7 @@
         "companion_path": "patterns/progress-indicators/build.md"
       },
       "source_map": "patterns/progress-indicators/package.json",
-      "git_blob": "cc80122340e92f855c607034b826d047989149ef"
+      "git_blob": "116ddeadafa82c5485d646030a6e538c78a1720b"
     },
     {
       "id": "COS-S075",
@@ -1726,7 +1726,7 @@
         "qualification": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified."
       },
       "source_map": null,
-      "git_blob": "fb60b5040dfe65b7b2ed402d9630723a7cd83ff2"
+      "git_blob": "3d330ec0dd2b6ddb1af65ba058e6e4cc1867710d"
     },
     {
       "id": "COS-S120",
@@ -1792,7 +1792,7 @@
         "qualification": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified."
       },
       "source_map": null,
-      "git_blob": "ff83e0c6997885788c3f9927352b595922ff1388"
+      "git_blob": "7211a4e50e447c2143a696c3a7681159348d3fd0"
     },
     {
       "id": "COS-S125",
@@ -1881,7 +1881,7 @@
     "patterns/modal-dialogs/package.json": "6d6691b09977be0072b704c355f0a878896689ed",
     "patterns/notifications-and-status-messages/package.json": "84120aa0d958c98592df960ac08b32bcbec4749c",
     "patterns/numbered-pagination/package.json": "d7fac24198fd072b8bfb8267d7e41ddf5af5f941",
-    "patterns/progress-indicators/package.json": "dffda00b3922626be939ba5ec91f23e4d798128f",
+    "patterns/progress-indicators/package.json": "76165da4bc40169f7c633f600cb84e390d8dbb4c",
     "patterns/promotional-cards/package.json": "7797b0aad83c608563b22fb96fd24b1cd16aba9b",
     "patterns/rating-stars/package.json": "ebfb86b84df02c72c4103720d90cb8379704790e",
     "patterns/search/package.json": "e2188bb9bacaad0554bde41981d13b2b6e8a2ce3",

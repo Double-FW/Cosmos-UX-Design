@@ -3670,21 +3670,46 @@
     "unresolved_paths": [],
     "linked_sources": [
       {
-        "path": "qa/supplied/progress-indicator.md",
-        "dependency_blob": "023d924809ef99ec0856c53a876c152831205294",
-        "role": "dependency-review-only",
-        "fragments": [],
+        "path": "practices/icons.md",
+        "source_id": "COS-S106",
+        "role": "linked-guidance",
+        "fragments": [
+          "spinner-icon"
+        ],
         "linked_from": [
-          "patterns/progress-indicators/guide.md",
-          "patterns/progress-indicators/build.md"
+          "patterns/progress-indicators/guide.md"
+        ]
+      },
+      {
+        "path": "practices/visually-hidden-content.md",
+        "source_id": "COS-S119",
+        "role": "linked-guidance",
+        "fragments": [
+          "hide-content-from-assistive-technology-only"
+        ],
+        "linked_from": [
+          "patterns/progress-indicators/guide.md"
         ]
       },
       {
         "path": "patterns/notifications-and-status-messages/guide.md",
         "source_id": "COS-S070",
         "role": "linked-guidance",
+        "fragments": [
+          "persistent-inline-feedback"
+        ],
+        "linked_from": [
+          "patterns/progress-indicators/guide.md",
+          "patterns/progress-indicators/build.md"
+        ]
+      },
+      {
+        "path": "qa/supplied/progress-indicator.md",
+        "dependency_blob": "023d924809ef99ec0856c53a876c152831205294",
+        "role": "dependency-review-only",
         "fragments": [],
         "linked_from": [
+          "patterns/progress-indicators/guide.md",
           "patterns/progress-indicators/build.md"
         ]
       },
@@ -7942,6 +7967,17 @@
         "source_id": "COS-S060",
         "role": "linked-guidance",
         "fragments": [],
+        "linked_from": [
+          "practices/visually-hidden-content.md"
+        ]
+      },
+      {
+        "path": "patterns/progress-indicators/guide.md",
+        "source_id": "COS-S074",
+        "role": "linked-guidance",
+        "fragments": [
+          "skeleton-placeholders"
+        ],
         "linked_from": [
           "practices/visually-hidden-content.md"
         ]

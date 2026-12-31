@@ -73,7 +73,7 @@ The HTML <code>hidden=&quot;until-found&quot;</code> state has different behavio
 
 ### Hide content visually but leave it in the accessibility tree
 
-A visually hidden utility can keep concise text in the document and expose it to assistive technology without taking up visual layout space. It is project CSS, not an HTML feature or a standard class name. Use a tested, shared utility rather than inventing slightly different implementations in each component.
+A visually hidden utility can keep concise text in the document and expose it to assistive technology without taking up visual layout space. Unlike `aria-hidden`, this visibility technique retains meaningful content in the accessibility tree. Do not use visually hidden text to expose decorative [skeleton placeholders](../patterns/progress-indicators/guide.md#skeleton-placeholders); keep the actual loading message available to everyone and hide only the redundant shapes from assistive technology. It is project CSS, not an HTML feature or a standard class name. Use a tested, shared utility rather than inventing slightly different implementations in each component.
 
 A common technique clips a small, absolutely positioned box and prevents wrapping. The following is an example only; check it against the project’s supported browsers, writing directions, zoom and text settings.
 
