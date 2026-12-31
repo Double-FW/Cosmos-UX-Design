@@ -59,6 +59,28 @@ class TaxonomyTests(unittest.TestCase):
         dialog = self.resolve("pat-dialog")["record"]["guidance_coverage"]["references"]
         self.assertEqual({ref["fragment"] for ref in dialog}, {"modal-dialog", "non-modal-dialogs"})
 
+    def test_service_status_and_outcome_families(self):
+        families = {
+            "fam-notifications-and-status": {"pat-inline-notice", "pat-page-notice", "pat-toast-or-snackbar", "pat-notification-centre", "pat-live-announcement"},
+            "fam-service-states": {"pat-empty-state", "pat-service-error-page", "pat-partial-service-availability"},
+            "fam-confirmation-and-receipts": {"pat-confirmation-page", "pat-keep-a-submission-record"},
+        }
+        for family, ids in families.items():
+            self.assertEqual(set(self.resolve(family)["family"]["member_pattern_ids"]), ids)
+            for pid in ids:
+                self.assertEqual(self.resolve(pid)["record"]["guidance_coverage"]["status"], "covered")
+        for pid, fragment in {
+            "pat-page-notice": "page-and-service-notices",
+            "pat-empty-state": "empty-states",
+            "pat-service-error-page": "service-error-pages",
+            "pat-partial-service-availability": "partial-service-availability",
+            "pat-confirmation-page": "confirmation-pages",
+            "pat-keep-a-submission-record": "keep-a-submission-record",
+        }.items():
+            ref = self.resolve(pid)["record"]["guidance_coverage"]["references"][0]
+            self.assertEqual(ref["path"], "patterns/notifications-and-status-messages/guide.md")
+            self.assertEqual(ref["fragment"], fragment)
+
     def test_exact_existing_id_wins_over_ambiguous_names(self):
         for pid in self.index[0]:
             with self.subTest(pid=pid):

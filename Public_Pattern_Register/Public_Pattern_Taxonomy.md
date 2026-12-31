@@ -518,12 +518,12 @@ Family ID: `fam-commerce`. Inspect, save, review and purchase products.
 
 Family ID: `fam-notifications-and-status`. Receive, revisit and act on task or service updates.
 
-**Boundary:** Transient toast is not a durable notification centre; live announcements are an implementation mechanism, not a replacement for visible feedback.
+**Boundary:** Transient toast is not a durable notification centre; live announcements are an implementation mechanism, not a replacement for visible feedback. Page notices concern a page or service, not individual task feedback.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
 | <span id="pat-inline-notice"></span>[Inline notice](Public_Pattern_Register.md#pat-inline-notice) · `pat-inline-notice` | Behaviour variant | Covered | Inline message; Section message (narrower) | [Field validation](#pat-field-validation); [Form error summary](#pat-form-error-summary); [Live announcement](#pat-live-announcement) |
-| <span id="pat-page-notice"></span>[Page notice](Public_Pattern_Register.md#pat-page-notice) · `pat-page-notice` | Behaviour variant | Partially covered | Notification banner (narrower); Site alert (narrower) | [Service error page](#pat-service-error-page) |
+| <span id="pat-page-notice"></span>[Page notice](Public_Pattern_Register.md#pat-page-notice) · `pat-page-notice` | Behaviour variant | Covered | Notification banner (narrower); Site alert (narrower) | [Service error page](#pat-service-error-page) |
 | <span id="pat-toast-or-snackbar"></span>[Toast or snackbar](Public_Pattern_Register.md#pat-toast-or-snackbar) · `pat-toast-or-snackbar` | Behaviour variant | Covered | Toast; Snackbar; Flag (narrower) | [Notification centre](#pat-notification-centre); [Undo and redo](#pat-undo-and-redo) |
 | <span id="pat-notification-centre"></span>[Notification centre](Public_Pattern_Register.md#pat-notification-centre) · `pat-notification-centre` | Interaction contract | Covered | Notifications Panel (narrower) | [System notification](#pat-system-notification); [Toast or snackbar](#pat-toast-or-snackbar) |
 | <span id="pat-live-announcement"></span>[Live announcement](Public_Pattern_Register.md#pat-live-announcement) · `pat-live-announcement` | Implementation mechanism | Covered | aria-live (narrower) | [Inline notice](#pat-inline-notice) |
@@ -534,13 +534,13 @@ Family ID: `fam-notifications-and-status`. Receive, revisit and act on task or s
 
 Family ID: `fam-service-states`. Understand absent or unavailable content and recover.
 
-**Boundary:** Empty, unavailable and partially available states need different explanations and alternative routes.
+**Boundary:** Empty, unavailable and partially available states need different explanations and alternative routes. Successful empty results are distinct from pending or failed loading; partial availability preserves unaffected functions.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
-| <span id="pat-empty-state"></span>[Empty state](Public_Pattern_Register.md#pat-empty-state) · `pat-empty-state` | State | Guidance gap | Blankslate | — |
-| <span id="pat-service-error-page"></span>[Service error page](Public_Pattern_Register.md#pat-service-error-page) · `pat-service-error-page` | State | Guidance gap | 404 page (narrower); Full Page Error | [Page notice](#pat-page-notice); [Partial service availability](#pat-partial-service-availability) |
-| <span id="pat-partial-service-availability"></span>[Partial service availability](Public_Pattern_Register.md#pat-partial-service-availability) · `pat-partial-service-availability` | State | Guidance gap | Degraded experiences | [Service error page](#pat-service-error-page) |
+| <span id="pat-empty-state"></span>[Empty state](Public_Pattern_Register.md#pat-empty-state) · `pat-empty-state` | State | Covered | Blankslate | — |
+| <span id="pat-service-error-page"></span>[Service error page](Public_Pattern_Register.md#pat-service-error-page) · `pat-service-error-page` | State | Covered | 404 page (narrower); Full Page Error | [Page notice](#pat-page-notice); [Partial service availability](#pat-partial-service-availability) |
+| <span id="pat-partial-service-availability"></span>[Partial service availability](Public_Pattern_Register.md#pat-partial-service-availability) · `pat-partial-service-availability` | State | Covered | Degraded experiences | [Service error page](#pat-service-error-page) |
 
 <span id="fam-confirmation-and-receipts"></span>
 
@@ -548,12 +548,12 @@ Family ID: `fam-service-states`. Understand absent or unavailable content and re
 
 Family ID: `fam-confirmation-and-receipts`. Confirm an outcome, retain reference details and locate next steps.
 
-**Boundary:** A confirmation screen is not itself proof of a durable receipt; preserve review and recovery.
+**Boundary:** A confirmation screen is not itself proof of a durable receipt; preserve review and recovery. A recorded result must be distinguished from an uncertain outcome and later decisions.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
-| <span id="pat-confirmation-page"></span>[Confirmation page](Public_Pattern_Register.md#pat-confirmation-page) · `pat-confirmation-page` | Composition | Partially covered | Confirmation pages | [Form check answers](#pat-form-check-answers); [Keep a submission record](#pat-keep-a-submission-record) |
-| <span id="pat-keep-a-submission-record"></span>[Keep a submission record](Public_Pattern_Register.md#pat-keep-a-submission-record) · `pat-keep-a-submission-record` | Capability | Partially covered | Keep a record | [Confirmation page](#pat-confirmation-page) |
+| <span id="pat-confirmation-page"></span>[Confirmation page](Public_Pattern_Register.md#pat-confirmation-page) · `pat-confirmation-page` | Composition | Covered | Confirmation pages | [Form check answers](#pat-form-check-answers); [Keep a submission record](#pat-keep-a-submission-record) |
+| <span id="pat-keep-a-submission-record"></span>[Keep a submission record](Public_Pattern_Register.md#pat-keep-a-submission-record) · `pat-keep-a-submission-record` | Capability | Covered | Keep a record | [Confirmation page](#pat-confirmation-page) |
 
 <span id="fam-progress-and-loading"></span>
 
