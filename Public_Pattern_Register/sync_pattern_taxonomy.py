@@ -19,6 +19,7 @@ ROW = re.compile(r"^\| .*?\x60(pat-[a-z0-9-]+)\x60 \|")
 COVERAGE = {
     "covered": "Covered", "partial": "Partially covered",
     "gap": "Guidance gap", "scope_review": "Scope requires review",
+    "specialist": "Specialist scope (external)",
 }
 RECORD_KINDS = {
     "interaction_contract": "Interaction contract",

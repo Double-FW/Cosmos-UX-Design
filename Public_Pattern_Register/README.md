@@ -18,6 +18,17 @@ The register JSON is the source of truth for the coverage assessment, separate f
 - **Partially covered:** relevant guidance exists but some behaviour or variants need to be specified.
 - **Guidance gap:** no substantive internal guidance was identified; any links are dependencies only.
 - **Scope requires review:** the platform or guidance owner is unresolved.
+- **Specialist scope (external):** the native platform/product owner is the appropriate authority for the surface; Cosmos links are integration dependencies only. This is an explicit scope decision, not a claim of external guidance completeness, named ownership or host implementation.
+
+Coverage schema 1.1 adds the specialist status and its `scope_disposition`: responsible role, authority, traceable source evidence IDs, integration boundary and reopening condition. Clients consuming schema 1.0 should recognise the new status rather than interpreting it as covered or a guidance gap. Count only covered + partial + gap as in-scope records; report unresolved scope and specialist counts separately. Do not claim closure if scope remains unresolved. The original review revision/date are retained separately from the final reviewed baseline.
+
+## Final scope disposition
+
+The editorial assessment resolves all 182 canonical records: 175 in-scope patterns have substantive core guidance, and seven native operating-system surfaces have specialist scope. The latter retain their IDs, source links, variants and discovery family. The source evidence is Apple Human Interface Guidelines; use the applicable target-platform vendor guidance and native product team's review for actual implementation. A responsible role is specified for each record but a named owner must be assigned by the delivery team. Reopen a decision when its specific native implementation enters the agreed product or Cosmos scope. Do not treat a native system notification as a web live region, a native window as a modal or a system widget as a web card.
+
+The assessment retains the initial review's 39 source records, 3,822 evidence records, 2,048 variants, 197 unmapped evidence IDs and 31 conditional risk entries without changing canonical identity, task wording or evidence associations. The 38-family taxonomy retains 129 reviewed terms and 20 ambiguity routes. The validation workflow checks JSON/Markdown parity, taxonomy, scope ownership evidence, dependency fragments and repository links. Update the explicit closure regression count/ID set only when an intentional, reviewed scope or register change requires it.
+
+The current review has no partial guidance, gaps or unreviewed scope records. This is coverage of the core in-scope user tasks, not a completeness, conformance or implementation guarantee. The register remains review draft.
 
 References use repository-relative Markdown paths, descriptive titles, a role and, where helpful, a verified fragment. A guidance reference may identify an owning package or shared practice. Partial guidance is not a complete contract. Dependencies are not coverage. Register-local review drafts, including the Button review guide and QA plan, are not approved indexed packages or evidence of test execution. Use the owning package's guide and build companion together when available.
 

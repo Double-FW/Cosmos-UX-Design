@@ -30,6 +30,8 @@ Start pattern retrieval with `python3 -B scripts/cosmos_packages.py list` and `p
 
 Use these instructions at the Cosmos repository root and in its subdirectories, subject to any more specific instructions. Cosmos provides design guidance for web components, cross-cutting practices and service journeys. Use it to specify and verify accessible behaviour in the host product. Follow the user's authorised scope and the host repository's instructions when working elsewhere.
 
+For discovery and coverage assessment, use the [public register](Public_Pattern_Register/Public_Pattern_Register.md) and [taxonomy](Public_Pattern_Register/Public_Pattern_Taxonomy.md) alongside the canonical packages. Treat `specialist` scope as a native-platform ownership route, not as covered Cosmos guidance or a missing web pattern. Read the record's integration dependencies and reopen condition; consult the target vendor guidance and assign a named native owner for the actual product before adopting any platform-specific contract. The register is excluded from curated RAG and dataset ingestion, and its editorial coverage is not execution evidence.
+
 [RAG ingestion and assurance package](RAG%20Server%20Documentation/README.md) provides the opt-in, review-only pinned passage corpus, exact scenario IDs, companion verification pointers, task routes and reproducible retrieval evaluations. Use it alongside the existing package interface, not as proof of implementation or test execution. Default production retrieval remains empty.
 
 ## Start with the task

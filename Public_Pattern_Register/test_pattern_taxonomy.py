@@ -5,6 +5,7 @@ from pathlib import Path
 import unittest
 
 import sync_pattern_taxonomy as taxonomy
+import sync_guidance_coverage as coverage_validator
 
 
 class TaxonomyTests(unittest.TestCase):
@@ -299,6 +300,42 @@ class TaxonomyTests(unittest.TestCase):
             self.assertEqual(coverage["status"], "covered")
             self.assertEqual((coverage["references"][0]["path"], coverage["references"][0]["fragment"]), (path, fragment))
             self.assertEqual(coverage["references"][1]["fragment"], check)
+
+    def test_final_scope_is_resolved_without_inflating_coverage(self):
+        expected = {"pat-system-quick-action", "pat-window", "pat-virtual-keyboard",
+                    "pat-system-activity-surface", "pat-system-notification",
+                    "pat-system-widget", "pat-multitasking"}
+        by_id = coverage_validator.validate(self.data)
+        specialist = {pid for pid, c in by_id.items() if c["status"] == "specialist"}
+        self.assertEqual(specialist, expected)
+        self.assertEqual(sum(c["status"] == "covered" for c in by_id.values()), 175)
+        self.assertEqual(len(by_id), 182)
+        self.assertFalse(any(c["status"] in {"gap", "partial", "scope_review"} for c in by_id.values()))
+        for pid in expected:
+            record = self.resolve(pid)["record"]
+            self.assertEqual(record["record_kind"], "platform_pattern")
+            self.assertEqual(record["family_id"], "fam-os-surfaces")
+            self.assertTrue(record["guidance_coverage"]["scope_disposition"]["responsible_role"])
+            self.assertTrue(all(ref["role"] == "dependency" for ref in record["guidance_coverage"]["references"]))
+        summary = coverage_validator.summary(by_id)
+        self.assertIn("175/175 (100.0%)", summary)
+        self.assertIn("Specialist scope (external) | 7", summary)
+
+    def test_specialist_requires_traceable_owner_and_no_coverage_claim(self):
+        for mutation in ("owner", "source", "guidance", "missing_dependency"):
+            with self.subTest(mutation=mutation):
+                data = copy.deepcopy(self.data)
+                c = next(p["guidance_coverage"] for p in data["patterns"] if p["id"] == "pat-window")
+                if mutation == "owner":
+                    c["scope_disposition"]["responsible_role"] = ""
+                elif mutation == "source":
+                    c["scope_disposition"]["source_evidence_ids"] = ["e0001"]
+                elif mutation == "guidance":
+                    c["references"][0]["role"] = "guidance"
+                else:
+                    c["references"] = []
+                with self.assertRaises(ValueError):
+                    coverage_validator.validate(data)
 
     def test_exact_existing_id_wins_over_ambiguous_names(self):
         for pid in self.index[0]:

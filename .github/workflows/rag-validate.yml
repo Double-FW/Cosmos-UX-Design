@@ -32,6 +32,12 @@ jobs:
       - name: Check human-readable catalogue drift
         run: python3 "RAG Server Documentation/build_human_catalogue.py" --check
 
+      - name: Validate public pattern register and discovery taxonomy
+        run: |
+          python3 Public_Pattern_Register/sync_guidance_coverage.py
+          python3 Public_Pattern_Register/sync_pattern_taxonomy.py
+          python3 -m unittest discover -s Public_Pattern_Register -p 'test_pattern_taxonomy.py'
+          python3 scripts/check_links.py
       - name: Validate historical calibration and regression guards
         run: |
           python -B calibration/calibrate_architecture.py --baseline-ref 793c086e438804931e0a379816cbf7cacbf30aa0
