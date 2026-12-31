@@ -11,6 +11,8 @@ description: "Help people enter known dates, find available dates and review the
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [Time entry and time pickers](#time-entry-and-time-pickers)
+  - [Combined date and time selection](#combined-date-and-time-selection)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -64,6 +66,18 @@ Separate moving through dates from selecting one. Apply the selected value on th
 
 Explain the time zone when dates are paired with times or a service deadline depends on it. Recheck availability when the person confirms. If a date becomes unavailable, keep other valid entries and help them choose again. For a date range, show both endpoints and any effect on availability or price before commitment. See [Informed Choice and Preferences](../../practices/informed-choice-and-preferences.md#show-what-the-choice-means).
 
+### Time entry and time pickers
+
+For a known time provide a labelled editable input, such as a tested native time input or explicit hour and minute controls with an associated format hint. Explain whether the service expects a 24-hour time or a 12-hour time and AM/PM; make the period a labelled part of the input where required. Show the time zone when it affects meaning and explain any minimum, maximum, precision or permitted increment. Keep the submitted value aligned with the visible value and locale; a wall-clock time on its own is not an instant in a time zone.
+
+For choosing an available time, use a labelled list of slots with textual availability and any material conditions. Provide keyboard, touch and pointer access and a direct entry or equivalent list route if the enhanced picker is inaccessible or unavailable. A custom dialog follows the [modal dialog contract](../modal-dialogs/guide.md); use named controls rather than requiring dragging clock hands or gestures. Distinguish focus, current value, proposed value and unavailable choices; let the person cancel without changing the accepted time. Separate selecting a time from confirming a booking. Validate the time and availability on the server; preserve editable values and identify missing parts, invalid format, out-of-range or unavailable times separately.
+
+### Combined date and time selection
+
+Use a named date and time group with visible field labels, format examples and an explicit time zone or service location where it matters. Separate fields often make correction easier; a tested combined native date and time input can be used if it provides equivalent direct entry and review. A local date-time input does not by itself establish a time zone. For appointments or deadlines distinguish local wall time from the actual instant to be stored, and display the chosen date, time and applicable zone consistently before and after confirmation.
+
+When the date changes, recheck time choices; retain a time that remains valid and explain if it must be selected again. Keep valid information when a time becomes unavailable. Test daylight-saving transitions where relevant: a skipped local time needs an explained alternative, and a repeated local time needs enough information for the person or service to distinguish the intended occurrence rather than silently changing it. Verify the actual service's time-zone and availability rules, including cross-date boundaries. For a range identify both endpoints and order, including overnight ranges. Do not require the person to calculate an offset unaided. Recheck the combined selection at confirmation; if it changed, explain why, preserve other answers and allow a new selection. Use [Confirmation pages](../notifications-and-status-messages/guide.md#confirmation-pages) for the recorded outcome.
+
 <span id="reference-implementation"></span>
 
 ## Build this pattern
@@ -99,6 +113,8 @@ Use a fixture with dates on both sides of a month or year boundary, one unavaila
 | <span id="calendars-and-date-pickers-04"></span> Try an unavailable date through both the picker and direct entry or list. Then make a selected date unavailable before confirmation. | Availability agrees across routes. The service explains the change, preserves other valid entries and offers another choice. |
 | <span id="calendars-and-date-pickers-05"></span> Where a range is supported, test the same day, reversed endpoints and boundary dates. | The result follows the stated range rules. Errors identify the affected field or combination and offer a correction. |
 | <span id="calendars-and-date-pickers-06"></span> Enlarge text, then separately test a narrow viewport, forced colours and blocked scripts. | Dates, controls and states stay distinguishable. A usable route to enter or find dates remains available without the custom calendar. |
+| <span id="calendars-and-date-pickers-09"></span> Test known times, format, available and unavailable slots, keyboard and fallback, and cancel any picker. | A valid time is retained and reviewable; errors identify the cause, and cancellation does not change the accepted value. |
+| <span id="calendars-and-date-pickers-10"></span> Use changing availability, boundary dates, skipped and repeated local times where relevant; compare chosen and stored values. | The selected instant or local time follows the stated contract; ambiguity and changed availability have a usable recovery route. |
 
 ### Related W3C ACT rules
 
@@ -109,6 +125,9 @@ Apply these proposed rules where their applicability conditions are met. Use the
 - [Autocomplete attribute has valid value (73f2c2)](../../qa/w3c-act/73f2c2.md)
 
 ## Sources
+
+- [MDN: HTML time input](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/time)
+- [MDN: HTML local date and time input](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/datetime-local)
 
 - [GOV.UK Design System: Date input](https://design-system.service.gov.uk/components/date-input/)
 - [Carbon Design System: Date picker](https://www.carbondesignsystem.com/building-blocks/core/components/date-picker/guidelines)

@@ -4,7 +4,7 @@
   "default_retrieval": false,
   "review_only": true,
   "source_repository": "Double-FW/Cosmos-UX-Design",
-  "source_revision": "5cbc29bb5ec0a4f43afd0200226e24ebe1be3a52",
+  "source_revision": "fe05722cebca5af492e5e29999e143fdac98420f",
   "repository_licence_blob": "c81c9082482d8d8688d9f604a4194ca30a0320fd",
   "parameters": {
     "min_chars": 400,
@@ -12,15 +12,15 @@
   },
   "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
   "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
-  "chunk_count": 2058,
+  "chunk_count": 2076,
   "source_count": 127,
   "char_count": {
     "min": 7,
-    "median": 407,
+    "median": 409,
     "max": 4210
   },
   "chunks_below_min": 956,
-  "chunks_above_max": 2,
+  "chunks_above_max": 3,
   "sources_without_frontmatter": 11,
   "frontmatter_keys_seen": [
     "audiences",
@@ -56,7 +56,7 @@
     "version"
   ],
   "routing_rows": 73,
-  "scenario_count": 459,
+  "scenario_count": 467,
   "scenarios_missing_explicit_verification_binding": [
     "TABS-HISTORY-11"
   ],
@@ -299,7 +299,7 @@
     {
       "source_id": "COS-S009",
       "path": "journeys/form-error-recovery/build.md",
-      "chunks": 19,
+      "chunks": 25,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -327,7 +327,7 @@
     {
       "source_id": "COS-S010",
       "path": "journeys/form-error-recovery/guide.md",
-      "chunks": 12,
+      "chunks": 13,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -803,7 +803,7 @@
     {
       "source_id": "COS-S027",
       "path": "patterns/calendars-and-date-pickers/build.md",
-      "chunks": 14,
+      "chunks": 16,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -831,7 +831,7 @@
     {
       "source_id": "COS-S028",
       "path": "patterns/calendars-and-date-pickers/guide.md",
-      "chunks": 15,
+      "chunks": 17,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -2899,7 +2899,7 @@
     {
       "source_id": "COS-S102",
       "path": "practices/forms.md",
-      "chunks": 18,
+      "chunks": 20,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -2983,7 +2983,7 @@
     {
       "source_id": "COS-S105",
       "path": "practices/html-form-elements.md",
-      "chunks": 21,
+      "chunks": 26,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -3658,64 +3658,64 @@
   "shards": [
     {
       "path": "chunks-001.jsonl.gz",
-      "decoded_sha256": "691de67982ae791a3730b639d55a6b30954cbe17f7b5efe03099d22d745df1a6",
-      "bytes": 748164,
-      "records": 197
+      "decoded_sha256": "4cee1222fa001a0a3afe6d6707b2924c86e957d6a207100e585aa54405268396",
+      "bytes": 747229,
+      "records": 194
     },
     {
       "path": "chunks-002.jsonl.gz",
-      "decoded_sha256": "2604cdf3760e1ded8089b5500359a6d98c7eb31b0419c8df4d55cbd6b8bc61ef",
-      "bytes": 747227,
-      "records": 217
-    },
-    {
-      "path": "chunks-003.jsonl.gz",
-      "decoded_sha256": "c704f55800ac75d6430242e25655e7c3b13375dbff26eefd51d73f8f929f0583",
-      "bytes": 748499,
+      "decoded_sha256": "8303305ea2f761fbdc3ecc46d8c02d96bcbf5141fc47a51ca96a073bbda34795",
+      "bytes": 747271,
       "records": 215
     },
     {
+      "path": "chunks-003.jsonl.gz",
+      "decoded_sha256": "195c09eee23776ab3c2d091a6b9d8e265bf971208939e7e3278fb2d229f31731",
+      "bytes": 748971,
+      "records": 216
+    },
+    {
       "path": "chunks-004.jsonl.gz",
-      "decoded_sha256": "0c938db319c542cdaa34c068b84d01cd9ca44764e6f75e522a280ae7c9373cf2",
-      "bytes": 748015,
+      "decoded_sha256": "95e4363abf059fc3439bbd2975b18ca94d25e2fcab2b7559c9e02d33ee3cf66c",
+      "bytes": 747959,
       "records": 216
     },
     {
       "path": "chunks-005.jsonl.gz",
-      "decoded_sha256": "3d38d219b7093ab97d2b7c76029c44cb778c35a7621c2930bb82ddf9e6519342",
-      "bytes": 748154,
-      "records": 209
+      "decoded_sha256": "023f5db6bb7d30e9ee0173dc4eb16b12a036231032228a2115483d6352360d32",
+      "bytes": 749548,
+      "records": 208
     },
     {
       "path": "chunks-006.jsonl.gz",
-      "decoded_sha256": "f5e7c3318173b2c460371ff264f87b2dba5de4dfe85e437cf98e7045dac71f5b",
-      "bytes": 749414,
+      "decoded_sha256": "7150bea6ff7bba91e6801b120156f8ac0b2d686e47dd2029d9d83233b34bf368",
+      "bytes": 749607,
       "records": 220
     },
     {
       "path": "chunks-007.jsonl.gz",
-      "decoded_sha256": "685cb8be597b8a6940158f06c6503fbe94204c864f439c066079526f9b305f6d",
-      "bytes": 746828,
-      "records": 210
+      "decoded_sha256": "d3fbae155a62ed356852712cb6b200c36f84cbe3ce4ab3e7dde7776a4c2505f1",
+      "bytes": 749109,
+      "records": 211
     },
     {
       "path": "chunks-008.jsonl.gz",
-      "decoded_sha256": "b2ae0083c46e6644ee0b2aee432eafcc9c6c77532f850485182c2f3952abe7aa",
-      "bytes": 747185,
-      "records": 218
+      "decoded_sha256": "8d3da2f10c440a8c6a3cd1c2b8ff9df2ea501ef7185e9530f34ff7a52c418426",
+      "bytes": 747946,
+      "records": 215
     },
     {
       "path": "chunks-009.jsonl.gz",
-      "decoded_sha256": "f6fcc52840428e6897a13111160bf8aade20465412f72087e646633736b56e28",
-      "bytes": 748564,
-      "records": 233
+      "decoded_sha256": "1b59f7ddd34618d0e8a289fa699994e69c4e46958d2f38a1469d6b72ea4880a4",
+      "bytes": 749319,
+      "records": 226
     },
     {
       "path": "chunks-010.jsonl.gz",
-      "decoded_sha256": "0fed7d613df8ea71c4e68f904aca64d7e81c6bb0024695bff8b26a8ed50386f2",
-      "bytes": 490393,
-      "records": 123
+      "decoded_sha256": "ab2f4539780eea7e38cb5e8d13642d099e40069173677e8b2f906880d5a56873",
+      "bytes": 574741,
+      "records": 155
     }
   ],
-  "corpus_sha256": "affdb2a611ee7e2bd36d9db5be089ff54b54a04a82a69a66eca8d251322d8d5b"
+  "corpus_sha256": "a9e362ab0d4ad40b928381af50499770f817fa3e08f34a4d8b5b812a5951136f"
 }

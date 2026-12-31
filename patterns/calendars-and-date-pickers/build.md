@@ -17,6 +17,8 @@ Build Calendars and Date Pickers to date entry, calendar selection and availabil
 
 Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/contracts/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Calendars and Date Pickers matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
 
+For time or combined date and time variants, use the equivalent entry or list route, state the applicable time zone and validate the recorded choice and changed availability before commitment.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -80,6 +82,20 @@ Feature: Calendars and Date Pickers
     When the person presses Escape
     Then the dialog closes without changing the accepted field value
     And focus returns to the calendar opener
+
+  @CALENDARS-AND-DATE-PICKERS-09
+  Scenario: Choose and correct a time
+    Given the service offers a known time entry route or a list of available slots with format and zone explained
+    When the person types or selects a time, corrects an invalid value and cancels any supported picker
+    Then the intended time is available to review and invalid or unavailable times have distinct recovery
+    And the equivalent route works without the enhancement and cancellation preserves the accepted value
+
+  @CALENDARS-AND-DATE-PICKERS-10
+  Scenario: Review a combined date and time
+    Given the service has a time-zone-aware date and time task with changing availability
+    When the person changes the date, selects a time and reviews the choice before confirmation
+    Then the visible date, time, zone and stored intended value agree, and any newly unavailable time is explained
+    And the service rechecks the selection, resolves ambiguous or invalid local times where applicable and preserves other valid entries
 ```
 
 ## Retrieval pack
@@ -95,6 +111,8 @@ Feature: Calendars and Date Pickers
 - [Enter and validate a date](guide.md#enter-and-validate-a-date)
 - [Browse and select in a calendar](guide.md#browse-and-select-in-a-calendar)
 - [Keep availability current](guide.md#keep-availability-current)
+- [Time entry and time pickers](guide.md#time-entry-and-time-pickers)
+- [Combined date and time selection](guide.md#combined-date-and-time-selection)
 
 ## Verification and acceptance
 
@@ -113,3 +131,6 @@ Enter a date by typing, navigate the calendar, select, close and recover from an
 - `CALENDARS-AND-DATE-PICKERS-08` · Use the verification sequence for `CALENDARS-AND-DATE-PICKERS-03` above.
 
 Use the [manual and ACT procedures](guide.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.
+
+- `CALENDARS-AND-DATE-PICKERS-09` · Test known times, format, available and unavailable slots, keyboard and fallback, and cancel any picker. [Guide procedure and expected result](guide.md#calendars-and-date-pickers-09)
+- `CALENDARS-AND-DATE-PICKERS-10` · Use changing availability, boundary dates, skipped and repeated local times where relevant; compare chosen and stored values. [Guide procedure and expected result](guide.md#calendars-and-date-pickers-10)

@@ -2074,20 +2074,27 @@
         "pat-segmented-control--content-switcher"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML Form Elements",
+            "role": "guidance",
+            "fragment": "segmented-controls"
+          },
+          {
+            "path": "journeys/form-error-recovery/guide.md",
+            "title": "Form Error Recovery",
+            "role": "guidance",
+            "fragment": "testing-approach-and-act-scripts"
+          },
           {
             "path": "patterns/switches-and-toggle-buttons/guide.md",
             "title": "Switches and Toggle Buttons",
-            "role": "partial_guidance"
-          },
-          {
-            "path": "practices/html-form-elements.md",
-            "title": "HTML form elements",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Peer selection semantics and focus model need explicit guidance."
+        "note": "Peer choice semantics, radio keyboard model, selection, independent toggles and tabs distinction. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-selection",
@@ -3153,20 +3160,27 @@
         "pat-listbox--listbox-example-with-grouped-options"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML Form Elements",
+            "role": "guidance",
+            "fragment": "standalone-listboxes"
+          },
+          {
+            "path": "journeys/form-error-recovery/guide.md",
+            "title": "Form Error Recovery",
+            "role": "guidance",
+            "fragment": "testing-approach-and-act-scripts"
+          },
           {
             "path": "patterns/combobox/guide.md",
             "title": "Combobox",
-            "role": "partial_guidance"
-          },
-          {
-            "path": "practices/html-form-elements.md",
-            "title": "HTML form elements",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Suggestion-list and native select guidance; standalone custom listbox selection model missing."
+        "note": "Standalone single/multiple selection, focus, keyboard, state, filtering and fallback. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-selection",
@@ -3411,12 +3425,19 @@
         "pat-dual-list-selector--inline-edit"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "practices/html-form-elements.md",
-            "title": "HTML form elements",
-            "role": "dependency"
+            "title": "HTML Form Elements",
+            "role": "guidance",
+            "fragment": "dual-list-selectors"
+          },
+          {
+            "path": "journeys/form-error-recovery/guide.md",
+            "title": "Form Error Recovery",
+            "role": "guidance",
+            "fragment": "testing-approach-and-act-scripts"
           },
           {
             "path": "patterns/drag-and-drop/guide.md",
@@ -3424,7 +3445,7 @@
             "role": "dependency"
           }
         ],
-        "note": "No dual-list transfer/selection contract."
+        "note": "Labelled sets, non-drag transfer, focus, state, constraints, reversal and recovery. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-selection",
@@ -3875,20 +3896,27 @@
         "pat-visual-option-card--options-tile"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML Form Elements",
+            "role": "guidance",
+            "fragment": "selectable-option-cards"
+          },
+          {
+            "path": "journeys/form-error-recovery/guide.md",
+            "title": "Form Error Recovery",
+            "role": "guidance",
+            "fragment": "testing-approach-and-act-scripts"
+          },
           {
             "path": "patterns/cards/guide.md",
             "title": "Cards",
-            "role": "partial_guidance"
-          },
-          {
-            "path": "practices/html-form-elements.md",
-            "title": "HTML form elements",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Cards and native choices; combined selectable-card semantics and states need explicit guidance."
+        "note": "Native radio/checkbox choice cards, description, distinct detail actions and recovery. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-selection",
@@ -4591,12 +4619,19 @@
         "pat-file-upload--native-file-chooser-trigger"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "practices/forms.md",
             "title": "Forms",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "file-upload"
+          },
+          {
+            "path": "journeys/form-error-recovery/guide.md",
+            "title": "Form Error Recovery",
+            "role": "guidance",
+            "fragment": "testing-approach-and-act-scripts"
           },
           {
             "path": "patterns/progress-indicators/guide.md",
@@ -4604,7 +4639,7 @@
             "role": "dependency"
           }
         ],
-        "note": "No character-limit counter or upload lifecycle contract; progress is only a dependency."
+        "note": "Native chooser, accepted formats, per-file lifecycle, cancellation, progress, validation and recovery. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-files",
@@ -4903,15 +4938,16 @@
         "pat-time-picker--time-picker-in-a-dialog"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/calendars-and-date-pickers/guide.md",
             "title": "Calendars and Date Pickers",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "time-entry-and-time-pickers"
           }
         ],
-        "note": "Date guide does not establish time and combined date/time interactions."
+        "note": "Known time and slot selection, locale, format, zone, direct entry and validation. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-date-and-time",
@@ -4936,15 +4972,16 @@
         "pat-date-and-time-picker--base"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/calendars-and-date-pickers/guide.md",
             "title": "Calendars and Date Pickers",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "combined-date-and-time-selection"
           }
         ],
-        "note": "Date guide does not establish time and combined date/time interactions."
+        "note": "Combined selection, timezone, ambiguity, availability, review and correction. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-date-and-time",
@@ -11494,15 +11531,22 @@
         "pat-file-preview-and-management--base"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "practices/forms.md",
             "title": "Forms",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "file-preview-and-management"
+          },
+          {
+            "path": "journeys/form-error-recovery/guide.md",
+            "title": "Form Error Recovery",
+            "role": "guidance",
+            "fragment": "testing-approach-and-act-scripts"
           }
         ],
-        "note": "No existing-file management and preview lifecycle."
+        "note": "Named file actions, accessible preview alternative, replace/remove, authority, state and recovery. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-files",
@@ -62954,7 +62998,7 @@
       "id": "fam-selection",
       "name": "Choice and selection controls",
       "scope": "Select values, modes, options or immediate settings.",
-      "boundary": "Do not interchange switches, pressed toggles, independent checkboxes, radios, native select, listbox and combobox; selection cards inherit the appropriate contract."
+      "boundary": "Do not interchange switches, pressed toggles, independent checkboxes, radios, native select, listbox and combobox; selection cards inherit the appropriate contract. Peer choice, standalone list selection, transfer between sets and a card presentation need distinct interaction and selection contracts."
     },
     {
       "id": "fam-values-and-measurement",
@@ -62978,13 +63022,13 @@
       "id": "fam-files",
       "name": "File upload and management",
       "scope": "Attach, inspect, replace, remove or otherwise manage files.",
-      "boundary": "An upload lifecycle differs from managing files already present; progress and error feedback are dependencies."
+      "boundary": "An upload lifecycle differs from managing files already present; progress and error feedback are dependencies. Upload selection and pending processing are distinct from an accepted stored file and subsequent review, replacement or removal."
     },
     {
       "id": "fam-date-and-time",
       "name": "Date and time entry",
       "scope": "Enter or select dates, times and intervals.",
-      "boundary": "Typed entry and picker interaction require distinct keyboard, formatting, locale and timezone handling."
+      "boundary": "Typed entry and picker interaction require distinct keyboard, formatting, locale and timezone handling. A known date, calendar selection, time entry and combined date/time each retain their own format and availability rules."
     },
     {
       "id": "fam-form-error-recovery",

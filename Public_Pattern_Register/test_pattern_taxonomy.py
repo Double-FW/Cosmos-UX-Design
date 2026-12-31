@@ -104,6 +104,31 @@ class TaxonomyTests(unittest.TestCase):
             self.assertEqual(record["family_id"], "fam-form-error-recovery")
             self.assertEqual(record["guidance_coverage"]["status"], "covered")
 
+    def test_date_time_file_and_specialised_selection_coverage(self):
+        cases = {
+            "pat-segmented-control": ("practices/html-form-elements.md", "segmented-controls"),
+            "pat-listbox": ("practices/html-form-elements.md", "standalone-listboxes"),
+            "pat-dual-list-selector": ("practices/html-form-elements.md", "dual-list-selectors"),
+            "pat-visual-option-card": ("practices/html-form-elements.md", "selectable-option-cards"),
+            "pat-file-upload": ("practices/forms.md", "file-upload"),
+            "pat-file-preview-and-management": ("practices/forms.md", "file-preview-and-management"),
+            "pat-time-picker": ("patterns/calendars-and-date-pickers/guide.md", "time-entry-and-time-pickers"),
+            "pat-date-and-time-picker": ("patterns/calendars-and-date-pickers/guide.md", "combined-date-and-time-selection"),
+        }
+        for pid, (path, fragment) in cases.items():
+            coverage = self.resolve(pid)["record"]["guidance_coverage"]
+            self.assertEqual(coverage["status"], "covered")
+            self.assertEqual((coverage["references"][0]["path"], coverage["references"][0]["fragment"]), (path, fragment))
+        for family, ids in {
+            "fam-date-and-time": {"pat-date-entry", "pat-date-picker", "pat-time-picker", "pat-date-and-time-picker"},
+            "fam-files": {"pat-file-upload", "pat-file-preview-and-management"},
+        }.items():
+            self.assertEqual(set(self.resolve(family)["family"]["member_pattern_ids"]), ids)
+            for pid in ids:
+                self.assertEqual(self.resolve(pid)["record"]["guidance_coverage"]["status"], "covered")
+        for pid in ("pat-segmented-control", "pat-listbox", "pat-dual-list-selector", "pat-visual-option-card"):
+            self.assertEqual(self.resolve(pid)["record"]["family_id"], "fam-selection")
+
     def test_exact_existing_id_wins_over_ambiguous_names(self):
         for pid in self.index[0]:
             with self.subTest(pid=pid):

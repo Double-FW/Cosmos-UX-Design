@@ -14,6 +14,8 @@ description: Help people enter information, correct errors and submit a web form
   - [Validation](#validation)
   - [Character and word counts](#character-and-word-counts)
   - [Error messages](#error-messages)
+  - [File upload](#file-upload)
+  - [File preview and management](#file-preview-and-management)
 - [Correcting a field](#correcting-a-field)
 - [Checks](#checks)
 - [Sources](#sources)
@@ -73,6 +75,20 @@ This fragment shows a field after a failed validation attempt. The host form pro
 <p id="account-name-error">Error: Remove the space from your account name.</p>
 ```
 
+### File upload
+
+Use a labelled native file input or a clearly named control that opens the platform file chooser. Explain the intended files, accepted formats, maximum size and count before selection, in persistent associated instructions. Mark required uploads clearly and offer an ordinary chooser even when drag-and-drop is supported. Support camera or other device-based acquisition only as an option alongside a usable file chooser where possible. The file name and any type or size limits must not rely on colour or an icon.
+
+Distinguish chosen locally, uploading, processing, accepted and rejected files. Local selection alone is not evidence of a saved attachment. Where upload starts immediately after selection, explain that behaviour; for consequential submission keep a separate review and commitment step. With several files, provide an individually identifiable status for each file and a summary if useful. Use [Progress Indicators](../patterns/progress-indicators/guide.md#updating-existing-content-and-recovery) for measurable progress and distinguish indeterminate processing; announce meaningful transitions using [Notifications and Status Messages](../patterns/notifications-and-status-messages/guide.md#persistent-inline-feedback), not every progress increment. Keep the person's focus and other valid answers in place.
+
+Allow cancellation while it is supported; explain the outcome if the request is already committed. Report file-specific failures in text with the reason and a usable replacement or retry action. Keep already accepted files and other recoverable form values when another file fails. Explain when a file must be chosen again rather than attempting to restore an inaccessible local path. Apply type, size, quantity, authorisation and server-side acceptance checks; client-side hints are not proof of acceptance. Define the fallback when scripts or enhanced upload fail, for example a server-rendered multipart form. Provide a supported assistance route if someone cannot supply a required file in the offered format.
+
+### File preview and management
+
+List each attached or stored file with a meaningful name, type, size where relevant and actual state. Separate files still being processed from those available for review. Use a regular list or table and named links or buttons that identify both the operation and the file (preview, download, replace, remove). Keep the actions operable by keyboard and at high zoom. Provide a readable accessible preview where the format and service allow it, and a supported download or alternative when an embedded viewer does not meet the person's access needs. Do not make visual thumbnail recognition or a pointer gesture the sole means to identify or manage a file. Follow [Information Panels](../patterns/information-panels/guide.md) or [Modal Dialogs](../patterns/modal-dialogs/guide.md) for preview focus and dismissal as applicable.
+
+Explain whether Remove detaches the file from the current task or deletes a stored record, whether the operation is reversible and what will happen on submission. Use an appropriate confirmation or undo route for consequential changes. On replacement keep the previous accepted file until the replacement is accepted where the service supports that; otherwise make the risk and recovery clear before committing. After a successful removal or replacement, move focus to a logical surviving control if the original target disappears and report the actual result. If the request fails, retain the last confirmed record and give an actionable retry or support route; show uncertainty if the result is not known. Protect preview and download routes with the same authorisation and retention rules as the underlying file; explain expiry or unavailable records and avoid exposing sensitive filenames or content through unrelated feedback or evidence. Use the [submission record guidance](../patterns/notifications-and-status-messages/guide.md#keep-a-submission-record) for durable receipts.
+
 ## Correcting a field
 
 When validation confirms that a field is corrected, set `aria-invalid="false"` or remove the attribute. Remove the obsolete text and its association. Keep separate hints linked to the field. Update any summary so it reflects the remaining errors. On another submission, confirm success only after the service accepts the form. Distinguish a submission or connection failure from a problem with a field value.
@@ -107,6 +123,8 @@ Detect missing or empty accessible names and broken ID references. Use manual ch
 5. Test any character or word limit by typing and pasting below, at and over the limit. Compare the visible count with server validation, test the announced update and correct the text without losing it. Repeat with scripts blocked.
 6. Increase text size and test a narrow viewport separately. Repeat with forced colours. Check that labels, instructions, focus and errors remain visible and usable.
 
+7. Test upload and file management with synthetic files, including rejected types or sizes, interrupted requests, accepted files surviving another file failure, preview alternatives, replacement and removal. Verify the recorded state, fallback, focus, authorisation and feedback.
+
 ### Supplied QA scripts
 
 - [Form fields and validation](../qa/supplied/form-validation.md) — Expectation 7 belongs to Promos. Exclude it from form scoring. Apply the Search guide’s compact search exception and accept either removing aria-invalid or setting it to false after correction.
@@ -114,6 +132,8 @@ Detect missing or empty accessible names and broken ID references. Use manual ch
 Read the [applicability and review notes](../qa/Review.md) before using these scripts for release decisions.
 
 ## Sources
+
+- [GOV.UK Design System: File upload](https://design-system.service.gov.uk/components/file-upload/)
 
 - [GOV.UK Design System: Character count](https://design-system.service.gov.uk/components/character-count/)
 

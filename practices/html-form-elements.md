@@ -31,6 +31,11 @@ There are a few rules to using each of these elements that will help ensure they
   - [National Insurance number entry](#national-insurance-number-entry)
   - [NHS number entry](#nhs-number-entry)
   - [Equality information entry](#equality-information-entry)
+- [Specialised selection controls](#specialised-selection-controls)
+  - [Segmented controls](#segmented-controls)
+  - [Standalone listboxes](#standalone-listboxes)
+  - [Dual-list selectors](#dual-list-selectors)
+  - [Selectable option cards](#selectable-option-cards)
 - [Buttons](#buttons)
 - [Checkpoints for the Tester](#checkpoints-for-the-tester)
 - [Sources](#sources)
@@ -227,6 +232,34 @@ Separate optional equality monitoring from information needed to meet a person's
 
 Use clearly worded questions, grouped native radios or checkboxes according to whether one or several answers are valid, and options that allow people to describe themselves where the service can support that. Do not infer identity, disability or access needs from another answer or force a person into an unsuitable category. If an answer reveals an additional field, keep its label, instructions, place in reading order and validation clear; skipping or declining must not leave an impossible required field. Review wording and categories with the accountable service and research teams, and follow [Informed Choice and Preferences](informed-choice-and-preferences.md) and [Double FW Data Ethics and Disability](https://github.com/Double-FW/Data_Ethics_and_Disability) for use and governance. Use only synthetic data in examples and test evidence.
 
+## Specialised selection controls
+
+### Segmented controls
+
+Choose the semantics from the task, not the joined visual shape. For one value from a small peer group, use native radios with a group label, individually named options and visible selected states. A segmented row can be styled around these controls; preserve a visible focus indicator and native keyboard operation. A custom radio group must implement the [radio group keyboard and state model](https://www.w3.org/WAI/ARIA/apg/patterns/radio/), including one group entry in the Tab order, arrow navigation and a clear selected state. State whether the change is immediate or applied on explicit submission.
+
+For genuinely independent on/off actions use [switches or toggle buttons](../patterns/switches-and-toggle-buttons/guide.md); for changing an associated content panel use [Tabs](../patterns/tabs/guide.md). Do not assign radio, switch and tab semantics to the same control. Keep each choice reachable by keyboard, touch, pointer and speech input where supported; wrap or stack the group at narrow widths. Do not use colour alone to show selection. Do not submit the form, move focus or unexpectedly navigate just because the selected value changed. Where changing mode updates other content, preserve compatible user input and expose a meaningful update.
+
+### Standalone listboxes
+
+Use a native select for a straightforward single choice, or grouped checkboxes for a short multiple-choice task. An interactive standalone listbox presents a set of options for selection, not links for navigation or buttons for actions. For a text field with suggestions use [Combobox](../patterns/combobox/guide.md). Use a custom listbox only when its selection or presentation requirements justify it and the supported environments can operate it.
+
+For a custom listbox give the widget and each option an accessible name; expose the listbox, option and selected semantics, and multi-selection capability when applicable. Label any option groups. Keep option content concise: place links, editing actions or other interactive descendants outside the option. Use the [W3C listbox interaction model](https://www.w3.org/WAI/ARIA/apg/patterns/listbox/) for the chosen single- or multiple-selection variant. Provide a predictable entry point, Up and Down navigation, Home and End for longer lists and type-ahead where appropriate. Use either managed DOM focus or an active descendant, with the active option visible when scrolling. Maintain a clear distinction between focus and selected state; for multiple selection prefer the model allowing Space to toggle the focused option without requiring held modifier keys. Explain any supported range or bulk selection shortcuts. If selection follows focus in a single-choice list, make that behaviour consistent and do not trigger a consequential action on navigation.
+
+Expose unavailable options consistently and provide an explanation where needed. Preserve selection during scrolling, filtering or refresh when items remain available; identify selections hidden by filters and offer a way to review them. Keep the selected values in the form's submitted data, validate them against the current options, explain unavailability and provide an ordinary accessible choice route if the custom enhancement fails.
+
+### Dual-list selectors
+
+Use two labelled sets when the task is to transfer items between available and selected lists; otherwise prefer a single list of checkboxes. Distinguish highlighting a candidate from adding it to the selected set. Use native selection controls or the documented [listbox contract](#standalone-listboxes) on each side. Put named Add and Remove buttons in predictable reading and tab order, with clear scope (selected items or all applicable items). Do not depend on dragging, a double-click, hover or a pointing gesture to transfer an item. If dragging is offered, [Drag and Drop](../patterns/drag-and-drop/guide.md) applies as an enhancement.
+
+Show both sets and counts, and preserve the underlying item identities, ordering rules and constraints. In narrow layouts stack the sets and actions in a logical sequence. When an item moves, keep focus at the transfer action if it remains operable, or move it to a predictable remaining option or relevant set heading; never leave it on a removed element. Communicate the result once with a concise status update and make the changed lists available to reread. Prevent duplicated selections, explain any limits and offer a way to reverse a transfer before committing. If an item can no longer be transferred, preserve the last confirmed sets and explain the action or recovery. Persist and validate the final selected set, not just the most recently highlighted option; supply an accessible baseline such as checkboxes or server-rendered transfer actions.
+
+### Selectable option cards
+
+Use a card to present a choice with supporting context, not as an additional navigation control. For a single choice use a radio group; for multiple choices use checkboxes. Associate the visible choice name with the native control and include essential conditions or distinctions in its description or nearby readable content. An image may complement the description but must not be the only means of distinguishing choices. Follow [Cards](../patterns/cards/guide.md) for layout and meaningful content.
+
+Make the option target generous where it contains no other interactive elements. Do not nest a link or secondary action inside a label or interactive card target; put independently named controls outside the choice activation area so reading details does not change the selection. A card that navigates to another page is a link rather than a radio choice. Keep focus visible independently of the checked state, expose selected and unavailable states in text or semantics, and do not rely on the border colour alone. Keep the group and its options usable when text wraps or images fail. Changing the selection is not confirmation of a consequential choice; keep a review or submit action separate where required. Retain valid choices after a form error, and explain any unavailable option with a way to choose again.
+
 ## Buttons
 
 Standard HTML `button` elements are more accessible to screen reader and keyboard-only users, as they are more likely to be recognized and supported by their assistive technologies.
@@ -268,6 +301,8 @@ You must only submit a form when the user explicitly initiates it. For example, 
 
 9. For the supported specialised fields, test ordinary editing, copy and paste, autofill where appropriate, accepted separators, leading zeroes and representative local or international names and addresses. Inspect the visible labels, hints, related errors and any unit. Test unavailable lookup and verification services, alternative routes, data handling and recovery with synthetic fixtures. Use the [Form Error Recovery scenarios](../journeys/form-error-recovery/guide.md#testing-approach-and-act-scripts) for variant-specific evidence.
 
+10. Exercise the supported selection variants with keyboard, pointer, touch and assistive technology; distinguish focus from selection, verify submitted values, test unavailable options and recover without enhancement. See [Form Error Recovery](../journeys/form-error-recovery/guide.md#testing-approach-and-act-scripts).
+
 ### Supplied QA scripts
 
 - [Form fields and validation](../qa/supplied/form-validation.md) — Apply the field naming, instructions and state checks to the controls in scope.
@@ -276,6 +311,9 @@ You must only submit a form when the user explicitly initiates it. For example, 
 Read the [applicability and review notes](../qa/Review.md) before using these scripts for release decisions.
 
 ## Sources
+
+- [W3C APG: Listbox](https://www.w3.org/WAI/ARIA/apg/patterns/listbox/)
+- [W3C APG: Radio Group](https://www.w3.org/WAI/ARIA/apg/patterns/radio/)
 
 - [GOV.UK Design System: Names](https://design-system.service.gov.uk/patterns/names/)
 - [GOV.UK Design System: Addresses](https://design-system.service.gov.uk/patterns/addresses/)

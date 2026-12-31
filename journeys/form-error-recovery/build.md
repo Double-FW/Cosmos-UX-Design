@@ -29,6 +29,8 @@ On a service failure, explain whether the submission was accepted or still pendi
 
 For specialised field variants use the [HTML Form Elements guide](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/practices/html-form-elements.md#specialised-input-formats-and-units) and [Forms character and word counts](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/practices/forms.md#character-and-word-counts). Use synthetic fixtures and the approved secure handling policy; do not expose personal identifiers or payment credentials in evidence. Distinguish field invalidity from lookup/verification failure, uncertain outcome and optional disclosure.
 
+For selection and attachment variants, verify the selected values and actual file lifecycle, distinguish pending from accepted state and preserve usable correction and fallback.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -129,6 +131,48 @@ Feature: Form Error Recovery
     When the person skips or declines it and continues the main task
     Then the optional nature and purpose are clear and no answer is inferred
     And no hidden required follow-up or validation error blocks the task
+
+  @FORM-RECOVERY-15
+  Scenario: Change a segmented choice without unintended submission
+    Given a segmented group represents one value among peers
+    When the person navigates and chooses another option using the documented keyboard model
+    Then the selected value and focus are distinguishable and the group exposes its choice semantics
+    And the chosen value remains reviewable without an unintended submission or navigation
+
+  @FORM-RECOVERY-16
+  Scenario: Select options in a standalone listbox
+    Given a listbox supports single or multiple selection and an equivalent baseline
+    When the person navigates, selects, changes selection and encounters an unavailable or refreshed option
+    Then focus and selection are distinct and the selected state agrees with the visible and stored choice
+    And the person can review all selected items and recover through the baseline if needed
+
+  @FORM-RECOVERY-17
+  Scenario: Transfer options without dragging
+    Given available and selected lists have labelled transfer actions
+    When the person adds and removes items using the keyboard and encounters a failed or constrained transfer
+    Then the resulting sets, counts and focus are consistent with the actual result
+    And a usable correction or reversal route remains available without drag gestures
+
+  @FORM-RECOVERY-18
+  Scenario: Select a card without activating a secondary action
+    Given a group of selectable cards contains supporting content and separate detail actions
+    When the person selects and deselects where applicable and opens a separate detail action
+    Then the native choice state and focus remain explicit and the detail action does not inadvertently change the selection
+    And the selected option remains available to review and submit or correct
+
+  @FORM-RECOVERY-19
+  Scenario: Recover an interrupted or rejected upload
+    Given a form supports file selection with limits and retains other recoverable answers
+    When the person selects files through the chooser and one upload fails after another is accepted
+    Then each file has understandable actual status and an actionable correction or retry
+    And accepted files and recoverable answers remain, and progress is not presented as acceptance
+
+  @FORM-RECOVERY-20
+  Scenario: Review and manage an existing attachment
+    Given a stored or attached file offers review and authorised management actions
+    When the person opens or downloads the file, replaces it and attempts removal or encounters a failure
+    Then the file and action names, preview alternatives and actual outcome are understandable
+    And focus remains logical, authorised access is enforced and last confirmed state or explicit uncertainty is preserved on failure
 ```
 
 ## Retrieval pack
@@ -146,6 +190,9 @@ Feature: Form Error Recovery
 - [NHS number entry](../../practices/html-form-elements.md#nhs-number-entry)
 - [Equality information entry](../../practices/html-form-elements.md#equality-information-entry)
 - [Persistent status feedback](../../patterns/notifications-and-status-messages/guide.md#persistent-inline-feedback)
+- [Specialised selection controls](../../practices/html-form-elements.md#specialised-selection-controls)
+- [File upload](../../practices/forms.md#file-upload)
+- [File preview and management](../../practices/forms.md#file-preview-and-management)
 - [Focus indication](../../practices/focus.md#focus-indication)
 
 ## Verification and acceptance
@@ -168,5 +215,11 @@ Use the local scenarios for summary focus and recovery. Apply the [supplied Form
 | FORM-RECOVERY-12 | Use recognised synthetic formats, spacing and case variants plus missing identifier; check labels and help. |
 | FORM-RECOVERY-13 | Use designated NHS test data and missing/invalid number fixtures; check alternative routing and redacted evidence. |
 | FORM-RECOVERY-14 | Test skip, decline and changes to conditional answers with synthetic data; inspect validation and completion. |
+| FORM-RECOVERY-15 | Test group name, focus, selection, reflow and submitted value. |
+| FORM-RECOVERY-16 | Test single/multiple variants separately, keyboard navigation, filtering, refresh, unavailable items and fallback. |
+| FORM-RECOVERY-17 | Transfer in both directions; test limits, failure, reflow and no dragging. |
+| FORM-RECOVERY-18 | Test radio and checkbox variants, separate actions, image failure and magnification. |
+| FORM-RECOVERY-19 | Use synthetic accepted/rejected files, interrupted upload, cancel and scripts blocked. |
+| FORM-RECOVERY-20 | Test preview accessibility, download, replacement, removal, denied access and failed request. |
 
 For each applicable scenario record the host build, fixture, expected and observed outcome, and evidence. Record exclusions and incomplete checks with a reason.
