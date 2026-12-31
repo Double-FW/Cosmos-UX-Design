@@ -7013,20 +7013,16 @@
         "pat-hover-card--hovercard-disclosure"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/information-panels/guide.md",
             "title": "Information Panels",
-            "role": "partial_guidance"
-          },
-          {
-            "path": "patterns/tooltips/guide.md",
-            "title": "Tooltips",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "hover-cards-and-rich-previews"
           }
         ],
-        "note": "Hover-triggered rich preview, persistent pointer/focus interaction and explicit touch route need verification."
+        "note": "Persistent rich previews, explicit keyboard/touch route, preserved source action, dismissal, reflow and fallback."
       },
       "taxonomy": {
         "family_id": "fam-supplementary-information",
@@ -7177,15 +7173,11 @@
           {
             "path": "patterns/information-panels/guide.md",
             "title": "Information Panels",
-            "role": "guidance"
-          },
-          {
-            "path": "patterns/disclosure/guide.md",
-            "title": "Disclosure",
-            "role": "guidance"
+            "role": "guidance",
+            "fragment": "requested-help-toggletip"
           }
         ],
-        "note": "Opening/dismissing supplementary information, interactive content and native popover."
+        "note": "Explicitly requested help; simple or interactive panel focus contract, state and dismissal."
       },
       "taxonomy": {
         "family_id": "fam-supplementary-information",
@@ -7410,20 +7402,22 @@
         "pat-dialog--full-screen-takeover"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/modal-dialogs/guide.md",
             "title": "Modal Dialogs",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "modal-dialog"
           },
           {
-            "path": "patterns/information-panels/guide.md",
-            "title": "Information Panels",
-            "role": "partial_guidance"
+            "path": "patterns/modal-dialogs/guide.md",
+            "title": "Non-modal dialogs",
+            "role": "guidance",
+            "fragment": "non-modal-dialogs"
           }
         ],
-        "note": "Modal dialog fully covered; general non-modal dialog contract needs explicit boundary."
+        "note": "Named modal and non-modal dialog contracts, distinct background access, focus, dismissal and recovery."
       },
       "taxonomy": {
         "family_id": "fam-overlays-and-onboarding",
@@ -7623,15 +7617,16 @@
         "pat-tour-or-coachmark--card-nudge"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/information-panels/guide.md",
             "title": "Information Panels",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "feature-tours-and-coachmarks"
           }
         ],
-        "note": "No feature tour/onboarding sequence contract."
+        "note": "Optional guided feature discovery, step context and progression, skip/close/replay, focus, unavailable targets and recovery; not a mandatory service journey."
       },
       "taxonomy": {
         "family_id": "fam-overlays-and-onboarding",
@@ -62979,13 +62974,13 @@
       "id": "fam-supplementary-information",
       "name": "Supplementary information panels",
       "scope": "Find supplementary help or contextual information without losing the task.",
-      "boundary": "Tooltips are brief non-interactive help; hover cards and toggletips need dedicated touch, focus, trigger and dismissal rules."
+      "boundary": "Tooltips are brief and non-interactive; requested toggletips and popovers open deliberately; hover cards offer a persistent rich preview and an explicit keyboard/touch route. Information Panels owns the latter three variants."
     },
     {
       "id": "fam-overlays-and-onboarding",
       "name": "Dialogs, drawers and onboarding",
       "scope": "Open a focused interaction, supplementary surface or feature introduction.",
-      "boundary": "Modal/non-modal focus containment, return and background access differ; tours must not trap people."
+      "boundary": "Modal and non-modal dialogs and drawers differ by page availability, focus containment and return; optional feature tours preserve task access, skip and recovery and route to Information Panels."
     },
     {
       "id": "fam-collections",

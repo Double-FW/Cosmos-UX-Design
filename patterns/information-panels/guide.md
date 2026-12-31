@@ -1,6 +1,6 @@
 ---
 title: "Information Panels"
-description: "Let people open and dismiss supplementary information without leaving their current task."
+description: "Let people open and dismiss contextual information, rich previews, requested help and optional feature tours without leaving their task."
 ---
 
 # Information Panels
@@ -8,9 +8,13 @@ description: "Let people open and dismiss supplementary information without leav
 ## Contents
 
 - [Introduction](#introduction)
+  - [Choose the interaction](#choose-the-interaction)
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [Requested help (toggletip)](#requested-help-toggletip)
+  - [Hover cards and rich previews](#hover-cards-and-rich-previews)
+  - [Feature tours and coachmarks](#feature-tours-and-coachmarks)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -18,6 +22,24 @@ description: "Let people open and dismiss supplementary information without leav
 ## Introduction
 
 Use a non-modal information panel for short, contextual content people can choose to open, such as delivery details or [sharing tools](../share-tools/guide.md). Keep essential instructions available in the main content. Use [Disclosure](../disclosure/guide.md) when supplementary information can expand in place and focus can stay on its trigger. Use [Modal Dialogs](../modal-dialogs/guide.md) when the underlying page needs to be inactive.
+
+### Choose the interaction
+
+Choose the owning guide by what the person needs to do, not by the shape or position of a panel. Keep these related patterns distinct.
+
+| User task | Owning guidance |
+| --- | --- |
+| Open one section in place | [Disclosure](../disclosure/guide.md) — leave focus on the trigger. |
+| Scan several expandable sections | [Accordion](../accordion/guide.md) — coordinate the sections without hiding essential instructions. |
+| Switch among related views in the same context | [Tabs](../tabs/guide.md) — tabs select panels; use ordinary navigation links for destinations. |
+| Continue reading shortened content | [Expandable Content Previews](../expandable-content-previews/guide.md) — preserve reading continuity. |
+| Read a brief non-interactive hint | [Tooltips](../tooltips/guide.md) — never put interactive content or essential instructions in a tooltip. |
+| Open supplementary content near its trigger | [Information panel or popover](#native-popover-api-for-overlay-panels) — keep the main task available. |
+| Request brief help through an explicit control | [Toggletip](#requested-help-toggletip) — no hover-only route. |
+| Preview richer information in context | [Hover card](#hover-cards-and-rich-previews) — persistent preview and explicit activation. |
+| Work with an edge panel or sheet | [Drawer](../drawer/guide.md) — choose the modal or non-modal contract, not by its position. |
+| Address a separate dialog task | [Dialogs](../modal-dialogs/guide.md) — choose modal only when the background must be inactive; otherwise use a [non-modal dialog](../modal-dialogs/guide.md#non-modal-dialogs). |
+| Learn an optional feature or workflow | [Feature tour or coachmark](#feature-tours-and-coachmarks) — allow skipping and revisiting. |
 
 <span id="recommended-markup"></span>
 
@@ -43,9 +65,29 @@ Place the panel near its trigger and keep it within the visible area. Align it t
 
 ## Behaviour
 
-On opening, reveal the panel, update the expanded state and move focus to its Close button. Keep the rest of the page available. Let people navigate the panel’s contents with the usual keyboard commands and Tab onward to the next destination.
+For the explicit interactive-panel variant, on opening reveal the panel, update the expanded state and move focus to its Close button. For simple requested help or an automatically displayed preview, use the variant-specific focus rules below. Keep the rest of the page available. Let people navigate the panel’s contents with the usual keyboard commands and Tab onward to the next destination.
 
 Close the panel when the user activates Close, presses Escape inside it or activates the opener again. Return focus to the opener if closing would hide the focused element. When someone tabs out or clicks another control, let them keep their new focus. If a click outside dismisses the panel and leaves no usable focus target, return focus to the opener.
+
+### Requested help (toggletip)
+
+Use a named button to open a short explanation on request with keyboard, pointer or touch. The button name identifies the subject, for example ‘Help with delivery options’, without depending on the panel being open. Expose the expanded state for a custom disclosure; for a native popover verify that the equivalent relationship and state are exposed. Keep the information adjacent in reading order. For short non-interactive help, focus can stay on the opener; for interactive details use the explicit interactive-panel focus contract. Allow the same button or a visible Close control to dismiss; Escape must work if the panel overlays or obscures the page. Do not put essential instructions behind the control or announce the same message repeatedly through both a live region and focus. A toggletip differs from a tooltip because the person explicitly requests and can dismiss the help.
+
+### Hover cards and rich previews
+
+A hover card previews related content, such as details about a person or item, while the person remains in their current context. Do not put an interactive preview in `role="tooltip"`. Keep the source link's ordinary navigation action intact and offer a distinct, named Preview or Details button that works with keyboard, touch and pointer. The source and Preview button retain their names when the card is closed. If the preview contains controls, keep them in the panel's reading and keyboard order and provide a visible Close control. Do not require hovering, a long press or intercepting the first tap of a navigation link to access the preview.
+
+An optional hover or focus preview must not move focus or perform an action on appearance. Keep it visible while the pointer is over either trigger or card, or focus remains in the trigger/card group. Allow moving onto the card across the gap without losing it. Escape dismisses the preview without changing focus unless dismissal hides the focused element; in that case return to its opener. After dismissal do not reopen until the opening condition changes or the person explicitly requests it. Never time out a preview while someone is reading or interacting with it. On explicit opening use the appropriate panel focus contract; keep it open while it is being used. Allow onward navigation and close or retain according to the documented variant policy.
+
+If the preview cannot fit without obscuring the current focused control, reflow it in the page or use the explicit information panel route. Keep meaningful equivalent content available when hover or enhancement is unavailable. Check the [tooltip hover and focus guidance](../tooltips/guide.md#behaviour) for shared persistence principles, not tooltip semantics.
+
+### Feature tours and coachmarks
+
+A coachmark introduces one feature; an optional tour sequences several such explanations. Use the in-place or non-modal information-panel contract when people need to operate the feature being described. Do not make the background inactive while asking people to interact with it. A modal introduction is only suitable when a separate focused decision is genuinely needed, with the [modal dialog contract](../modal-dialogs/guide.md). Do not present an obligatory tour as consent, permission or a prerequisite to routine use.
+
+Offer a clear start or dismissible invitation. Keep ordinary help and the actual controls discoverable independently, including when enhancement fails. Name the current feature and explain what to do in text, not only with a highlight, arrow, colour or animation. Give sequenced tours a truthful step label (for example ‘Step 2 of 4’), visible Next, Back where applicable, Skip or Close, and Finish at the end. Let the person advance; do not auto-advance, time out or require a gesture. Keep the step heading, instruction and actions in a predictable reading order. Where activating a step removes the current control, move focus to the next useful heading or control and expose the new step once, without duplicate announcements.
+
+Position the coachmark so it does not cover the target or another focusable control, and reflow on small screens. When the target is unavailable, hidden or no longer exists, offer a meaningful explanation, an equivalent route or skip the step with the person's knowledge. Do not strand focus or silently change the underlying task. Preserve any work and preferences if the person dismisses the tour. Return to the opener or a logical task control only when dismissal would remove the focused content; otherwise preserve their current focus. Exiting the tour does not mean the person has completed or understood it. Offer a discoverable way to reopen the help or restart the tour.
 
 <span id="reference-implementation"></span>
 
@@ -80,6 +122,11 @@ Run these checks in the supported browsers and screen readers. Include a focusab
 | <span id="information-panels-04"></span> If the panel overlays the page, test near both viewport edges. Increase text size, then narrow the viewport separately. Repeat in forced colours. | The panel and all controls remain visible and usable. The title, boundary and focus indication remain clear. |
 | <span id="information-panels-05"></span> If implemented with the native Popover API, test its configured Escape and outside-click behaviour with keyboard, pointer and touch. | It dismisses only in the intended cases; focus remains usable, and dismissal does not interrupt or lose the user's task. |
 | <span id="information-panels-06"></span> Block scripts and reload. | The supplementary content or its working destination is available, and enhancement controls do not appear in an unusable state. |
+| <span id="information-panels-08"></span> With focus elsewhere, hover a preview trigger, move onto the card, pause, then press Escape. Repeat by moving focus within the trigger/card group. | Preview appearance does not move focus; it persists during reading and interaction, dismisses without trapping focus and does not reopen until a changed condition or explicit activation. |
+| <span id="information-panels-09"></span> Use the named Preview button by keyboard and touch; operate preview controls and dismiss, then use the source link separately. Test narrow layout and scripts blocked. | Preview does not depend on hover or interfere with the source action; controls are reachable, focus returns only when needed, and the equivalent baseline remains available. |
+| <span id="information-panels-10"></span> Open brief help through its named button using keyboard and touch; read its text and dismiss with the button or documented Escape/Close route. | Help opens deliberately, state matches visibility, focus and reading order remain usable and essential help is not concealed. |
+| <span id="information-panels-11"></span> Start a multi-step tour, operate the target where applicable, move Next and Back, then skip or close and reopen from help. | Each step identifies its feature and position, controls are reachable, progression is user-directed, ordinary task access and entered values survive and dismissal is not recorded as completion. |
+| <span id="information-panels-12"></span> Trigger a coachmark when the referenced feature disappears or cannot fit. Test narrow viewport, zoom and reduced motion with a focused task control. | The target and focused control remain usable or an explicit alternate route is provided; no automatic advancement, lost focus or trapped interaction occurs. |
 
 ### Supplied QA scripts
 
