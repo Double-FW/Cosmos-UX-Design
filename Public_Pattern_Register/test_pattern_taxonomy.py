@@ -227,6 +227,24 @@ class TaxonomyTests(unittest.TestCase):
             self.assertEqual(coverage["status"], "covered")
             self.assertEqual((coverage["references"][0]["path"], coverage["references"][0]["fragment"]), (path, fragment))
 
+    def test_identity_permissions_and_agent_control_coverage(self):
+        cases = {
+            "pat-exit-page-quickly": ("journeys/refusal-cancellation-and-exit/guide.md", "exit-this-page-quickly", "fam-refusal-and-exit"),
+            "pat-contact-verification": ("journeys/authentication/guide.md", "contact-verification", "fam-authentication"),
+            "pat-account-creation": ("journeys/authentication/guide.md", "account-creation", "fam-authentication"),
+            "pat-consent-and-cookie-preferences": ("practices/informed-choice-and-preferences.md", "consent-and-cookie-preferences", "fam-consent-and-preferences"),
+            "pat-contact-preferences": ("practices/informed-choice-and-preferences.md", "contact-preferences", "fam-consent-and-preferences"),
+            "pat-permission-request": ("practices/informed-choice-and-preferences.md", "permission-requests", "fam-consent-and-preferences"),
+            "pat-ai-disclosure": ("patterns/chatbots/guide.md", "ai-disclosure", "fam-agent-delegation"),
+            "pat-task-delegation": ("journeys/support-escalation-and-handoffs/guide.md", "task-delegation", "fam-agent-delegation"),
+        }
+        for pid, (path, fragment, family) in cases.items():
+            record = self.resolve(pid)["record"]
+            self.assertEqual(record["family_id"], family)
+            coverage = record["guidance_coverage"]
+            self.assertEqual(coverage["status"], "covered")
+            self.assertEqual((coverage["references"][0]["path"], coverage["references"][0]["fragment"]), (path, fragment))
+
     def test_exact_existing_id_wins_over_ambiguous_names(self):
         for pid in self.index[0]:
             with self.subTest(pid=pid):

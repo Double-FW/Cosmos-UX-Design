@@ -1608,15 +1608,16 @@
         "pat-exit-page-quickly--consider-what-to-do-with-user-session-data"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "journeys/refusal-cancellation-and-exit/guide.md",
             "title": "Refusal, Cancellation and Exit",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "exit-this-page-quickly"
           }
         ],
-        "note": "Ordinary exit is not rapid safety exit with privacy/history considerations."
+        "note": "The available exit leaves the sensitive view without unnecessary steps; residual exposure is documented, not assumed absent. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-refusal-and-exit",
@@ -5719,15 +5720,16 @@
         "pat-contact-verification--email-address"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "journeys/authentication/guide.md",
             "title": "Authentication",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "contact-verification"
           }
         ],
-        "note": "Verification/enrolment mentioned; standalone contact verification and account registration flow not fully specified."
+        "note": "The actual verified contact matches the intended destination; unrelated identity and contact preferences remain unchanged. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-authentication",
@@ -5770,15 +5772,16 @@
         "pat-account-creation--engage-with-the-community"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "journeys/authentication/guide.md",
             "title": "Authentication",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "account-creation"
           }
         ],
-        "note": "Verification/enrolment mentioned; standalone contact verification and account registration flow not fully specified."
+        "note": "Account creation, verification and activation match actual state; optional choices are independent and the person can recover or continue. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-authentication",
@@ -10674,20 +10677,22 @@
         "pat-consent-and-cookie-preferences--detailed-preferences-page"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "practices/informed-choice-and-preferences.md",
             "title": "Informed Choice and Preferences",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "consent-and-cookie-preferences"
           },
           {
             "path": "journeys/refusal-cancellation-and-exit/guide.md",
             "title": "Refusal, Cancellation and Exit",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "refusal-cancellation-and-exit-05"
           }
         ],
-        "note": "Informed choice and decline/revisit; cookie consent/banner interaction requires specific guidance."
+        "note": "The shown choice and actual processing agree, including refusal and withdrawal; no consent inferred from dismissal. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-consent-and-preferences",
@@ -11018,15 +11023,16 @@
         "pat-ai-disclosure--ai-disclaimers"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/chatbots/guide.md",
             "title": "Chatbots",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "ai-disclosure"
           }
         ],
-        "note": "Automated-service disclosure; wider AI-generated content and functionality transparency needs coverage."
+        "note": "People distinguish actual AI contribution and verified state, know who is responsible and can challenge or choose another route. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-agent-delegation",
@@ -12096,20 +12102,21 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "journeys/support-escalation-and-handoffs/guide.md",
             "title": "Support, Escalation and Handoffs",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "task-delegation"
           },
           {
             "path": "patterns/chatbots/guide.md",
             "title": "Chatbots",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Human handoff and consequential confirmation; agent delegation ownership, status and revocation need explicit guidance."
+        "note": "Authority and actual effects agree; the person can inspect, decide, stop and recover without misleading success. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-agent-delegation",
@@ -12917,15 +12924,22 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "practices/informed-choice-and-preferences.md",
             "title": "Informed Choice and Preferences",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "contact-preferences"
+          },
+          {
+            "path": "journeys/refusal-cancellation-and-exit/guide.md",
+            "title": "Refusal, Cancellation and Exit",
+            "role": "guidance",
+            "fragment": "refusal-cancellation-and-exit-06"
           }
         ],
-        "note": "Generic editable preferences; channel choice, permission and confirmation specifics missing."
+        "note": "Actual contact delivery matches the confirmed preferences, and optional choices remain independently revisitable. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-consent-and-preferences",
@@ -13354,15 +13368,22 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "practices/informed-choice-and-preferences.md",
             "title": "Informed Choice and Preferences",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "permission-requests"
+          },
+          {
+            "path": "journeys/refusal-cancellation-and-exit/guide.md",
+            "title": "Refusal, Cancellation and Exit",
+            "role": "guidance",
+            "fragment": "refusal-cancellation-and-exit-07"
           }
         ],
-        "note": "Optional permissions and revisitable choice; specific consent prompt, platform fallback, revocation not fully covered."
+        "note": "Only authorised access occurs, the applied state matches the platform, and refusal or withdrawal does not obstruct unrelated tasks. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-consent-and-preferences",
@@ -63109,7 +63130,7 @@
       "id": "fam-refusal-and-exit",
       "name": "Refusal, cancellation and exit",
       "scope": "Leave, refuse or cancel without unnecessary obstacles.",
-      "boundary": "Rapid safety exit has privacy and recovery implications that ordinary cancellation does not."
+      "boundary": "Rapid safety exit has privacy and recovery implications that ordinary cancellation does not. A rapid exit leaves sensitive content promptly; it does not automatically cancel a service, delete data or erase browser records."
     },
     {
       "id": "fam-commands",
@@ -63175,7 +63196,7 @@
       "id": "fam-authentication",
       "name": "Authentication and account access",
       "scope": "Create an account, verify access, sign in and recover access.",
-      "boundary": "Enrolment, verification and reset are distinct stages, and password/code fields are dependencies."
+      "boundary": "Enrolment, verification and reset are distinct stages, and password/code fields are dependencies. Contact verification confirms a channel, not identity or permission for marketing; account creation includes actual activation and recovery."
     },
     {
       "id": "fam-service-journeys",
@@ -63277,7 +63298,7 @@
       "id": "fam-consent-and-preferences",
       "name": "Consent, permission and preferences",
       "scope": "Choose, revisit or withdraw permissions and preferences.",
-      "boundary": "Cookie consent, contact channel settings and platform permission requests have different effects and recovery routes."
+      "boundary": "Cookie consent, contact channel settings and platform permission requests have different effects and recovery routes. Keep optional processing consent, contact delivery preferences and device or resource access independently scoped and revocable. Verify applied states."
     },
     {
       "id": "fam-conversation",
@@ -63289,7 +63310,7 @@
       "id": "fam-agent-delegation",
       "name": "AI transparency and delegation",
       "scope": "Recognise AI involvement and delegate work with legible ownership and control.",
-      "boundary": "AI disclosure is not consent or authorisation; route consequential actions to review and support."
+      "boundary": "AI disclosure is not consent or authorisation; route consequential actions to review and support. Disclose material contribution and accountability; delegation requires explicit bounded authority, separate consequential approval where applicable, status and effective stop or handover."
     },
     {
       "id": "fam-sharing-and-output",

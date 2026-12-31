@@ -29,8 +29,52 @@ NAV_REVISION = "f196cb3d8bf48c45172c530ca4619c236e65c74c"
 SERVICE_REVISION = "82232ac1336ef9041b57f0fb5d67e17f4d6f87ec"
 # PR #159 was squash-merged; all nine approved source blobs match merged main.
 EDIT_REVISION = "6bbcad2df0dd7a19a308105191813f6ceb3e4eed"
-COLLECTION_REVISION = "730da314d7a71af6470b6e5c425e58805804099e"
+# PR #160 was squash-merged; all seven approved source blobs match merged main.
+COLLECTION_REVISION = "50c09dfe81f6485dac80baadd6973645778152a7"
+IDENTITY_REVISION = "67566313ff4782ef281e813c24240ff64534ff49"
 APPROVED_REVISIONS = {
+    "Authentication.md": {
+        "path": "journeys/authentication/guide.md",
+        "revision": IDENTITY_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 12: identity, permissions and user control; Authentication retains title-based IDs.",
+    },
+    "build-patterns/Authentication.md": {
+        "path": "journeys/authentication/build.md",
+        "revision": IDENTITY_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 12: identity, permissions and user control; Authentication retains title-based IDs.",
+    },
+    "Refusal, Cancellation and Exit.md": {
+        "path": "journeys/refusal-cancellation-and-exit/guide.md",
+        "revision": IDENTITY_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 12: identity, permissions and user control; Authentication retains title-based IDs.",
+    },
+    "build-patterns/Refusal, Cancellation and Exit.md": {
+        "path": "journeys/refusal-cancellation-and-exit/build.md",
+        "revision": IDENTITY_REVISION,
+        "added_scenarios": ["REFUSAL-CANCELLATION-AND-EXIT-04", "REFUSAL-CANCELLATION-AND-EXIT-05", "REFUSAL-CANCELLATION-AND-EXIT-06", "REFUSAL-CANCELLATION-AND-EXIT-07"],
+        "reason": "Phase 3 batch 12: identity, permissions and user control; Authentication retains title-based IDs.",
+    },
+    "Chatbots.md": {
+        "path": "patterns/chatbots/guide.md",
+        "revision": IDENTITY_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 12: identity, permissions and user control; Authentication retains title-based IDs.",
+    },
+    "build-patterns/Chatbots.md": {
+        "path": "patterns/chatbots/build.md",
+        "revision": IDENTITY_REVISION,
+        "added_scenarios": ["CHATBOTS-12"],
+        "reason": "Phase 3 batch 12: identity, permissions and user control; Authentication retains title-based IDs.",
+    },
+    "Informed Choice and Preferences.md": {
+        "path": "practices/informed-choice-and-preferences.md",
+        "revision": IDENTITY_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 12: identity, permissions and user control; Authentication retains title-based IDs.",
+    },
     "Data Tables.md": {
         "path": "patterns/data-tables/guide.md",
         "revision": COLLECTION_REVISION,
@@ -93,15 +137,15 @@ APPROVED_REVISIONS = {
     },
     "build-patterns/Support, Escalation and Handoffs.md": {
         "path": "journeys/support-escalation-and-handoffs/build.md",
-        "revision": SERVICE_REVISION,
-        "added_scenarios": ["SUPPORT-ESCALATION-AND-HANDOFFS-04"],
-        "reason": "Phase 3 batch 9: care signposting check.",
+        "revision": IDENTITY_REVISION,
+        "added_scenarios": ["SUPPORT-ESCALATION-AND-HANDOFFS-04", "SUPPORT-ESCALATION-AND-HANDOFFS-05"],
+        "reason": "Phase 3 batch 12: bounded delegation; retains previous care signposting changes.",
     },
     "Support, Escalation and Handoffs.md": {
         "path": "journeys/support-escalation-and-handoffs/guide.md",
-        "revision": SERVICE_REVISION,
+        "revision": IDENTITY_REVISION,
         "added_scenarios": [],
-        "reason": "Phase 3 batch 9: care signposting presentation and approved handoff.",
+        "reason": "Phase 3 batch 12: bounded delegation; retains previous care signposting changes.",
     },
     "build-patterns/Saving and Resuming a Task.md": {
         "path": "journeys/saving-and-resuming-a-task/build.md",

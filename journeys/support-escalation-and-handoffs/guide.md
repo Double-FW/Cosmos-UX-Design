@@ -11,6 +11,7 @@ description: "Help people reach support, know who owns the next step and recover
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [Task delegation](#task-delegation)
   - [Care signposting](#care-signposting)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
@@ -56,6 +57,14 @@ Provide a clear heading and prominent, readable instruction with the urgency, re
 
 Do not insert unnecessary authentication, lengthy questionnaires, promotion, disclosure or agent conversation ahead of urgent instructions. For a tool that cannot establish a recommendation, clearly communicate the uncertainty and provide the approved safe fallback rather than guessing, falsely reassuring or claiming a clinical assessment. An agent must not independently change the approved urgency, suppress a material instruction or invent suitable alternatives. Distinguish signposting from a confirmed transfer or booking; indicate the actual outcome and recovery route if the service fails. Check all content, urgency and destinations with the accountable clinical owner before release and test comprehension and ability to act with the relevant users without relying only on visual inspection.
 
+### Task delegation
+
+Use task delegation when a person intentionally asks an agent or other authorised service to carry out bounded work on their behalf, including background work and transfers between agents. It is distinct from asking for information or handing a support request to another team. Before delegation, show the intended outcome, accountable service and named human owner, permitted actions and resources, data and sharing scope, duration or expiry, material costs and limits, what requires a further decision, and the available non-agent or human-supported route. Explain what will be retained or reused and how applicable saved information can be inspected, corrected or deleted. Let the person review, amend or decline the scope; do not derive authority from a generic permission, disclosure acknowledgement, inferred preference or the agent's own proposal.
+
+Enforce the actual approved boundaries in the service before every action and across delegated services or agents. Check current authority, expiry and changes in scope, respect access and communication preferences and consider people affected who are not using the service. Require a valid specific approval or explicit standing authority covering protected actions such as external communication, sharing personal information, spending or deletion. For significant actions requiring approval, follow [Review before delegated action](../showing-what-changed-before-confirmation/guide.md#review-before-delegated-action); give adequate accessible time, identify the intended recipient and effects, and require a fresh decision after a material change. Do not let untrusted content expand authority. Keep a meaningful reference, current owner, known actions, pending decisions, estimates, accepted results, errors and uncertainty available in accessible persistent state. Show how to review progress and relevant evidence; do not invent completion.
+
+Provide a discoverable, promptly operable Stop or revoke control; acknowledge the request separately from verified stopping. Prevent new actions within the agreed stop limit, reconcile work already under way, and identify what was completed, stopped, failed or remains uncertain. Explain actual undo, compensating action, handover and recovery limits; do not imply stopping reverses committed actions. Transfer the minimum appropriate context with authority, retain recoverable work and verify the receiving owner accepted it; allow an accessible route to take back control or use human support without repeating avoidable steps. Apply [LGIR+S criteria LGIRS-1.7, 1.8, 2.6–2.9](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/main/SPECIFICATION.md#lgirs-2-6) as draft guidance. Test synthetic boundary, expired or revoked permission, changed target, delayed and partial operations, untrusted instructions, nested delegation and failure, including a seeded erroneous approval preview and relevant user evaluation. Record actual effects and human decisions; this is not evidence of agent conformance.
+
 <span id="reference-implementation"></span>
 
 ## Build this pattern
@@ -79,6 +88,7 @@ Test the supported variants. Record the method, browser and assistive technology
 | <span id="support-escalation-and-handoffs-02"></span> Follow a request across a team or channel transfer. | The person knows who owns the next step and can use an existing reference. Relevant information carries forward where appropriate. |
 | <span id="support-escalation-and-handoffs-03"></span> Simulate a failed transfer or no response within the stated time. Follow the retry or escalation route. | The original request remains available. The person can tell who to contact and can continue without starting the original task again. |
 | <span id="support-escalation-and-handoffs-04"></span> Use synthetic clinically approved fixtures; test urgency text, reading order, alternative access and failed handoff. Clinical owner separately verifies rules, destinations and safe fallback. | The person can understand and act on the approved advice without relying on colour; clinical validity is not inferred from UI checks. |
+| <span id="support-escalation-and-handoffs-05"></span> Use synthetic actions and event traces; test within/outside scope, expiry, stale approval, seeded wrong target, nested delegation, stop and partial effects, handoff, accessible decision time and comparable non-agent route. | Authority and actual effects agree; the person can inspect, decide, stop and recover without misleading success. |
 
 See [Alternatives to Deceptive Patterns](../../practices/alternatives-to-deceptive-patterns.md) for related journey checks.
 
@@ -90,6 +100,8 @@ Apply these proposed rules where their applicability conditions are met. Use the
 - [Form field has non-empty accessible name (e086e5)](../../qa/w3c-act/e086e5.md)
 
 ## Sources
+
+- [Double-FW: LGIR+S Agentic Experience Principles](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/main/SPECIFICATION.md) (candidate criteria)
 
 - [NHS: Decide when and where to get care](https://service-manual.nhs.uk/design-system/patterns/help-users-decide-when-and-where-to-get-care)
 
