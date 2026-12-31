@@ -39,7 +39,7 @@ class CalibrationTests(unittest.TestCase):
         report = json.loads(output)
         self.assertEqual(report["historical_stubs_checked"], report["mapped_sources"])
         self.assertEqual(report["build_scenarios"], 390)
-        self.assertEqual(report["current_build_scenarios"], 429)
+        self.assertEqual(report["current_build_scenarios"], 438)
 
     def test_current_links(self):
         code, output = self.invoke(links)
@@ -231,6 +231,35 @@ class CalibrationTests(unittest.TestCase):
                                       "https://example.invalid/unapproved", 1))
         self.assertNotEqual(code, 0)
         self.assertIn("HTML Form Elements.md link", output)
+
+    def test_approved_command_wording_still_guarded(self):
+        code, output = self.altered(
+            architecture, "patterns/call-to-action/guide.md",
+            lambda text: text + "\nUnapproved command wording.\n")
+        self.assertNotEqual(code, 0)
+        self.assertIn("Source wording differs: Call to Action.md", output)
+
+    def test_approved_new_command_scenario_still_guarded(self):
+        code, output = self.altered(
+            architecture, "patterns/call-to-action/build.md",
+            lambda text: text.replace("@CALL-TO-ACTION-12", "@UNEXPECTED-12", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Scenario tags differ: build-patterns/Call to Action.md", output)
+
+    def test_approved_new_palette_scenario_still_guarded(self):
+        code, output = self.altered(
+            architecture, "patterns/search/build.md",
+            lambda text: text.replace("@SEARCH-14", "@UNEXPECTED-14", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Scenario tags differ: build-patterns/Search.md", output)
+
+    def test_approved_shortcut_link_still_guarded(self):
+        code, output = self.altered(
+            links, "practices/keyboard-navigation.md",
+            lambda text: text.replace("https://www.w3.org/TR/wai-aria-1.2/#aria-keyshortcuts",
+                                      "https://example.invalid/unapproved", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Keyboard Navigation.md link", output)
 
     def test_unapproved_external_link_is_rejected(self):
         code, output = self.altered(

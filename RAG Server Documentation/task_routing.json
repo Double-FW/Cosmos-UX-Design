@@ -863,6 +863,56 @@
         ]
       },
       {
+        "path": "practices/html-form-elements.md",
+        "source_id": "COS-S105",
+        "role": "linked-guidance",
+        "fragments": [
+          "segmented-controls"
+        ],
+        "linked_from": [
+          "patterns/call-to-action/guide.md"
+        ]
+      },
+      {
+        "path": "patterns/site-menus/guide.md",
+        "source_id": "COS-S084",
+        "role": "linked-guidance",
+        "fragments": [],
+        "linked_from": [
+          "patterns/call-to-action/guide.md"
+        ]
+      },
+      {
+        "path": "patterns/global-navigation/guide.md",
+        "source_id": "COS-S058",
+        "role": "linked-guidance",
+        "fragments": [],
+        "linked_from": [
+          "patterns/call-to-action/guide.md"
+        ]
+      },
+      {
+        "path": "patterns/disclosure/guide.md",
+        "source_id": "COS-S048",
+        "role": "linked-guidance",
+        "fragments": [],
+        "linked_from": [
+          "patterns/call-to-action/guide.md"
+        ]
+      },
+      {
+        "path": "practices/keyboard-navigation.md",
+        "source_id": "COS-S109",
+        "role": "linked-guidance",
+        "fragments": [
+          "keyboard-shortcut-hints"
+        ],
+        "linked_from": [
+          "patterns/call-to-action/guide.md",
+          "patterns/call-to-action/build.md"
+        ]
+      },
+      {
         "path": "qa/supplied/call-to-action.md",
         "dependency_blob": "eb1649df34256071b761c7e353a0e3bdd74213ee",
         "role": "dependency-review-only",
@@ -4593,12 +4643,21 @@
         ]
       },
       {
-        "path": "patterns/notifications-and-status-messages/guide.md",
-        "source_id": "COS-S070",
+        "path": "practices/keyboard-navigation.md",
+        "source_id": "COS-S109",
         "role": "linked-guidance",
         "fragments": [
-          "persistent-inline-feedback"
+          "keyboard-shortcut-hints"
         ],
+        "linked_from": [
+          "patterns/search/guide.md"
+        ]
+      },
+      {
+        "path": "patterns/modal-dialogs/guide.md",
+        "source_id": "COS-S068",
+        "role": "linked-guidance",
+        "fragments": [],
         "linked_from": [
           "patterns/search/guide.md"
         ]
@@ -4608,6 +4667,17 @@
         "source_id": "COS-S040",
         "role": "linked-guidance",
         "fragments": [],
+        "linked_from": [
+          "patterns/search/guide.md"
+        ]
+      },
+      {
+        "path": "patterns/notifications-and-status-messages/guide.md",
+        "source_id": "COS-S070",
+        "role": "linked-guidance",
+        "fragments": [
+          "persistent-inline-feedback"
+        ],
         "linked_from": [
           "patterns/search/guide.md"
         ]
