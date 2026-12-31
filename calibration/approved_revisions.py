@@ -8,7 +8,9 @@ import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-MEDIA_REVISION = "0857df7140a72b90127471abc49e1731ebbd5ce3"
+# PR #150 was merged without retaining the source commit as an ancestor.
+# Both media blobs were verified identical at the merged main revision.
+MEDIA_REVISION = "6a7794daa4b42d6af76b14af373eadeeef5ed221"
 PROGRESS_REVISION = "485846e421027abcef0c6cd53e5546017d261d16"
 APPROVED_REVISIONS = {
     "Visually Hidden Content.md": {
