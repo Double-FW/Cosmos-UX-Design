@@ -1565,6 +1565,7 @@
         "role": "linked-guidance",
         "fragments": [
           "use-suggestions-or-submit-a-query",
+          "search-command-palettes",
           "testing-approach-and-act-scripts"
         ],
         "linked_from": [
@@ -2173,6 +2174,17 @@
         ]
       },
       {
+        "path": "journeys/saving-and-resuming-a-task/guide.md",
+        "source_id": "COS-S016",
+        "role": "linked-guidance",
+        "fragments": [
+          "undo-and-redo"
+        ],
+        "linked_from": [
+          "patterns/drag-and-drop/guide.md"
+        ]
+      },
+      {
         "path": "qa/w3c-act/97a4e1.md",
         "dependency_blob": "d8a57302ef60747fa0f5d0a8fc62e788180d16d5",
         "role": "dependency-review-only",
@@ -2639,6 +2651,9 @@
           "character-and-word-counts",
           "file-upload",
           "file-preview-and-management",
+          "inline-editing",
+          "rich-text-editors",
+          "expression-builders",
           "validation"
         ],
         "linked_from": [
@@ -4590,6 +4605,17 @@
         "role": "linked-guidance",
         "fragments": [
           "check-answers"
+        ],
+        "linked_from": [
+          "journeys/saving-and-resuming-a-task/guide.md"
+        ]
+      },
+      {
+        "path": "practices/keyboard-navigation.md",
+        "source_id": "COS-S109",
+        "role": "linked-guidance",
+        "fragments": [
+          "keyboard-shortcut-hints"
         ],
         "linked_from": [
           "journeys/saving-and-resuming-a-task/guide.md"
@@ -6914,7 +6940,9 @@
         "path": "journeys/form-error-recovery/guide.md",
         "source_id": "COS-S010",
         "role": "linked-guidance",
-        "fragments": [],
+        "fragments": [
+          "form-recovery-21"
+        ],
         "linked_from": [
           "practices/forms.md"
         ]
@@ -6956,6 +6984,51 @@
         "source_id": "COS-S068",
         "role": "linked-guidance",
         "fragments": [],
+        "linked_from": [
+          "practices/forms.md"
+        ]
+      },
+      {
+        "path": "journeys/saving-and-resuming-a-task/guide.md",
+        "source_id": "COS-S016",
+        "role": "linked-guidance",
+        "fragments": [
+          "save-changes",
+          "undo-and-redo"
+        ],
+        "linked_from": [
+          "practices/forms.md"
+        ]
+      },
+      {
+        "path": "patterns/call-to-action/guide.md",
+        "source_id": "COS-S030",
+        "role": "linked-guidance",
+        "fragments": [
+          "toolbars"
+        ],
+        "linked_from": [
+          "practices/forms.md"
+        ]
+      },
+      {
+        "path": "journeys/showing-what-changed-before-confirmation/guide.md",
+        "source_id": "COS-S018",
+        "role": "linked-guidance",
+        "fragments": [
+          "review-before-delegated-action"
+        ],
+        "linked_from": [
+          "practices/forms.md"
+        ]
+      },
+      {
+        "path": "journeys/form-error-recovery/build.md",
+        "source_id": "COS-S009",
+        "role": "linked-guidance",
+        "fragments": [
+          "verification-and-acceptance"
+        ],
         "linked_from": [
           "practices/forms.md"
         ]
