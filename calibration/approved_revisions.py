@@ -13,8 +13,27 @@ ROOT = Path(__file__).resolve().parents[1]
 MEDIA_REVISION = "6a7794daa4b42d6af76b14af373eadeeef5ed221"
 # PR #151 was squash-merged; its three approved blobs were verified identical on main.
 PROGRESS_REVISION = "7a16053fdd4d43ce2514740bd62df79f6279b1f7"
-CONTEXT_REVISION = "6e9098c7a36dc90ee1cdd3ec1d2887a8b49d2b3a"
+# PR #152 was squash-merged; all four approved blobs were verified identical on main.
+CONTEXT_REVISION = "0e02f95bf12b6d1e9f3ca4fd9ff5563d265bad2c"
+STATUS_REVISION = "e2d3721b55278e1f7bababe47204516b27ab7608"
 APPROVED_REVISIONS = {
+    "Notifications and Status Messages.md": {
+        "path": "patterns/notifications-and-status-messages/guide.md",
+        "revision": STATUS_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 4: service notices, empty/error/degraded states and submission outcomes.",
+    },
+    "build-patterns/Notifications and Status Messages.md": {
+        "path": "patterns/notifications-and-status-messages/build.md",
+        "revision": STATUS_REVISION,
+        "added_scenarios": [
+            "NOTIFICATIONS-AND-STATUS-MESSAGES-13", "NOTIFICATIONS-AND-STATUS-MESSAGES-14",
+            "NOTIFICATIONS-AND-STATUS-MESSAGES-15", "NOTIFICATIONS-AND-STATUS-MESSAGES-16",
+            "NOTIFICATIONS-AND-STATUS-MESSAGES-17", "NOTIFICATIONS-AND-STATUS-MESSAGES-18",
+            "NOTIFICATIONS-AND-STATUS-MESSAGES-19",
+        ],
+        "reason": "Phase 3 batch 4: seven service state and outcome checks.",
+    },
     "Information Panels.md": {
         "path": "patterns/information-panels/guide.md",
         "revision": CONTEXT_REVISION,

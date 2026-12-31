@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
   "source_repository": "Double-FW/Cosmos-UX-Design",
-  "source_revision": "6e9098c7a36dc90ee1cdd3ec1d2887a8b49d2b3a",
+  "source_revision": "e2d3721b55278e1f7bababe47204516b27ab7608",
   "source_count": 127,
   "selection": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified.",
   "sources": [
@@ -1030,7 +1030,7 @@
         "companion_path": "patterns/notifications-and-status-messages/guide.md"
       },
       "source_map": "patterns/notifications-and-status-messages/package.json",
-      "git_blob": "11c9837bbe3a0023d63308c11507f9169202eed0"
+      "git_blob": "8dbbafd66d47c931e3302d6f3d967693f75bd256"
     },
     {
       "id": "COS-S070",
@@ -1045,7 +1045,7 @@
         "companion_path": "patterns/notifications-and-status-messages/build.md"
       },
       "source_map": "patterns/notifications-and-status-messages/package.json",
-      "git_blob": "8231e79d01fa09d583552ffaa5a29e3541b24718"
+      "git_blob": "88c98267e6d30e2d3219218cb301baf8c42415cf"
     },
     {
       "id": "COS-S071",
@@ -1792,7 +1792,7 @@
         "qualification": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified."
       },
       "source_map": null,
-      "git_blob": "0be6c47b115e4a9b3bdf2ad03dc660138895b9c9"
+      "git_blob": "f84d239602bc7d4216bae9b661f8e5e1ab8d6c1d"
     },
     {
       "id": "COS-S125",
@@ -1879,7 +1879,7 @@
     "patterns/mega-menu/package.json": "928c3751a34d1bbff4268fa7f082453566e6fd4a",
     "patterns/metadata-strips/package.json": "4d6e43ef3f65997b81c13ec21ed538806677b5b2",
     "patterns/modal-dialogs/package.json": "34d2fbd3f8f93608861ad2b8ccb0f54da1fcc3fd",
-    "patterns/notifications-and-status-messages/package.json": "84120aa0d958c98592df960ac08b32bcbec4749c",
+    "patterns/notifications-and-status-messages/package.json": "36971ab4fde0dccaf809faeb4b882fef80dcd030",
     "patterns/numbered-pagination/package.json": "d7fac24198fd072b8bfb8267d7e41ddf5af5f941",
     "patterns/progress-indicators/package.json": "76165da4bc40169f7c633f600cb84e390d8dbb4c",
     "patterns/promotional-cards/package.json": "7797b0aad83c608563b22fb96fd24b1cd16aba9b",
