@@ -11,6 +11,7 @@ description: "Help people reach support, know who owns the next step and recover
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [Care signposting](#care-signposting)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -47,6 +48,14 @@ Track whether the receiving team or service took ownership. If a transfer fails,
 
 Show how to follow up when the issue remains unresolved. Let the person use their existing reference and provide a route that remains usable if the original channel or account is unavailable. Escalation works when a named team can act on the request and the person can tell where responsibility sits.
 
+### Care signposting
+
+Use care signposting when a healthcare service needs to communicate a clinically approved action, how quickly it is needed and where or whom to contact. This is a presentation and handoff contract, not a clinical decision rule. The responsible healthcare owner must approve and maintain the actual urgency categories, symptoms, timeframes, local contact details and escalation instructions. Use the [NHS care cards pattern](https://service-manual.nhs.uk/design-system/patterns/help-users-decide-when-and-where-to-get-care) as a specialist example in its own service context; do not copy its decision rules to other regions or services.
+
+Provide a clear heading and prominent, readable instruction with the urgency, recommended action and contact or destination stated in words. Do not rely on colour, icon, shape, position or animation to communicate urgency. Keep the action and time-sensitive information next to each other, before secondary content, and available in reading order and at high zoom. Use descriptive links or named actions that lead to a verified, appropriate care route. Where the clinically approved route requires another channel, explain how to use it and offer clinically appropriate accessible alternatives where available; do not imply that a slower route is equivalent unless confirmed by the healthcare owner.
+
+Do not insert unnecessary authentication, lengthy questionnaires, promotion, disclosure or agent conversation ahead of urgent instructions. For a tool that cannot establish a recommendation, clearly communicate the uncertainty and provide the approved safe fallback rather than guessing, falsely reassuring or claiming a clinical assessment. An agent must not independently change the approved urgency, suppress a material instruction or invent suitable alternatives. Distinguish signposting from a confirmed transfer or booking; indicate the actual outcome and recovery route if the service fails. Check all content, urgency and destinations with the accountable clinical owner before release and test comprehension and ability to act with the relevant users without relying only on visual inspection.
+
 <span id="reference-implementation"></span>
 
 ## Build this pattern
@@ -69,6 +78,7 @@ Test the supported variants. Record the method, browser and assistive technology
 | <span id="support-escalation-and-handoffs-01"></span> Start from a failed task and try to reach support with the available keyboard and screen reader routes. Repeat with the usual channel unavailable. | An accessible route can handle the same problem. The person can find any requirements and know what to expect. |
 | <span id="support-escalation-and-handoffs-02"></span> Follow a request across a team or channel transfer. | The person knows who owns the next step and can use an existing reference. Relevant information carries forward where appropriate. |
 | <span id="support-escalation-and-handoffs-03"></span> Simulate a failed transfer or no response within the stated time. Follow the retry or escalation route. | The original request remains available. The person can tell who to contact and can continue without starting the original task again. |
+| <span id="support-escalation-and-handoffs-04"></span> Use synthetic clinically approved fixtures; test urgency text, reading order, alternative access and failed handoff. Clinical owner separately verifies rules, destinations and safe fallback. | The person can understand and act on the approved advice without relying on colour; clinical validity is not inferred from UI checks. |
 
 See [Alternatives to Deceptive Patterns](../../practices/alternatives-to-deceptive-patterns.md) for related journey checks.
 
@@ -80,6 +90,8 @@ Apply these proposed rules where their applicability conditions are met. Use the
 - [Form field has non-empty accessible name (e086e5)](../../qa/w3c-act/e086e5.md)
 
 ## Sources
+
+- [NHS: Decide when and where to get care](https://service-manual.nhs.uk/design-system/patterns/help-users-decide-when-and-where-to-get-care)
 
 - [Cosmos: Alternatives to Deceptive Patterns](../../practices/alternatives-to-deceptive-patterns.md)
 - [Cosmos: Notification centre](../../patterns/notifications-and-status-messages/guide.md#notification-centre)

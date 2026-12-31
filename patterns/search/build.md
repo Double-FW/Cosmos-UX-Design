@@ -71,6 +71,7 @@ Feature: Search
     Given a touch device can open suggestions leading to pages and submit a typed query
     When the person taps a suggestion for an entered query
     Then the suggested destination opens
+    And tapping the suggestion does not also submit the typed query
 
   @SEARCH-08
   Scenario Outline: Use search in a changed layout
@@ -154,7 +155,7 @@ Type a query, navigate suggestions, dismiss, submit and handle no results. Autom
 - `SEARCH-04` · [Guide procedure and expected result](guide.md#search-04)
 - `SEARCH-05` · [Guide procedure and expected result](guide.md#search-05)
 - `SEARCH-06` · [Guide procedure and expected result](guide.md#search-06)
-- `SEARCH-07` · On the same touchscreen, enter a query, tap a suggestion, return and submit the typed query using the button. Check submission when the on-screen keyboard ignores the hint; if an applicable device or environment is unavailable, record that check as not run or blocked.  [Guide procedure and expected result](guide.md#search-07)
+- `SEARCH-07` · On the same touchscreen, enter a query, tap a suggestion and verify that only the suggested destination opens without a separate query submission; return and submit the typed query using the button. Check submission when the on-screen keyboard ignores the hint; if an applicable device or environment is unavailable, record that check as not run or blocked.  [Guide procedure and expected result](guide.md#search-07)
 - `SEARCH-08` · Increase text size and separately narrow the viewport; use each control and suggestion by keyboard in each condition.  [Guide procedure and expected result](guide.md#search-08)
 - `SEARCH-09` · Enable reduced motion where suggestions are animated; enter a query and then clear it in the same fixture.  [Guide procedure and expected result](guide.md#search-09)
 

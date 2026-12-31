@@ -27,6 +27,8 @@ Use the actual task result to confirm completion. If the work stalls or fails, e
 
 For a spinner or skeleton, use visible task-specific loading feedback with a single appropriate status region that exists before updates. Keep decorative shapes out of the accessibility tree and Tab order, never put working controls inside a hidden placeholder, and provide a static alternative under reduced motion. If assembling a region, scope busy state to that region, keep status outside it and clear busy when actual results, empty, failed or cancelled state is ready. Keep headings and valid controls available. Retain existing valid content and focus during refresh where practical, and do not allow stale request results to settle a newer request. Keep input, recovery and truthful status available.
 
+For a step indicator, use the ordered stage and current-step contract rather than passive measured-progress semantics. Verify conditional routes and the distinction between step navigation and display.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -92,6 +94,13 @@ Feature: Progress Indicators
     And the actual empty, failure and cancellation states are distinct
     And recoverable inputs and available next actions remain accessible
     And retry reports its actual result
+
+  @PROGRESS-10
+  Scenario: Identify current stage without unintended navigation
+    Given a staged process has a current step and may have unknown total or revisitable steps
+    When the person reads the indicator, advances and returns through permitted controls, then changes a branch
+    Then current state and labels match the actual route, without fabricated total or percentage
+    And passive markers add no Tab stops, permitted links work and orientation remains available at reflow
 ```
 
 ## Retrieval pack
@@ -105,9 +114,11 @@ Feature: Progress Indicators
 - [Motion and Animation](../../practices/motion-and-animation.md)
 - [Dynamic Content status messages](../../practices/dynamic-content.md#status-messages)
 
+- [Step indicators](guide.md#step-indicators)
+
 ## Verification and acceptance
 
-Use the [supplied Progress Indicator suite](../../qa/supplied/progress-indicator.md) with the [progress applicability notes](../../qa/Review.md#contradictions-and-applicability). The imported keyboard focus-stop expectation does not apply to the passive indicator. Test cancel and retry as separate controls.
+Use the [supplied Progress Indicator suite](../../qa/supplied/progress-indicator.md) with the [progress applicability notes](../../qa/Review.md#contradictions-and-applicability). The imported keyboard focus-stop expectation does not apply to the passive indicator. Test cancel and retry as separate controls. The passive progress indicator suite does not apply to step indicators; use the local PROGRESS-10 procedure for that variant.
 
 | Scenario | Verification and evidence |
 | --- | --- |
@@ -120,5 +131,6 @@ Use the [supplied Progress Indicator suite](../../qa/supplied/progress-indicator
 | PROGRESS-07 | Inspect keyboard order, accessibility tree, visual skeleton, scoped busy state and actual result in normal and reduced motion. |
 | PROGRESS-08 | Controlled overlapping request fixture; record result order, content identity, focus before/during/after and current task state. |
 | PROGRESS-09 | Controlled empty, failed, cancelled (if supported) and retry fixtures; record distinct feedback, pending/busy state, retained input and recovery action. |
+| PROGRESS-10 | Test fixed and conditional sequences, passive and navigable variants, keyboard, screen reader, non-colour cues and reflow. [Guide procedure and expected result](guide.md#progress-10) |
 
 For each applicable scenario record the host build, fixture, expected and observed outcome, and evidence. Record exclusions and incomplete checks with a reason.

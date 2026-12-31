@@ -5164,20 +5164,21 @@
         "pat-form-check-answers--showing-rows-with-and-without-actions"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "journeys/showing-what-changed-before-confirmation/guide.md",
             "title": "Showing What Changed Before Confirmation",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "check-answers"
           },
           {
             "path": "journeys/baskets-and-checkout/guide.md",
             "title": "Baskets and Checkout",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Specific changed-detail/order review; generic check-answers/edit-and-return journey needs a variant."
+        "note": "Review current answers, descriptive edit routes, preserve valid data, dependent corrections and explicit commitment. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-review-and-confirm",
@@ -5837,15 +5838,21 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
+          {
+            "path": "journeys/saving-and-resuming-a-task/guide.md",
+            "title": "Saving and Resuming a Task",
+            "role": "guidance",
+            "fragment": "eligibility-checks"
+          },
           {
             "path": "practices/informed-choice-and-preferences.md",
             "title": "Informed Choice and Preferences",
             "role": "dependency"
           }
         ],
-        "note": "No eligibility, service-start or task-list contract."
+        "note": "Suitability, proportionate questions, verified criteria, uncertainty, correction and next steps. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-service-journeys",
@@ -5871,15 +5878,21 @@
         "pat-service-entry--engage-with-the-community"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
+          {
+            "path": "journeys/saving-and-resuming-a-task/guide.md",
+            "title": "Saving and Resuming a Task",
+            "role": "guidance",
+            "fragment": "service-entry"
+          },
           {
             "path": "practices/informed-choice-and-preferences.md",
             "title": "Informed Choice and Preferences",
             "role": "dependency"
           }
         ],
-        "note": "No eligibility, service-start or task-list contract."
+        "note": "Service purpose, prerequisites, commitment, new and returning routes and unavailability. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-service-journeys",
@@ -5922,15 +5935,21 @@
         "pat-task-list--task-list-translated"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
+          {
+            "path": "journeys/saving-and-resuming-a-task/guide.md",
+            "title": "Saving and Resuming a Task",
+            "role": "guidance",
+            "fragment": "task-lists"
+          },
           {
             "path": "practices/informed-choice-and-preferences.md",
             "title": "Informed Choice and Preferences",
             "role": "dependency"
           }
         ],
-        "note": "No eligibility, service-start or task-list contract."
+        "note": "Task names, real statuses, dependencies, independent order, review and return. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-service-journeys",
@@ -5964,20 +5983,21 @@
         "pat-multi-step-journey--base"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "journeys/saving-and-resuming-a-task/guide.md",
             "title": "Saving and Resuming a Task",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "multi-step-journeys"
           },
           {
             "path": "journeys/baskets-and-checkout/guide.md",
             "title": "Baskets and Checkout",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Multi-step continuity and checkout examples; general step flow not complete."
+        "note": "Meaningful sequential and branching steps, explicit navigation, continuity, correction and review. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-service-journeys",
@@ -10304,20 +10324,21 @@
         "pat-step-indicator--progress-indicator"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/progress-indicators/guide.md",
             "title": "Progress Indicators",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "step-indicators"
           },
           {
             "path": "journeys/baskets-and-checkout/guide.md",
             "title": "Baskets and Checkout",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Step marker distinguished from progress bar; checkout current step only."
+        "note": "Ordered stage semantics, current state, conditional total, passive versus navigable variants and reflow. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-service-journeys",
@@ -12237,15 +12258,16 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "journeys/support-escalation-and-handoffs/guide.md",
             "title": "Support, Escalation and Handoffs",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "care-signposting"
           }
         ],
-        "note": "Service support is not care triage/signposting; specialist domain guidance required."
+        "note": "Clinically approved urgency and action presentation, accessible contact, uncertainty and handoff; not clinical triage rules. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-service-journeys",
@@ -13089,20 +13111,21 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
-          {
-            "path": "patterns/chatbots/guide.md",
-            "title": "Chatbots",
-            "role": "partial_guidance"
-          },
           {
             "path": "journeys/showing-what-changed-before-confirmation/guide.md",
             "title": "Showing What Changed Before Confirmation",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "review-before-delegated-action"
+          },
+          {
+            "path": "patterns/chatbots/guide.md",
+            "title": "Chatbots",
+            "role": "dependency"
           }
         ],
-        "note": "Review and consent before action; delegated execution scope/state and revocation not fully specified."
+        "note": "Accessible action preview, bounded authority, versioned approval, rejection, revocation and actual execution status. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-review-and-confirm",
@@ -63100,7 +63123,7 @@
       "id": "fam-review-and-confirm",
       "name": "Review before commitment",
       "scope": "Inspect, amend and confirm consequential information or actions.",
-      "boundary": "Generic check-answers, changed-detail review and agent delegation have different authorisation and re-confirmation conditions."
+      "boundary": "Generic check-answers, changed-detail review and agent delegation have different authorisation and re-confirmation conditions. Checking current answers differs from approving a delegated action; approval is scoped to an authorised proposal and actual execution is verified separately."
     },
     {
       "id": "fam-editing",
@@ -63118,7 +63141,7 @@
       "id": "fam-service-journeys",
       "name": "Service entry and task progression",
       "scope": "Understand eligibility, proceed through service tasks, locate the next action or seek care.",
-      "boundary": "Step indicator describes position, not completion of running work. Care signposting needs specialist ownership."
+      "boundary": "Step indicator describes position, not completion of running work. Care signposting needs specialist ownership. Task lists track distinct tasks; step indicators orient within an ordered route, not measured work. Care signposting presents clinically approved decisions, not clinical rules."
     },
     {
       "id": "fam-feedback-and-support",

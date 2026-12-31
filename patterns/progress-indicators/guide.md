@@ -13,6 +13,7 @@ Also known as **Progress and Loading Indicators**: the shared pattern for measur
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [Step indicators](#step-indicators)
   - [Loading feedback and spinners](#loading-feedback-and-spinners)
   - [Skeleton placeholders](#skeleton-placeholders)
   - [Updating existing content and recovery](#updating-existing-content-and-recovery)
@@ -81,13 +82,19 @@ When refreshing a populated region, retain content and operable controls that ar
 
 On completion, show actual results or a distinct truthful empty state. On failure or cancellation, remove the pending indicator, clear busy state, retain recoverable inputs and explain the available next action. If retry starts another request, restore the appropriate loading state and report its actual outcome. Use [persistent inline feedback](../notifications-and-status-messages/guide.md#persistent-inline-feedback) for information someone must be able to return to. Do not announce the same outcome separately from every decorative or component-level indicator.
 
+### Step indicators
+
+Use a step indicator to orient someone within an ordered process; it represents the current stage, not an operation's measured completion. Use meaningful step labels and an ordered list for known sequences. Identify the current step visibly and with an appropriate programmatic state, such as `aria-current="step"` on the current list item or link. Distinguish completed, current and upcoming or blocked steps through text and not colour, icons or position alone. When an accurate count is useful, show the current step and total in text; if branching makes the total unknown, show the actual current stage without an invented number or percentage. Keep the current view's main heading clear regardless of the indicator.
+
+A passive indicator has no additional Tab stops and is not a progressbar, tablist or set of buttons. If revisiting steps is permitted, use named links for real destinations or appropriate controls for in-place actions, preserve valid answers and clearly distinguish which stages are actionable. Do not link to unreachable steps. Provide primary Continue and Back actions independently of the indicator. After route or branch changes update labels and current state together, make the new view identifiable and avoid redundant announcements. At narrow width or large text size, a concise current-stage description may complement or replace the visual track while retaining essential orientation and navigation. Follow [Multi-step journeys](../../journeys/saving-and-resuming-a-task/guide.md#multi-step-journeys) for the task contract and [Task lists](../../journeys/saving-and-resuming-a-task/guide.md#task-lists) for distinct, independently completed tasks.
+
 ## Build this pattern
 
 [Build Progress Indicators](build.md) using the prompt, acceptance scenarios and verification plan. Confirm the host variant and its supported inputs before implementation.
 
 ## Testing Approach and ACT Scripts
 
-Use the [supplied Progress Indicator suite](../../qa/supplied/progress-indicator.md) with the [progress applicability notes](../../qa/Review.md#contradictions-and-applicability). The imported keyboard focus-stop expectation does not apply to the passive indicator. Test cancel and retry as separate controls.
+Use the [supplied Progress Indicator suite](../../qa/supplied/progress-indicator.md) with the [progress applicability notes](../../qa/Review.md#contradictions-and-applicability). The imported keyboard focus-stop expectation does not apply to the passive indicator. Test cancel and retry as separate controls. The passive progress indicator suite does not apply to step indicators; use the local PROGRESS-10 procedure for that variant.
 
 The following IDs identify Cosmos verification procedures. Record the tested variant, fixture, environment, observed result and evidence.
 
@@ -102,8 +109,11 @@ The following IDs identify Cosmos verification procedures. Record the tested var
 | PROGRESS-07 | Load a region with a skeleton; inspect its accessibility tree and keyboard order, then complete the request; repeat with reduced motion. | Placeholder shapes are decorative and not focusable, the heading and loading text are available, busy is scoped to the region and clears when real content appears; static shapes convey the same state. |
 | PROGRESS-08 | Refresh a populated region with focus inside it, then issue a newer overlapping request and complete the older one first. | Valid content and focus are retained where practical or a logical alternative is provided; the obsolete result cannot settle the newer request or replace its content. |
 | PROGRESS-09 | Load skeleton-backed content, then separately trigger empty results, a failure, cancellation where available and retry. | Pending visuals and busy state clear on each settled outcome, actual empty/failure/cancel states remain distinct, useful next actions and recoverable inputs remain available, and retry reports its actual result. |
+| <span id="progress-10"></span> PROGRESS-10 | Test fixed and conditional sequences, passive and navigable variants, keyboard, screen reader, non-colour cues and reflow. | The current step is exposed and accurate; the indicator never masquerades as measured progress or replaces usable navigation. |
 
 ## Sources
+
+- [USWDS: Step indicator](https://designsystem.digital.gov/components/step-indicator/)
 
 - [HTML Living Standard progress element](https://html.spec.whatwg.org/multipage/form-elements.html#the-progress-element)
 - [WAI-ARIA aria-busy state](https://www.w3.org/TR/wai-aria-1.2/#aria-busy)

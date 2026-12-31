@@ -83,9 +83,9 @@ Reusable components and service journeys that help people complete a specific ta
 - [Comments](patterns/comments/guide.md) — help people read, navigate and contribute to a discussion.
 - [Customer Surveys and Feedback](patterns/customer-surveys-and-feedback/guide.md) — accessible feedback throughout the customer journey.
 - [Notifications and Status Messages](patterns/notifications-and-status-messages/guide.md) — make updates noticeable, actionable and available to revisit; cover service states, confirmed outcomes and submission records.
-- [Progress and Loading Indicators (Progress Indicators)](patterns/progress-indicators/guide.md) — measured and unknown progress, loading feedback, spinners, skeletons and recovery.
+- [Progress and Loading Indicators (Progress Indicators)](patterns/progress-indicators/guide.md) — measured and unknown progress, loading feedback, spinners, skeletons, step indicators and recovery.
 - [Share Tools](patterns/share-tools/guide.md) — let people share a page or copy its link.
-- [Support, Escalation and Handoffs](journeys/support-escalation-and-handoffs/guide.md) — help people reach support and understand who owns the next step.
+- [Support, Escalation and Handoffs](journeys/support-escalation-and-handoffs/guide.md) — help people reach support, follow clinically approved care signposting and understand who owns the next step.
 
 #### Transactions, choices and returning to a task
 
@@ -95,8 +95,8 @@ Reusable components and service journeys that help people complete a specific ta
 - [Call to Action](patterns/call-to-action/guide.md) — help people recognise and use actions, including grouped commands, menus, toolbars, overflow and launchers.
 - [Refusal, Cancellation and Exit](journeys/refusal-cancellation-and-exit/guide.md) — let people decline an offer, leave a task or cancel a service.
 - [Reminders and Saved Actions](journeys/reminders-and-saved-actions/guide.md) — optional reminders and a reliable route back.
-- [Saving and Resuming a Task](journeys/saving-and-resuming-a-task/guide.md) — draft feedback, return routes and recovery.
-- [Showing What Changed Before Confirmation](journeys/showing-what-changed-before-confirmation/guide.md) — review changed details before committing.
+- [Saving and Resuming a Task](journeys/saving-and-resuming-a-task/guide.md) — service entry, eligibility, task lists, multi-step journeys, draft feedback, return routes and recovery.
+- [Showing What Changed Before Confirmation](journeys/showing-what-changed-before-confirmation/guide.md) — check answers, review changed details and approve delegated actions before committing.
 
 ### Design Practices
 
