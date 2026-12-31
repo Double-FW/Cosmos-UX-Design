@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
   "source_repository": "Double-FW/Cosmos-UX-Design",
-  "source_revision": "730da314d7a71af6470b6e5c425e58805804099e",
+  "source_revision": "67566313ff4782ef281e813c24240ff64534ff49",
   "source_count": 127,
   "selection": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified.",
   "sources": [
@@ -70,7 +70,7 @@
         "companion_path": "journeys/authentication/guide.md"
       },
       "source_map": "journeys/authentication/package.json",
-      "git_blob": "1e193c662dd82fb54b953c154908b182f3246259"
+      "git_blob": "0d1ddb0083a8ef07c5fc0b16148c0b30332c06f8"
     },
     {
       "id": "COS-S006",
@@ -85,7 +85,7 @@
         "companion_path": "journeys/authentication/build.md"
       },
       "source_map": "journeys/authentication/package.json",
-      "git_blob": "9814a02f91ce468ab616f5c80c6a7857317ab4dd"
+      "git_blob": "054466b53e4a5217f25066ac632082619589857c"
     },
     {
       "id": "COS-S007",
@@ -160,7 +160,7 @@
         "companion_path": "journeys/refusal-cancellation-and-exit/guide.md"
       },
       "source_map": "journeys/refusal-cancellation-and-exit/package.json",
-      "git_blob": "3ec7c1ac8dc27164540ce09619b066f91f597620"
+      "git_blob": "d63b0a120c76e8e80015aadd2c8329637df324c2"
     },
     {
       "id": "COS-S012",
@@ -175,7 +175,7 @@
         "companion_path": "journeys/refusal-cancellation-and-exit/build.md"
       },
       "source_map": "journeys/refusal-cancellation-and-exit/package.json",
-      "git_blob": "13bdbfb69f9765f8ef19fa6a5a4b8792ff2e92eb"
+      "git_blob": "b117eef6e76d698968a3ad3e30fee6f7cb43f836"
     },
     {
       "id": "COS-S013",
@@ -280,7 +280,7 @@
         "companion_path": "journeys/support-escalation-and-handoffs/guide.md"
       },
       "source_map": "journeys/support-escalation-and-handoffs/package.json",
-      "git_blob": "950f10b465d515dcd4ec771545115f00d4ec5210"
+      "git_blob": "01a8a4c446afcdda3fb4429376c43e3ad06d1356"
     },
     {
       "id": "COS-S020",
@@ -295,7 +295,7 @@
         "companion_path": "journeys/support-escalation-and-handoffs/build.md"
       },
       "source_map": "journeys/support-escalation-and-handoffs/package.json",
-      "git_blob": "3260272e7c4c9bed0deb14ccea42fe1027ae1fa6"
+      "git_blob": "9f59ee577a8e69fc836ce06c0dc975d47e3fb5d9"
     },
     {
       "id": "COS-S021",
@@ -550,7 +550,7 @@
         "companion_path": "patterns/chatbots/guide.md"
       },
       "source_map": "patterns/chatbots/package.json",
-      "git_blob": "da041bf74e87aef6b1eb788e51eb3e568eb436ba"
+      "git_blob": "7c15766e87022493f4c3dc9f998d1f882c2f85af"
     },
     {
       "id": "COS-S038",
@@ -565,7 +565,7 @@
         "companion_path": "patterns/chatbots/build.md"
       },
       "source_map": "patterns/chatbots/package.json",
-      "git_blob": "645a2b29fff8357ed1f83741f9883fdfc279b8cd"
+      "git_blob": "1adcbdfa8d8f0f13474a59c7fcec5ba3c2dadaee"
     },
     {
       "id": "COS-S039",
@@ -1583,7 +1583,7 @@
         "qualification": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified."
       },
       "source_map": null,
-      "git_blob": "08d0b123fdd73d3cb671b07277c7a54bb420703f"
+      "git_blob": "8c50590bfc94e86423c823dd4502534719119a34"
     },
     {
       "id": "COS-S109",
@@ -1792,7 +1792,7 @@
         "qualification": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified."
       },
       "source_map": null,
-      "git_blob": "6bd3bc2182ca6700d0ca5cb40a3a4d2807fc0329"
+      "git_blob": "4753213caf513e536f64ea3b0cf164e46f9fed93"
     },
     {
       "id": "COS-S125",
@@ -1805,7 +1805,7 @@
         "qualification": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified."
       },
       "source_map": null,
-      "git_blob": "1c12100e4f8b4cd02b5f2b7cbc839b60f4f240d2"
+      "git_blob": "c2823d2eec26f2104957f7b0174d22e93f141208"
     },
     {
       "id": "COS-S126",
@@ -1850,11 +1850,11 @@
     "journeys/baskets-and-checkout/package.json": "27f4f8d14713e086df3a0e8e7be37bc69093c2e8",
     "journeys/form-error-recovery/package.json": "fdc1ca0b5643e9f78a70782a4c2bdaa71102e035",
     "journeys/interrupted-checkout/route.json": "dc1a330dfab697a6f1b32372976f612701e154d1",
-    "journeys/refusal-cancellation-and-exit/package.json": "0a8dd03cace28299a574899aa5933d97146a9a4f",
+    "journeys/refusal-cancellation-and-exit/package.json": "23c910b8d2ee6e4f1ac3c8349d681fc4cb0563c4",
     "journeys/reminders-and-saved-actions/package.json": "ceb4ba3c35709d68b14664d42d9c9612ccdc8ee9",
     "journeys/saving-and-resuming-a-task/package.json": "e10bdc6a612e3a39b8465c0112ff2c677d1a207a",
     "journeys/showing-what-changed-before-confirmation/package.json": "0ad8403925450e1642f2b49a393e30d9f644ee1b",
-    "journeys/support-escalation-and-handoffs/package.json": "fae6fb56199821d8a55da165ddcafc4f15131a37",
+    "journeys/support-escalation-and-handoffs/package.json": "048c70f6243ce8409cd1d7694e1ccf1b6c004f6c",
     "patterns/accordion/package.json": "c72d9102171b8470cf05b8f2362e4a53d9434b15",
     "patterns/badge/package.json": "6444dd63d633ae17342ee8cf8bfa546b90a88cd9",
     "patterns/breadcrumbs/package.json": "30103ff82aaec2f158188493d8790688d3b435b8",
@@ -1863,7 +1863,7 @@
     "patterns/cards/package.json": "1b379e3a1d4ee4e7705fbca82dffcbaea2ef6e01",
     "patterns/carousels-and-sliders/package.json": "3408874d88f711d294b4133925e485faa3c83243",
     "patterns/charts-graphs-and-maps/package.json": "76b2356056368499a2e991422b80179b9f36d5b6",
-    "patterns/chatbots/package.json": "3c0810f3b5f0f3a196a65cac42c375d8ac53e459",
+    "patterns/chatbots/package.json": "4b26ac6b134664481a8e140dba675dfcfc0897f3",
     "patterns/combobox/package.json": "209b5b9380893d982e770b12a9b0e3f27fd32cf3",
     "patterns/comments/package.json": "7f073ffa1fdee3e6dec45cc82ca8e09ad796c759",
     "patterns/customer-surveys-and-feedback/package.json": "79ea4f591f0d45fef647fecba369f11faedb9c4c",

@@ -39,7 +39,7 @@ class CalibrationTests(unittest.TestCase):
         report = json.loads(output)
         self.assertEqual(report["historical_stubs_checked"], report["mapped_sources"])
         self.assertEqual(report["build_scenarios"], 390)
-        self.assertEqual(report["current_build_scenarios"], 470)
+        self.assertEqual(report["current_build_scenarios"], 476)
 
     def test_approved_navigation_wording_still_guarded(self):
         code, output = self.altered(
@@ -127,6 +127,35 @@ class CalibrationTests(unittest.TestCase):
                                       "https://example.invalid/unapproved", 1))
         self.assertNotEqual(code, 0)
         self.assertIn("Comments.md link", output)
+
+    def test_approved_account_creation_title_id_still_guarded(self):
+        code, output = self.altered(
+            architecture, "journeys/authentication/build.md",
+            lambda text: text.replace("Scenario: AUTH-P2-16", "Scenario: UNEXPECTED-16", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Source wording differs: build-patterns/Authentication.md", output)
+
+    def test_approved_permission_wording_still_guarded(self):
+        code, output = self.altered(
+            architecture, "practices/informed-choice-and-preferences.md",
+            lambda text: text + "\nUnapproved permission wording.\n")
+        self.assertNotEqual(code, 0)
+        self.assertIn("Source wording differs: Informed Choice and Preferences.md", output)
+
+    def test_approved_delegation_scenario_still_guarded(self):
+        code, output = self.altered(
+            architecture, "journeys/support-escalation-and-handoffs/build.md",
+            lambda text: text.replace("@SUPPORT-ESCALATION-AND-HANDOFFS-05", "@UNEXPECTED-05", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Scenario tags differ: build-patterns/Support, Escalation and Handoffs.md", output)
+
+    def test_approved_exit_source_still_guarded(self):
+        code, output = self.altered(
+            links, "journeys/refusal-cancellation-and-exit/guide.md",
+            lambda text: text.replace("https://design-system.service.gov.uk/components/exit-this-page/",
+                                      "https://example.invalid/unapproved", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Refusal, Cancellation and Exit.md link", output)
 
     def test_current_links(self):
         code, output = self.invoke(links)

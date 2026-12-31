@@ -215,6 +215,17 @@
         ]
       },
       {
+        "path": "practices/informed-choice-and-preferences.md",
+        "source_id": "COS-S108",
+        "role": "linked-guidance",
+        "fragments": [
+          "contact-preferences"
+        ],
+        "linked_from": [
+          "journeys/authentication/guide.md"
+        ]
+      },
+      {
         "path": "qa/w3c-act/e086e5.md",
         "dependency_blob": "814d41113b3a98da4d40170047ba79472f3084eb",
         "role": "dependency-review-only",
@@ -1421,7 +1432,8 @@
         "source_id": "COS-S020",
         "role": "linked-guidance",
         "fragments": [
-          "carry-the-task-across-a-handoff"
+          "carry-the-task-across-a-handoff",
+          "task-delegation"
         ],
         "linked_from": [
           "patterns/chatbots/guide.md"
@@ -1484,6 +1496,17 @@
         "role": "linked-guidance",
         "fragments": [
           "focus-indication"
+        ],
+        "linked_from": [
+          "patterns/chatbots/guide.md"
+        ]
+      },
+      {
+        "path": "journeys/showing-what-changed-before-confirmation/guide.md",
+        "source_id": "COS-S018",
+        "role": "linked-guidance",
+        "fragments": [
+          "review-before-delegated-action"
         ],
         "linked_from": [
           "patterns/chatbots/guide.md"
@@ -4371,6 +4394,20 @@
         ]
       },
       {
+        "path": "practices/informed-choice-and-preferences.md",
+        "source_id": "COS-S108",
+        "role": "linked-guidance",
+        "fragments": [
+          "consent-and-cookie-preferences",
+          "contact-preferences",
+          "permission-requests"
+        ],
+        "linked_from": [
+          "journeys/refusal-cancellation-and-exit/guide.md",
+          "journeys/refusal-cancellation-and-exit/build.md"
+        ]
+      },
+      {
         "path": "practices/alternatives-to-deceptive-patterns.md",
         "source_id": "COS-S094",
         "role": "linked-guidance",
@@ -5365,6 +5402,17 @@
         "role": "linked-guidance",
         "fragments": [
           "notification-centre"
+        ],
+        "linked_from": [
+          "journeys/support-escalation-and-handoffs/guide.md"
+        ]
+      },
+      {
+        "path": "journeys/showing-what-changed-before-confirmation/guide.md",
+        "source_id": "COS-S018",
+        "role": "linked-guidance",
+        "fragments": [
+          "review-before-delegated-action"
         ],
         "linked_from": [
           "journeys/support-escalation-and-handoffs/guide.md"
@@ -7625,6 +7673,59 @@
         "role": "linked-guidance",
         "fragments": [
           "persistent-inline-feedback"
+        ],
+        "linked_from": [
+          "practices/informed-choice-and-preferences.md"
+        ]
+      },
+      {
+        "path": "patterns/modal-dialogs/guide.md",
+        "source_id": "COS-S068",
+        "role": "linked-guidance",
+        "fragments": [],
+        "linked_from": [
+          "practices/informed-choice-and-preferences.md"
+        ]
+      },
+      {
+        "path": "journeys/authentication/guide.md",
+        "source_id": "COS-S006",
+        "role": "linked-guidance",
+        "fragments": [
+          "contact-verification"
+        ],
+        "linked_from": [
+          "practices/informed-choice-and-preferences.md"
+        ]
+      },
+      {
+        "path": "journeys/support-escalation-and-handoffs/guide.md",
+        "source_id": "COS-S020",
+        "role": "linked-guidance",
+        "fragments": [
+          "task-delegation"
+        ],
+        "linked_from": [
+          "practices/informed-choice-and-preferences.md"
+        ]
+      },
+      {
+        "path": "journeys/refusal-cancellation-and-exit/guide.md",
+        "source_id": "COS-S012",
+        "role": "linked-guidance",
+        "fragments": [
+          "refusal-cancellation-and-exit-05"
+        ],
+        "linked_from": [
+          "practices/informed-choice-and-preferences.md"
+        ]
+      },
+      {
+        "path": "journeys/refusal-cancellation-and-exit/build.md",
+        "source_id": "COS-S011",
+        "role": "linked-guidance",
+        "fragments": [
+          "verification-and-acceptance"
         ],
         "linked_from": [
           "practices/informed-choice-and-preferences.md"
