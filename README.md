@@ -72,7 +72,7 @@ Reusable components and service journeys that help people complete a specific ta
 - [Combobox](patterns/combobox/guide.md) — help people choose a value from a list of suggestions while typing.
 - [Drag and Drop](patterns/drag-and-drop/guide.md) — accessible moves, reordering and alternatives to dragging.
 - [Rating Stars](patterns/rating-stars/guide.md) — show the score and scale, or let people choose a rating.
-- [Video Controls](patterns/video-controls/guide.md) — make playback, seeking, captions and audio description operable.
+- [Media Player Controls (Video Controls)](patterns/video-controls/guide.md) — make audio and video playback, seeking and applicable access services operable.
 
 - [Switches and Toggle Buttons](patterns/switches-and-toggle-buttons/guide.md) — help people distinguish an on or off setting, a pressed tool and a command whose action changes.
 

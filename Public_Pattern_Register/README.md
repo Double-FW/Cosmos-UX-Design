@@ -38,7 +38,7 @@ The family view consolidates discovery and potential guidance ownership without 
 
 Each pattern's `taxonomy` contains one primary `family_id`, a `record_kind`, reviewed `terms` and reciprocal `related_pattern_ids`. The top-level `pattern_families` defines family task scope and contract boundaries. `taxonomy_review` defines the classification, term vocabulary and ambiguity routes. A synonym is supported by named evidence for the same record; a narrower term is a source-specific or contextual variant, not a blanket equivalence. Named examples and unmapped evidence are not automatically promoted to aliases. Keep the existing evidence and variant trails, conditional risks and Phase 1 coverage separate.
 
-For example, media player controls is the family; video and audio player controls retain distinct records and media accessibility controls is a capability. Audio-only guidance remains partially covered. A slider is not interchangeable with a carousel, and a menu of commands is not the same as site navigation.
+For example, media player controls is the family; video and audio player controls retain distinct records and media accessibility controls is a capability. Core audio-only playback and independent transcript access are now covered in the shared Video Controls package; specialist media production remains outside this pattern. A slider is not interchangeable with a carousel, and a menu of commands is not the same as site navigation.
 
 Update taxonomy data in the JSON, then regenerate its human-readable view and the public register links. From the repository root:
 

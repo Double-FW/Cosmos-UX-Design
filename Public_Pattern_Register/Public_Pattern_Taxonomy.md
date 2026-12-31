@@ -630,12 +630,12 @@ Family ID: `fam-sharing-and-output`. Transfer, copy, share or print information 
 
 Family ID: `fam-media-player-controls`. Play, pause, seek and control audio or video, and choose available access services.
 
-**Boundary:** Video and audio share playback controls; captions, audio description, tracks and alternatives apply only when relevant and available. Audio-only coverage is still partial.
+**Boundary:** Video and audio share playback controls; captions, audio description, tracks and alternatives apply only when relevant and available. The shared guide covers the core audio-only and video playback tasks; specialist media production remains a separate concern.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
 | <span id="pat-video-player-controls"></span>[Video player controls](Public_Pattern_Register.md#pat-video-player-controls) · `pat-video-player-controls` | Behaviour variant | Covered | Video controls; Playing video | [Audio player controls](#pat-audio-player-controls); [Media accessibility controls](#pat-media-accessibility-controls); [Media gallery](#pat-media-gallery) |
-| <span id="pat-audio-player-controls"></span>[Audio player controls](Public_Pattern_Register.md#pat-audio-player-controls) · `pat-audio-player-controls` | Behaviour variant | Partially covered | Playing audio | [Media accessibility controls](#pat-media-accessibility-controls); [Video player controls](#pat-video-player-controls) |
+| <span id="pat-audio-player-controls"></span>[Audio player controls](Public_Pattern_Register.md#pat-audio-player-controls) · `pat-audio-player-controls` | Behaviour variant | Covered | Playing audio | [Media accessibility controls](#pat-media-accessibility-controls); [Video player controls](#pat-video-player-controls) |
 | <span id="pat-media-accessibility-controls"></span>[Media accessibility controls](Public_Pattern_Register.md#pat-media-accessibility-controls) · `pat-media-accessibility-controls` | Capability | Covered | — | [Audio player controls](#pat-audio-player-controls); [Sign language content discovery](#pat-sign-language-content-discovery); [Video player controls](#pat-video-player-controls) |
 
 <span id="fam-saving-and-resuming"></span>
