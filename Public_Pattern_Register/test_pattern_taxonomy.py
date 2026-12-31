@@ -1,0 +1,110 @@
+"""Regression tests for family routing and preservation of distinct tasks."""
+import copy
+import json
+from pathlib import Path
+import unittest
+
+import sync_pattern_taxonomy as taxonomy
+
+
+class TaxonomyTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.data = json.loads(taxonomy.REGISTER.read_text(encoding="utf-8"))
+        cls.risk = taxonomy.RISK_MD.read_text(encoding="utf-8")
+        cls.index = taxonomy.validate(cls.data, cls.risk)
+
+    def resolve(self, term):
+        return taxonomy.resolve(term, *self.index)
+
+    def test_media_family_preserves_distinct_records_and_coverage(self):
+        family = self.resolve("Media player controls")
+        self.assertEqual(family["status"], "family")
+        self.assertEqual(family["family"]["id"], "fam-media-player-controls")
+        self.assertEqual(set(family["family"]["member_pattern_ids"]), {
+            "pat-video-player-controls", "pat-audio-player-controls",
+            "pat-media-accessibility-controls",
+        })
+        self.assertEqual(self.resolve("pat-audio-player-controls")["record"]["guidance_coverage"]["status"], "partial")
+        self.assertEqual(self.resolve("pat-media-accessibility-controls")["record"]["record_kind"], "capability")
+
+    def test_exact_existing_id_wins_over_ambiguous_names(self):
+        for pid in self.index[0]:
+            with self.subTest(pid=pid):
+                self.assertEqual(self.resolve(pid)["record"]["id"], pid)
+
+    def test_all_families_resolve(self):
+        for fid, members in self.index[2].items():
+            with self.subTest(fid=fid):
+                self.assertEqual(self.resolve(fid)["family"]["member_pattern_ids"], members)
+
+    def test_source_synonyms_and_narrower_terms(self):
+        snackbar = self.resolve("SNACKBAR")
+        self.assertEqual(snackbar["match_type"], "synonym")
+        self.assertEqual(snackbar["record"]["id"], "pat-toast-or-snackbar")
+        self.assertTrue(snackbar["evidence_ids"])
+        spinner = self.resolve("Spinner")
+        self.assertEqual(spinner["match_type"], "narrower_term")
+        self.assertEqual(spinner["record"]["id"], "pat-loading-feedback")
+        self.assertEqual(self.resolve("CommandPalette")["record"]["id"], "pat-search-command-palette")
+
+    def test_ambiguous_terms_never_select_first_candidate(self):
+        for label, expected in {
+            "slider": {"pat-slider", "pat-carousel"},
+            "menu": {"pat-menu", "pat-site-or-app-navigation", "pat-link-disclosure-menu"},
+            "progress indicator": {"pat-progress-bar-or-gauge", "pat-step-indicator", "pat-loading-feedback"},
+            "tabs": {"pat-tabs", "pat-tab-style-navigation"},
+        }.items():
+            with self.subTest(label=label):
+                match = self.resolve(label)
+                self.assertEqual(match["status"], "ambiguous")
+                self.assertEqual({p["id"] for p in match["candidates"]}, expected)
+
+    def test_unknown_term_not_guessed(self):
+        self.assertEqual(self.resolve("sliderzzz")["status"], "not_found")
+
+    def test_taxonomy_generated_views_are_current(self):
+        patterns, families, members, ambiguities = self.index
+        md = taxonomy.TAXONOMY.read_text(encoding="utf-8")
+        self.assertEqual(md, taxonomy.render_taxonomy(self.data, patterns, families, members, ambiguities))
+        public_md = taxonomy.PUBLIC_MD.read_text(encoding="utf-8")
+        self.assertEqual(public_md, taxonomy.render_register(public_md, patterns, families))
+        for pid in patterns:
+            self.assertEqual(md.count(f'id="{pid}"'), 1)
+            self.assertEqual(public_md.count(f'id="{pid}"'), 1)
+
+    def test_invalid_family_rejected(self):
+        bad = copy.deepcopy(self.data)
+        bad["patterns"][0]["taxonomy"]["family_id"] = "fam-missing"
+        with self.assertRaisesRegex(ValueError, "unknown family"):
+            taxonomy.validate(bad, self.risk)
+
+    def test_unrelated_evidence_rejected(self):
+        bad = copy.deepcopy(self.data)
+        p = next(p for p in bad["patterns"] if p["taxonomy"]["terms"])
+        p["taxonomy"]["terms"][0]["evidence_ids"] = ["e-not-in-register"]
+        with self.assertRaisesRegex(ValueError, "unrelated alias evidence"):
+            taxonomy.validate(bad, self.risk)
+
+    def test_unknown_risk_id_rejected(self):
+        with self.assertRaisesRegex(ValueError, "Unknown pattern ID"):
+            taxonomy.validate(self.data, self.risk + " pat-missing-risk-record")
+
+    def test_duplicate_id_rejected(self):
+        bad = copy.deepcopy(self.data)
+        bad["patterns"].append(bad["patterns"][0])
+        with self.assertRaisesRegex(ValueError, "Duplicate ID"):
+            taxonomy.validate(bad, self.risk)
+
+    def test_nonreciprocal_related_record_rejected(self):
+        bad = copy.deepcopy(self.data)
+        p = next(p for p in bad["patterns"] if p["taxonomy"]["related_pattern_ids"])
+        target = p["taxonomy"]["related_pattern_ids"][0]
+        peer = next(p for p in bad["patterns"] if p["id"] == target)
+        peer["taxonomy"]["related_pattern_ids"].remove(p["id"])
+        with self.assertRaisesRegex(ValueError, "non-reciprocal relation"):
+            taxonomy.validate(bad, self.risk)
+
+
+if __name__ == "__main__":
+    unittest.main()
