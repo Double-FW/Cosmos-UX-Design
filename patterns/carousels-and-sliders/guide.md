@@ -11,6 +11,7 @@ description: "Help people browse slides or scrolling content and distinguish tho
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [Media gallery](#media-gallery)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -69,6 +70,12 @@ Keep automatic advance off by default. If people can start it, put a visible Sta
 
 WCAG 2.2 [2.2.2 Pause, Stop, Hide](https://www.w3.org/TR/WCAG22/#pause-stop-hide) (Level A) applies to non-essential automatic movement presented alongside other content when it lasts more than five seconds. For non-essential automatic updates presented alongside other content, provide a way to pause, stop, hide or control update frequency. That clause has no five-second threshold. Follow [Motion and Animation](../../practices/motion-and-animation.md) for the related motion guidance.
 
+### Media gallery
+
+Use a gallery when people need to browse a collection of images or media, compare items or open a selected item. Prefer an ordinary list or grid of meaningful items, with captions and [functional alternatives](../../practices/functional-alternative-text.md) appropriate to each image's role. Use links for navigation, buttons for opening a viewer, and native selection controls where items are actually being selected. A thumbnail that repeats a visible item name is decorative inside its control; a thumbnail-only control needs a meaningful name identifying the item or its action, not just “image”. Give item position and total when known, distinguish current viewing from actual selection and make the current item apparent without colour alone.
+
+Keep reading and focus order logical through wrap, zoom and reflow; provide a list or equivalent route to all items rather than swipe-only or hover-only access. For a larger view, distinguish a separate page, non-modal expansion and an actual modal; use [Modal Dialogs](../modal-dialogs/guide.md) only when background content is inactive, support labelled dismissal and restore focus to the activating thumbnail or a logical successor. Provide named previous/next actions where sequential browsing is offered; make boundaries clear, avoid automatic playback, and apply [Video Controls](../video-controls/guide.md) for playable media and its access services. Preserve viewing position and selection during return, filtering or loading where still available. On media failure identify the item and offer the applicable alternate content or retry. Test screen-reader navigation, keyboard, touch, zoom, broken images and opening/closing a viewer; do not make essential detail available only through a visual thumbnail.
+
 <span id="reference-implementation"></span>
 
 ## Build this pattern
@@ -110,6 +117,14 @@ Use a representative page with a focusable control before and after the collecti
 | <span id="carousels-and-sliders-06"></span> Block scripts and reload. In a separate run, restore scripts and disable CSS. Test find-in-page and any ‘View all’ route. | All content is reachable through the baseline or equivalent route. Behaviour remains understandable without styling and people have a reliable way to find the items. |
 | <span id="carousels-and-sliders-07"></span> Where several carousels are present, read and use the surrounding page, then operate each carousel. | The collections are distinguishable. Each control affects its own collection. Essential information stays available without traversing each sequence. |
 | <span id="carousels-and-sliders-08"></span> For a value slider, use the keyboard, tap without dragging and check the output with a supported screen reader, including touch where relevant. | Value, units and limits make sense. The displayed value follows the control, and any alternative input changes the same setting. |
+
+### Media gallery checks
+
+Use these local checks for the applicable variants; imported scripts apply only to their own scope.
+
+| Method and action | Expected result |
+| --- | --- |
+| <span id="carousels-and-sliders-13"></span> Test thumbnails, item identity, order, boundaries and alternatives, keyboard, single tap, screen reader, reflow, unavailable media and viewer dismissal/return. | The same collection and meaningful item information are accessible through non-gesture navigation, with predictable return and failure recovery. |
 
 ### Supplied QA scripts
 

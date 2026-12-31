@@ -13,6 +13,7 @@ Also known as **Progress and Loading Indicators**: the shared pattern for measur
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [Meter](#meter)
   - [Step indicators](#step-indicators)
   - [Loading feedback and spinners](#loading-feedback-and-spinners)
   - [Skeleton placeholders](#skeleton-placeholders)
@@ -88,6 +89,12 @@ Use a step indicator to orient someone within an ordered process; it represents 
 
 A passive indicator has no additional Tab stops and is not a progressbar, tablist or set of buttons. If revisiting steps is permitted, use named links for real destinations or appropriate controls for in-place actions, preserve valid answers and clearly distinguish which stages are actionable. Do not link to unreachable steps. Provide primary Continue and Back actions independently of the indicator. After route or branch changes update labels and current state together, make the new view identifiable and avoid redundant announcements. At narrow width or large text size, a concise current-stage description may complement or replace the visual track while retaining essential orientation and navigation. Follow [Multi-step journeys](../../journeys/saving-and-resuming-a-task/guide.md#multi-step-journeys) for the task contract and [Task lists](../../journeys/saving-and-resuming-a-task/guide.md#task-lists) for distinct, independently completed tasks.
 
+### Meter
+
+A meter shows a scalar measurement within a meaningful bounded scale, such as storage used out of capacity. It is not progress towards task completion, a rating input or an adjustable control. Prefer a labelled native HTML meter with a valid minimum, maximum and current value; for a custom passive meter expose an equivalent meter role, name, valid range and current value, with readable value text including units when needed. Use visible text stating the value, units and scale (for example “60 of 100 GB used”); do not infer a percentage or progress state from a visual gauge alone. If thresholds or optimum regions matter, explain their domain meaning in text and use non-colour cues. Do not rely on the implementation to expose threshold semantics consistently; inspect the actual rendered result.
+
+Do not add a tab stop to passive measurement. Distinguish an unavailable or stale reading from zero, and do not clamp an out-of-range datum into a misleading value. Explain invalid or unavailable readings and offer the appropriate recovery or source details. If updates matter to a task, provide scoped, meaningful feedback using [Notifications and Status Messages](../notifications-and-status-messages/guide.md); do not announce every sampling tick. Test scale bounds, measurement units, threshold meaning, unavailable and stale data, reflow and forced colours, alongside real screen-reader reading. If people need to set the value, use the relevant input contract rather than a meter.
+
 ## Build this pattern
 
 [Build Progress Indicators](build.md) using the prompt, acceptance scenarios and verification plan. Confirm the host variant and its supported inputs before implementation.
@@ -111,7 +118,17 @@ The following IDs identify Cosmos verification procedures. Record the tested var
 | PROGRESS-09 | Load skeleton-backed content, then separately trigger empty results, a failure, cancellation where available and retry. | Pending visuals and busy state clear on each settled outcome, actual empty/failure/cancel states remain distinct, useful next actions and recoverable inputs remain available, and retry reports its actual result. |
 | <span id="progress-10"></span> PROGRESS-10 | Test fixed and conditional sequences, passive and navigable variants, keyboard, screen reader, non-colour cues and reflow. | The current step is exposed and accurate; the indicator never masquerades as measured progress or replaces usable navigation. |
 
+### Meter checks
+
+The supplied progress suite does not apply to passive bounded measurements.
+
+| Method and action | Expected result |
+| --- | --- |
+| <span id="progress-11"></span> Inspect native or custom meter semantics, valid bounds, unit text, threshold and missing data, screen reader, forced colours, reflow and update feedback. | The measurement and its interpretation are available without misleading progress, colour-only thresholds or invented values. |
+
 ## Sources
+
+- [W3C APG: Meter](https://www.w3.org/WAI/ARIA/apg/patterns/meter/) (informative)
 
 - [USWDS: Step indicator](https://designsystem.digital.gov/components/step-indicator/)
 

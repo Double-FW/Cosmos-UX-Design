@@ -17,6 +17,8 @@ Build Metadata Strips to show supporting details such as source, publication tim
 
 Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/contracts/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Metadata Strips matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
 
+Use the applicable local checks for content currency notice. Distinguish passive presentation from interactive controls and apply imported suites only to their actual variants.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -50,6 +52,13 @@ Feature: Metadata Strips
     Then entries can wrap without clipping or overlap
     And details, links and focus remain clear
 
+
+  @METADATA-STRIPS-05
+  Scenario: Identify currency and find the current version
+    Given a guidance page has publication and review dates, a superseded variant and one fixture with an unknown review date
+    When the person reads the notices, distinguishes dates and follows the named current-version link
+    Then the material status, date meanings and current-version destination are clear without visual styling
+    And unknown review dates are not fabricated and the superseded version remains identifiable
 ```
 
 ## Retrieval pack
@@ -59,6 +68,8 @@ Feature: Metadata Strips
 - [Behaviour](guide.md#behaviour) — which transitions apply to this host?
 - [Original example (historical)](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Metadata%20Strips.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](guide.md#sources) — check the scope of each technical claim.
+
+- [Content currency notice](guide.md#content-currency-notice)
 
 ## Verification and acceptance
 
@@ -70,5 +81,7 @@ Inspect metadata reading order and equivalents, wrap labels and activate any lin
 - `METADATA-STRIPS-02` · [Guide procedure and expected result](guide.md#metadata-strips-02)
 - `METADATA-STRIPS-03` · [Guide procedure and expected result](guide.md#metadata-strips-03)
 - `METADATA-STRIPS-04` · Increase text size, test a narrow viewport separately and repeat with forced colours, including the long value.  [Guide procedure and expected result](guide.md#metadata-strips-04)
+
+- `METADATA-STRIPS-05` · Check published/reviewed/effective labels, unknown and overdue dates, obsolete notice, current-version destination, reading order, screen reader and reflow. [Guide procedure and expected result](guide.md#metadata-strips-05)
 
 Use the [manual and ACT procedures](guide.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

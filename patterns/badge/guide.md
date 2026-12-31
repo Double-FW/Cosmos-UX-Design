@@ -11,6 +11,9 @@ description: "Present a short status, category or count alongside the content it
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [Avatar](#avatar)
+  - [Tag or chip](#tag-or-chip)
+  - [Counter](#counter)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -46,6 +49,22 @@ A badge is non-interactive. Its value can change. Keep it out of the tab order. 
 Keep the current value readable on first load without a live announcement. When a change in the current view communicates an action outcome, waiting state, progress or error, make that status message available to assistive technology without moving focus, as required by WCAG 2.2 [4.1.3 Status Messages](https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html) (Level AA). For example, after someone adds an item, announce the confirmed count with a phrase such as ‘4 items in your basket’. A routine label change, such as a product gaining a ‘New’ badge, can be discovered in the reading order. See [Dynamic Content](../../practices/dynamic-content.md#status-messages).
 
 Update the displayed count when the value is confirmed. If one action produces several intermediate values, announce the final result of that action. Avoid rolling-number animation. If a badge disappears and the change matters, make the new state clear in the page content and announce it when it is a status message. Keep important information available for people who need more time to read it.
+
+### Avatar
+
+Follow [Avatar](../../practices/functional-alternative-text.md#avatar) for the owning contract. Apply this local check to the actual variant; do not impose badge semantics on a different task.
+
+### Tag or chip
+
+Distinguish a static category label from a link to a category, a selectable filter and a removable item. A static tag is text, not a focusable button; groups can use a list. For navigation use a link; for independent filter choices prefer native checkboxes or a named toggle button with its actual pressed state, and for one-of-many choices use a labelled radio group. Show selected, unavailable and applied states in visible text or affordances independent of colour. Follow [Filter and Sort](../filter-and-sort/guide.md) for applying and clearing filters, distinguishing provisional choices from applied results.
+
+For removable tags such as selected recipients or topics, give the remove button a name including the visible item label, for example “Remove History”; keep removal distinct from selecting or opening the tag, with no nested interactive controls. Support keyboard and single tap as well as pointer input; do not require dragging or a Backspace shortcut. When removal succeeds, keep focus on the next logical surviving action, or on the input or group control if none remains. Announce the meaningful result once where needed, retain remaining values and offer reversal when feasible; on failure keep the tag and explain recovery. Wrap the group without clipping labels or focus and allow people to review all applied values. A chip's shape does not determine its role.
+
+### Counter
+
+A counter reports an actual quantity, not an interactive numeric stepper, a text allowance or a progress indicator. Give the count a persistent context, unit and correct singular/plural wording, for example “0 selected files”, “1 unread message”. Distinguish exact, capped, approximate, unknown and stale counts explicitly; a zero is not an unknown or loading state. If a compact display uses “99+”, make the actual count available where known and useful, or identify it as at least 99 rather than fabricating precision. Keep the count close to the named item or control and readable at high zoom; passive counts add no tab stop.
+
+When a user's action changes a count, update the affected data and visible/exposed count together. Announce meaningful changes with context through the [status-message guidance](../notifications-and-status-messages/guide.md), not every background tick or duplicate confirmation; initial counts remain discoverable without a live announcement. For rapid or asynchronous changes distinguish pending from confirmed totals and ignore stale responses. On failure retain the last confirmed count with an explanation and recovery where appropriate. If a count affects a limit or selection, make that constraint and any next action available, rather than only the number; use [Forms](../../practices/forms.md#character-and-word-counts) for text allowances.
 
 <span id="reference-implementation"></span>
 
@@ -100,6 +119,16 @@ Use the project’s supported browsers and assistive technologies. Test each bad
 | <span id="badge-06"></span> Load the count variant with a screen reader. Trigger updates across zero, one and multiple items, where supported. Repeat with rapid updates and with an existing confirmation for the same action. | The initial count is readable without an unsolicited announcement. Wording agrees with the count. Each meaningful action outcome is conveyed with context and without duplicate or intermediate announcements. Focus stays with the user. |
 | <span id="badge-07"></span> Trigger a routine category change and, where supported, remove a badge that indicated a change in state. | The changed category is available in the reading order. If a removal matters, the new state is clear in the page content and is announced when it is a status message. |
 | <span id="badge-08"></span> Block scripts and reload a page with badges. | The initial labels and values remain readable. Any enhanced update has the fallback provided by the host feature. |
+
+### Identity, tags and counts checks
+
+Use these local checks for the applicable variants; imported scripts apply only to their own scope.
+
+| Method and action | Expected result |
+| --- | --- |
+| <span id="badge-15"></span> Inspect image alternatives, adjacent names, failed images, initials, unknown identities, group overflow, permitted member disclosure, focus, screen reader and zoom. | Known identities, group context and applicable actions are understandable without images or unnecessary repetition. |
+| <span id="badge-16"></span> Test static, link, filter and removable variants separately, accessible names and state, keyboard, single tap, reflow, removal of last item and failed removal. | Labels do not add false actions and selected or removed items match the actual state with usable focus and recovery. |
+| <span id="badge-17"></span> Review zero, singular/plural, capped and unknown cases; trigger successful, rapid and failed updates; compare data, visible wording, screen reader and focus. | The person can interpret the actual quantity and its freshness without relying on a badge shape or repeated announcements. |
 
 ### Related W3C ACT rules
 

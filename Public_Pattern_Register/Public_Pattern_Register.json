@@ -3673,20 +3673,27 @@
         "pat-numeric-stepper--quantity-spin-button-example"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "practices/html-form-elements.md",
-            "title": "HTML form elements",
-            "role": "partial_guidance"
+            "title": "HTML Form Elements",
+            "role": "guidance",
+            "fragment": "numeric-stepper"
+          },
+          {
+            "path": "journeys/form-error-recovery/guide.md",
+            "title": "Form Error Recovery",
+            "role": "guidance",
+            "fragment": "form-recovery-24"
           },
           {
             "path": "journeys/baskets-and-checkout/guide.md",
             "title": "Baskets and Checkout",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Native number and quantity edits; custom increment/decrement control needs a contract."
+        "note": "Quantity, limits and unit remain understandable and operable; only the intended valid value is applied. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-values-and-measurement",
@@ -3874,20 +3881,27 @@
         "pat-colour-selection--color-wheel"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "practices/colour-contrast-and-meaning.md",
             "title": "Colour, contrast and meaning",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "colour-selection"
+          },
+          {
+            "path": "journeys/form-error-recovery/guide.md",
+            "title": "Form Error Recovery",
+            "role": "guidance",
+            "fragment": "form-recovery-25"
           },
           {
             "path": "practices/html-form-elements.md",
             "title": "HTML form elements",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Accessible colour presentation and basic inputs; colour picker operation not covered comprehensively."
+        "note": "A person can choose and confirm the intended colour using names or exact values without drag or colour-only cues. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-values-and-measurement",
@@ -6658,20 +6672,27 @@
         "pat-media-gallery--portrait-with-media-controls"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/carousels-and-sliders/guide.md",
             "title": "Carousels and Sliders",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "media-gallery"
+          },
+          {
+            "path": "patterns/carousels-and-sliders/guide.md",
+            "title": "Carousels and Sliders",
+            "role": "guidance",
+            "fragment": "carousels-and-sliders-13"
           },
           {
             "path": "practices/functional-alternative-text.md",
             "title": "Functional Alternative Text",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Browsing/media alternatives; gallery-specific thumbnails, full-screen views and selection need contract."
+        "note": "The same collection and meaningful item information are accessible through non-gesture navigation, with predictable return and failure recovery. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-browsing-previews",
@@ -8553,12 +8574,19 @@
         "pat-avatar--user-avatar"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "practices/functional-alternative-text.md",
             "title": "Functional Alternative Text",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "avatar"
+          },
+          {
+            "path": "patterns/badge/guide.md",
+            "title": "Badge",
+            "role": "guidance",
+            "fragment": "badge-15"
           },
           {
             "path": "practices/icons.md",
@@ -8566,7 +8594,7 @@
             "role": "dependency"
           }
         ],
-        "note": "Avatar identity, fallback and group behaviour not specifically addressed."
+        "note": "Known identities, group context and applicable actions are understandable without images or unnecessary repetition. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-content-presentation",
@@ -8912,20 +8940,27 @@
         "pat-tag-or-chip--tag"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/badge/guide.md",
             "title": "Badge",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "tag-or-chip"
+          },
+          {
+            "path": "patterns/badge/guide.md",
+            "title": "Badge",
+            "role": "guidance",
+            "fragment": "badge-16"
           },
           {
             "path": "patterns/filter-and-sort/guide.md",
             "title": "Filter and Sort",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Tags can label/filter/remove; removal and selection interaction not fully addressed."
+        "note": "Labels do not add false actions and selected or removed items match the actual state with usable focus and recovery. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-metadata-and-status-labels",
@@ -11617,15 +11652,22 @@
         "pat-counter--base"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/badge/guide.md",
             "title": "Badge",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "counter"
+          },
+          {
+            "path": "patterns/badge/guide.md",
+            "title": "Badge",
+            "role": "guidance",
+            "fragment": "badge-17"
           }
         ],
-        "note": "Count badges covered; standalone counters and input count changes need scope."
+        "note": "The person can interpret the actual quantity and its freshness without relying on a badge shape or repeated announcements. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-metadata-and-status-labels",
@@ -11853,15 +11895,22 @@
         "pat-meter--meter-example"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/progress-indicators/guide.md",
             "title": "Progress Indicators",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "meter"
+          },
+          {
+            "path": "patterns/progress-indicators/guide.md",
+            "title": "Progress Indicators",
+            "role": "guidance",
+            "fragment": "progress-11"
           }
         ],
-        "note": "Meter is a bounded measurement, not progress through a task."
+        "note": "The measurement and its interpretation are available without misleading progress, colour-only thresholds or invented values. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-values-and-measurement",
@@ -12416,15 +12465,22 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/metadata-strips/guide.md",
             "title": "Metadata Strips",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "content-currency-notice"
+          },
+          {
+            "path": "patterns/metadata-strips/guide.md",
+            "title": "Metadata Strips",
+            "role": "guidance",
+            "fragment": "metadata-strips-05"
           }
         ],
-        "note": "Dates/source metadata; currency, revision status and supersession need explicit treatment."
+        "note": "The person can distinguish publication, review and replacement status and find the current version where available. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-metadata-and-status-labels",
@@ -63189,7 +63245,7 @@
       "id": "fam-values-and-measurement",
       "name": "Values, ratings and measurement",
       "scope": "Choose or inspect a value, quantity, rating, colour or measurement.",
-      "boundary": "A value slider is not a carousel; a meter reports a measurement, not task completion. Rating may be display-only or interactive."
+      "boundary": "A value slider is not a carousel; a meter reports a measurement, not task completion. Rating may be display-only or interactive. A numeric stepper changes a value, a colour selector chooses a named or exact colour, and a passive meter reports a bounded measurement; none is a process stage."
     },
     {
       "id": "fam-direct-manipulation",
@@ -63261,7 +63317,7 @@
       "id": "fam-browsing-previews",
       "name": "Cards, galleries and carousels",
       "scope": "Browse or preview related content, media or actions.",
-      "boundary": "Carousel browsing differs from value selection; selectable cards use choice semantics; galleries are not necessarily media players."
+      "boundary": "Carousel browsing differs from value selection; selectable cards use choice semantics; galleries are not necessarily media players. A gallery exposes a collection and optional viewer; carousel controls are applicable only where paging is offered."
     },
     {
       "id": "fam-supplementary-information",
@@ -63297,7 +63353,7 @@
       "id": "fam-metadata-and-status-labels",
       "name": "Metadata, badges and counters",
       "scope": "Recognise contextual status, identifiers, quantities or associated metadata.",
-      "boundary": "Passive badges and counts are not selectable or removable chips; currency notices describe content freshness."
+      "boundary": "Passive badges and counts are not selectable or removable chips; currency notices describe content freshness. Static tags, filters and removable selections have distinct interaction contracts; a counter reports a quantity, and currency notices identify publication, review and supersession."
     },
     {
       "id": "fam-layout-and-scrolling",

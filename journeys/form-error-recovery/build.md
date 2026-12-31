@@ -33,6 +33,8 @@ For selection and attachment variants, verify the selected values and actual fil
 
 Use the editing contracts in [Forms](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/practices/forms.md) for inline editing, rich text and expression builders. Verify the actual editing state, correction, cancellation and commitment or insertion outcome.
 
+Use the applicable local checks for numeric stepper; colour selection. Distinguish passive presentation from interactive controls and apply imported suites only to their actual variants.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -196,6 +198,20 @@ Feature: Form Error Recovery
     When the person adds and changes conditions, corrects an invalid expression, previews the result and then explicitly applies it
     Then the actual expression and readable structure agree and errors identify the affected part
     And preview never applies the rule and only a valid authorised intended expression is committed
+
+  @FORM-RECOVERY-24
+  Scenario: Adjust and correct a numeric quantity
+    Given a labelled quantity has a stated step and allowed range, a valid starting value, and optional increment/decrement controls
+    When the person increases, decreases, reaches a bound, enters an invalid value, corrects it and confirms
+    Then visible and exposed quantity, unit and constraints agree with the intended submitted value
+    And invalid entry is explained and correctable, focus remains logical, and no unintended submission or wrap occurs
+
+  @FORM-RECOVERY-25
+  Scenario: Choose and correct a colour without dragging
+    Given a choice offers named swatches or a free colour input with a labelled equivalent exact-value route
+    When the person chooses a valid colour, changes it through the alternate route, attempts an invalid value and cancels or applies as applicable
+    Then the displayed sample, text value, exposed choice state and submitted value agree and the choice is distinguishable without relying on colour
+    And invalid input remains correctable, cancellation preserves the previous confirmed value and no drag is required
 ```
 
 ## Retrieval pack
@@ -221,6 +237,9 @@ Feature: Form Error Recovery
 - [Inline editing](../../practices/forms.md#inline-editing)
 - [Rich text editors](../../practices/forms.md#rich-text-editors)
 - [Expression builders](../../practices/forms.md#expression-builders)
+
+- [Numeric stepper](../../practices/html-form-elements.md#numeric-stepper)
+- [Colour selection](../../practices/colour-contrast-and-meaning.md#colour-selection)
 
 ## Verification and acceptance
 
@@ -251,5 +270,7 @@ Use the local scenarios for summary focus and recovery. Apply the [supplied Form
 | FORM-RECOVERY-21 | Test read/edit states, field naming, keyboard, touch, multiline behaviour, failed save, concurrent change and cancellation. [Guide procedure and expected result](guide.md#form-recovery-21) |
 | FORM-RECOVERY-22 | Test keyboard and screen reader editing, selection, pasted content, format state, link dialog, undo, failure and resulting semantic document; compare supported alternate route. [Guide procedure and expected result](guide.md#form-recovery-22) |
 | FORM-RECOVERY-23 | Test nested groups, precedence, invalid syntax or types, stale references, accessible move controls, equivalent route, preview and explicit application with synthetic data. [Guide procedure and expected result](guide.md#form-recovery-23) |
+| FORM-RECOVERY-24 | Exercise bounds, step mismatch, empty and fractional entries where applicable, typing and paste, keyboard, single tap, screen reader, narrow layout and server validation. [Guide procedure and expected result](guide.md#form-recovery-24) |
+| FORM-RECOVERY-25 | Test finite palette and free-colour variants where offered, keyboard, single tap, screen reader, exact-value validity, forced colours, zoom, preview and cancellation. [Guide procedure and expected result](guide.md#form-recovery-25) |
 
 For each applicable scenario record the host build, fixture, expected and observed outcome, and evidence. Record exclusions and incomplete checks with a reason.

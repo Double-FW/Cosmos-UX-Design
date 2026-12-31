@@ -16,6 +16,7 @@ Use colour to help people find links, recognise states and compare information. 
 - [Implementation](#implementation)
   - [Choosing a theme](#choosing-a-theme)
   - [Focus and icons in forced colours](#focus-and-icons-in-forced-colours)
+  - [Colour selection](#colour-selection)
 - [Checks](#checks)
 - [Sources](#sources)
 
@@ -161,6 +162,14 @@ For functional graphics, see [SVGs that adapt to colour changes](icons.md#svgs-t
 ### When the colour is the content
 
 For a colour picker, preserve the sample inside the swatch if the colour itself is what people are choosing. If needed, apply [`forced-color-adjust: none`](https://developer.mozilla.org/en-US/docs/Web/CSS/forced-color-adjust) to the swatch alone. Leave the surrounding label, input and focus indication responsive to the user’s colours. Provide a visible shade name and an independently identifiable selected state.
+
+### Colour selection
+
+Choose the simplest control for the task: named radios or a select for a finite palette; a labelled native colour input for free colour selection if the supported browser and assistive technologies meet the task. Provide an equivalent labelled text or numeric route for exact values using a stated colour format and range (for example sRGB hexadecimal or RGB channels). Give named swatches visible shade names or meaningful unique values, accessible names and selected state; colour alone must not distinguish choices. A colour preview is not itself a control. For a custom colour area or hue slider provide keyboard and single-pointer alternatives for every meaningful dimension; a two-dimensional drag area alone is insufficient. Keep channels, exact value, swatch and preview synchronised with a single source of truth, and expose any unsupported alpha or gamut constraints rather than silently changing meaning.
+
+Preserve the actual sample where colour is the content, while keeping labels, focus and selection indicators responsive to forced colours and user preferences. Display values in text and explain the contrast implications where the choice affects readable content; do not imply that choosing a colour alone establishes conformance. Distinguish preview from committed selection, explain invalid or unsupported values, preserve the previous confirmed colour on cancellation or failure, and allow correction without forced focus or automatic consequential application. Test the full task without relying on sight or colour discrimination; non-visual users need meaningful labels and exact value entry, not a claim that colour appearance can be conveyed identically.
+
+Use [FORM-RECOVERY-25](../journeys/form-error-recovery/guide.md#form-recovery-25) for the local outcome check.
 
 ## Checks
 

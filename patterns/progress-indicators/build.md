@@ -29,6 +29,8 @@ For a spinner or skeleton, use visible task-specific loading feedback with a sin
 
 For a step indicator, use the ordered stage and current-step contract rather than passive measured-progress semantics. Verify conditional routes and the distinction between step navigation and display.
 
+Use the applicable local checks for meter. Distinguish passive presentation from interactive controls and apply imported suites only to their actual variants.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -101,6 +103,13 @@ Feature: Progress Indicators
     When the person reads the indicator, advances and returns through permitted controls, then changes a branch
     Then current state and labels match the actual route, without fabricated total or percentage
     And passive markers add no Tab stops, permitted links work and orientation remains available at reflow
+
+  @PROGRESS-11
+  Scenario: Read a bounded measurement independently of task progress
+    Given a labelled meter has known minimum and maximum, current quantity and a meaningful threshold, and a missing reading can be simulated
+    When the person reads the measurement, crosses a threshold and encounters unavailable data
+    Then the value, scale, units and threshold meaning remain accessible without colour or assuming task completion
+    And the passive meter adds no tab stop and missing or stale data is explicitly distinguished from zero
 ```
 
 ## Retrieval pack
@@ -115,6 +124,8 @@ Feature: Progress Indicators
 - [Dynamic Content status messages](../../practices/dynamic-content.md#status-messages)
 
 - [Step indicators](guide.md#step-indicators)
+
+- [Meter](guide.md#meter)
 
 ## Verification and acceptance
 
@@ -132,5 +143,6 @@ Use the [supplied Progress Indicator suite](../../qa/supplied/progress-indicator
 | PROGRESS-08 | Controlled overlapping request fixture; record result order, content identity, focus before/during/after and current task state. |
 | PROGRESS-09 | Controlled empty, failed, cancelled (if supported) and retry fixtures; record distinct feedback, pending/busy state, retained input and recovery action. |
 | PROGRESS-10 | Test fixed and conditional sequences, passive and navigable variants, keyboard, screen reader, non-colour cues and reflow. [Guide procedure and expected result](guide.md#progress-10) |
+| PROGRESS-11 | Inspect native or custom meter semantics, valid bounds, unit text, threshold and missing data, screen reader, forced colours, reflow and update feedback. [Guide procedure and expected result](guide.md#progress-11) |
 
 For each applicable scenario record the host build, fixture, expected and observed outcome, and evidence. Record exclusions and incomplete checks with a reason.

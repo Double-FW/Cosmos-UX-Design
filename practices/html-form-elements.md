@@ -23,6 +23,7 @@ There are a few rules to using each of these elements that will help ensure they
 - [Instructions and error messages](#instructions-and-error-messages)
 - [Input purpose and autofill](#input-purpose-and-autofill)
 - [HTML5 input types](#html5-input-types)
+  - [Numeric stepper](#numeric-stepper)
   - [Specialised input formats and units](#specialised-input-formats-and-units)
   - [Name entry](#name-entry)
   - [Address entry](#address-entry)
@@ -188,6 +189,14 @@ Choose a native input type for the data, such as `email` for an email address an
 
 Use `type="number"` when changing the value by increments makes sense. For a digit-based identifier such as a reference number with leading zeroes, use text and consider `inputmode="numeric"` to request a suitable on-screen keyboard. Validate the expected value separately. For dates, check that people can enter and correct the date with a keyboard. Offer a labelled text-entry alternative if the picker cannot support that in the target environment. 
 
+### Numeric stepper
+
+Use a numeric stepper for changing a quantity or measurement by known increments, not for an identifier, a process stage or a slider that selects a position. Prefer a labelled native number input when the supported platform permits ordinary entry, correction and step changes. Present the unit, step size and actual permitted range, including decimals or negative values where applicable. Do not silently round, clamp or substitute an invalid entry; explain the constraint and retain the person's correctable entry. If adding explicit Increase and Decrease buttons, give each a name that includes the affected quantity, use ordinary buttons that do not submit the form, and keep the value, available actions, native constraints and submitted data synchronised.
+
+Where a custom spinbutton is justified, follow the [W3C APG spinbutton pattern](https://www.w3.org/WAI/ARIA/apg/patterns/spinbutton/): expose its name, role, current value and applicable bounds, with readable value text where numeric units alone are ambiguous. Support Up/Down adjustment, standard editing and direct entry where the task permits; do not intercept text editing commands. Offer independently operable single-click/tap controls, not hold-only or drag-only operation. At a bound, make the unavailable direction apparent without losing focus; do not wrap unexpectedly. Test invalid empty, fractional and out-of-range input, repeated changes and keyboard, pointer, touch and assistive technology. Keep changes provisional until an explicit commitment where they affect price, order or another consequence; for immediate basket updates follow [Baskets and Checkout](../journeys/baskets-and-checkout/guide.md#update-the-basket) and retain a recoverable confirmed quantity on failure.
+
+Use [FORM-RECOVERY-24](../journeys/form-error-recovery/guide.md#form-recovery-24) for the local outcome check.
+
 ### Specialised input formats and units
 
 Use a native text input or appropriate native type before implementing a mask. An identifier is not a quantity: preserve leading zeroes, allow ordinary editing and paste, and do not expose increment controls for codes. Select a keyboard hint that permits all required characters, such as numeric for digits or decimal for a decimal quantity. The hint does not validate the value. For currencies, measurements and other units, put the unit in the label or persistent associated hint as well as any visual prefix or suffix. Accept customary separators, spacing and symbols where their interpretation is unambiguous. Explain locale-specific decimal or grouping conventions rather than silently changing an ambiguous amount.
@@ -311,6 +320,8 @@ You must only submit a form when the user explicitly initiates it. For example, 
 Read the [applicability and review notes](../qa/Review.md) before using these scripts for release decisions.
 
 ## Sources
+
+- [W3C APG: Spinbutton](https://www.w3.org/WAI/ARIA/apg/patterns/spinbutton/) (informative)
 
 - [W3C APG: Listbox](https://www.w3.org/WAI/ARIA/apg/patterns/listbox/)
 - [W3C APG: Radio Group](https://www.w3.org/WAI/ARIA/apg/patterns/radio/)

@@ -11,6 +11,7 @@ description: "Present supporting content details such as publication time, sourc
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [Content currency notice](#content-currency-notice)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -42,6 +43,12 @@ Use spacing or a decorative border to separate entries. Avoid adding separator c
 ## Behaviour
 
 Most details are static. Where a value links somewhere, give the link wording that identifies its destination. Keep it distinguishable without colour, for example with an underline. If a link opens a new tab, give people advance notice. See [Anchors and Links](../../practices/anchors-and-links.md#new-tabs) for new-tab behaviour and [Colour, Contrast and Meaning](../../practices/colour-contrast-and-meaning.md) for visual cues.
+
+### Content currency notice
+
+A currency notice helps people decide whether information is sufficiently current for their task. Distinguish published, last changed, last reviewed, effective from, next review due and superseded dates; include those that are meaningful and confirmed. Use clear visible labels and unambiguous dates, with a machine-readable time value where useful. A cosmetic edit does not establish that the content has been reviewed, and an overdue review does not alone prove it is inaccurate. Where the date is unknown, say so rather than presenting a fabricated or automatically refreshed date.
+
+Place the information near the material it describes, with a prominent text notice when material is obsolete, archived or replaced, especially where relying on it may affect a decision. Provide a named route to the current version when known, retain appropriate access to historical material, explain status and applicable effective dates, and never silently replace an older version while someone is reviewing it. Where information is refreshed during use, retain orientation and announce a material change only when relevant; ordinary static metadata needs no live region. Test dates, reading order, reflow, missing review date, supersession and the destination of the current-version link. Do not equate a valid date or link with the truth or suitability of the content.
 
 <span id="reference-implementation"></span>
 
@@ -78,6 +85,14 @@ Test the supported variants. Record the method, browser and assistive technology
 | <span id="metadata-strips-02"></span> Navigate by lists or read the term–value pairs in order. Repeat with any list markers suppressed. | The list relationship or term–value order is clear. Each value can be matched to its label and the item it describes. |
 | <span id="metadata-strips-03"></span> Tab to any linked values. Inspect focus and link styling. Activate any link that opens a new tab. | Links are distinguishable without colour and their names identify their destinations. Any new-tab behaviour is indicated in advance. |
 | <span id="metadata-strips-04"></span> Increase text size, then narrow the viewport in a separate run. Check a long value and repeat with forced colours. | Entries can wrap without clipping or overlap, and the details, links and focus remain clear. |
+
+### Content currency notice checks
+
+Use these local checks for the applicable variants; imported scripts apply only to their own scope.
+
+| Method and action | Expected result |
+| --- | --- |
+| <span id="metadata-strips-05"></span> Check published/reviewed/effective labels, unknown and overdue dates, obsolete notice, current-version destination, reading order, screen reader and reflow. | The person can distinguish publication, review and replacement status and find the current version where available. |
 
 ### Related W3C ACT rules
 

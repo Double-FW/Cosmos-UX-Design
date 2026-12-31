@@ -17,6 +17,8 @@ Build Carousels and Sliders to paged slides, scrolling lists and value inputs. U
 
 Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/contracts/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Carousels and Sliders matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
 
+Use the applicable local checks for media gallery. Distinguish passive presentation from interactive controls and apply imported suites only to their actual variants.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -111,6 +113,13 @@ Feature: Carousels and Sliders
     Given an alternate numeric volume control is available
     When the person changes its value
     Then it changes the same volume setting
+
+  @CAROUSELS-AND-SLIDERS-13
+  Scenario: Browse a gallery and return from the viewer
+    Given a gallery contains distinct images with alternatives, identified thumbnails, and an optional larger viewer
+    When the person browses items without swiping, opens a later item, reads its information and returns, then encounters a failed image
+    Then the current item and its meaningful information are clear and viewing is distinct from selecting
+    And focus and browsing position return logically and the unavailable image has a meaningful fallback
 ```
 
 ## Retrieval pack
@@ -127,6 +136,8 @@ Feature: Carousels and Sliders
 - [Horizontal scrolling list](guide.md#horizontal-scrolling-list)
 - [Automatic advance](guide.md#automatic-advance)
 - [Value sliders](guide.md#value-sliders)
+
+- [Media gallery](guide.md#media-gallery)
 
 ## Verification and acceptance
 
@@ -150,5 +161,7 @@ Test slide boundaries, hidden controls, announcements and rotation separately fr
 - `CAROUSELS-AND-SLIDERS-11` · Use the verification sequence for `CAROUSELS-AND-SLIDERS-08` above.
 
 - `CAROUSELS-AND-SLIDERS-12` · Use the verification sequence for `CAROUSELS-AND-SLIDERS-08` above.
+
+- `CAROUSELS-AND-SLIDERS-13` · Test thumbnails, item identity, order, boundaries and alternatives, keyboard, single tap, screen reader, reflow, unavailable media and viewer dismissal/return. [Guide procedure and expected result](guide.md#carousels-and-sliders-13)
 
 Use the [manual and ACT procedures](guide.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.
