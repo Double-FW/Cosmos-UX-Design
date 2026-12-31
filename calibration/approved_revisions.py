@@ -21,8 +21,31 @@ STATUS_REVISION = "63bc1f014f57f6b6f8c3242be68f7c93a7d4b186"
 # PR #155 was squash-merged; all six approved form/date blobs were verified identical on main.
 FORM_REVISION = "b668884715aca1f82d4d2b1c9947f058c65b5abe"
 DATE_REVISION = "b668884715aca1f82d4d2b1c9947f058c65b5abe"
-COMMAND_REVISION = "cf4b94571dfbd10feb9801d5b7cfd61765c6d836"
+# PR #156 was squash-merged; all five approved blobs were verified identical on main.
+COMMAND_REVISION = "67301e672a8789417aa5c73e297f3237af42599f"
+NAV_REVISION = "5a379c5ebfdae46e512d814908cd2d2b6a9034d8"
 APPROVED_REVISIONS = {
+    "Global Navigation.md": {
+        "path": "patterns/global-navigation/guide.md",
+        "revision": NAV_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 8: language, app launcher, sign-language discovery, index and hub guidance.",
+    },
+    "build-patterns/Global Navigation.md": {
+        "path": "patterns/global-navigation/build.md",
+        "revision": NAV_REVISION,
+        "added_scenarios": [
+            "GLOBAL-NAVIGATION-13", "GLOBAL-NAVIGATION-14", "GLOBAL-NAVIGATION-15", "GLOBAL-NAVIGATION-16",
+            "GLOBAL-NAVIGATION-17", "GLOBAL-NAVIGATION-18", "GLOBAL-NAVIGATION-19", "GLOBAL-NAVIGATION-20",
+        ],
+        "reason": "Phase 3 batch 8: eight navigation and page composition verification scenarios.",
+    },
+    "Page_Structure.md": {
+        "path": "practices/page-structure.md",
+        "revision": NAV_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 8: app shells, public organisation identity and documentation pages.",
+    },
     "Call to Action.md": {
         "path": "patterns/call-to-action/guide.md",
         "revision": COMMAND_REVISION,

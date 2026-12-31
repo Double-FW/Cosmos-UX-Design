@@ -39,7 +39,29 @@ class CalibrationTests(unittest.TestCase):
         report = json.loads(output)
         self.assertEqual(report["historical_stubs_checked"], report["mapped_sources"])
         self.assertEqual(report["build_scenarios"], 390)
-        self.assertEqual(report["current_build_scenarios"], 438)
+        self.assertEqual(report["current_build_scenarios"], 446)
+
+    def test_approved_navigation_wording_still_guarded(self):
+        code, output = self.altered(
+            architecture, "patterns/global-navigation/guide.md",
+            lambda text: text + "\nUnapproved navigation wording.\n")
+        self.assertNotEqual(code, 0)
+        self.assertIn("Source wording differs: Global Navigation.md", output)
+
+    def test_approved_new_navigation_scenario_still_guarded(self):
+        code, output = self.altered(
+            architecture, "patterns/global-navigation/build.md",
+            lambda text: text.replace("@GLOBAL-NAVIGATION-20", "@UNEXPECTED-20", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Scenario tags differ: build-patterns/Global Navigation.md", output)
+
+    def test_approved_page_structure_link_still_guarded(self):
+        code, output = self.altered(
+            links, "practices/page-structure.md",
+            lambda text: text.replace("https://designsystem.digital.gov/components/identifier/",
+                                      "https://example.invalid/unapproved", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Page_Structure.md link", output)
 
     def test_current_links(self):
         code, output = self.invoke(links)
