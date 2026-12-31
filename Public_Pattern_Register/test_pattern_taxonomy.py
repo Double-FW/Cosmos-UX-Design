@@ -28,6 +28,18 @@ class TaxonomyTests(unittest.TestCase):
         self.assertEqual(self.resolve("pat-audio-player-controls")["record"]["guidance_coverage"]["status"], "covered")
         self.assertEqual(self.resolve("pat-media-accessibility-controls")["record"]["record_kind"], "capability")
 
+    def test_progress_family_preserves_task_boundaries_and_skeleton_coverage(self):
+        family = self.resolve("fam-progress-and-loading")
+        self.assertEqual(set(family["family"]["member_pattern_ids"]), {
+            "pat-progress-bar-or-gauge", "pat-loading-feedback",
+            "pat-skeleton-placeholder",
+        })
+        skeleton = self.resolve("pat-skeleton-placeholder")["record"]["guidance_coverage"]
+        self.assertEqual(skeleton["status"], "covered")
+        self.assertEqual(skeleton["references"][0]["fragment"], "skeleton-placeholders")
+        self.assertNotIn("pat-step-indicator", family["family"]["member_pattern_ids"])
+        self.assertNotIn("pat-meter", family["family"]["member_pattern_ids"])
+
     def test_exact_existing_id_wins_over_ambiguous_names(self):
         for pid in self.index[0]:
             with self.subTest(pid=pid):

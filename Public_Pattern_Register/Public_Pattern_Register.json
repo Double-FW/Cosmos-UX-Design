@@ -10120,7 +10120,7 @@
             "role": "guidance"
           }
         ],
-        "note": "Measured and indeterminate progress, spinner/status feedback."
+        "note": "Measured and indeterminate task progress; visual gauges only when they show task completion. Bounded measurement is the separate meter pattern."
       },
       "taxonomy": {
         "family_id": "fam-progress-and-loading",
@@ -10311,7 +10311,8 @@
           {
             "path": "patterns/progress-indicators/guide.md",
             "title": "Progress Indicators",
-            "role": "guidance"
+            "role": "guidance",
+            "fragment": "loading-feedback-and-spinners"
           },
           {
             "path": "practices/icons.md",
@@ -10319,7 +10320,7 @@
             "role": "guidance"
           }
         ],
-        "note": "Measured and indeterminate progress, spinner/status feedback."
+        "note": "Truthful task-specific indeterminate loading, text and optional spinner; no fabricated progress or duplicate announcements; scoped recovery."
       },
       "taxonomy": {
         "family_id": "fam-progress-and-loading",
@@ -10412,15 +10413,16 @@
         "pat-skeleton-placeholder--shimmer"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/progress-indicators/guide.md",
             "title": "Progress Indicators",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "skeleton-placeholders"
           }
         ],
-        "note": "No skeleton placeholder guidance; use loading family with specific hidden/announcement rules."
+        "note": "Decorative, non-focusable placeholders; scoped busy state and independent loading feedback, real content, empty/failure/cancellation and recovery covered."
       },
       "taxonomy": {
         "family_id": "fam-progress-and-loading",
@@ -63043,7 +63045,7 @@
       "id": "fam-progress-and-loading",
       "name": "Progress and loading indicators",
       "scope": "Understand whether work is running and how far it has progressed.",
-      "boundary": "Measured/indeterminate work, spinner and skeleton are presentation and feedback variants; a step indicator or meter is not task progress."
+      "boundary": "Measured and indeterminate task progress, loading text, spinner and decorative skeleton variants share the Progress Indicators guide. A step indicator or bounded measurement (meter) is not task progress."
     },
     {
       "id": "fam-consent-and-preferences",

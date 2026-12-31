@@ -83,7 +83,7 @@ Reusable components and service journeys that help people complete a specific ta
 - [Comments](patterns/comments/guide.md) — help people read, navigate and contribute to a discussion.
 - [Customer Surveys and Feedback](patterns/customer-surveys-and-feedback/guide.md) — accessible feedback throughout the customer journey.
 - [Notifications and Status Messages](patterns/notifications-and-status-messages/guide.md) — make updates noticeable, actionable and available to revisit.
-- [Progress Indicators](patterns/progress-indicators/guide.md) — show whether a task is running, how far it has got when known, and what someone can do next.
+- [Progress and Loading Indicators (Progress Indicators)](patterns/progress-indicators/guide.md) — measured and unknown progress, loading feedback, spinners, skeletons and recovery.
 - [Share Tools](patterns/share-tools/guide.md) — let people share a page or copy its link.
 - [Support, Escalation and Handoffs](journeys/support-escalation-and-handoffs/guide.md) — help people reach support and understand who owns the next step.
 

@@ -1,9 +1,11 @@
 ---
 title: "Progress Indicators"
-description: "Show whether a task is running, how far it has got when known, and what someone can do next."
+description: "Show whether work is running, how far it has got when known, and when content is ready, including loading feedback and skeleton placeholders."
 ---
 
 # Progress Indicators
+
+Also known as **Progress and Loading Indicators**: the shared pattern for measured and indeterminate progress, loading feedback, spinners and skeleton placeholders.
 
 ## Contents
 
@@ -11,13 +13,16 @@ description: "Show whether a task is running, how far it has got when known, and
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [Loading feedback and spinners](#loading-feedback-and-spinners)
+  - [Skeleton placeholders](#skeleton-placeholders)
+  - [Updating existing content and recovery](#updating-existing-content-and-recovery)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
 
 ## Introduction
 
-Use progress for work that takes time, such as uploading a file. Show a measured value when the total and work done are known. Show an indeterminate state when they are unknown. A short status message can be enough for a brief wait. A list of steps in a journey has a different purpose and needs its own navigation and labels.
+Use progress for work that takes time, such as uploading a file. Show a measured value when the total and work done are known. Show an indeterminate state when they are unknown. A short status message can be enough for a brief wait. A list of steps in a journey has a different purpose and needs its own navigation and labels. A meter or gauge showing a bounded measurement, such as storage used or a quality score, is not progress through a task. A visual gauge used for task completion belongs here; the measurement variant does not.
 
 <span id="recommended-markup"></span>
 
@@ -41,6 +46,41 @@ Keep the task name and stage clear. If the total becomes known, update the displ
 
 Use the actual task result to confirm completion. If the work stalls or fails, explain what happened and offer the relevant retry, cancel or support action. Retain recoverable input where practical. If starting a task makes its original button unavailable, leave the person with a usable focus position and a way to find the feedback.
 
+### Loading feedback and spinners
+
+Use visible, task-specific status text, for example ‘Loading search results’. A spinner or other indeterminate motion is an optional visual reinforcement, not a measured value or a second announcement. Follow the [spinner icon guidance](../../practices/icons.md#spinner-icon): hide a decorative spinner from the accessibility tree, make its motion optional and keep the text status available. Do not add a keyboard stop or change a control's accessible name merely to announce loading.
+
+Create the status region before the update (for example, an existing element with `role="status"`). Announce the meaningful transition once, not a stream of animation frames, elapsed seconds or duplicate messages. Do not invent a percentage or time remaining. If an accurate value becomes known, switch to measured progress without losing the task identity. Where several tasks run simultaneously, associate feedback with the relevant task rather than presenting an unlabelled global spinner. Never present a successful result until the operation has actually succeeded.
+
+### Skeleton placeholders
+
+Use a skeleton when it helps people understand that the layout of a region is being prepared. It is a visual representation of structure, not actual content, progress completion or an interactive control. Use non-interactive decorative shapes with `aria-hidden="true"` on their decorative container. Do not include focusable controls, dummy headings, placeholder links or meaningful content inside that hidden container. Keep the real region's heading and independently usable controls outside it.
+
+Provide visible loading text and a single appropriate status region outside the skeleton and outside the busy content region. Where a region is being assembled or replaced as a group, set `aria-busy="true"` on that region while the update is incomplete and clear it once the real content or an error/empty state is ready. Do not mark the entire page busy if only one region is updating. Busy state is not a substitute for the loading message and must not indefinitely suppress important feedback.
+
+Keep placeholders static when reduced motion is requested; do not require shimmering or motion to convey that content is loading. Size the placeholders to minimise avoidable layout movement but do not conceal text or imply that the final content is already present. Replace the skeleton with the actual content as soon as it is ready, or with the real empty or failure state. Never leave an indefinite skeleton without a recovery route when the operation has stalled or failed.
+
+The following is an illustrative initial loading state. The host must replace the decorative shapes with actual results and set the busy region to false when the operation settles, then update the status once. It does not simulate a request or imply that completion has occurred.
+
+```html
+<section aria-labelledby="results-title">
+  <h2 id="results-title">Search results</h2>
+  <p id="results-status" role="status">Loading search results…</p>
+  <div id="results" aria-busy="true">
+    <div class="skeleton" aria-hidden="true">
+      <div class="placeholder-row"></div>
+      <div class="placeholder-row"></div>
+    </div>
+  </div>
+</section>
+```
+
+### Updating existing content and recovery
+
+When refreshing a populated region, retain content and operable controls that are still valid where practical. Clearly identify stale content if it is still shown. Do not overlay real focusable content with a hidden skeleton or remove a focused element without a logical alternative. If a replacement is necessary, manage focus deliberately and announce the meaningful change without automatically moving focus on every update. If multiple requests overlap, only the result for the current request should settle its status, busy state and displayed content.
+
+On completion, show actual results or a distinct truthful empty state. On failure or cancellation, remove the pending indicator, clear busy state, retain recoverable inputs and explain the available next action. If retry starts another request, restore the appropriate loading state and report its actual outcome. Use [persistent inline feedback](../notifications-and-status-messages/guide.md#persistent-inline-feedback) for information someone must be able to return to. Do not announce the same outcome separately from every decorative or component-level indicator.
+
 ## Build this pattern
 
 [Build Progress Indicators](build.md) using the prompt, acceptance scenarios and verification plan. Confirm the host variant and its supported inputs before implementation.
@@ -58,9 +98,14 @@ The following IDs identify Cosmos verification procedures. Record the tested var
 | PROGRESS-03 | Keep focus for operable controls. Keyboard and screen reader. Record reading order and focus targets independently. | The passive indicator adds no Tab stop, its information is discoverable in reading order and Cancel is reachable. |
 | PROGRESS-04 | Handle failure and retry. Controlled fixture. Log task status transitions and listen for duplicate announcements. | The feedback reports failure and a useful next action, then reports the actual retry and final outcome. |
 | PROGRESS-05 | Read progress with reduced motion. Human technical review. Record each display case and the observable task state. | The status and available actions remain perceivable and no essential information depends on the animation. |
+| PROGRESS-06 | Start two independent unknown-duration operations; observe visible status, accessibility tree, focus and announcements with and without motion. | Each task has identifiable truthful feedback, a decorative spinner adds no focus stop or duplicate announcement, and neither invents a percentage. |
+| PROGRESS-07 | Load a region with a skeleton; inspect its accessibility tree and keyboard order, then complete the request; repeat with reduced motion. | Placeholder shapes are decorative and not focusable, the heading and loading text are available, busy is scoped to the region and clears when real content appears; static shapes convey the same state. |
+| PROGRESS-08 | Refresh a populated region with focus inside it, then issue a newer overlapping request and complete the older one first. | Valid content and focus are retained where practical or a logical alternative is provided; the obsolete result cannot settle the newer request or replace its content. |
+| PROGRESS-09 | Load skeleton-backed content, then separately trigger empty results, a failure, cancellation where available and retry. | Pending visuals and busy state clear on each settled outcome, actual empty/failure/cancel states remain distinct, useful next actions and recoverable inputs remain available, and retry reports its actual result. |
 
 ## Sources
 
 - [HTML Living Standard progress element](https://html.spec.whatwg.org/multipage/form-elements.html#the-progress-element)
+- [WAI-ARIA aria-busy state](https://www.w3.org/TR/wai-aria-1.2/#aria-busy)
 - [WAI-ARIA progressbar role](https://www.w3.org/TR/wai-aria-1.2/#progressbar)
 - [W3C Understanding Status Messages](https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html)
