@@ -13,6 +13,8 @@ Prove access, recover when a method fails and return to the authorised task. Agr
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [Contact verification](#contact-verification)
+  - [Account creation](#account-creation)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -60,6 +62,18 @@ Keep the approved recovery route accessible if a customer loses their usual auth
 
 If sign-in expires, explain what happened and what work is still available. Where permitted, return the person to the intended task after verifying access and preserve eligible progress. Keep credentials and one-time codes out of saved drafts. Apply the same checks to any identity provider or payment verification step. See [Saving and Resuming a Task](../saving-and-resuming-a-task/guide.md#return-and-reauthenticate) and [Baskets and Checkout](../baskets-and-checkout/guide.md).
 
+### Contact verification
+
+Use contact verification to establish that someone can receive or use messages at a stated email address or telephone number. Distinguish confirming a contact channel from proving identity, signing in, consenting to marketing or granting account recovery authority. State the purpose, destination (mask where needed), method, expected time and expiry before sending. Let people correct a mistyped address or number, choose an approved alternative when available and continue without losing unrelated entries. Avoid sending messages to an unconfirmed changed destination without a deliberate request.
+
+Provide a clearly named link or labelled code field with assisted entry, whole-code paste, acceptable expiry and reachable resend. For a link opened on another device or browser explain the return route and the actual pending step; a link must never expose account details or grant wider authority than intended. Do not require a particular device or channel without explaining the actual constraint and approved accessible fallback. Show states such as not verified, sent, pending, verified, expired and failed; do not infer verification from sending a message or opening a generic landing page. Bind verification to the intended contact and request, reject obsolete responses after a contact change, and confirm only an accepted result. Apply the identity owner's checks for replay, expiry, rate limits and recovery; keep tokens, contact details and codes out of logs, analytics and public evidence. Retain only appropriate task progress after failure. Test delivery, expiry, correction, resend, alternate route and cross-device completion using fictitious accounts. Use [Contact preferences](../../practices/informed-choice-and-preferences.md#contact-preferences) separately for channel and purpose choices.
+
+### Account creation
+
+Use account creation when someone needs a persistent account to carry out or resume a task. Explain why an account is required, the benefits, required information, relevant terms and what happens before registration starts. Offer a guest or otherwise accessible non-account route where the essential result can be delivered that way. Do not make optional marketing, data sharing or unrelated permissions conditions of enrolment. Use labelled fields with appropriate autocomplete, supported password managers, paste and approved passkey or other accessible methods. Explain password requirements before entry where relevant, and distinguish registration, enrolment of an authenticator, contact verification and optional profile information.
+
+Make each step, current progress and remaining requirements clear. Use the approved identity-service checks; handle existing or unavailable identifiers with a useful safe route that does not disclose another person's account status. Keep valid, eligible entries after correction, delay or interrupted enrolment without storing credentials in drafts. For third-party enrolment explain the provider and return route; test cancellation and failed return. Clearly distinguish an account request, a pending verification, and an account that is active and authorised to use the service. Do not create duplicate accounts on retry or treat a successful form submission as successful activation. Provide an accessible route to sign in, recover access or finish an incomplete registration. Explain which details are retained after leaving and how to correct or close the account under the service's approved policy. Test approved enrolment, failures, existing-account recovery, interrupted verification, accessibility, guest route where offered and the actual authorised task using synthetic identities. Follow [Informed Choice and Preferences](../../practices/informed-choice-and-preferences.md) for separate choices.
+
 <span id="reference-implementation"></span>
 <span id="implementation"></span>
 <span id="sign-in-with-a-password"></span>
@@ -85,6 +99,8 @@ Use test accounts and supported browsers, devices and assistive technologies. Co
 | Simulate an unsuccessful sign-in, a reset request and a failed identity-provider return. | Feedback offers a next step without exposing account state. Recovery can be completed with supported input and assistive technology. |
 | Expire the session during a task and sign in again. | The person understands what was retained and can return to an authorised task with eligible progress intact. |
 | Enlarge text, test narrow width and forced colours, then block scripts in a separate run. | Fields, errors and focus remain usable. The baseline works or an accessible sign-in route remains available. |
+| <span id="auth-p2-15"></span> Test corrected destination, stale code or link, assisted entry, resend, expiry, cross-device return, delivery failure, alternative route and accepted verification record. | The actual verified contact matches the intended destination; unrelated identity and contact preferences remain unchanged. |
+| <span id="auth-p2-16"></span> Test supported entry, existing-account safe responses, interrupted registration, duplicate retry, failed provider return, verification, activation, optional preferences, guest route and actual authorised access. | Account creation, verification and activation match actual state; optional choices are independent and the person can recover or continue. |
 
 Review authenticator choice, server controls and recovery separately with the service's security team. Use the accessibility checks to evaluate whether people can complete the supported journey.
 

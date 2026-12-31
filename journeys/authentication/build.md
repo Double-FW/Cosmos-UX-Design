@@ -17,6 +17,8 @@ Make the password visibility control a non-submit button (type="button") so togg
 
 Use native HTML where it supplies the behaviour. Use host components and brand tokens where they preserve these outcomes. Before coding, copy the [Cosmos semantics contract template](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/contracts/Component%20Semantics%20Contract.md#contract-template) for each materially different variant. Record names, roles, states, relationships, focus, keyboard commands, feedback, fallback, recovery and the supported environments. Mark unresolved host decisions. Deliver the implementation, the contract reconciled against the rendered interface, and evidence against the [Authentication matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md). Accept each applicable scenario only with observed evidence. Record pass, fail, not applicable, not run or cannot tell and explain exclusions and gaps.
 
+For contact verification, account creation, apply the corresponding owning guidance and local checks. Verify the actual service state with synthetic fixtures and assess accessible decision and recovery outcomes; do not infer authority, permission or successful completion from a UI state.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -91,9 +93,23 @@ Feature: Authentication
     Given a visibility button has revealed a password
     When the person reveals the password, submits, then returns through browser history
     Then the password is masked again after submission and when the page is restored
+
+  Scenario: AUTH-P2-15 — Verify the intended contact channel
+    Given an authorised workflow requests contact verification and can send a code or link to a test address
+    When the person corrects the address, requests a new verification, tries an obsolete response and completes the current approved method
+    Then only the intended current contact becomes verified and expired or failed delivery has an accessible recovery route
+    And verification alone does not sign in the person, prove identity or opt them into marketing
+
+  Scenario: AUTH-P2-16 — Create an account and reach the authorised task
+    Given registration has required fields, an approved authenticator, contact verification and optional preferences
+    When the person corrects invalid input, interrupts verification, returns, completes registration and reaches the intended task
+    Then eligible progress survives and pending enrolment is distinct from an active account
+    And retry does not duplicate accounts or change optional preferences and the approved recovery or guest route remains available where applicable
 ```
 
 Scenario IDs map to the following checks in scenario order. AUTH-P2-01 → CTL-118, CTL-134 · AUTH-P2-02 → Authentication check 1 · AUTH-P2-03 → CTL-116, Authentication check 2 · AUTH-P2-04 → Authentication check 2 · AUTH-P2-05 → PRACTICE-FORM-02 · AUTH-P2-06 → Authentication check 4 · AUTH-P2-07 → Authentication check 3 · AUTH-P2-08 → Authentication check 4 · AUTH-P2-09 → CTL-197, CTL-198, CTL-199 · AUTH-P2-10 → Authentication check 6 · AUTH-P2-11 → PRACTICE-MULTI-01 · AUTH-P2-12 → Authentication check 6 · AUTH-P2-13 and AUTH-P2-14 → no existing canonical check; added to cover the toggle type and re-masking.
+
+AUTH-P2-15 and AUTH-P2-16 are local contact verification and account creation checks, not canonical QA identifiers.
 
 ## B. Retrieval pack
 
@@ -113,6 +129,9 @@ Scenario IDs map to the following checks in scenario order. AUTH-P2-01 → CTL-1
 | [Button has non-empty accessible name (97a4e1)](../../qa/w3c-act/97a4e1.md) | Formal W3C ACT rule, proposed in the baseline. Apply its applicability and expectation only to matching elements. |
 | [WHATWG HTML Living Standard](https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#autofill) | Checked 28 November 2026. Autofill field names and their purposes. A valid token alone cannot demonstrate password-manager interoperability. |
 | [WCAG 2.2 SC 3.3.8](https://www.w3.org/TR/WCAG22/#accessible-authentication-minimum) | Assess every authentication step including a delegated step against the criterion and exceptions. |
+
+| [Contact verification](guide.md#contact-verification) | Verify actual contact state, not identity or optional consent. |
+| [Account creation](guide.md#account-creation) | Verify actual account activation, not just submission. |
 
 ## C. Verification plan
 
@@ -134,6 +153,8 @@ Run each row from its Given state using its When action. Compare with the comple
 | AUTH-P2-12 | Authentication check 6 | Human judgement. Run when a sign-in error appears beside the form. | The error, next step and focused control remain readable and reachable. | Participant or tester observation, task result and supported environment. |
 | AUTH-P2-13 | None yet | Automated. Run when a visibility button is available beside a filled masked password. | The password visibility changes and the form is not submitted. | Browser assertion trace with before and after state. |
 | AUTH-P2-14 | None yet | Automated. Run when a visibility button can reveal the password; repeat for back-forward cache restoration where supported. | The password is masked again after submission and when the page is restored. | Browser assertion trace with before and after state. |
+| AUTH-P2-15 | Local Cosmos check | Agent-assisted and human judgement. Test corrected destination, stale code or link, assisted entry, resend, expiry, cross-device return, delivery failure, alternative route and accepted verification record. [Guide procedure](guide.md#auth-p2-15) | The actual verified contact matches the intended destination; unrelated identity and contact preferences remain unchanged. | Redacted synthetic service trace and tester observation. |
+| AUTH-P2-16 | Local Cosmos check | Agent-assisted and human judgement. Test supported entry, existing-account safe responses, interrupted registration, duplicate retry, failed provider return, verification, activation, optional preferences, guest route and actual authorised access. [Guide procedure](guide.md#auth-p2-16) | Account creation, verification and activation match actual state; optional choices are independent and the person can recover or continue. | Redacted synthetic service trace and tester observation. |
 
 Use the [manual procedures](guide.md#testing-approach-and-act-scripts) to assess real assisted entry, platform cancellation, lost-device recovery and return to the task. The matrix has no dedicated end-to-end test for authenticator enrolment and sign-out. These are Cosmos or supplied checks. The proposed W3C ACT rules above cover narrower element-level expectations.
 

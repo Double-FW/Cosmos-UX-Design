@@ -132,11 +132,11 @@ Family ID: `fam-page-structure`. Find structure, supporting regions, identity an
 
 Family ID: `fam-refusal-and-exit`. Leave, refuse or cancel without unnecessary obstacles.
 
-**Boundary:** Rapid safety exit has privacy and recovery implications that ordinary cancellation does not.
+**Boundary:** Rapid safety exit has privacy and recovery implications that ordinary cancellation does not. A rapid exit leaves sensitive content promptly; it does not automatically cancel a service, delete data or erase browser records.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
-| <span id="pat-exit-page-quickly"></span>[Exit page quickly](Public_Pattern_Register.md#pat-exit-page-quickly) · `pat-exit-page-quickly` | Interaction contract | Guidance gap | — | [Refusal and cancellation](#pat-refusal-and-cancellation) |
+| <span id="pat-exit-page-quickly"></span>[Exit page quickly](Public_Pattern_Register.md#pat-exit-page-quickly) · `pat-exit-page-quickly` | Interaction contract | Covered | — | [Refusal and cancellation](#pat-refusal-and-cancellation) |
 | <span id="pat-refusal-and-cancellation"></span>[Refusal and cancellation](Public_Pattern_Register.md#pat-refusal-and-cancellation) · `pat-refusal-and-cancellation` | Journey | Covered | — | [Exit page quickly](#pat-exit-page-quickly) |
 
 <span id="fam-commands"></span>
@@ -316,12 +316,12 @@ Family ID: `fam-editing`. Edit content, structured expressions or tokens and rev
 
 Family ID: `fam-authentication`. Create an account, verify access, sign in and recover access.
 
-**Boundary:** Enrolment, verification and reset are distinct stages, and password/code fields are dependencies.
+**Boundary:** Enrolment, verification and reset are distinct stages, and password/code fields are dependencies. Contact verification confirms a channel, not identity or permission for marketing; account creation includes actual activation and recovery.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
-| <span id="pat-contact-verification"></span>[Contact verification](Public_Pattern_Register.md#pat-contact-verification) · `pat-contact-verification` | Journey | Partially covered | Confirm a phone number (narrower); Confirm an email address (narrower) | [Verification code input](#pat-verification-code-input) |
-| <span id="pat-account-creation"></span>[Account creation](Public_Pattern_Register.md#pat-account-creation) · `pat-account-creation` | Journey | Partially covered | Create accounts | — |
+| <span id="pat-contact-verification"></span>[Contact verification](Public_Pattern_Register.md#pat-contact-verification) · `pat-contact-verification` | Journey | Covered | Confirm a phone number (narrower); Confirm an email address (narrower) | [Verification code input](#pat-verification-code-input) |
+| <span id="pat-account-creation"></span>[Account creation](Public_Pattern_Register.md#pat-account-creation) · `pat-account-creation` | Journey | Covered | Create accounts | — |
 | <span id="pat-authentication"></span>[Authentication](Public_Pattern_Register.md#pat-authentication) · `pat-authentication` | Journey | Covered | Sign in form (narrower) | [Password field](#pat-password-field); [Save and resume a task](#pat-save-and-resume-a-task); [Verification code input](#pat-verification-code-input) |
 | <span id="pat-password-reset"></span>[Password reset](Public_Pattern_Register.md#pat-password-reset) · `pat-password-reset` | Journey | Covered | Password reset form (narrower) | — |
 
@@ -575,13 +575,13 @@ Family ID: `fam-progress-and-loading`. Understand whether work is running and ho
 
 Family ID: `fam-consent-and-preferences`. Choose, revisit or withdraw permissions and preferences.
 
-**Boundary:** Cookie consent, contact channel settings and platform permission requests have different effects and recovery routes.
+**Boundary:** Cookie consent, contact channel settings and platform permission requests have different effects and recovery routes. Keep optional processing consent, contact delivery preferences and device or resource access independently scoped and revocable. Verify applied states.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
-| <span id="pat-consent-and-cookie-preferences"></span>[Consent and cookie preferences](Public_Pattern_Register.md#pat-consent-and-cookie-preferences) · `pat-consent-and-cookie-preferences` | Journey | Partially covered | Cookie banner (narrower) | [Permission request](#pat-permission-request) |
-| <span id="pat-contact-preferences"></span>[Contact preferences](Public_Pattern_Register.md#pat-contact-preferences) · `pat-contact-preferences` | Journey | Partially covered | — | [Permission request](#pat-permission-request) |
-| <span id="pat-permission-request"></span>[Permission request](Public_Pattern_Register.md#pat-permission-request) · `pat-permission-request` | Journey | Partially covered | — | [Consent and cookie preferences](#pat-consent-and-cookie-preferences); [Contact preferences](#pat-contact-preferences) |
+| <span id="pat-consent-and-cookie-preferences"></span>[Consent and cookie preferences](Public_Pattern_Register.md#pat-consent-and-cookie-preferences) · `pat-consent-and-cookie-preferences` | Journey | Covered | Cookie banner (narrower) | [Permission request](#pat-permission-request) |
+| <span id="pat-contact-preferences"></span>[Contact preferences](Public_Pattern_Register.md#pat-contact-preferences) · `pat-contact-preferences` | Journey | Covered | — | [Permission request](#pat-permission-request) |
+| <span id="pat-permission-request"></span>[Permission request](Public_Pattern_Register.md#pat-permission-request) · `pat-permission-request` | Journey | Covered | — | [Consent and cookie preferences](#pat-consent-and-cookie-preferences); [Contact preferences](#pat-contact-preferences) |
 
 <span id="fam-conversation"></span>
 
@@ -603,12 +603,12 @@ Family ID: `fam-conversation`. Send messages, clarify ambiguous intent and recov
 
 Family ID: `fam-agent-delegation`. Recognise AI involvement and delegate work with legible ownership and control.
 
-**Boundary:** AI disclosure is not consent or authorisation; route consequential actions to review and support.
+**Boundary:** AI disclosure is not consent or authorisation; route consequential actions to review and support. Disclose material contribution and accountability; delegation requires explicit bounded authority, separate consequential approval where applicable, status and effective stop or handover.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
-| <span id="pat-ai-disclosure"></span>[AI disclosure](Public_Pattern_Register.md#pat-ai-disclosure) · `pat-ai-disclosure` | Capability | Partially covered | — | [Task delegation](#pat-task-delegation) |
-| <span id="pat-task-delegation"></span>[Task delegation](Public_Pattern_Register.md#pat-task-delegation) · `pat-task-delegation` | Journey | Partially covered | Delegate | [AI disclosure](#pat-ai-disclosure); [Conversational clarification](#pat-conversational-clarification); [Review before delegated action](#pat-review-before-delegated-action) |
+| <span id="pat-ai-disclosure"></span>[AI disclosure](Public_Pattern_Register.md#pat-ai-disclosure) · `pat-ai-disclosure` | Capability | Covered | — | [Task delegation](#pat-task-delegation) |
+| <span id="pat-task-delegation"></span>[Task delegation](Public_Pattern_Register.md#pat-task-delegation) · `pat-task-delegation` | Journey | Covered | Delegate | [AI disclosure](#pat-ai-disclosure); [Conversational clarification](#pat-conversational-clarification); [Review before delegated action](#pat-review-before-delegated-action) |
 
 <span id="fam-sharing-and-output"></span>
 

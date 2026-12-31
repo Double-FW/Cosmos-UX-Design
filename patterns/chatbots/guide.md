@@ -11,6 +11,7 @@ description: "Help people start, read and control a text conversation and reach 
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [AI disclosure](#ai-disclosure)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -54,6 +55,14 @@ If a response can be interrupted, offer ‘Stop generating’. Where you retain 
 
 Give concise replies and make next actions explicit. Identify whether a person will take over, when support is available and what information will be shared. Ask before transferring conversation details where handoff needs permission. Keep the alternative usable if chat fails or scripts are blocked. Use [Support, Escalation and Handoffs](../../journeys/support-escalation-and-handoffs/guide.md#carry-the-task-across-a-handoff) for the support journey. If the chatbot can perform consequential actions, show the details for review and obtain confirmation before acting.
 
+### AI disclosure
+
+Use AI disclosure to make material AI involvement understandable wherever an agent contributes to an experience, including generated content, recommendations, summaries, background actions and transfers between a person and an automated service. Do not restrict the disclosure to a chatbot welcome message. Explain in plain language what AI contributed, the purpose and meaningful limitations, who is responsible for the outcome and where someone can question or correct it. Identify the accountable service and named human owner, with an accessible support or challenge route. Distinguish AI-generated or proposed content from human-reviewed, verified or committed outcomes; do not imply review or verification that did not occur.
+
+Put disclosure next to the material content or decision, before reliance or consequential action and again when material involvement changes. Use readable text and semantic structure; an icon, hover-only tooltip, colour, watermark or general terms link is not sufficient on its own. In a conversation distinguish human, AI and system status messages, and disclose handover or a return to automated handling. Keep the indication accessible when content is streamed, copied, exported or displayed through an assistive or agent-mediated route where that context can be carried; do not announce every token. Where relevant explain what sources and information were used, evidence limits, uncertainty, applicable memory and data reuse, and provide a route to inspect or correct them without exposing confidential information. Do not treat disclosure as consent, permission, approval or a reason to remove a comparable non-agent route. Follow [Task delegation](../../journeys/support-escalation-and-handoffs/guide.md#task-delegation) when the agent acts and [Review before delegated action](../../journeys/showing-what-changed-before-confirmation/guide.md#review-before-delegated-action) when approval is needed.
+
+Use the candidate [LGIR+S criteria LGIRS-1.6, 1.7, 1.9 and 2.9](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/main/SPECIFICATION.md#lgirs-1-6) for involvement, scope and memory, sources and another route. Test comprehension and comparable outcomes with people using relevant access routes; record evidence limits rather than declaring conformance from a label. The criteria are draft guidance, not a certified conformance scheme.
+
 <span id="reference-implementation"></span>
 
 ## Build this pattern
@@ -83,6 +92,7 @@ Run these checks on the integrated host page. Record the supported browser, devi
 | <span id="chatbots-04"></span> Stop a pending response, retry after a failed request, and close and reopen with a draft. | Stop prevents further output for the cancelled response. Partial output is identified if retained. A retry does not duplicate an accepted message, and any draft loss is explained. |
 | <span id="chatbots-05"></span> Increase text size, then separately test a narrow viewport, forced colours and the touch keyboard. If the host uses a modal, test focus containment and return. | Chat and its support route stay operable. The composer and chat panel do not hide focused controls. The modal variant follows the [Modal Dialogs](../modal-dialogs/guide.md) checks. |
 | <span id="chatbots-06"></span> Ask a question outside the tool’s scope and follow the human support or alternative route. If handoff is offered, try accepting and declining the transfer. | The service explains the route and any wait or data transfer. People can continue safely in either case. |
+| <span id="chatbots-12"></span> Test synthetic AI-only, human-reviewed, proposed and confirmed items, actor changes, source limits, screen reader, reflow, available export context and alternative route; assess comprehension. | People distinguish actual AI contribution and verified state, know who is responsible and can challenge or choose another route. |
 
 Use the [Accessible Chatbot Testing Brief](https://github.com/Double-FW/Accessible-Chatbots/blob/c6da49d3bb35d51393898a5c117aa89cc5d6ed63/Accessible_Chatbot_Testing_Brief.md) for a fuller test matrix, including long histories, embeds, reauthentication, attachments and voice if supplied.
 
@@ -95,6 +105,8 @@ Apply these proposed rules where their applicability conditions are met. Use the
 - [Scrollable content can be reached with sequential focus navigation (0ssw9k)](../../qa/w3c-act/0ssw9k.md)
 
 ## Sources
+
+- [Double-FW: LGIR+S Agentic Experience Principles](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/main/SPECIFICATION.md) (candidate criteria)
 
 - [Double-FW Inclusive Chatbot Interface Reference](https://github.com/Double-FW/Accessible-Chatbots/blob/c6da49d3bb35d51393898a5c117aa89cc5d6ed63/Inclusive_Chatbot_Interface_Reference.md) and [Accessible Chatbot Testing Brief](https://github.com/Double-FW/Accessible-Chatbots/blob/c6da49d3bb35d51393898a5c117aa89cc5d6ed63/Accessible_Chatbot_Testing_Brief.md)
 - [W3C technique ARIA23: Sequential information updates](https://www.w3.org/WAI/WCAG22/Techniques/aria/ARIA23)

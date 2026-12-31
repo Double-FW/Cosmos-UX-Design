@@ -17,6 +17,8 @@ Build Chatbots to conversation, announcements and alternative support. Use a cha
 
 Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/contracts/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Chatbots matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
 
+For ai disclosure, apply the corresponding owning guidance and local checks. Verify the actual service state with synthetic fixtures and assess accessible decision and recovery outcomes; do not infer authority, permission or successful completion from a UI state.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -101,6 +103,13 @@ Feature: Chatbots
     When the response progress or completion state changes
     Then progress and completion are communicated without repeating the transcript
     And individual tokens are not announced
+
+  @CHATBOTS-12
+  Scenario: Identify material AI involvement and responsibility
+    Given a host uses AI-generated output, human-reviewed material and a transfer to human support
+    When the person reads the content and transcript, follows evidence or correction routes and encounters a change in responsible actor
+    Then the contribution, accountable service and owner, status and limitations remain understandable without reliance on visual cues
+    And disclosure does not confer authority or represent unverified output as approved and a non-agent route remains available
 ```
 
 ## Retrieval pack
@@ -116,6 +125,8 @@ Feature: Chatbots
 - [Open, read and close](guide.md#open-read-and-close)
 - [Send, wait and recover](guide.md#send-wait-and-recover)
 - [Provide another route and protect the task](guide.md#provide-another-route-and-protect-the-task)
+
+- [AI disclosure](guide.md#ai-disclosure)
 
 ## Verification and acceptance
 
@@ -138,5 +149,7 @@ Send, stream, interrupt, retry and hand off and test focus, ordered transcript a
 - `CHATBOTS-10` · Use the verification sequence for `CHATBOTS-01` above.
 
 - `CHATBOTS-11` · Use the verification sequence for `CHATBOTS-03` above.
+
+- `CHATBOTS-12` · Test synthetic AI-only, human-reviewed, proposed and confirmed items, actor changes, source limits, screen reader, reflow, available export context and alternative route; assess comprehension. [Guide procedure and expected result](guide.md#chatbots-12)
 
 Use the [manual and ACT procedures](guide.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

@@ -19,6 +19,8 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 
 Select the applicable journey variants in the guide, including care signposting. Verify the actual service state and applicable dependencies; specialist decisions remain with the accountable owner.
 
+For task delegation, apply the corresponding owning guidance and local checks. Verify the actual service state with synthetic fixtures and assess accessible decision and recovery outcomes; do not infer authority, permission or successful completion from a UI state.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -51,6 +53,13 @@ Feature: Support, Escalation and Handoffs
     When the person reads the recommendation without colour or images, follows the approved route and encounters an unavailable channel
     Then the action, timeframe and destination are identifiable and the approved alternative or fallback is available
     And the service neither invents an assessment nor claims a transfer has succeeded without confirmation
+
+  @SUPPORT-ESCALATION-AND-HANDOFFS-05
+  Scenario: Delegate bounded work and take back control
+    Given a synthetic agent can propose, perform and transfer tasks with scoped approval and delayed operations
+    When the person sets a limited scope, reviews a changed consequential action, stops pending work and follows a recovery or human handoff
+    Then actual actions stay within current authority, approval is required where applicable and state distinguishes proposed, accepted, failed and uncertain work
+    And no new unauthorised work starts after revocation and completed or in-flight effects and recovery limits are reported
 ```
 
 ## Retrieval pack
@@ -68,6 +77,8 @@ Feature: Support, Escalation and Handoffs
 
 - [Care signposting](guide.md#care-signposting)
 
+- [Task delegation](guide.md#task-delegation)
+
 ## Verification and acceptance
 
 Use a representative fixture with both teams or channels and the agreed response time. Verify whether the request reference reaches the next team and whether the person can follow up through an available route. [QA applicability and review](../../qa/Review.md#contradictions-and-applicability).
@@ -79,5 +90,7 @@ Traverse primary and alternative support and inspect consent, status and recover
 - `SUPPORT-ESCALATION-AND-HANDOFFS-03` · [Guide procedure and expected result](guide.md#support-escalation-and-handoffs-03)
 
 - `SUPPORT-ESCALATION-AND-HANDOFFS-04` · Use synthetic clinically approved fixtures; test urgency text, reading order, alternative access and failed handoff. Clinical owner separately verifies rules, destinations and safe fallback. [Guide procedure and expected result](guide.md#support-escalation-and-handoffs-04)
+
+- `SUPPORT-ESCALATION-AND-HANDOFFS-05` · Use synthetic actions and event traces; test within/outside scope, expiry, stale approval, seeded wrong target, nested delegation, stop and partial effects, handoff, accessible decision time and comparable non-agent route. [Guide procedure and expected result](guide.md#support-escalation-and-handoffs-05)
 
 Use the [manual and ACT procedures](guide.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.
