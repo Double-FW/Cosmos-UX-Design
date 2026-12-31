@@ -11,6 +11,8 @@ description: "Help people review what they intend to buy, correct it and complet
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [Product detail page](#product-detail-page)
+  - [Wishlist price update](#wishlist-price-update)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -63,6 +65,22 @@ If payment opens another service, explain the transition and keep the basket rec
 
 Explain the actual result. Give a confirmed order a reference, a summary and the next step. Distinguish payment that failed from a payment whose outcome is still unknown. If the answer is unknown, let people check the existing order before asking them to pay again. The service should recognise retries and prevent duplicate orders or charges. Preserve the basket and valid checkout details when people go back or return after interruption, subject to the service’s retention rules. See [Saving and Resuming a Task](../saving-and-resuming-a-task/guide.md).
 
+### Product detail page
+
+Use a product detail page to help someone decide whether an item or service meets their needs before adding it to a basket or saving it. Present the product name, seller where relevant, description, meaningful images and alternatives, specifications, dimensions and units, relevant accessibility or compatibility information where known, and availability. Identify the selected variant and its actual price, currency, quantity, applicable charges, delivery or collection constraints and significant terms before a consequential choice. Distinguish estimates from confirmed amounts and do not substitute an unavailable variant, hide unavoidable charges or imply an unsupported feature. Make returns, warranty, support and accessible alternative contact routes discoverable where applicable; do not invent product accessibility claims.
+
+Use the [media gallery](../../patterns/carousels-and-sliders/guide.md#media-gallery) contract for browsing images; information essential to deciding must not exist only in an image, hover or video. Provide persistent labels and understandable choices for size, colour, configuration and quantity. Use native selection controls and [numeric stepper](../../practices/html-form-elements.md#numeric-stepper) guidance where appropriate. Keep visible and exposed selected states and the matching media, price and availability in sync. Explain unavailable combinations and let people correct the choice without losing compatible inputs. Separate navigation, Save and Add to basket actions, with names that identify their target; no change of variant or focus should silently commit a purchase. Keep optional extras separate and unselected by default.
+
+Show meaningful feedback for a successful or failed basket or saved-item action, without moving focus unexpectedly. Preserve the last confirmed item or selection on failure and provide a route to review the basket or saved list. If price or stock changes before a commitment, show the change and enable review; do not automatically accept a substituted or more expensive item. Use [Showing What Changed Before Confirmation](../showing-what-changed-before-confirmation/guide.md) and the applicable checkout contract. Test the complete inspection and choice task across supported modes and narrow layouts, including variant-specific terms, item availability and a failed add; evaluate whether people can understand the choice, not just activate the button.
+
+### Wishlist price update
+
+A saved product or wishlist lets someone return to an item without committing to buy it. Identify the saved product and exact variant, current price and currency, availability and when the current offer was checked. If showing a change, distinguish the price at saving or last review from the current comparable price; state the direction and amount in text, with the comparison date and basis where known. Do not use colour, strikethrough, an arrow or the word “sale” alone. Compare the same variant, currency, quantity and charging basis; if these differ, label the amounts separately rather than calculate a misleading saving. If the prior price is unavailable, say so. Distinguish unavailable, stale or estimated current prices from a verified offer.
+
+Do not silently change the saved variant or add it to a basket when a price changes. Keep item identity, current data and available choices aligned while loading or refreshing. Show meaningful updates in context, announce a user-requested refresh or consequential change once where appropriate, preserve focus, and avoid repeated unsolicited price announcements or artificial urgency. If alerts are offered, let the person knowingly choose the item and alert channel, understand its scope, and change or stop alerts; saving is not permission to contact someone. Keep permission and account boundaries intact. On failure retain the last known price with its date and a retry route, not a false current price.
+
+Give a named route to product details, removal and intentional Add to basket where available. Use [Reminders and Saved Actions](../reminders-and-saved-actions/guide.md) for continuity and [Showing What Changed Before Confirmation](../showing-what-changed-before-confirmation/guide.md) if a confirmed offer changes. Review the final actual total before purchase. Test increases, decreases, unchanged, expired and incomparable prices, availability loss, failed refresh and cancellation of optional alerts; do not claim a saving or delivery outcome from a cached value.
+
 <span id="reference-implementation"></span>
 
 ## Build this pattern
@@ -99,6 +117,15 @@ Use a test payment environment and fictitious order data. Include the host check
 | <span id="baskets-and-checkout-03"></span> Complete guest checkout where offered. Use Back and the review page’s change links to edit an address or delivery choice. | The guest route is findable. Valid details remain available and the person can return to review without re-entering them unnecessarily. |
 | <span id="baskets-and-checkout-04"></span> Complete payment using keyboard and a supported screen reader, including any external step. Then simulate a decline, timeout or uncertain result and retry through the offered route. | Payment outcomes are distinguishable. The result provides an appropriate next action and a retry creates no duplicate order or charge. |
 | <span id="baskets-and-checkout-05"></span> Enlarge text, then test narrow width, forced colours and blocked scripts in separate runs. | Item actions, summary and focus remain visible. The baseline basket and checkout routes work, or the service offers a working alternative. |
+
+### Specialist variant checks
+
+Apply the local checks to actual variants; imported rules or suites apply only within their own scope.
+
+| Method and action | Expected result |
+| --- | --- |
+| <span id="baskets-and-checkout-09"></span> Use synthetic variants and price/stock changes, keyboard, screen reader, touch, reflow, media alternatives, selection, failed add and confirmed basket data. | The person can make an informed choice and add exactly the intended product and variant, or recover without unintended commitment. |
+| <span id="baskets-and-checkout-10"></span> Test synthetic before/after same-variant prices plus currency or variant mismatch, stale data, denied refresh, screen reader, forced colours, named item actions and alert opt-out where available. | The person can understand the saved item’s real current position and decide whether to act without misleading savings or unsolicited commitment. |
 
 ### Related W3C ACT rules
 

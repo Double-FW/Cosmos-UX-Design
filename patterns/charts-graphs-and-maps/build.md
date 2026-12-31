@@ -24,6 +24,8 @@ Record the [component semantics contract](https://github.com/Double-FW/Cosmos-UX
 
 Use the applicable owning practice and local checks for embedded content. The general embedding contract applies to other embedded experiences as well as charts and maps. Apply map-specific and comparative-data checks only to those actual variants. Test actual task outcomes and distinguish planned acceptance from executed results.
 
+Apply the applicable specialist contract and local verification for dashboard, trace waterfall. Distinguish observed outcomes from planned acceptance and keep product-specific permissions and dependencies explicit.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -83,6 +85,20 @@ Feature: Charts, graphs and maps support equivalent tasks through structured alt
     When the person enters, operates and exits the embed, uses its supported full-screen or dialog controls and repeats the task with the dependency blocked
     Then the embed and provider context are identifiable, focus and reading order remain usable and actual loading or failure is clear
     And the alternative achieves the same essential task without requiring the unavailable embed or unrelated permission
+
+  @CGM-09
+  Scenario: Monitor and investigate a dashboard with partial failure
+    Given a dashboard shows multiple labelled measures, a global date filter and a configurable panel where supported, and one data source can fail
+    When the person changes the filter, compares values using structured alternatives, opens detail, then encounters a failed refresh and reorders a panel where offered
+    Then filter scope, timestamps, units, visible and structured values and authorised detail remain consistent, with stale or unavailable data identified
+    And focus, valid selections and confirmed layout remain recoverable, and any layout change is possible without dragging
+
+  @CGM-10
+  Scenario: Inspect overlapping and nested timed spans
+    Given a synthetic trace includes concurrent operations, a nested failed span and an incomplete interval
+    When the person expands a parent, locates the failed span, changes the time window without dragging, then collapses or filters the parent
+    Then span identity, parent relationship, timings, units, missing values and error remain understandable in visual and structured views
+    And focus and selection remain logical and hidden spans do not retain focusable descendants
 ```
 
 ## Retrieval pack
@@ -94,6 +110,9 @@ Feature: Charts, graphs and maps support equivalent tasks through structured alt
 - [Design practices testing matrix](../../testing-matrix/Design%20Practices.md) for applicable canonical tests and evidence.
 
 - [Embedded content](../../practices/layout.md#embedded-content)
+
+- [Dashboard](guide.md#dashboard)
+- [Trace waterfall](guide.md#trace-waterfall)
 
 ## Verification and acceptance
 
@@ -109,5 +128,7 @@ Apply the embedded-map check only where the provider map is interactive. Evaluat
 | CGM-05 | Record focus, status and recovery in empty and failed states. Repeat with supported keyboard, screen reader and touch combinations. Check enlarged text and forced colours separately. |
 | CGM-06 | Record how keyboard focus enters, operates and leaves the provider frame. Check popups and any full-screen or consent controls present in the host. Repeat the location task with the embed blocked. |
 | CGM-08 | Test distinctive frame and document titles, keyboard entry/exit, internal controls, provider popup/full-screen and consent where offered, reflow, blocked dependency and actual alternative outcome. [Guide procedure and expected result](guide.md#cgm-08) |
+| CGM-09 | Use synthetic multi-panel data, compare filter scope and values, test partial failure, obsolete responses, detail navigation, reflow, keyboard and screen reader, and add/reorder/cancel where supported. [Guide procedure and expected result](guide.md#cgm-09) |
+| CGM-10 | Compare timeline, structured rows and detail against a controlled trace; use keyboard, single tap, screen reader, zoom, time-range changes, filtering and collapse. [Guide procedure and expected result](guide.md#cgm-10) |
 
 Use the [owning guide’s testing approach](guide.md#testing-approach-and-act-scripts) for further checks. Record the build, fixture, environment, expected and observed results, and evidence for each applicable scenario.

@@ -68,6 +68,25 @@ def main():
         # relative links from that path, not from the historical filename.
         compare_source = new if approved is not None else old
         original, current = LINK.findall(approved if approved is not None else before), LINK.findall(after)
+        # A later approved source can already include a documented migration.
+        # Keep verifying that exact old-to-new destination against the pinned
+        # historical baseline, approved source and current source. Do not
+        # count an already-incorporated migration as a new link difference.
+        if approved is not None:
+            baseline_destinations = [destination(link, old, paths) for link in LINK.findall(before)]
+            approved_destinations = [destination(link, new, paths) for link in original]
+            current_destinations = [destination(link, new, paths) for link in current]
+            for key in EXPECTED_MIGRATIONS:
+                source, old_dest, new_dest = key
+                if source != old:
+                    continue
+                if (baseline_destinations.count(old_dest) == 1
+                        and baseline_destinations.count(new_dest) == 0
+                        and approved_destinations.count(old_dest) == 0
+                        and approved_destinations.count(new_dest) == 1
+                        and current_destinations.count(old_dest) == 0
+                        and current_destinations.count(new_dest) == 1):
+                    exceptions[key] += 1
         if len(original) != len(current):
             problems.append(f"{old}: link count changed ({len(original)} to {len(current)})")
             continue
@@ -76,7 +95,7 @@ def main():
             old_dest, new_dest = destination(first, compare_source, paths), destination(second, new, paths)
             if old_dest != new_dest:
                 key = (old, old_dest, new_dest)
-                if key in exceptions:
+                if key in exceptions and approved is None:
                     exceptions[key] += 1
                 else:
                     problems.append(f"{old} link {index}: {first} -> {second}")

@@ -490,6 +490,37 @@
         ]
       },
       {
+        "path": "patterns/carousels-and-sliders/guide.md",
+        "source_id": "COS-S034",
+        "role": "linked-guidance",
+        "fragments": [
+          "media-gallery"
+        ],
+        "linked_from": [
+          "journeys/baskets-and-checkout/guide.md"
+        ]
+      },
+      {
+        "path": "practices/html-form-elements.md",
+        "source_id": "COS-S105",
+        "role": "linked-guidance",
+        "fragments": [
+          "numeric-stepper"
+        ],
+        "linked_from": [
+          "journeys/baskets-and-checkout/guide.md"
+        ]
+      },
+      {
+        "path": "journeys/reminders-and-saved-actions/guide.md",
+        "source_id": "COS-S014",
+        "role": "linked-guidance",
+        "fragments": [],
+        "linked_from": [
+          "journeys/baskets-and-checkout/guide.md"
+        ]
+      },
+      {
         "path": "qa/journeys/interrupted-checkout.md",
         "source_id": "COS-S122",
         "role": "linked-guidance",
@@ -1412,11 +1443,32 @@
         "source_id": "COS-S112",
         "role": "linked-guidance",
         "fragments": [
-          "embedded-content"
+          "embedded-content",
+          "layout-panels-and-split-views"
         ],
         "linked_from": [
           "patterns/charts-graphs-and-maps/guide.md",
           "patterns/charts-graphs-and-maps/build.md"
+        ]
+      },
+      {
+        "path": "patterns/progress-indicators/guide.md",
+        "source_id": "COS-S074",
+        "role": "linked-guidance",
+        "fragments": [
+          "meter"
+        ],
+        "linked_from": [
+          "patterns/charts-graphs-and-maps/guide.md"
+        ]
+      },
+      {
+        "path": "patterns/drag-and-drop/guide.md",
+        "source_id": "COS-S050",
+        "role": "linked-guidance",
+        "fragments": [],
+        "linked_from": [
+          "patterns/charts-graphs-and-maps/guide.md"
         ]
       },
       {
@@ -5140,6 +5192,17 @@
         ]
       },
       {
+        "path": "practices/typography.md",
+        "source_id": "COS-S118",
+        "role": "linked-guidance",
+        "fragments": [
+          "code-examples"
+        ],
+        "linked_from": [
+          "patterns/share-tools/guide.md"
+        ]
+      },
+      {
         "path": "practices/progressive-enhancement.md",
         "source_id": "COS-S117",
         "role": "linked-guidance",
@@ -6137,6 +6200,37 @@
         "fragments": [
           "show-what-the-choice-means"
         ],
+        "linked_from": [
+          "journeys/baskets-and-checkout/guide.md"
+        ]
+      },
+      {
+        "path": "patterns/carousels-and-sliders/guide.md",
+        "source_id": "COS-S034",
+        "role": "linked-guidance",
+        "fragments": [
+          "media-gallery"
+        ],
+        "linked_from": [
+          "journeys/baskets-and-checkout/guide.md"
+        ]
+      },
+      {
+        "path": "practices/html-form-elements.md",
+        "source_id": "COS-S105",
+        "role": "linked-guidance",
+        "fragments": [
+          "numeric-stepper"
+        ],
+        "linked_from": [
+          "journeys/baskets-and-checkout/guide.md"
+        ]
+      },
+      {
+        "path": "journeys/reminders-and-saved-actions/guide.md",
+        "source_id": "COS-S014",
+        "role": "linked-guidance",
+        "fragments": [],
         "linked_from": [
           "journeys/baskets-and-checkout/guide.md"
         ]

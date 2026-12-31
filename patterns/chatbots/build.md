@@ -19,6 +19,8 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 
 For ai disclosure, apply the corresponding owning guidance and local checks. Verify the actual service state with synthetic fixtures and assess accessible decision and recovery outcomes; do not infer authority, permission or successful completion from a UI state.
 
+Apply the applicable specialist contract and local verification for conversational clarification. Distinguish observed outcomes from planned acceptance and keep product-specific permissions and dependencies explicit.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -110,6 +112,13 @@ Feature: Chatbots
     When the person reads the content and transcript, follows evidence or correction routes and encounters a change in responsible actor
     Then the contribution, accountable service and owner, status and limitations remain understandable without reliance on visual cues
     And disclosure does not confer authority or represent unverified output as approved and a non-agent route remains available
+
+  @CHATBOTS-13
+  Scenario: Resolve consequential ambiguity before acting
+    Given an assistant receives a request with two plausible targets and a possible consequential action, while some details are already known
+    When the person receives a focused question, answers, corrects the choice and reviews the resulting proposed action, with a no-reply or unavailable-choice run
+    Then the assistant distinguishes known details from uncertainty, preserves valid context and carries the confirmed choice into the review
+    And no consequential action occurs without resolved scope and separate approval, and an alternative route or cancellation remains available
 ```
 
 ## Retrieval pack
@@ -127,6 +136,8 @@ Feature: Chatbots
 - [Provide another route and protect the task](guide.md#provide-another-route-and-protect-the-task)
 
 - [AI disclosure](guide.md#ai-disclosure)
+
+- [Conversational clarification](guide.md#conversational-clarification)
 
 ## Verification and acceptance
 
@@ -151,5 +162,7 @@ Send, stream, interrupt, retry and hand off and test focus, ordered transcript a
 - `CHATBOTS-11` · Use the verification sequence for `CHATBOTS-03` above.
 
 - `CHATBOTS-12` · Test synthetic AI-only, human-reviewed, proposed and confirmed items, actor changes, source limits, screen reader, reflow, available export context and alternative route; assess comprehension. [Guide procedure and expected result](guide.md#chatbots-12)
+
+- `CHATBOTS-13` · Use fictitious ambiguous low-risk and consequential requests, free text and option selection, correction, no reply, unavailable choices, keyboard, screen reader and alternate route; inspect actual action logs. [Guide procedure and expected result](guide.md#chatbots-13)
 
 Use the [manual and ACT procedures](guide.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

@@ -35,8 +35,34 @@ COLLECTION_REVISION = "50c09dfe81f6485dac80baadd6973645778152a7"
 IDENTITY_REVISION = "08c39a37be65edd1f32bd045a17aff1c4db256d2"
 # PR #162 was squash-merged; all twelve approved source blobs match merged main.
 LAYOUT_REVISION = "cc1ee066f8696077a9f55b8ecdf6c918728c43df"
-VALUE_REVISION = "2f73e4fdb93d9a10d6b9e7c3274082d2fddeb2a7"
+# PR #163 was squash-merged; all thirteen approved source blobs match merged main.
+VALUE_REVISION = "de6d40d6f2a0af81c54376c3b6c6a814ba242b43"
+SPECIALIST_REVISION = "f4fc79239b4301b8fe3ddcce95530d5b03f5fbfd"
 APPROVED_REVISIONS = {
+    "Baskets and Checkout.md": {
+        "path": "journeys/baskets-and-checkout/guide.md",
+        "revision": SPECIALIST_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 15: specialist interactions and experiences guidance and verification.",
+    },
+    "build-patterns/Baskets and Checkout.md": {
+        "path": "journeys/baskets-and-checkout/build.md",
+        "revision": SPECIALIST_REVISION,
+        "added_scenarios": ["BASKETS-AND-CHECKOUT-09", "BASKETS-AND-CHECKOUT-10"],
+        "reason": "Phase 3 batch 15: specialist interactions and experiences guidance and verification.",
+    },
+    "Share Tools.md": {
+        "path": "patterns/share-tools/guide.md",
+        "revision": SPECIALIST_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 15: specialist interactions and experiences guidance and verification.",
+    },
+    "build-patterns/Share Tools.md": {
+        "path": "patterns/share-tools/build.md",
+        "revision": SPECIALIST_REVISION,
+        "added_scenarios": ["SHARE-TOOLS-09", "SHARE-TOOLS-10"],
+        "reason": "Phase 3 batch 15: specialist interactions and experiences guidance and verification.",
+    },
     "Badge.md": {
         "path": "patterns/badge/guide.md",
         "revision": VALUE_REVISION,
@@ -123,15 +149,15 @@ APPROVED_REVISIONS = {
     },
     "Charts, Graphs and Maps.md": {
         "path": "patterns/charts-graphs-and-maps/guide.md",
-        "revision": LAYOUT_REVISION,
+        "revision": SPECIALIST_REVISION,
         "added_scenarios": [],
-        "reason": "Phase 3 batch 13: layout, embedding and content presentation guidance and checks.",
+        "reason": "Phase 3 batch 15: specialist interactions and experiences; retains previous approved wording and scenario additions.",
     },
     "build-patterns/Charts, Graphs and Maps.md": {
         "path": "patterns/charts-graphs-and-maps/build.md",
-        "revision": LAYOUT_REVISION,
-        "added_scenarios": ["CGM-08"],
-        "reason": "Phase 3 batch 13: layout, embedding and content presentation guidance and checks.",
+        "revision": SPECIALIST_REVISION,
+        "added_scenarios": ["CGM-08", "CGM-09", "CGM-10"],
+        "reason": "Phase 3 batch 15: specialist interactions and experiences; retains previous approved wording and scenario additions.",
     },
     "Authentication.md": {
         "path": "journeys/authentication/guide.md",
@@ -159,15 +185,15 @@ APPROVED_REVISIONS = {
     },
     "Chatbots.md": {
         "path": "patterns/chatbots/guide.md",
-        "revision": IDENTITY_REVISION,
+        "revision": SPECIALIST_REVISION,
         "added_scenarios": [],
-        "reason": "Phase 3 batch 12: identity, permissions and user control; Authentication retains title-based IDs.",
+        "reason": "Phase 3 batch 15: specialist interactions and experiences; retains previous approved wording and scenario additions.",
     },
     "build-patterns/Chatbots.md": {
         "path": "patterns/chatbots/build.md",
-        "revision": IDENTITY_REVISION,
-        "added_scenarios": ["CHATBOTS-12"],
-        "reason": "Phase 3 batch 12: identity, permissions and user control; Authentication retains title-based IDs.",
+        "revision": SPECIALIST_REVISION,
+        "added_scenarios": ["CHATBOTS-12", "CHATBOTS-13"],
+        "reason": "Phase 3 batch 15: specialist interactions and experiences; retains previous approved wording and scenario additions.",
     },
     "Informed Choice and Preferences.md": {
         "path": "practices/informed-choice-and-preferences.md",

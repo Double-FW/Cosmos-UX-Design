@@ -11,6 +11,8 @@ description: "Help people share a page through a service or copy its link."
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [Copy control](#copy-control)
+  - [Print](#print)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -55,6 +57,22 @@ Provide a visible, labelled, read-only field containing the page address you int
 
 If you add a ‘Copy link’ button, copy only when someone activates it, and keep focus on the button. Confirm success in visible text only after the copy operation succeeds. If it fails, explain how to select and copy the link manually. Make both messages available without moving focus by following the [persistent inline feedback guidance](../notifications-and-status-messages/guide.md#persistent-inline-feedback).
 
+### Copy control
+
+Use a copy control when someone needs to reuse a specific value, such as a reference, code example, address or link. Make the exact scope of copying clear: name the button with the visible target, such as “Copy order reference” or “Copy code example”, and keep the full value available in a labelled selectable field or readable text. Distinguish copying a value from sharing, sending, downloading or copying a whole record. Where formatting matters, explain whether the copied form is plain text, formatted text or another supported format. Preserve meaningful characters, case, whitespace, line breaks or query parameters according to the stated task; avoid copying visually hidden unrelated material.
+
+Copy only on explicit activation. Do not overwrite the clipboard on focus, selection, page load or unrelated action. For sensitive data, expose only authorised values and indicate consequential copying where relevant, without including those values in unsolicited announcements or logs. Do not copy masked or redacted data as unmasked content unless the explicit authorised reveal-and-copy task permits it. Do not read the clipboard simply to confirm a write. Use the platform clipboard operation in an appropriate context; report success only after the operation reports success, not after a click. On denial, unavailability or script failure, provide a usable manual selection and copy route; prefer native selection over a misleading inactive control.
+
+Keep focus on the control or the manual route if the person chooses it. Give persistent visible feedback and a concise accessible status with target context, not the entire potentially sensitive value; reset old feedback when the target changes. Handle repeated requests and late completions without confusing one target with another. Use [Notifications and Status Messages](../notifications-and-status-messages/guide.md#persistent-inline-feedback) and [Code examples](../../practices/typography.md#code-examples) where applicable. Test actual pasted contents using non-sensitive fixtures, denied clipboard permissions, blocked scripts, repeated activation, keyboard, touch and screen reader.
+
+### Print
+
+Use print when someone needs a physical or printable representation of selected content, rather than merely a screenshot or a download. Distinguish printing the current view, selected items, a complete document or a filtered report. Label the action and show its scope, relevant date, applied filters and any significant omissions before opening the print flow. Where offered, make content selection, page range, orientation, paper size, copies, colour, scaling and destination understandable and operable through the host platform's accessible native print dialogue; do not recreate or override it unnecessarily. For a service-managed print queue, give named destination and settings, review the exact content and destination before submission, and explicitly confirm any consequential costs or disclosures. A native print dialogue belongs to the browser or operating system; do not promise visibility, destination selection or job-status events that the web page cannot observe.
+
+Provide a print stylesheet or equivalent document representation that keeps the document title, meaningful headings, labels, table headers, data, text alternatives, source and applicable status available. Avoid clipped text, split information that changes meaning, unnecessary controls or navigation, and colour-only distinctions; test greyscale, page breaks, large text and the chosen format. Do not inadvertently print hidden, excluded, redacted or unauthorised content. Offer a usable accessible on-screen view and, where provided, an accessible digital export; a PDF printer does not automatically produce an accessible tagged PDF. Ensure an alternate route if print cannot be opened; allow people to retain or copy the information without a printer.
+
+Open print only after the person requests it; preserve the page state, selection and focus on return or cancellation where the host allows. Do not claim that printing succeeded merely because the dialogue closed or a job was submitted. In a managed queue distinguish submitted, pending, completed, failed and unknown status using actual evidence, and provide cancellation or recovery where supported; avoid resubmitting an uncertain job. Test preview and output with synthetic data, keyboard and screen reader at the native handoff, cancellation, unsupported print, selected/filtered content, page breaks and destination/privacy handling.
+
 <span id="reference-implementation"></span>
 
 ## Build this pattern
@@ -89,6 +107,15 @@ Use a page with a control after the share tools. Test the panel and copy button 
 | <span id="share-tools-05"></span> Activate ‘Copy link’ with the keyboard. Paste into a text editor. Then repeat with clipboard access blocked. | Focus stays on the button. The success message follows a successful copy. On failure, visible and announced instructions explain how to copy manually. |
 | <span id="share-tools-06"></span> Block scripts and reload. Try the service link and copy the address manually. | The baseline sharing options are usable. Enhancement controls that cannot work are unavailable. |
 | <span id="share-tools-07"></span> Enable forced colours. Tab through the tools. Increase text size, then separately narrow the viewport. | Labels, controls and focus remain visible. Tools wrap without hiding content or changing the tab order. |
+
+### Specialist variant checks
+
+Apply the local checks to actual variants; imported rules or suites apply only within their own scope.
+
+| Method and action | Expected result |
+| --- | --- |
+| <span id="share-tools-09"></span> Paste synthetic values to verify precise scope, characters and line breaks; deny clipboard access, block scripts, test repeated activation, target change, keyboard, touch and screen reader. | The intended value is copied without unexpected clipboard writes or misleading feedback; a manual route remains available. |
+| <span id="share-tools-10"></span> Use synthetic scoped content including excluded data, test preview and representative output, native dialogue handoff, keyboard and screen reader, page breaks, greyscale, cancellation and unavailable print. | The person can identify and output the intended content or cancel/recover, with truthful result reporting and no unauthorised disclosure. |
 
 ### Related W3C ACT rules
 

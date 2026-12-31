@@ -282,6 +282,24 @@ class TaxonomyTests(unittest.TestCase):
             self.assertEqual((coverage["references"][0]["path"], coverage["references"][0]["fragment"]), (path, fragment))
             self.assertEqual(coverage["references"][1]["fragment"], check)
 
+    def test_specialist_interactions_and_experiences_coverage(self):
+        cases = {
+            "pat-dashboard": ("patterns/charts-graphs-and-maps/guide.md", "dashboard", "fam-data-visualisation", "cgm-09"),
+            "pat-trace-waterfall": ("patterns/charts-graphs-and-maps/guide.md", "trace-waterfall", "fam-data-visualisation", "cgm-10"),
+            "pat-product-detail-page": ("journeys/baskets-and-checkout/guide.md", "product-detail-page", "fam-commerce", "baskets-and-checkout-09"),
+            "pat-wishlist-price-update": ("journeys/baskets-and-checkout/guide.md", "wishlist-price-update", "fam-commerce", "baskets-and-checkout-10"),
+            "pat-copy-control": ("patterns/share-tools/guide.md", "copy-control", "fam-sharing-and-output", "share-tools-09"),
+            "pat-print": ("patterns/share-tools/guide.md", "print", "fam-sharing-and-output", "share-tools-10"),
+            "pat-conversational-clarification": ("patterns/chatbots/guide.md", "conversational-clarification", "fam-conversation", "chatbots-13"),
+        }
+        for pid, (path, fragment, family, check) in cases.items():
+            record = self.resolve(pid)["record"]
+            self.assertEqual(record["family_id"], family)
+            coverage = record["guidance_coverage"]
+            self.assertEqual(coverage["status"], "covered")
+            self.assertEqual((coverage["references"][0]["path"], coverage["references"][0]["fragment"]), (path, fragment))
+            self.assertEqual(coverage["references"][1]["fragment"], check)
+
     def test_exact_existing_id_wins_over_ambiguous_names(self):
         for pid in self.index[0]:
             with self.subTest(pid=pid):
