@@ -17,6 +17,8 @@ Build Comments to help people read, navigate and contribute to a discussion. Hel
 
 Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/contracts/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Comments matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
 
+For activity feeds and timelines, apply the corresponding owning guidance and variant checks below; test actual navigation, state and task outcomes, not merely markup.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -138,6 +140,13 @@ Feature: Comments
       | narrow viewport      |
       | increased text size  |
       | forced colours       |
+
+  @COMMENTS-16
+  Scenario: Read a timeline during updates
+    Given a chronological activity collection has timestamps, filtering and delayed new events
+    When the person reads an event, loads more, receives new events and retries a failed update
+    Then reading position, event identity, chronological order and actual event status remain understandable
+    And new events do not unexpectedly replace the focused item and the person can continue or leave
 ```
 
 ## Retrieval pack
@@ -153,6 +162,8 @@ Feature: Comments
 - [Posting and replying](guide.md#posting-and-replying)
 - [Sorting and loading](guide.md#sorting-and-loading)
 - [Reactions and other actions](guide.md#reactions-and-other-actions)
+
+- [Activity feeds and timelines](guide.md#activity-feeds-and-timelines)
 
 ## Verification and acceptance
 
@@ -183,5 +194,7 @@ Follow a reply, submit successfully and fail and check thread structure, feedbac
 - `COMMENTS-14` · Use the verification sequence for `COMMENTS-07` above.
 
 - `COMMENTS-15` · Use the verification sequence for `COMMENTS-06` above.
+
+- `COMMENTS-16` · Test chronology, date/time meaning, stable focus, new events, loading and failure, permissions and any declared ARIA feed interaction. [Guide procedure and expected result](guide.md#comments-16)
 
 Use the [manual and ACT procedures](guide.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

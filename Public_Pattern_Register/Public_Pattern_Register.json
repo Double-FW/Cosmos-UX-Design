@@ -7949,20 +7949,27 @@
         "pat-list--unordered-list"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "practices/page-structure.md",
             "title": "Page Structure",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "lists-and-collections"
+          },
+          {
+            "path": "patterns/data-tables/guide.md",
+            "title": "Data Tables",
+            "role": "guidance",
+            "fragment": "data-tables-18"
           },
           {
             "path": "practices/html-form-elements.md",
             "title": "HTML form elements",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Basic structure and grouped choices do not give general collection/list interaction guidance."
+        "note": "Items, actions and results are identifiable and no composite keyboard model is introduced without need. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-collections",
@@ -8134,12 +8141,13 @@
         "pat-tree--navigation-treeview-example"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/data-tables/guide.md",
             "title": "Data Tables",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "trees"
           },
           {
             "path": "practices/keyboard-navigation.md",
@@ -8147,7 +8155,7 @@
             "role": "dependency"
           }
         ],
-        "note": "Tree/treegrid composite navigation not specified."
+        "note": "The hierarchy and actual focus/selection agree; the person can enter, explore and leave the tree. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-collections",
@@ -8195,12 +8203,13 @@
         "pat-tree-grid--e-mail-inbox-treegrid-example"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/data-tables/guide.md",
             "title": "Data Tables",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "tree-grids"
           },
           {
             "path": "practices/keyboard-navigation.md",
@@ -8208,7 +8217,7 @@
             "role": "dependency"
           }
         ],
-        "note": "Tree/treegrid composite navigation not specified."
+        "note": "Tree expansion and grid navigation do not conflict; row context and values are preserved. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-collections",
@@ -10792,20 +10801,21 @@
         "pat-activity-feed-or-timeline--infinite-scrolling-feed-example"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/comments/guide.md",
             "title": "Comments",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "activity-feeds-and-timelines"
           },
           {
             "path": "patterns/notifications-and-status-messages/guide.md",
             "title": "Notifications and Status Messages",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Discussion and notifications; general timeline chronology, updates and navigation not fully specified."
+        "note": "The timeline remains readable and actual events are represented without inferred success. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-collections",
@@ -11757,12 +11767,13 @@
         "pat-interactive-grid--grid-inline-editing"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/data-tables/guide.md",
             "title": "Data Tables",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "interactive-grids"
           },
           {
             "path": "practices/keyboard-navigation.md",
@@ -11770,7 +11781,7 @@
             "role": "dependency"
           }
         ],
-        "note": "Interactive grid is not a normal table; roving focus/cell operations need a contract."
+        "note": "The focused cell and actual stored values agree; no keyboard trap or inaccessible cell is introduced. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-collections",
@@ -11883,12 +11894,13 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/drag-and-drop/guide.md",
             "title": "Drag and Drop",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "kanban-boards"
           },
           {
             "path": "patterns/data-tables/guide.md",
@@ -11896,7 +11908,7 @@
             "role": "dependency"
           }
         ],
-        "note": "Board/record workflows and accessible CRUD operations not covered end-to-end."
+        "note": "Equivalent routes reach the same permitted state; actual stage and focus remain clear. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-collections",
@@ -11920,20 +11932,21 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
+          {
+            "path": "patterns/data-tables/guide.md",
+            "title": "Data Tables",
+            "role": "guidance",
+            "fragment": "record-management"
+          },
           {
             "path": "patterns/drag-and-drop/guide.md",
             "title": "Drag and Drop",
             "role": "dependency"
-          },
-          {
-            "path": "patterns/data-tables/guide.md",
-            "title": "Data Tables",
-            "role": "dependency"
           }
         ],
-        "note": "Board/record workflows and accessible CRUD operations not covered end-to-end."
+        "note": "Only intended authorised records change; actual outcomes and recovery are explicit. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-collections",
@@ -12193,20 +12206,21 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
+          {
+            "path": "patterns/data-tables/guide.md",
+            "title": "Data Tables",
+            "role": "guidance",
+            "fragment": "spreadsheets"
+          },
           {
             "path": "patterns/charts-graphs-and-maps/guide.md",
             "title": "Charts, Graphs and Maps",
             "role": "dependency"
-          },
-          {
-            "path": "patterns/data-tables/guide.md",
-            "title": "Data Tables",
-            "role": "dependency"
           }
         ],
-        "note": "Dashboard/spreadsheet composition and editing/interaction models absent."
+        "note": "Calculated results and accepted values match intended inputs and the supported alternate route achieves essential outcomes. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-collections",
@@ -63203,7 +63217,7 @@
       "id": "fam-collections",
       "name": "Lists, tables, trees and workspace collections",
       "scope": "Read, navigate, manage or edit collections and structured records.",
-      "boundary": "A table is not necessarily an interactive grid; tree, treegrid and spreadsheet differ in keyboard and editing models; feeds and boards need continuity."
+      "boundary": "A table is not necessarily an interactive grid; tree, treegrid and spreadsheet differ in keyboard and editing models; feeds and boards need continuity. Ordinary lists and feeds are reading structures; trees expose hierarchy, grids expose directional cell interaction, tree grids combine hierarchy and tabular context, spreadsheets add calculation, record management changes identifiable records, and Kanban boards change workflow stages. Do not conflate visual layout with a composite role."
     },
     {
       "id": "fam-data-visualisation",

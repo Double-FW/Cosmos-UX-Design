@@ -19,6 +19,7 @@ Assemble a page so people can identify it, find its main content and bypass repe
 - [Page and app shells](#page-and-app-shells)
 - [Public organisation identifiers](#public-organisation-identifiers)
 - [Documentation pages](#documentation-pages)
+- [Lists and collections](#lists-and-collections)
 - [Supplied QA scripts](#supplied-qa-scripts)
 - [Sources](#sources)
 
@@ -186,6 +187,12 @@ Keep prose, examples, code and expected outcomes distinguishable and available a
 
 Verify these compositions using the applicable [Global Navigation checks 18–20](../patterns/global-navigation/guide.md#global-navigation-18) and the [build acceptance scenarios](../patterns/global-navigation/build.md#verification-and-acceptance).
 
+## Lists and collections
+
+Use a named section and native unordered or ordered list for related items, or a description list for terms and values. Use an ordered list only where sequence or ranking matters. Keep items distinct in visual and reading order, with meaningful titles and independently named links or buttons for their actions. Do not turn the whole row into an ambiguous interactive target or nest controls inside a link. A list of cards is still a list; use a listbox only to choose options, a menu only for commands, and a tree or interactive grid only when their composite interaction is needed.
+
+Explain the current collection scope, order, counts and filters where useful. Show selected state separately from keyboard focus, and identify the selected items and scope before bulk actions. Preserve the reading position when loading, filtering or removing items; if a focused item disappears, place focus on a logical surviving item or the collection control. Give clear loading, no results and failed-load states, with correction or retry. Provide explicit pagination or Load more where appropriate and a route past the collection. Keep essential actions visible, independently operable and usable at narrow widths. Use [collection check DATA-TABLES-18](../patterns/data-tables/guide.md#data-tables-18) for the actual collection behaviour.
+
 ## Supplied QA scripts
 
 - [Skip Link Test Criteria](../qa/supplied/skip-link.md).
@@ -193,6 +200,8 @@ Verify these compositions using the applicable [Global Navigation checks 18–20
 Read the [applicability and review notes](../qa/Review.md) before using these scripts for release decisions.
 
 ## Sources
+
+- [USWDS: Collection](https://designsystem.digital.gov/components/collection/)
 
 - [USWDS: Identifier](https://designsystem.digital.gov/components/identifier/) (US government context)
 - [USWDS: Documentation page](https://designsystem.digital.gov/templates/documentation-page/)

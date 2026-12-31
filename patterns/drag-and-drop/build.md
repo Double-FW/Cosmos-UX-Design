@@ -19,6 +19,8 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 
 For image croppers, use the applicable variant in the owning guide. Verify the actual editing state, correction, cancellation and commitment or insertion outcome.
 
+For kanban boards, apply the corresponding owning guidance and variant checks below; test actual navigation, state and task outcomes, not merely markup.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -89,6 +91,13 @@ Feature: Drag and Drop
     When the person adjusts the crop with keyboard controls and separately through single clicks or taps, previews, cancels and applies the chosen crop
     Then the accessible values, preview and resulting crop match across equivalent routes within valid bounds
     And cancel preserves the previous accepted image and failure retains the editable crop without claiming completion
+
+  @DRAG-AND-DROP-09
+  Scenario: Move a card between stages without dragging
+    Given a board has named stages including an empty destination and a restricted transition
+    When the person moves and reorders cards using keyboard and separately click or tap controls, cancels and encounters a failed move
+    Then the card identity, permitted destination, recorded stage, order and focus agree across routes
+    And no restricted or cancelled move commits and failure can be reconciled without losing the card
 ```
 
 ## Retrieval pack
@@ -107,6 +116,8 @@ Feature: Drag and Drop
 
 - [Image croppers](guide.md#image-croppers)
 
+- [Kanban boards](guide.md#kanban-boards)
+
 ## Verification and acceptance
 
 Run the click or tap alternative independently from keyboard operation. Apply the file-picker case only to file-drop variants. Record the source, destination, order and resulting state after cancel or retry. [QA applicability and review](../../qa/Review.md#contradictions-and-applicability).
@@ -123,5 +134,7 @@ Move, reorder, cancel and undo using keyboard and a single pointer without dragg
 - `DRAG-AND-DROP-07` · Use the verification sequence for `DRAG-AND-DROP-05` above.
 
 - `DRAG-AND-DROP-08` · Use a synthetic known-size image; compare input routes, geometry, orientation, reset, cancel, actual output, failure, zoom and reflow; assess subjective framing support separately. [Guide procedure and expected result](guide.md#drag-and-drop-08)
+
+- `DRAG-AND-DROP-09` · Test named stage and card semantics, empty destinations, keyboard and pointer alternatives, order, permission, cancelled/failed move and reflow. [Guide procedure and expected result](guide.md#drag-and-drop-09)
 
 Use the [manual and ACT procedures](guide.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

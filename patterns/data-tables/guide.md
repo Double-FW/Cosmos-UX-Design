@@ -11,6 +11,11 @@ description: "Help people compare values across rows and columns, including when
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [Trees](#trees)
+  - [Tree grids](#tree-grids)
+  - [Interactive grids](#interactive-grids)
+  - [Record management](#record-management)
+  - [Spreadsheets](#spreadsheets)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -52,6 +57,36 @@ Consider sticky column headers for long tables. Check which container the header
 Put a native button in each sortable column header. Use the column label as part of its name so people can distinguish the buttons. Show the active column and direction with a symbol or text that remains understandable without colour. Set `aria-sort="ascending"` or `aria-sort="descending"` on the current header cell and clear it from the previous header when the sort column changes.
 
 Choose an initial direction that fits the data. On a repeat activation of the same button, reverse the direction. Reorder complete rows and sort by the underlying number, date or text value where display formatting could give the wrong order. For example, compare the numeric values of ‘2’ and ‘10’ as numbers. Keep focus on the activated button so the user can check the result or change direction.
+
+### Trees
+
+Use a tree only for exploring or selecting a real hierarchy of expandable items. For simple site navigation or grouped links prefer a nested list with disclosure buttons. Give a composite tree a meaningful name and expose treeitem and group relationships, with expanded state on parents that can expand, not leaves. Where the DOM does not represent all siblings or levels, expose the actual level, position and set size where known. Keep hierarchy, focus, selection and current destination distinct.
+
+Use one entry in the tab sequence and manage focus with roving tabindex or a supported active-descendant model. Down and Up move among visible items; Right expands a closed parent or moves to its first child when open; Left collapses an open parent or moves to its parent. Home and End reach the first and last visible items; support typeahead for longer trees. Enter performs the documented default action and Space selects or toggles where offered; distinguish browsing from selection, especially for multi-select. Make focus and selection visually distinguishable. Tab leaves the composite. Keep focus on the parent when collapsing a branch containing focus, or on a logical surviving item after removal. Load children without inventing their count or state, distinguish loading from an empty branch, and preserve the expansion and selection context after errors. Test real screen reader behaviour, touch, keyboard and a simpler equivalent hierarchy route where needed.
+
+### Tree grids
+
+Use a treegrid when hierarchical records also have associated tabular data or operations. Retain header associations, expose the treegrid, row, gridcell and applicable header roles, and expose hierarchy and expansion on the controlling row or its cell, not unrelated cells. Choose the row-first, cell-first or combined interaction model described in the W3C APG treegrid guidance and document which is supported. Ensure rows and relevant cells are reachable in that model. For example, in a row-first model Right on a collapsed focused parent expands it and Right on an expanded row enters its first cell; Left returns from the first cell to the row, or collapses an expanded focused row. Up and Down move among visible rows at the corresponding position. Do not implement conflicting movement rules across cells and rows.
+
+Expose level, parent and expanded state and truthful row/column positions and counts where only part of the data is rendered; use the applicable unknown count convention rather than invented totals. Keep navigation, expansion, selection and cell editing separate. If editable, use the documented editor-entry and exit contract below, and preserve ordinary text editing keys. Keep focus on a surviving parent or logical row after collapse, deletion or sorting. Reconcile delayed child results and preserve both hierarchy and column context. Tab must allow entry and exit. Offer a nested list with record details or another equivalent route where the composite is not supported; test access to the same essential values and actions.
+
+### Interactive grids
+
+Prefer a native table for readable tabular data and ordinary tab order for independent controls. A CSS grid of cards alone does not require an ARIA grid. Use a genuine named composite grid when directional navigation between cells or operations materially supports the task. Expose grid, rows and cells; use row and column headers for tabular data, and meaningful cell/action labels for a layout grid. Keep one entry in the tab sequence, managing focus through roving tabindex or a supported active descendant. Distinguish focus, selection and activation. All meaningful cell content and controls must remain reachable.
+
+Define arrow movement and boundaries, Home and End, and for data grids Control+Home and Control+End as applicable. Do not arbitrarily wrap data rows. Provide a documented way to enter a cell action or editing mode, such as Enter or F2, and Escape or another explicit route back to grid navigation; preserve ordinary text and widget keys during editing. Tab must permit entry and exit according to the selected model, not trap the person. Visibly distinguish focused and selected cells. When virtualising, bring the intended cell into view and render it before referencing it as active; expose real row and column counts and indices, using the applicable unknown count convention for unknown totals. Keep focused cells visible under sticky headers and at zoom. Preserve identity and selection scope across sort/filter, and reconcile failed edits with actual values. Provide an equivalent list/detail or native table route where appropriate and test its outcomes.
+
+### Record management
+
+Use record management for creating, viewing, updating and removing identifiable records, not merely selecting or sorting cells. Give each record a readable unique identity and context; use named actions, a detail view or labelled editing fields. Separate view, edit, Save and Cancel, retain drafts on validation or request failure, and reconcile concurrent changes instead of overwriting them. Apply authority checks to actual record operations and disclose unavailable actions or permission limits.
+
+For bulk operations show the count and affected identities or clearly reviewable scope, distinguishing the current page, selected records and all matching results. Changing the filter must not silently extend selection. Review consequential or destructive operations with the target and effect before commitment; provide cancellation and a genuine undo or correction route where supported. Report accepted, pending, failed, partial or uncertain results as such, including per-record failures and retry without repeating already completed operations. Keep focus on a logical surviving record or collection control after removal or creation. Offer an accessible list/detail and form route if a dense grid is unsuitable; verify equivalent creation, reading, update and removal outcomes. Follow [Save changes](../../journeys/saving-and-resuming-a-task/guide.md#save-changes) for persistence.
+
+### Spreadsheets
+
+Use the interactive grid contract for spreadsheet-style cell editing, with additional workbook and calculation context. Identify the workbook and active sheet, provide named sheet navigation and expose cell coordinates, applicable row/column labels, value, selection and editability. Distinguish the displayed calculated value from the editable formula or source value. Support ordinary keyboard editing in edit mode and deliberate movement in navigation mode. Keep the focused cell and range extent perceivable; offer named controls or accessible fields for selecting ranges, moving, filling and other essential operations rather than relying on dragging or undocumented shortcuts.
+
+Explain formula syntax, references, units and dependencies as applicable; expose formula errors at the cell and provide a correction route without losing valid work. Explain scope and preview significant batch changes, including pasting values or formulas, before commitment where needed; allow undo for coherent edits. Handle protected cells, invalid data, interdependent calculations and failed saves truthfully. Do not evaluate arbitrary imported script as a spreadsheet convenience. Preserve sheet, coordinate, formula and value relationships in supported import and export, and check information disclosure before sharing. Ensure frozen headings and scroll do not obscure focus. Offer accessible alternative editing or calculation routes for essential workflows and verify equivalent outcomes; a CSV export alone cannot substitute for multi-sheet formula and editing functionality. Test actual calculated results with synthetic known inputs.
 
 <span id="reference-implementation"></span>
 
@@ -102,6 +137,19 @@ Run the purpose check on each table to determine its intended semantics. Run the
 3. <span id="data-tables-07"></span> Activate a sort button twice, then activate another column. Check the complete row order, the visible sort direction and the exposed sort direction. Confirm that focus stays on the activated button and that only the current header has `aria-sort`.
 4. <span id="data-tables-08"></span> Block scripts and reload. Check that the table remains readable in its initial order and that an overflowing table still scrolls with the keyboard. Check any baseline sort offered by the service.
 
+### Collection and workspace checks
+
+Use these local checks only for the corresponding collection or workspace variant; native table checks alone do not establish composite or editing accessibility.
+
+| Method and action | Expected result |
+| --- | --- |
+| <span id="data-tables-18"></span> Test list semantics, reading order, separate actions, filtering, loading, selection scope, reflow and focus after removal. | Items, actions and results are identifiable and no composite keyboard model is introduced without need. |
+| <span id="data-tables-19"></span> Test hierarchy and states, arrow keys, Home/End, typeahead, selection, pending and failed children, collapse and removal of focused descendants. | The hierarchy and actual focus/selection agree; the person can enter, explore and leave the tree. |
+| <span id="data-tables-20"></span> Test chosen keyboard model, hierarchy and headers, row and cell focus, editing and exit, sparse data, child failure and fallback. | Tree expansion and grid navigation do not conflict; row context and values are preserved. |
+| <span id="data-tables-21"></span> Test directional navigation, boundaries, entry/exit, cell controls, editing, virtualisation, selection scope, sort/filter, reflow and failed save. | The focused cell and actual stored values agree; no keyboard trap or inaccessible cell is introduced. |
+| <span id="data-tables-22"></span> Test create/read/update/delete, validation, stale updates, authorisation, selection across pages, destructive review, partial failure, focus and alternate route. | Only intended authorised records change; actual outcomes and recovery are explicit. |
+| <span id="data-tables-23"></span> Test known calculations, formula errors, edit/navigation modes, range controls, paste, protected cells, undo, sheet navigation, import/export and failures. | Calculated results and accepted values match intended inputs and the supported alternate route achieves essential outcomes. |
+
 ### Supplied QA scripts
 
 - [Data tables](../../qa/supplied/data-tables.md).
@@ -117,6 +165,10 @@ Apply these proposed rules where their applicability conditions are met. Use the
 - [Button has non-empty accessible name (97a4e1)](../../qa/w3c-act/97a4e1.md)
 
 ## Sources
+
+- [W3C APG: Tree view](https://www.w3.org/WAI/ARIA/apg/patterns/treeview/)
+- [W3C APG: Treegrid](https://www.w3.org/WAI/ARIA/apg/patterns/treegrid/)
+- [W3C APG: Grid](https://www.w3.org/WAI/ARIA/apg/patterns/grid/)
 
 - [Layout Tables Versus Data Tables](https://webaim.org/techniques/tables/#uses)
 - [W3C WAI Tables Tutorial](https://www.w3.org/WAI/tutorials/tables/) — determine data-table structure from meaningful cell relationships and mark up headers accordingly.

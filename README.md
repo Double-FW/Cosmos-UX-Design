@@ -68,9 +68,9 @@ Reusable components and service journeys that help people complete a specific ta
 #### Data, input and media controls
 
 - [Calendars and Date Pickers](patterns/calendars-and-date-pickers/guide.md) — date entry, calendar selection and availability.
-- [Data Tables](patterns/data-tables/guide.md) — keep headers and values associated when people compare or sort data.
+- [Data Tables](patterns/data-tables/guide.md) — native data tables, trees, tree grids, interactive grids, record management and spreadsheets.
 - [Combobox](patterns/combobox/guide.md) — help people choose a value from suggestions, enter tokens and insert caret-triggered references.
-- [Drag and Drop](patterns/drag-and-drop/guide.md) — accessible moves, reordering, image cropping and alternatives to dragging.
+- [Drag and Drop](patterns/drag-and-drop/guide.md) — accessible moves, reordering, image cropping, Kanban boards and alternatives to dragging.
 - [Rating Stars](patterns/rating-stars/guide.md) — show the score and scale, or let people choose a rating.
 - [Media Player Controls (Video Controls)](patterns/video-controls/guide.md) — make audio and video playback, seeking and applicable access services operable.
 
@@ -80,7 +80,7 @@ Reusable components and service journeys that help people complete a specific ta
 
 - [Badge](patterns/badge/guide.md) — show a status, category or count alongside the item it describes.
 - [Chatbots](patterns/chatbots/guide.md) — conversation, announcements and alternative support.
-- [Comments](patterns/comments/guide.md) — help people read, navigate and contribute to a discussion.
+- [Comments](patterns/comments/guide.md) — help people read, navigate and contribute to discussions, activity feeds and timelines.
 - [Customer Surveys and Feedback](patterns/customer-surveys-and-feedback/guide.md) — accessible feedback throughout the customer journey.
 - [Notifications and Status Messages](patterns/notifications-and-status-messages/guide.md) — make updates noticeable, actionable and available to revisit; cover service states, confirmed outcomes and submission records.
 - [Progress and Loading Indicators (Progress Indicators)](patterns/progress-indicators/guide.md) — measured and unknown progress, loading feedback, spinners, skeletons, step indicators and recovery.
@@ -110,7 +110,7 @@ Principles and techniques that apply across components, pages and journeys.
 - [Landmarks](practices/landmarks.md) — roles, names and landmark navigation checks.
 - [Layout](practices/layout.md) — keep visual, reading and keyboard order meaningful.
 - [Page Metadata](practices/page-metadata.md) — declare the title, language, text direction and viewport.
-- [Page Structure](practices/page-structure.md) — document titles, page markup, skip links, page and app shells, public organisation identity and documentation pages.
+- [Page Structure](practices/page-structure.md) — document titles, page markup, skip links, page and app shells, public organisation identity, documentation pages, lists and collections.
 
 #### Visual design and content
 
