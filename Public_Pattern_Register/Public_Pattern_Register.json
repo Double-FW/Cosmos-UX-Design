@@ -429,6 +429,20 @@
           }
         ],
         "note": "Skip links and page structure."
+      },
+      "taxonomy": {
+        "family_id": "fam-navigation",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "Skip Navigation",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0792"
+            ]
+          }
+        ],
+        "related_pattern_ids": []
       }
     },
     {
@@ -523,6 +537,14 @@
           }
         ],
         "note": "Links and in-page anchors/fragment navigation."
+      },
+      "taxonomy": {
+        "family_id": "fam-navigation",
+        "record_kind": "interaction_contract",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-button"
+        ]
       }
     },
     {
@@ -603,6 +625,31 @@
           }
         ],
         "note": "Owning guide."
+      },
+      "taxonomy": {
+        "family_id": "fam-navigation",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "Breadcrumbs",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0080",
+              "e0617",
+              "e0773",
+              "e1170",
+              "e1326",
+              "e1430",
+              "e3028",
+              "e3143",
+              "e3387",
+              "e3451",
+              "e3596",
+              "e3666"
+            ]
+          }
+        ],
+        "related_pattern_ids": []
       }
     },
     {
@@ -734,6 +781,43 @@
           }
         ],
         "note": "Navigation links, submenu disclosure and navigation overflow; command overflow may need separate checks."
+      },
+      "taxonomy": {
+        "family_id": "fam-navigation",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "Global Navigation",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0024",
+              "e1204",
+              "e3669"
+            ]
+          },
+          {
+            "label": "Site Menu",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0036"
+            ]
+          },
+          {
+            "label": "Side navigation",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0117",
+              "e0559",
+              "e3555",
+              "e3631"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-menu",
+          "pat-overflow-controls",
+          "pat-tabs"
+        ]
       }
     },
     {
@@ -768,6 +852,14 @@
           }
         ],
         "note": "Links and in-page anchors/fragment navigation."
+      },
+      "taxonomy": {
+        "family_id": "fam-navigation",
+        "record_kind": "interaction_contract",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-tabs"
+        ]
       }
     },
     {
@@ -842,6 +934,12 @@
           }
         ],
         "note": "Numbered pagination and retained context."
+      },
+      "taxonomy": {
+        "family_id": "fam-collection-discovery",
+        "record_kind": "interaction_contract",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -874,6 +972,12 @@
           }
         ],
         "note": "Owning guide."
+      },
+      "taxonomy": {
+        "family_id": "fam-collection-discovery",
+        "record_kind": "behaviour_variant",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -977,6 +1081,12 @@
           }
         ],
         "note": "Owning guide."
+      },
+      "taxonomy": {
+        "family_id": "fam-collection-discovery",
+        "record_kind": "interaction_contract",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -1013,6 +1123,12 @@
           }
         ],
         "note": "Filter and sort guidance; sorting in tables also addressed."
+      },
+      "taxonomy": {
+        "family_id": "fam-collection-discovery",
+        "record_kind": "interaction_contract",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -1042,6 +1158,12 @@
           }
         ],
         "note": "Filter and sort guidance; sorting in tables also addressed."
+      },
+      "taxonomy": {
+        "family_id": "fam-collection-discovery",
+        "record_kind": "interaction_contract",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -1091,6 +1213,12 @@
           }
         ],
         "note": "Language declaration/translation links are not a complete multilingual selector and persistence contract."
+      },
+      "taxonomy": {
+        "family_id": "fam-navigation",
+        "record_kind": "interaction_contract",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -1116,6 +1244,12 @@
           }
         ],
         "note": "No app-launcher-specific contract."
+      },
+      "taxonomy": {
+        "family_id": "fam-navigation",
+        "record_kind": "behaviour_variant",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -1364,6 +1498,12 @@
           }
         ],
         "note": "Header and page structure; app workspace shell composition needs more."
+      },
+      "taxonomy": {
+        "family_id": "fam-page-structure",
+        "record_kind": "composition",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -1436,6 +1576,12 @@
           }
         ],
         "note": "Footer semantics and landmarks."
+      },
+      "taxonomy": {
+        "family_id": "fam-page-structure",
+        "record_kind": "composition",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -1462,6 +1608,14 @@
           }
         ],
         "note": "Ordinary exit is not rapid safety exit with privacy/history considerations."
+      },
+      "taxonomy": {
+        "family_id": "fam-refusal-and-exit",
+        "record_kind": "interaction_contract",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-refusal-and-cancellation"
+        ]
       }
     },
     {
@@ -1687,6 +1841,17 @@
           }
         ],
         "note": "Native button and activation guidance. A register-local Button guide and QA plan also exist; they are not an indexed package or evidence of execution."
+      },
+      "taxonomy": {
+        "family_id": "fam-commands",
+        "record_kind": "interaction_contract",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-icon",
+          "pat-link",
+          "pat-menu",
+          "pat-toggle-button"
+        ]
       }
     },
     {
@@ -1757,6 +1922,12 @@
           }
         ],
         "note": "Grouped/split command semantics and keyboard interactions not specified."
+      },
+      "taxonomy": {
+        "family_id": "fam-commands",
+        "record_kind": "composition",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -1791,6 +1962,23 @@
           }
         ],
         "note": "Grouped/split command semantics and keyboard interactions not specified."
+      },
+      "taxonomy": {
+        "family_id": "fam-commands",
+        "record_kind": "behaviour_variant",
+        "terms": [
+          {
+            "label": "Combo Button",
+            "type": "synonym",
+            "evidence_ids": [
+              "e1036",
+              "e2818"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-menu"
+        ]
       }
     },
     {
@@ -1841,6 +2029,15 @@
           }
         ],
         "note": "Distinct pressed state and immediate on/off setting."
+      },
+      "taxonomy": {
+        "family_id": "fam-selection",
+        "record_kind": "interaction_contract",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-button",
+          "pat-switch"
+        ]
       }
     },
     {
@@ -1891,6 +2088,22 @@
           }
         ],
         "note": "Peer selection semantics and focus model need explicit guidance."
+      },
+      "taxonomy": {
+        "family_id": "fam-selection",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "Segmented Buttons",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0818"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-tabs"
+        ]
       }
     },
     {
@@ -2106,6 +2319,46 @@
           }
         ],
         "note": "Ordinary site navigation is not an ARIA command menu or toolbar composite."
+      },
+      "taxonomy": {
+        "family_id": "fam-commands",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "Dropdown menu",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0046",
+              "e0197",
+              "e0292"
+            ]
+          },
+          {
+            "label": "Context Menu",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0188",
+              "e0287",
+              "e1041"
+            ]
+          },
+          {
+            "label": "Menubar",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0209",
+              "e0355",
+              "e3485"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-button",
+          "pat-link-disclosure-menu",
+          "pat-search-command-palette",
+          "pat-site-or-app-navigation",
+          "pat-split-button"
+        ]
       }
     },
     {
@@ -2156,6 +2409,12 @@
           }
         ],
         "note": "Ordinary site navigation is not an ARIA command menu or toolbar composite."
+      },
+      "taxonomy": {
+        "family_id": "fam-commands",
+        "record_kind": "composition",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -2353,6 +2612,22 @@
           }
         ],
         "note": "Native fields, visible labels, grouping and purpose-specific email/tel input; specialised formats or custom widgets may require more."
+      },
+      "taxonomy": {
+        "family_id": "fam-selection",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "Checkboxes",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0620"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-switch"
+        ]
       }
     },
     {
@@ -2541,6 +2816,28 @@
           }
         ],
         "note": "Native fields, visible labels, grouping and purpose-specific email/tel input; specialised formats or custom widgets may require more."
+      },
+      "taxonomy": {
+        "family_id": "fam-selection",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "Radio buttons",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0543",
+              "e3551"
+            ]
+          },
+          {
+            "label": "Radio Cards",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0309"
+            ]
+          }
+        ],
+        "related_pattern_ids": []
       }
     },
     {
@@ -2646,6 +2943,15 @@
           }
         ],
         "note": "Distinct pressed state and immediate on/off setting."
+      },
+      "taxonomy": {
+        "family_id": "fam-selection",
+        "record_kind": "interaction_contract",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-checkbox",
+          "pat-toggle-button"
+        ]
       }
     },
     {
@@ -2793,6 +3099,14 @@
           }
         ],
         "note": "Native fields, visible labels, grouping and purpose-specific email/tel input; specialised formats or custom widgets may require more."
+      },
+      "taxonomy": {
+        "family_id": "fam-selection",
+        "record_kind": "interaction_contract",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-listbox"
+        ]
       }
     },
     {
@@ -2853,6 +3167,15 @@
           }
         ],
         "note": "Suggestion-list and native select guidance; standalone custom listbox selection model missing."
+      },
+      "taxonomy": {
+        "family_id": "fam-selection",
+        "record_kind": "interaction_contract",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-combobox",
+          "pat-select"
+        ]
       }
     },
     {
@@ -3057,6 +3380,16 @@
           }
         ],
         "note": "Owning guide."
+      },
+      "taxonomy": {
+        "family_id": "fam-selection",
+        "record_kind": "interaction_contract",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-caret-triggered-suggestions",
+          "pat-listbox",
+          "pat-token-field"
+        ]
       }
     },
     {
@@ -3092,6 +3425,27 @@
           }
         ],
         "note": "No dual-list transfer/selection contract."
+      },
+      "taxonomy": {
+        "family_id": "fam-selection",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "Transfer list",
+            "type": "synonym",
+            "evidence_ids": [
+              "e3458"
+            ]
+          },
+          {
+            "label": "dueling-picklist",
+            "type": "synonym",
+            "evidence_ids": [
+              "e1192"
+            ]
+          }
+        ],
+        "related_pattern_ids": []
       }
     },
     {
@@ -3193,6 +3547,24 @@
           }
         ],
         "note": "Value slider section; distinct from carousel."
+      },
+      "taxonomy": {
+        "family_id": "fam-values-and-measurement",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "Range slider",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0546",
+              "e1507",
+              "e3552"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-carousel"
+        ]
       }
     },
     {
@@ -3270,6 +3642,14 @@
           }
         ],
         "note": "Native number and quantity edits; custom increment/decrement control needs a contract."
+      },
+      "taxonomy": {
+        "family_id": "fam-values-and-measurement",
+        "record_kind": "interaction_contract",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-step-indicator"
+        ]
       }
     },
     {
@@ -3352,6 +3732,23 @@
           }
         ],
         "note": "Read and enter a rating."
+      },
+      "taxonomy": {
+        "family_id": "fam-values-and-measurement",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "Star Rating",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0767",
+              "e1523"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-meter"
+        ]
       }
     },
     {
@@ -3446,6 +3843,12 @@
           }
         ],
         "note": "Accessible colour presentation and basic inputs; colour picker operation not covered comprehensively."
+      },
+      "taxonomy": {
+        "family_id": "fam-values-and-measurement",
+        "record_kind": "interaction_contract",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -3486,6 +3889,14 @@
           }
         ],
         "note": "Cards and native choices; combined selectable-card semantics and states need explicit guidance."
+      },
+      "taxonomy": {
+        "family_id": "fam-selection",
+        "record_kind": "behaviour_variant",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-card"
+        ]
       }
     },
     {
@@ -3510,6 +3921,15 @@
           }
         ],
         "note": "Move/reorder with alternative."
+      },
+      "taxonomy": {
+        "family_id": "fam-direct-manipulation",
+        "record_kind": "interaction_contract",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-image-cropper",
+          "pat-kanban-board"
+        ]
       }
     },
     {
@@ -3603,6 +4023,12 @@
           }
         ],
         "note": "Form markup, validation and correction."
+      },
+      "taxonomy": {
+        "family_id": "fam-form-fields",
+        "record_kind": "composition",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -3746,6 +4172,29 @@
           }
         ],
         "note": "Native fields, visible labels, grouping and purpose-specific email/tel input; specialised formats or custom widgets may require more."
+      },
+      "taxonomy": {
+        "family_id": "fam-form-fields",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "Text input",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0581",
+              "e0665",
+              "e1147",
+              "e2913",
+              "e3184",
+              "e3386",
+              "e3561"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-date-entry",
+          "pat-field-label"
+        ]
       }
     },
     {
@@ -3821,6 +4270,27 @@
           }
         ],
         "note": "Native fields, visible labels, grouping and purpose-specific email/tel input; specialised formats or custom widgets may require more."
+      },
+      "taxonomy": {
+        "family_id": "fam-form-fields",
+        "record_kind": "behaviour_variant",
+        "terms": [
+          {
+            "label": "Textarea",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0669",
+              "e1241",
+              "e1353",
+              "e1534",
+              "e3128",
+              "e3186",
+              "e3382",
+              "e3494"
+            ]
+          }
+        ],
+        "related_pattern_ids": []
       }
     },
     {
@@ -3890,6 +4360,25 @@
           }
         ],
         "note": "Password visibility, code entry, sign-in and recovery."
+      },
+      "taxonomy": {
+        "family_id": "fam-form-fields",
+        "record_kind": "behaviour_variant",
+        "terms": [
+          {
+            "label": "Password input",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0646",
+              "e1113",
+              "e1499",
+              "e3517"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-authentication"
+        ]
       }
     },
     {
@@ -3914,6 +4403,23 @@
           }
         ],
         "note": "Password visibility, code entry, sign-in and recovery."
+      },
+      "taxonomy": {
+        "family_id": "fam-form-fields",
+        "record_kind": "behaviour_variant",
+        "terms": [
+          {
+            "label": "OTP Input",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e3497"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-authentication",
+          "pat-contact-verification"
+        ]
       }
     },
     {
@@ -3967,6 +4473,12 @@
           }
         ],
         "note": "Native types, input purpose and format validation; specialised masks/units need variants."
+      },
+      "taxonomy": {
+        "family_id": "fam-form-fields",
+        "record_kind": "behaviour_variant",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -4006,6 +4518,14 @@
           }
         ],
         "note": "No character-limit counter or upload lifecycle contract; progress is only a dependency."
+      },
+      "taxonomy": {
+        "family_id": "fam-form-fields",
+        "record_kind": "capability",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-counter"
+        ]
       }
     },
     {
@@ -4076,6 +4596,33 @@
           }
         ],
         "note": "No character-limit counter or upload lifecycle contract; progress is only a dependency."
+      },
+      "taxonomy": {
+        "family_id": "fam-files",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "File input",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0483",
+              "e3502",
+              "e3534"
+            ]
+          },
+          {
+            "label": "FileUploader",
+            "type": "synonym",
+            "evidence_ids": [
+              "e1056",
+              "e2840"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-counter",
+          "pat-progress-bar-or-gauge"
+        ]
       }
     },
     {
@@ -4110,6 +4657,33 @@
           }
         ],
         "note": "Both date entry and calendar selection."
+      },
+      "taxonomy": {
+        "family_id": "fam-date-and-time",
+        "record_kind": "behaviour_variant",
+        "terms": [
+          {
+            "label": "Date input",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0624",
+              "e3501",
+              "e3773"
+            ]
+          },
+          {
+            "label": "Memorable date",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0527",
+              "e3547"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-date-picker",
+          "pat-text-field"
+        ]
       }
     },
     {
@@ -4240,6 +4814,24 @@
           }
         ],
         "note": "Both date entry and calendar selection."
+      },
+      "taxonomy": {
+        "family_id": "fam-date-and-time",
+        "record_kind": "behaviour_variant",
+        "terms": [
+          {
+            "label": "Date range picker",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0478",
+              "e3043",
+              "e3533"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-date-entry"
+        ]
       }
     },
     {
@@ -4311,6 +4903,12 @@
           }
         ],
         "note": "Date guide does not establish time and combined date/time interactions."
+      },
+      "taxonomy": {
+        "family_id": "fam-date-and-time",
+        "record_kind": "behaviour_variant",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -4338,6 +4936,27 @@
           }
         ],
         "note": "Date guide does not establish time and combined date/time interactions."
+      },
+      "taxonomy": {
+        "family_id": "fam-date-and-time",
+        "record_kind": "behaviour_variant",
+        "terms": [
+          {
+            "label": "Date time picker",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0045"
+            ]
+          },
+          {
+            "label": "datetime-picker",
+            "type": "synonym",
+            "evidence_ids": [
+              "e1187"
+            ]
+          }
+        ],
+        "related_pattern_ids": []
       }
     },
     {
@@ -4379,6 +4998,29 @@
           }
         ],
         "note": "Form markup, validation and correction."
+      },
+      "taxonomy": {
+        "family_id": "fam-form-error-recovery",
+        "record_kind": "capability",
+        "terms": [
+          {
+            "label": "Input Validation",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0718"
+            ]
+          },
+          {
+            "label": "Error message",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0626"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-inline-notice"
+        ]
       }
     },
     {
@@ -4419,6 +5061,22 @@
           }
         ],
         "note": "Error summary and correction."
+      },
+      "taxonomy": {
+        "family_id": "fam-form-error-recovery",
+        "record_kind": "capability",
+        "terms": [
+          {
+            "label": "Error summary",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0627"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-inline-notice"
+        ]
       }
     },
     {
@@ -4451,6 +5109,23 @@
           }
         ],
         "note": "Specific changed-detail/order review; generic check-answers/edit-and-return journey needs a variant."
+      },
+      "taxonomy": {
+        "family_id": "fam-review-and-confirm",
+        "record_kind": "journey",
+        "terms": [
+          {
+            "label": "Check answers",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0683",
+              "e3304"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-confirmation-page"
+        ]
       }
     },
     {
@@ -4477,6 +5152,23 @@
           }
         ],
         "note": "No inline edit or rich-text editor interaction contract."
+      },
+      "taxonomy": {
+        "family_id": "fam-editing",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "Edit In Place",
+            "type": "synonym",
+            "evidence_ids": [
+              "e1052",
+              "e2838"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-save-changes"
+        ]
       }
     },
     {
@@ -4503,6 +5195,14 @@
           }
         ],
         "note": "No inline edit or rich-text editor interaction contract."
+      },
+      "taxonomy": {
+        "family_id": "fam-editing",
+        "record_kind": "interaction_contract",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-caret-triggered-suggestions"
+        ]
       }
     },
     {
@@ -4540,6 +5240,20 @@
           }
         ],
         "note": "Generic form and input-purpose coverage; field-specific formats, purpose, privacy and validation need explicit variants."
+      },
+      "taxonomy": {
+        "family_id": "fam-form-fields",
+        "record_kind": "behaviour_variant",
+        "terms": [
+          {
+            "label": "Address form",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e3584"
+            ]
+          }
+        ],
+        "related_pattern_ids": []
       }
     },
     {
@@ -4572,6 +5286,12 @@
           }
         ],
         "note": "Generic form and input-purpose coverage; field-specific formats, purpose, privacy and validation need explicit variants."
+      },
+      "taxonomy": {
+        "family_id": "fam-form-fields",
+        "record_kind": "behaviour_variant",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -4606,6 +5326,20 @@
           }
         ],
         "note": "Native fields, visible labels, grouping and purpose-specific email/tel input; specialised formats or custom widgets may require more."
+      },
+      "taxonomy": {
+        "family_id": "fam-form-fields",
+        "record_kind": "behaviour_variant",
+        "terms": [
+          {
+            "label": "Email address",
+            "type": "synonym",
+            "evidence_ids": [
+              "e3572"
+            ]
+          }
+        ],
+        "related_pattern_ids": []
       }
     },
     {
@@ -4640,6 +5374,12 @@
           }
         ],
         "note": "Generic form and input-purpose coverage; field-specific formats, purpose, privacy and validation need explicit variants."
+      },
+      "taxonomy": {
+        "family_id": "fam-form-fields",
+        "record_kind": "behaviour_variant",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -4674,6 +5414,12 @@
           }
         ],
         "note": "Generic form and input-purpose coverage; field-specific formats, purpose, privacy and validation need explicit variants."
+      },
+      "taxonomy": {
+        "family_id": "fam-form-fields",
+        "record_kind": "behaviour_variant",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -4707,6 +5453,20 @@
           }
         ],
         "note": "Generic form and input-purpose coverage; field-specific formats, purpose, privacy and validation need explicit variants."
+      },
+      "taxonomy": {
+        "family_id": "fam-form-fields",
+        "record_kind": "behaviour_variant",
+        "terms": [
+          {
+            "label": "National Insurance numbers",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0678"
+            ]
+          }
+        ],
+        "related_pattern_ids": []
       }
     },
     {
@@ -4739,6 +5499,12 @@
           }
         ],
         "note": "Generic form and input-purpose coverage; field-specific formats, purpose, privacy and validation need explicit variants."
+      },
+      "taxonomy": {
+        "family_id": "fam-form-fields",
+        "record_kind": "behaviour_variant",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -4796,6 +5562,20 @@
           }
         ],
         "note": "Native fields, visible labels, grouping and purpose-specific email/tel input; specialised formats or custom widgets may require more."
+      },
+      "taxonomy": {
+        "family_id": "fam-form-fields",
+        "record_kind": "behaviour_variant",
+        "terms": [
+          {
+            "label": "Phone numbers",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0681"
+            ]
+          }
+        ],
+        "related_pattern_ids": []
       }
     },
     {
@@ -4822,6 +5602,29 @@
           }
         ],
         "note": "Verification/enrolment mentioned; standalone contact verification and account registration flow not fully specified."
+      },
+      "taxonomy": {
+        "family_id": "fam-authentication",
+        "record_kind": "journey",
+        "terms": [
+          {
+            "label": "Confirm a phone number",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0685"
+            ]
+          },
+          {
+            "label": "Confirm an email address",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0686"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-verification-code-input"
+        ]
       }
     },
     {
@@ -4850,6 +5653,20 @@
           }
         ],
         "note": "Verification/enrolment mentioned; standalone contact verification and account registration flow not fully specified."
+      },
+      "taxonomy": {
+        "family_id": "fam-authentication",
+        "record_kind": "journey",
+        "terms": [
+          {
+            "label": "Create accounts",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0689"
+            ]
+          }
+        ],
+        "related_pattern_ids": []
       }
     },
     {
@@ -4878,6 +5695,24 @@
           }
         ],
         "note": "Password visibility, code entry, sign-in and recovery."
+      },
+      "taxonomy": {
+        "family_id": "fam-authentication",
+        "record_kind": "journey",
+        "terms": [
+          {
+            "label": "Sign in form",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e3587"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-password-field",
+          "pat-save-and-resume-a-task",
+          "pat-verification-code-input"
+        ]
       }
     },
     {
@@ -4900,6 +5735,12 @@
           }
         ],
         "note": "No eligibility, service-start or task-list contract."
+      },
+      "taxonomy": {
+        "family_id": "fam-service-journeys",
+        "record_kind": "journey",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -4928,6 +5769,12 @@
           }
         ],
         "note": "No eligibility, service-start or task-list contract."
+      },
+      "taxonomy": {
+        "family_id": "fam-service-journeys",
+        "record_kind": "journey",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -4973,6 +5820,12 @@
           }
         ],
         "note": "No eligibility, service-start or task-list contract."
+      },
+      "taxonomy": {
+        "family_id": "fam-service-journeys",
+        "record_kind": "composition",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -5014,6 +5867,14 @@
           }
         ],
         "note": "Multi-step continuity and checkout examples; general step flow not complete."
+      },
+      "taxonomy": {
+        "family_id": "fam-service-journeys",
+        "record_kind": "journey",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-step-indicator"
+        ]
       }
     },
     {
@@ -5037,6 +5898,12 @@
           }
         ],
         "note": "Owning guide."
+      },
+      "taxonomy": {
+        "family_id": "fam-feedback-and-support",
+        "record_kind": "journey",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -5063,6 +5930,15 @@
           }
         ],
         "note": "Owning journey."
+      },
+      "taxonomy": {
+        "family_id": "fam-feedback-and-support",
+        "record_kind": "journey",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-conversational-fallback",
+          "pat-tour-or-coachmark"
+        ]
       }
     },
     {
@@ -5206,6 +6082,20 @@
           }
         ],
         "note": "Grouped disclosure."
+      },
+      "taxonomy": {
+        "family_id": "fam-disclosure",
+        "record_kind": "behaviour_variant",
+        "terms": [
+          {
+            "label": "Accordions",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0001"
+            ]
+          }
+        ],
+        "related_pattern_ids": []
       }
     },
     {
@@ -5292,6 +6182,30 @@
           }
         ],
         "note": "In-place show/hide and expandable previews."
+      },
+      "taxonomy": {
+        "family_id": "fam-disclosure",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "Collapsible",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0187",
+              "e3506"
+            ]
+          },
+          {
+            "label": "Pockets",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0027"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-link-disclosure-menu"
+        ]
       }
     },
     {
@@ -5419,6 +6333,17 @@
           }
         ],
         "note": "In-context tab panels."
+      },
+      "taxonomy": {
+        "family_id": "fam-disclosure",
+        "record_kind": "interaction_contract",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-in-page-navigation",
+          "pat-segmented-control",
+          "pat-site-or-app-navigation",
+          "pat-tab-style-navigation"
+        ]
       }
     },
     {
@@ -5524,6 +6449,23 @@
           }
         ],
         "note": "Paged carousel and scroll list."
+      },
+      "taxonomy": {
+        "family_id": "fam-browsing-previews",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "Filmstrip",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0135"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-media-gallery",
+          "pat-slider"
+        ]
       }
     },
     {
@@ -5582,6 +6524,15 @@
           }
         ],
         "note": "Browsing/media alternatives; gallery-specific thumbnails, full-screen views and selection need contract."
+      },
+      "taxonomy": {
+        "family_id": "fam-browsing-previews",
+        "record_kind": "composition",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-carousel",
+          "pat-video-player-controls"
+        ]
       }
     },
     {
@@ -5846,6 +6797,32 @@
           }
         ],
         "note": "Cards and promotional variants."
+      },
+      "taxonomy": {
+        "family_id": "fam-browsing-previews",
+        "record_kind": "composition",
+        "terms": [
+          {
+            "label": "Promos",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0028"
+            ]
+          },
+          {
+            "label": "Tile",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0061",
+              "e0794",
+              "e1149",
+              "e2915"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-visual-option-card"
+        ]
       }
     },
     {
@@ -5979,6 +6956,42 @@
           }
         ],
         "note": "Opening/dismissing supplementary information, interactive content and native popover."
+      },
+      "taxonomy": {
+        "family_id": "fam-supplementary-information",
+        "record_kind": "behaviour_variant",
+        "terms": [
+          {
+            "label": "Information Panel",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0020"
+            ]
+          },
+          {
+            "label": "Popover",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0160",
+              "e0226",
+              "e0299",
+              "e0356",
+              "e0811",
+              "e1115",
+              "e1348",
+              "e1405",
+              "e1501",
+              "e2890",
+              "e3432",
+              "e3486",
+              "e3623"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-dialog",
+          "pat-drawer-or-sheet"
+        ]
       }
     },
     {
@@ -6014,6 +7027,20 @@
           }
         ],
         "note": "Hover-triggered rich preview, persistent pointer/focus interaction and explicit touch route need verification."
+      },
+      "taxonomy": {
+        "family_id": "fam-supplementary-information",
+        "record_kind": "behaviour_variant",
+        "terms": [
+          {
+            "label": "hovercard",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0353"
+            ]
+          }
+        ],
+        "related_pattern_ids": []
       }
     },
     {
@@ -6095,6 +7122,15 @@
           }
         ],
         "note": "Non-interactive brief supplementary hints; not interactive popovers."
+      },
+      "taxonomy": {
+        "family_id": "fam-supplementary-information",
+        "record_kind": "interaction_contract",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-supplementary-notes",
+          "pat-toggletip"
+        ]
       }
     },
     {
@@ -6150,6 +7186,22 @@
           }
         ],
         "note": "Opening/dismissing supplementary information, interactive content and native popover."
+      },
+      "taxonomy": {
+        "family_id": "fam-supplementary-information",
+        "record_kind": "behaviour_variant",
+        "terms": [
+          {
+            "label": "Infotip",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0806"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-tooltip"
+        ]
       }
     },
     {
@@ -6372,6 +7424,34 @@
           }
         ],
         "note": "Modal dialog fully covered; general non-modal dialog contract needs explicit boundary."
+      },
+      "taxonomy": {
+        "family_id": "fam-overlays-and-onboarding",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "Modal dialog",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0077"
+            ]
+          },
+          {
+            "label": "Alert Dialog",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0181",
+              "e0265",
+              "e0704",
+              "e3511",
+              "e3592"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-disclosure-popover",
+          "pat-drawer-or-sheet"
+        ]
       }
     },
     {
@@ -6484,6 +7564,34 @@
           }
         ],
         "note": "Modal and non-modal drawer variants; sheet-specific host differences remain."
+      },
+      "taxonomy": {
+        "family_id": "fam-overlays-and-onboarding",
+        "record_kind": "behaviour_variant",
+        "terms": [
+          {
+            "label": "Modal bottom sheet",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0885"
+            ]
+          },
+          {
+            "label": "Drawer",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0086",
+              "e3424",
+              "e3477",
+              "e3684"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-dialog",
+          "pat-disclosure-popover",
+          "pat-layout-panel-and-split-view"
+        ]
       }
     },
     {
@@ -6524,6 +7632,30 @@
           }
         ],
         "note": "No feature tour/onboarding sequence contract."
+      },
+      "taxonomy": {
+        "family_id": "fam-overlays-and-onboarding",
+        "record_kind": "composition",
+        "terms": [
+          {
+            "label": "Coachmark",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e1033",
+              "e2813"
+            ]
+          },
+          {
+            "label": "Spotlight",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0078"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-contact-service-support"
+        ]
       }
     },
     {
@@ -6691,6 +7823,14 @@
           }
         ],
         "note": "Basic structure and grouped choices do not give general collection/list interaction guidance."
+      },
+      "taxonomy": {
+        "family_id": "fam-collections",
+        "record_kind": "interaction_contract",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-table"
+        ]
       }
     },
     {
@@ -6800,6 +7940,25 @@
           }
         ],
         "note": "Tabular reading, sorting and scroll."
+      },
+      "taxonomy": {
+        "family_id": "fam-collections",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "Data tables",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0012",
+              "e1185",
+              "e3688"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-interactive-grid",
+          "pat-list"
+        ]
       }
     },
     {
@@ -6849,6 +8008,32 @@
           }
         ],
         "note": "Tree/treegrid composite navigation not specified."
+      },
+      "taxonomy": {
+        "family_id": "fam-collections",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "Tree View",
+            "type": "synonym",
+            "evidence_ids": [
+              "e1157",
+              "e3020",
+              "e3191",
+              "e3648"
+            ]
+          },
+          {
+            "label": "Treeview",
+            "type": "synonym",
+            "evidence_ids": [
+              "e2925"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-tree-grid"
+        ]
       }
     },
     {
@@ -6884,6 +8069,30 @@
           }
         ],
         "note": "Tree/treegrid composite navigation not specified."
+      },
+      "taxonomy": {
+        "family_id": "fam-collections",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "Treegrid",
+            "type": "synonym",
+            "evidence_ids": [
+              "e3024"
+            ]
+          },
+          {
+            "label": "Table tree",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0097"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-interactive-grid",
+          "pat-tree"
+        ]
       }
     },
     {
@@ -6918,6 +8127,30 @@
           }
         ],
         "note": "Chart and map content, structured alternatives and exploration."
+      },
+      "taxonomy": {
+        "family_id": "fam-data-visualisation",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "Data visualizations",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0473"
+            ]
+          },
+          {
+            "label": "Infographics",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0019"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-dashboard",
+          "pat-meter"
+        ]
       }
     },
     {
@@ -6955,6 +8188,28 @@
           }
         ],
         "note": "Hierarchy and section navigation."
+      },
+      "taxonomy": {
+        "family_id": "fam-page-structure",
+        "record_kind": "design_practice",
+        "terms": [
+          {
+            "label": "Heading",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0094",
+              "e0256",
+              "e0352",
+              "e1078",
+              "e1276",
+              "e1338",
+              "e1379",
+              "e1468",
+              "e2856"
+            ]
+          }
+        ],
+        "related_pattern_ids": []
       }
     },
     {
@@ -7013,6 +8268,12 @@
           }
         ],
         "note": "Meaningful content, decorative images and complex graphics; captions/figures should be checked as variants."
+      },
+      "taxonomy": {
+        "family_id": "fam-content-presentation",
+        "record_kind": "design_practice",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -7086,6 +8347,14 @@
           }
         ],
         "note": "Owning practice."
+      },
+      "taxonomy": {
+        "family_id": "fam-content-presentation",
+        "record_kind": "design_practice",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-button"
+        ]
       }
     },
     {
@@ -7146,6 +8415,12 @@
           }
         ],
         "note": "Avatar identity, fallback and group behaviour not specifically addressed."
+      },
+      "taxonomy": {
+        "family_id": "fam-content-presentation",
+        "record_kind": "behaviour_variant",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -7349,6 +8624,23 @@
           }
         ],
         "note": "Badge/count/status and updates."
+      },
+      "taxonomy": {
+        "family_id": "fam-metadata-and-status-labels",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "Lozenge",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0064"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-counter",
+          "pat-tag-or-chip"
+        ]
       }
     },
     {
@@ -7482,6 +8774,40 @@
           }
         ],
         "note": "Tags can label/filter/remove; removal and selection interaction not fully addressed."
+      },
+      "taxonomy": {
+        "family_id": "fam-metadata-and-status-labels",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "Tag",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0065",
+              "e0578",
+              "e0662",
+              "e1142",
+              "e2908",
+              "e3125",
+              "e3560",
+              "e3641"
+            ]
+          },
+          {
+            "label": "Chip",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0130",
+              "e0897",
+              "e3215",
+              "e3407",
+              "e3651"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-badge-and-status-label"
+        ]
       }
     },
     {
@@ -7538,6 +8864,23 @@
           }
         ],
         "note": "Owning guide."
+      },
+      "taxonomy": {
+        "family_id": "fam-metadata-and-status-labels",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "Metadata strips",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0025",
+              "e3680"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-content-currency-notice"
+        ]
       }
     },
     {
@@ -7567,6 +8910,21 @@
           }
         ],
         "note": "No code-block reading, wrapping and copy contract."
+      },
+      "taxonomy": {
+        "family_id": "fam-content-presentation",
+        "record_kind": "composition",
+        "terms": [
+          {
+            "label": "Code Snippet",
+            "type": "synonym",
+            "evidence_ids": [
+              "e1034",
+              "e2814"
+            ]
+          }
+        ],
+        "related_pattern_ids": []
       }
     },
     {
@@ -7593,6 +8951,23 @@
           }
         ],
         "note": "Copy link addressed; general clipboard feedback and copied-value variants are missing."
+      },
+      "taxonomy": {
+        "family_id": "fam-sharing-and-output",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "Copy Button",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e1043",
+              "e2826"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-share-control"
+        ]
       }
     },
     {
@@ -7631,6 +9006,27 @@
           }
         ],
         "note": "Emphasis and presentation; semantic quote/callout distinction needs guidance."
+      },
+      "taxonomy": {
+        "family_id": "fam-content-presentation",
+        "record_kind": "design_practice",
+        "terms": [
+          {
+            "label": "Blockquote",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0257"
+            ]
+          },
+          {
+            "label": "Inset text",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0641"
+            ]
+          }
+        ],
+        "related_pattern_ids": []
       }
     },
     {
@@ -7688,6 +9084,14 @@
           }
         ],
         "note": "Layout and focused content visibility; explicit resizing, scrolling and sticky region contracts need development."
+      },
+      "taxonomy": {
+        "family_id": "fam-layout-and-scrolling",
+        "record_kind": "composition",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-drawer-or-sheet"
+        ]
       }
     },
     {
@@ -7737,6 +9141,14 @@
           }
         ],
         "note": "Layout and focused content visibility; explicit resizing, scrolling and sticky region contracts need development."
+      },
+      "taxonomy": {
+        "family_id": "fam-layout-and-scrolling",
+        "record_kind": "interaction_contract",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-pull-to-refresh"
+        ]
       }
     },
     {
@@ -7764,6 +9176,12 @@
           }
         ],
         "note": "Embedded maps addressed; general iframe title, navigation and fallback scope missing."
+      },
+      "taxonomy": {
+        "family_id": "fam-layout-and-scrolling",
+        "record_kind": "composition",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -7799,6 +9217,12 @@
           }
         ],
         "note": "Layout and focused content visibility; explicit resizing, scrolling and sticky region contracts need development."
+      },
+      "taxonomy": {
+        "family_id": "fam-layout-and-scrolling",
+        "record_kind": "design_practice",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -7839,6 +9263,12 @@
           }
         ],
         "note": "No separator semantics/resize distinction."
+      },
+      "taxonomy": {
+        "family_id": "fam-content-presentation",
+        "record_kind": "design_practice",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -7869,6 +9299,14 @@
           }
         ],
         "note": "Transaction guidance does not cover product inspection/wishlist price tracking."
+      },
+      "taxonomy": {
+        "family_id": "fam-commerce",
+        "record_kind": "composition",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-shopping-basket"
+        ]
       }
     },
     {
@@ -7894,6 +9332,14 @@
           }
         ],
         "note": "Transaction guidance does not cover product inspection/wishlist price tracking."
+      },
+      "taxonomy": {
+        "family_id": "fam-commerce",
+        "record_kind": "capability",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-review-changed-details"
+        ]
       }
     },
     {
@@ -7921,6 +9367,12 @@
           }
         ],
         "note": "Chart and map content, structured alternatives and exploration."
+      },
+      "taxonomy": {
+        "family_id": "fam-data-visualisation",
+        "record_kind": "behaviour_variant",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -8083,6 +9535,32 @@
           }
         ],
         "note": "Feedback family, notification centre, announcements and alternatives to transient toast; covered does not mean recommended."
+      },
+      "taxonomy": {
+        "family_id": "fam-notifications-and-status",
+        "record_kind": "behaviour_variant",
+        "terms": [
+          {
+            "label": "Inline message",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0076",
+              "e3158"
+            ]
+          },
+          {
+            "label": "Section message",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0079"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-field-validation",
+          "pat-form-error-summary",
+          "pat-live-announcement"
+        ]
       }
     },
     {
@@ -8156,6 +9634,30 @@
           }
         ],
         "note": "Service-wide banner is signposted, but not fully specified in Cosmos."
+      },
+      "taxonomy": {
+        "family_id": "fam-notifications-and-status",
+        "record_kind": "behaviour_variant",
+        "terms": [
+          {
+            "label": "Notification banner",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0643"
+            ]
+          },
+          {
+            "label": "Site alert",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0562",
+              "e3556"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-service-error-page"
+        ]
       }
     },
     {
@@ -8251,6 +9753,47 @@
           }
         ],
         "note": "Feedback family, notification centre, announcements and alternatives to transient toast; covered does not mean recommended."
+      },
+      "taxonomy": {
+        "family_id": "fam-notifications-and-status",
+        "record_kind": "behaviour_variant",
+        "terms": [
+          {
+            "label": "Toast",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0173",
+              "e0244",
+              "e1244",
+              "e3075",
+              "e3129",
+              "e3473",
+              "e3646"
+            ]
+          },
+          {
+            "label": "Snackbar",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0949",
+              "e1006",
+              "e1308",
+              "e3231",
+              "e3440"
+            ]
+          },
+          {
+            "label": "Flag",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0075"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-notification-centre",
+          "pat-undo-and-redo"
+        ]
       }
     },
     {
@@ -8284,6 +9827,24 @@
           }
         ],
         "note": "Feedback family, notification centre, announcements and alternatives to transient toast; covered does not mean recommended."
+      },
+      "taxonomy": {
+        "family_id": "fam-notifications-and-status",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "Notifications Panel",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e1101",
+              "e2877"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-system-notification",
+          "pat-toast-or-snackbar"
+        ]
       }
     },
     {
@@ -8314,6 +9875,20 @@
           }
         ],
         "note": "No dedicated empty-state or service error page recovery contract."
+      },
+      "taxonomy": {
+        "family_id": "fam-service-states",
+        "record_kind": "state",
+        "terms": [
+          {
+            "label": "Blankslate",
+            "type": "synonym",
+            "evidence_ids": [
+              "e3141"
+            ]
+          }
+        ],
+        "related_pattern_ids": []
       }
     },
     {
@@ -8354,6 +9929,32 @@
           }
         ],
         "note": "No dedicated empty-state or service error page recovery contract."
+      },
+      "taxonomy": {
+        "family_id": "fam-service-states",
+        "record_kind": "state",
+        "terms": [
+          {
+            "label": "404 page",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0602",
+              "e3583"
+            ]
+          },
+          {
+            "label": "Full Page Error",
+            "type": "synonym",
+            "evidence_ids": [
+              "e1075",
+              "e2854"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-page-notice",
+          "pat-partial-service-availability"
+        ]
       }
     },
     {
@@ -8384,6 +9985,23 @@
           }
         ],
         "note": "Purchase confirmation/reference and revisitable outcomes; general submission record, download/print and next steps need explicit scope."
+      },
+      "taxonomy": {
+        "family_id": "fam-confirmation-and-receipts",
+        "record_kind": "composition",
+        "terms": [
+          {
+            "label": "Confirmation pages",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0695"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-form-check-answers",
+          "pat-keep-a-submission-record"
+        ]
       }
     },
     {
@@ -8503,6 +10121,40 @@
           }
         ],
         "note": "Measured and indeterminate progress, spinner/status feedback."
+      },
+      "taxonomy": {
+        "family_id": "fam-progress-and-loading",
+        "record_kind": "behaviour_variant",
+        "terms": [
+          {
+            "label": "Progress bar",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0070",
+              "e1118",
+              "e1223",
+              "e2891",
+              "e3060",
+              "e3114",
+              "e3169",
+              "e3391",
+              "e3624"
+            ]
+          },
+          {
+            "label": "Progress ring",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e1225"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-file-upload",
+          "pat-loading-feedback",
+          "pat-meter",
+          "pat-step-indicator"
+        ]
       }
     },
     {
@@ -8556,6 +10208,32 @@
           }
         ],
         "note": "Step marker distinguished from progress bar; checkout current step only."
+      },
+      "taxonomy": {
+        "family_id": "fam-service-journeys",
+        "record_kind": "capability",
+        "terms": [
+          {
+            "label": "Progress tracker",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0091"
+            ]
+          },
+          {
+            "label": "Process list",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0539",
+              "e3550"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-multi-step-journey",
+          "pat-numeric-stepper",
+          "pat-progress-bar-or-gauge"
+        ]
       }
     },
     {
@@ -8642,6 +10320,41 @@
           }
         ],
         "note": "Measured and indeterminate progress, spinner/status feedback."
+      },
+      "taxonomy": {
+        "family_id": "fam-progress-and-loading",
+        "record_kind": "behaviour_variant",
+        "terms": [
+          {
+            "label": "Spinner",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0072",
+              "e0324",
+              "e3122",
+              "e3179"
+            ]
+          },
+          {
+            "label": "Loading Indicator",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0922"
+            ]
+          },
+          {
+            "label": "ActivityIndicator",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0964",
+              "e3397"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-progress-bar-or-gauge",
+          "pat-skeleton-placeholder"
+        ]
       }
     },
     {
@@ -8708,6 +10421,33 @@
           }
         ],
         "note": "No skeleton placeholder guidance; use loading family with specific hidden/announcement rules."
+      },
+      "taxonomy": {
+        "family_id": "fam-progress-and-loading",
+        "record_kind": "behaviour_variant",
+        "terms": [
+          {
+            "label": "Skeleton",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0071",
+              "e0166",
+              "e0319",
+              "e3439"
+            ]
+          },
+          {
+            "label": "Shimmer",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e3394",
+              "e3403"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-loading-feedback"
+        ]
       }
     },
     {
@@ -8743,6 +10483,22 @@
           }
         ],
         "note": "Feedback family, notification centre, announcements and alternatives to transient toast; covered does not mean recommended."
+      },
+      "taxonomy": {
+        "family_id": "fam-notifications-and-status",
+        "record_kind": "implementation_mechanism",
+        "terms": [
+          {
+            "label": "aria-live",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e1428"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-inline-notice"
+        ]
       }
     },
     {
@@ -8776,6 +10532,22 @@
           }
         ],
         "note": "Informed choice and decline/revisit; cookie consent/banner interaction requires specific guidance."
+      },
+      "taxonomy": {
+        "family_id": "fam-consent-and-preferences",
+        "record_kind": "journey",
+        "terms": [
+          {
+            "label": "Cookie banner",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0622"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-permission-request"
+        ]
       }
     },
     {
@@ -8821,6 +10593,15 @@
           }
         ],
         "note": "Text conversation and composer; non-chatbot messages can reuse shared contract."
+      },
+      "taxonomy": {
+        "family_id": "fam-conversation",
+        "record_kind": "interaction_contract",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-conversational-clarification",
+          "pat-conversational-fallback"
+        ]
       }
     },
     {
@@ -8878,6 +10659,12 @@
           }
         ],
         "note": "Discussion and notifications; general timeline chronology, updates and navigation not fully specified."
+      },
+      "taxonomy": {
+        "family_id": "fam-collections",
+        "record_kind": "composition",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -8905,6 +10692,23 @@
           }
         ],
         "note": "Owning guide."
+      },
+      "taxonomy": {
+        "family_id": "fam-sharing-and-output",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "Share Tools",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0034",
+              "e3706"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-copy-control"
+        ]
       }
     },
     {
@@ -8933,6 +10737,32 @@
           }
         ],
         "note": "Video playback and captions/audio description controls; available services vary."
+      },
+      "taxonomy": {
+        "family_id": "fam-media-player-controls",
+        "record_kind": "behaviour_variant",
+        "terms": [
+          {
+            "label": "Video controls",
+            "type": "synonym",
+            "evidence_ids": [
+              "e0040",
+              "e3690"
+            ]
+          },
+          {
+            "label": "Playing video",
+            "type": "synonym",
+            "evidence_ids": [
+              "e3785"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-audio-player-controls",
+          "pat-media-accessibility-controls",
+          "pat-media-gallery"
+        ]
       }
     },
     {
@@ -8959,6 +10789,23 @@
           }
         ],
         "note": "Shared playback/seek/volume covered; audio-only and transcript/alternative access contract needs explicit guidance."
+      },
+      "taxonomy": {
+        "family_id": "fam-media-player-controls",
+        "record_kind": "behaviour_variant",
+        "terms": [
+          {
+            "label": "Playing audio",
+            "type": "synonym",
+            "evidence_ids": [
+              "e3784"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-media-accessibility-controls",
+          "pat-video-player-controls"
+        ]
       }
     },
     {
@@ -8986,6 +10833,16 @@
           }
         ],
         "note": "Video playback and captions/audio description controls; available services vary."
+      },
+      "taxonomy": {
+        "family_id": "fam-media-player-controls",
+        "record_kind": "capability",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-audio-player-controls",
+          "pat-sign-language-content-discovery",
+          "pat-video-player-controls"
+        ]
       }
     },
     {
@@ -9013,6 +10870,14 @@
           }
         ],
         "note": "Automated-service disclosure; wider AI-generated content and functionality transparency needs coverage."
+      },
+      "taxonomy": {
+        "family_id": "fam-agent-delegation",
+        "record_kind": "capability",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-task-delegation"
+        ]
       }
     },
     {
@@ -9049,6 +10914,22 @@
           }
         ],
         "note": "Use ordinary links/current location for distinct pages; not ARIA tab panels."
+      },
+      "taxonomy": {
+        "family_id": "fam-navigation",
+        "record_kind": "behaviour_variant",
+        "terms": [
+          {
+            "label": "Fake Tabs",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0779"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-tabs"
+        ]
       }
     },
     {
@@ -9088,6 +10969,23 @@
           }
         ],
         "note": "Navigation links, submenu disclosure and navigation overflow; command overflow may need separate checks."
+      },
+      "taxonomy": {
+        "family_id": "fam-navigation",
+        "record_kind": "behaviour_variant",
+        "terms": [
+          {
+            "label": "Fake Menu Button",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0775"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-disclosure",
+          "pat-menu"
+        ]
       }
     },
     {
@@ -9126,6 +11024,22 @@
           }
         ],
         "note": "Search and dialog dependencies, but command execution/shortcut and focus contract missing."
+      },
+      "taxonomy": {
+        "family_id": "fam-commands",
+        "record_kind": "composition",
+        "terms": [
+          {
+            "label": "CommandPalette",
+            "type": "synonym",
+            "evidence_ids": [
+              "e3198"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-menu"
+        ]
       }
     },
     {
@@ -9182,6 +11096,14 @@
           }
         ],
         "note": "Navigation overflow is specified; generic command/toolbar overflow is not."
+      },
+      "taxonomy": {
+        "family_id": "fam-commands",
+        "record_kind": "behaviour_variant",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-site-or-app-navigation"
+        ]
       }
     },
     {
@@ -9231,6 +11153,20 @@
           }
         ],
         "note": "Regions and landmark labels."
+      },
+      "taxonomy": {
+        "family_id": "fam-page-structure",
+        "record_kind": "design_practice",
+        "terms": [
+          {
+            "label": "Section",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0254"
+            ]
+          }
+        ],
+        "related_pattern_ids": []
       }
     },
     {
@@ -9271,6 +11207,25 @@
           }
         ],
         "note": "Field labels and groups."
+      },
+      "taxonomy": {
+        "family_id": "fam-form-fields",
+        "record_kind": "design_practice",
+        "terms": [
+          {
+            "label": "Label",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e0208",
+              "e3106",
+              "e3160",
+              "e3470"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-text-field"
+        ]
       }
     },
     {
@@ -9303,6 +11258,14 @@
           }
         ],
         "note": "Persistent hints/instructions linked to controls; non-field supplementary note may use information panels."
+      },
+      "taxonomy": {
+        "family_id": "fam-form-fields",
+        "record_kind": "design_practice",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-tooltip"
+        ]
       }
     },
     {
@@ -9329,6 +11292,21 @@
           }
         ],
         "note": "Reveal shortened content with reading continuity."
+      },
+      "taxonomy": {
+        "family_id": "fam-disclosure",
+        "record_kind": "behaviour_variant",
+        "terms": [
+          {
+            "label": "Truncated Text",
+            "type": "synonym",
+            "evidence_ids": [
+              "e1158",
+              "e2926"
+            ]
+          }
+        ],
+        "related_pattern_ids": []
       }
     },
     {
@@ -9388,6 +11366,12 @@
           }
         ],
         "note": "No official organisation identity/trust contract."
+      },
+      "taxonomy": {
+        "family_id": "fam-page-structure",
+        "record_kind": "composition",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -9431,6 +11415,16 @@
           }
         ],
         "note": "Count badges covered; standalone counters and input count changes need scope."
+      },
+      "taxonomy": {
+        "family_id": "fam-metadata-and-status-labels",
+        "record_kind": "behaviour_variant",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-badge-and-status-label",
+          "pat-character-count",
+          "pat-file-upload"
+        ]
       }
     },
     {
@@ -9457,6 +11451,20 @@
           }
         ],
         "note": "No existing-file management and preview lifecycle."
+      },
+      "taxonomy": {
+        "family_id": "fam-files",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "File management",
+            "type": "synonym",
+            "evidence_ids": [
+              "e3779"
+            ]
+          }
+        ],
+        "related_pattern_ids": []
       }
     },
     {
@@ -9488,6 +11496,12 @@
           }
         ],
         "note": "No expression builder contract."
+      },
+      "taxonomy": {
+        "family_id": "fam-editing",
+        "record_kind": "composition",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -9523,6 +11537,12 @@
           }
         ],
         "note": "Foundational structure only; documentation navigation/example composition needs scope."
+      },
+      "taxonomy": {
+        "family_id": "fam-page-structure",
+        "record_kind": "composition",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -9569,6 +11589,16 @@
           }
         ],
         "note": "Interactive grid is not a normal table; roving focus/cell operations need a contract."
+      },
+      "taxonomy": {
+        "family_id": "fam-collections",
+        "record_kind": "interaction_contract",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-spreadsheet",
+          "pat-table",
+          "pat-tree-grid"
+        ]
       }
     },
     {
@@ -9599,6 +11629,16 @@
           }
         ],
         "note": "Meter is a bounded measurement, not progress through a task."
+      },
+      "taxonomy": {
+        "family_id": "fam-values-and-measurement",
+        "record_kind": "interaction_contract",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-data-visualisation",
+          "pat-progress-bar-or-gauge",
+          "pat-rating"
+        ]
       }
     },
     {
@@ -9631,6 +11671,22 @@
           }
         ],
         "note": "Token insertion/removal and focus not covered."
+      },
+      "taxonomy": {
+        "family_id": "fam-editing",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "Token Input",
+            "type": "synonym",
+            "evidence_ids": [
+              "e3510"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-combobox"
+        ]
       }
     },
     {
@@ -9658,6 +11714,14 @@
           }
         ],
         "note": "Board/record workflows and accessible CRUD operations not covered end-to-end."
+      },
+      "taxonomy": {
+        "family_id": "fam-collections",
+        "record_kind": "composition",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-drag-and-drop"
+        ]
       }
     },
     {
@@ -9687,6 +11751,14 @@
           }
         ],
         "note": "Board/record workflows and accessible CRUD operations not covered end-to-end."
+      },
+      "taxonomy": {
+        "family_id": "fam-collections",
+        "record_kind": "composition",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-save-changes"
+        ]
       }
     },
     {
@@ -9709,6 +11781,20 @@
           }
         ],
         "note": "Shortcut discoverability and conflict guidance; standalone visual key hint semantics need a variant."
+      },
+      "taxonomy": {
+        "family_id": "fam-commands",
+        "record_kind": "capability",
+        "terms": [
+          {
+            "label": "KeybindingHint",
+            "type": "synonym",
+            "evidence_ids": [
+              "e3159"
+            ]
+          }
+        ],
+        "related_pattern_ids": []
       }
     },
     {
@@ -9731,6 +11817,22 @@
           }
         ],
         "note": "Partial outage/continuity contract not specified."
+      },
+      "taxonomy": {
+        "family_id": "fam-service-states",
+        "record_kind": "state",
+        "terms": [
+          {
+            "label": "Degraded experiences",
+            "type": "synonym",
+            "evidence_ids": [
+              "e3195"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-service-error-page"
+        ]
       }
     },
     {
@@ -9758,6 +11860,24 @@
           }
         ],
         "note": "Draft saving covered; general edit/commit/discard and concurrent changes need explicit variants."
+      },
+      "taxonomy": {
+        "family_id": "fam-saving-and-resuming",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "Saving",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e3196"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-inline-edit",
+          "pat-record-management",
+          "pat-save-and-resume-a-task"
+        ]
       }
     },
     {
@@ -9785,6 +11905,24 @@
           }
         ],
         "note": "Human handoff and consequential confirmation; agent delegation ownership, status and revocation need explicit guidance."
+      },
+      "taxonomy": {
+        "family_id": "fam-agent-delegation",
+        "record_kind": "journey",
+        "terms": [
+          {
+            "label": "Delegate",
+            "type": "synonym",
+            "evidence_ids": [
+              "e3197"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-ai-disclosure",
+          "pat-conversational-clarification",
+          "pat-review-before-delegated-action"
+        ]
       }
     },
     {
@@ -9807,6 +11945,14 @@
           }
         ],
         "note": "Pull-to-refresh needs a non-gesture alternative and continuity contract."
+      },
+      "taxonomy": {
+        "family_id": "fam-layout-and-scrolling",
+        "record_kind": "behaviour_variant",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-scroll-region"
+        ]
       }
     },
     {
@@ -9834,6 +11980,14 @@
           }
         ],
         "note": "Dashboard/spreadsheet composition and editing/interaction models absent."
+      },
+      "taxonomy": {
+        "family_id": "fam-data-visualisation",
+        "record_kind": "composition",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-data-visualisation"
+        ]
       }
     },
     {
@@ -9861,6 +12015,14 @@
           }
         ],
         "note": "Dashboard/spreadsheet composition and editing/interaction models absent."
+      },
+      "taxonomy": {
+        "family_id": "fam-collections",
+        "record_kind": "composition",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-interactive-grid"
+        ]
       }
     },
     {
@@ -9893,6 +12055,20 @@
           }
         ],
         "note": "Generic form and input-purpose coverage; field-specific formats, purpose, privacy and validation need explicit variants."
+      },
+      "taxonomy": {
+        "family_id": "fam-form-fields",
+        "record_kind": "behaviour_variant",
+        "terms": [
+          {
+            "label": "NHS numbers",
+            "type": "synonym",
+            "evidence_ids": [
+              "e3303"
+            ]
+          }
+        ],
+        "related_pattern_ids": []
       }
     },
     {
@@ -9915,6 +12091,12 @@
           }
         ],
         "note": "Service support is not care triage/signposting; specialist domain guidance required."
+      },
+      "taxonomy": {
+        "family_id": "fam-service-journeys",
+        "record_kind": "journey",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -9937,6 +12119,22 @@
           }
         ],
         "note": "Access services on a player are not sign-language content discovery."
+      },
+      "taxonomy": {
+        "family_id": "fam-navigation",
+        "record_kind": "journey",
+        "terms": [
+          {
+            "label": "Find British Sign Language content",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e3307"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-media-accessibility-controls"
+        ]
       }
     },
     {
@@ -9959,6 +12157,14 @@
           }
         ],
         "note": "Dates/source metadata; currency, revision status and supersession need explicit treatment."
+      },
+      "taxonomy": {
+        "family_id": "fam-metadata-and-status-labels",
+        "record_kind": "behaviour_variant",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-metadata-display"
+        ]
       }
     },
     {
@@ -9991,6 +12197,12 @@
           }
         ],
         "note": "Navigation and headings are covered; alphabetical index/topic hub composition needs variants."
+      },
+      "taxonomy": {
+        "family_id": "fam-navigation",
+        "record_kind": "composition",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -10027,6 +12239,12 @@
           }
         ],
         "note": "Navigation and headings are covered; alphabetical index/topic hub composition needs variants."
+      },
+      "taxonomy": {
+        "family_id": "fam-navigation",
+        "record_kind": "composition",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -10047,6 +12265,29 @@
         "status": "scope_review",
         "references": [],
         "note": "OS-level patterns outside current web-centred Cosmos scope; identify specialist owner rather than promise web implementation."
+      },
+      "taxonomy": {
+        "family_id": "fam-os-surfaces",
+        "record_kind": "platform_pattern",
+        "terms": [
+          {
+            "label": "Home Screen quick actions",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e3335"
+            ]
+          },
+          {
+            "label": "App Shortcuts",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e3370"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-expandable-action-launcher"
+        ]
       }
     },
     {
@@ -10063,6 +12304,12 @@
         "status": "scope_review",
         "references": [],
         "note": "OS-level patterns outside current web-centred Cosmos scope; identify specialist owner rather than promise web implementation."
+      },
+      "taxonomy": {
+        "family_id": "fam-os-surfaces",
+        "record_kind": "platform_pattern",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -10079,6 +12326,12 @@
         "status": "scope_review",
         "references": [],
         "note": "OS-level patterns outside current web-centred Cosmos scope; identify specialist owner rather than promise web implementation."
+      },
+      "taxonomy": {
+        "family_id": "fam-os-surfaces",
+        "record_kind": "platform_pattern",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -10099,6 +12352,27 @@
         "status": "scope_review",
         "references": [],
         "note": "OS-level patterns outside current web-centred Cosmos scope; identify specialist owner rather than promise web implementation."
+      },
+      "taxonomy": {
+        "family_id": "fam-os-surfaces",
+        "record_kind": "platform_pattern",
+        "terms": [
+          {
+            "label": "Live Activities",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e3373"
+            ]
+          },
+          {
+            "label": "Complications",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e3371"
+            ]
+          }
+        ],
+        "related_pattern_ids": []
       }
     },
     {
@@ -10115,6 +12389,14 @@
         "status": "scope_review",
         "references": [],
         "note": "OS-level patterns outside current web-centred Cosmos scope; identify specialist owner rather than promise web implementation."
+      },
+      "taxonomy": {
+        "family_id": "fam-os-surfaces",
+        "record_kind": "platform_pattern",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-notification-centre"
+        ]
       }
     },
     {
@@ -10134,6 +12416,27 @@
         "status": "scope_review",
         "references": [],
         "note": "OS-level patterns outside current web-centred Cosmos scope; identify specialist owner rather than promise web implementation."
+      },
+      "taxonomy": {
+        "family_id": "fam-os-surfaces",
+        "record_kind": "platform_pattern",
+        "terms": [
+          {
+            "label": "Widgets",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e3379"
+            ]
+          },
+          {
+            "label": "Top Shelf",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e3377"
+            ]
+          }
+        ],
+        "related_pattern_ids": []
       }
     },
     {
@@ -10161,6 +12464,22 @@
           }
         ],
         "note": "Launcher expansion and actions reuse button/disclosure; focus, order and dismissal variant needed."
+      },
+      "taxonomy": {
+        "family_id": "fam-commands",
+        "record_kind": "behaviour_variant",
+        "terms": [
+          {
+            "label": "SpeedDial",
+            "type": "synonym",
+            "evidence_ids": [
+              "e3443"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-system-quick-action"
+        ]
       }
     },
     {
@@ -10192,6 +12511,12 @@
           }
         ],
         "note": "Trace waterfall/timed expandable spans not addressed specifically."
+      },
+      "taxonomy": {
+        "family_id": "fam-data-visualisation",
+        "record_kind": "behaviour_variant",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -10223,6 +12548,15 @@
           }
         ],
         "note": "Caret-position editing and insertion, unlike ordinary combobox, need a contract."
+      },
+      "taxonomy": {
+        "family_id": "fam-editing",
+        "record_kind": "capability",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-combobox",
+          "pat-rich-text-editor"
+        ]
       }
     },
     {
@@ -10252,6 +12586,14 @@
           }
         ],
         "note": "Image crop selection, resize and keyboard alternative not covered."
+      },
+      "taxonomy": {
+        "family_id": "fam-direct-manipulation",
+        "record_kind": "interaction_contract",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-drag-and-drop"
+        ]
       }
     },
     {
@@ -10279,6 +12621,22 @@
           }
         ],
         "note": "Purchase confirmation/reference and revisitable outcomes; general submission record, download/print and next steps need explicit scope."
+      },
+      "taxonomy": {
+        "family_id": "fam-confirmation-and-receipts",
+        "record_kind": "capability",
+        "terms": [
+          {
+            "label": "Keep a record",
+            "type": "synonym",
+            "evidence_ids": [
+              "e3566"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-confirmation-page"
+        ]
       }
     },
     {
@@ -10302,6 +12660,24 @@
           }
         ],
         "note": "Owning journey."
+      },
+      "taxonomy": {
+        "family_id": "fam-saving-and-resuming",
+        "record_kind": "journey",
+        "terms": [
+          {
+            "label": "Saving and Resuming a Task",
+            "type": "synonym",
+            "evidence_ids": [
+              "e3702"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-authentication",
+          "pat-reminder-and-saved-action",
+          "pat-save-changes"
+        ]
       }
     },
     {
@@ -10324,6 +12700,14 @@
           }
         ],
         "note": "Generic editable preferences; channel choice, permission and confirmation specifics missing."
+      },
+      "taxonomy": {
+        "family_id": "fam-consent-and-preferences",
+        "record_kind": "journey",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-permission-request"
+        ]
       }
     },
     {
@@ -10346,6 +12730,20 @@
           }
         ],
         "note": "Password visibility, code entry, sign-in and recovery."
+      },
+      "taxonomy": {
+        "family_id": "fam-authentication",
+        "record_kind": "journey",
+        "terms": [
+          {
+            "label": "Password reset form",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e3586"
+            ]
+          }
+        ],
+        "related_pattern_ids": []
       }
     },
     {
@@ -10368,6 +12766,14 @@
           }
         ],
         "note": "Basket and checkout variants."
+      },
+      "taxonomy": {
+        "family_id": "fam-commerce",
+        "record_kind": "journey",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-product-detail-page"
+        ]
       }
     },
     {
@@ -10390,6 +12796,14 @@
           }
         ],
         "note": "Basket and checkout variants."
+      },
+      "taxonomy": {
+        "family_id": "fam-commerce",
+        "record_kind": "journey",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-review-changed-details"
+        ]
       }
     },
     {
@@ -10412,6 +12826,22 @@
           }
         ],
         "note": "Owning journey."
+      },
+      "taxonomy": {
+        "family_id": "fam-saving-and-resuming",
+        "record_kind": "journey",
+        "terms": [
+          {
+            "label": "Reminders and Saved Actions",
+            "type": "synonym",
+            "evidence_ids": [
+              "e3701"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-save-and-resume-a-task"
+        ]
       }
     },
     {
@@ -10434,6 +12864,23 @@
           }
         ],
         "note": "Owning journey."
+      },
+      "taxonomy": {
+        "family_id": "fam-review-and-confirm",
+        "record_kind": "journey",
+        "terms": [
+          {
+            "label": "Showing What Changed Before Confirmation",
+            "type": "synonym",
+            "evidence_ids": [
+              "e3703"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-checkout",
+          "pat-wishlist-price-update"
+        ]
       }
     },
     {
@@ -10456,6 +12903,14 @@
           }
         ],
         "note": "Owning journey."
+      },
+      "taxonomy": {
+        "family_id": "fam-refusal-and-exit",
+        "record_kind": "journey",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-exit-page-quickly"
+        ]
       }
     },
     {
@@ -10483,6 +12938,15 @@
           }
         ],
         "note": "Review and consent before action; delegated execution scope/state and revocation not fully specified."
+      },
+      "taxonomy": {
+        "family_id": "fam-review-and-confirm",
+        "record_kind": "journey",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-conversational-clarification",
+          "pat-task-delegation"
+        ]
       }
     },
     {
@@ -10510,6 +12974,23 @@
           }
         ],
         "note": "Alternative route, failure and recovery."
+      },
+      "taxonomy": {
+        "family_id": "fam-conversation",
+        "record_kind": "capability",
+        "terms": [
+          {
+            "label": "Fallback",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e3768"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-chat-and-message-composer",
+          "pat-contact-service-support"
+        ]
       }
     },
     {
@@ -10532,6 +13013,24 @@
           }
         ],
         "note": "Clarification of ambiguous request before action requires explicit guidance."
+      },
+      "taxonomy": {
+        "family_id": "fam-conversation",
+        "record_kind": "capability",
+        "terms": [
+          {
+            "label": "Front door responses and disambiguation",
+            "type": "narrower_term",
+            "evidence_ids": [
+              "e3769"
+            ]
+          }
+        ],
+        "related_pattern_ids": [
+          "pat-chat-and-message-composer",
+          "pat-review-before-delegated-action",
+          "pat-task-delegation"
+        ]
       }
     },
     {
@@ -10548,6 +13047,12 @@
         "status": "scope_review",
         "references": [],
         "note": "OS-level patterns outside current web-centred Cosmos scope; identify specialist owner rather than promise web implementation."
+      },
+      "taxonomy": {
+        "family_id": "fam-os-surfaces",
+        "record_kind": "platform_pattern",
+        "terms": [],
+        "related_pattern_ids": []
       }
     },
     {
@@ -10564,6 +13069,20 @@
         "status": "gap",
         "references": [],
         "note": "No print selection/preview/destination contract."
+      },
+      "taxonomy": {
+        "family_id": "fam-sharing-and-output",
+        "record_kind": "interaction_contract",
+        "terms": [
+          {
+            "label": "Printing",
+            "type": "synonym",
+            "evidence_ids": [
+              "e3786"
+            ]
+          }
+        ],
+        "related_pattern_ids": []
       }
     },
     {
@@ -10586,6 +13105,14 @@
           }
         ],
         "note": "Draft recovery is not undo/redo state or history."
+      },
+      "taxonomy": {
+        "family_id": "fam-editing",
+        "record_kind": "interaction_contract",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-toast-or-snackbar"
+        ]
       }
     },
     {
@@ -10608,6 +13135,15 @@
           }
         ],
         "note": "Optional permissions and revisitable choice; specific consent prompt, platform fallback, revocation not fully covered."
+      },
+      "taxonomy": {
+        "family_id": "fam-consent-and-preferences",
+        "record_kind": "journey",
+        "terms": [],
+        "related_pattern_ids": [
+          "pat-consent-and-cookie-preferences",
+          "pat-contact-preferences"
+        ]
       }
     }
   ],
@@ -60321,5 +62857,443 @@
       "dependency": "Related foundation or prerequisite; not coverage of this task.",
       "review_draft": "Register-local review material; not an approved indexed package or execution evidence."
     }
+  },
+  "pattern_families": [
+    {
+      "id": "fam-navigation",
+      "name": "Navigation and wayfinding",
+      "scope": "Find and reach destinations, navigate within a page or choose a content language.",
+      "boundary": "Tab-styled destination links are not in-place tabs; site navigation is not a command menu; sign-language discovery is not a player control."
+    },
+    {
+      "id": "fam-collection-discovery",
+      "name": "Search and collection discovery",
+      "scope": "Find, narrow, order and browse a set of results.",
+      "boundary": "Pagination, load more, filtering, sorting and query search have separate state and continuity rules."
+    },
+    {
+      "id": "fam-page-structure",
+      "name": "Page structure and templates",
+      "scope": "Find structure, supporting regions, identity and reference content.",
+      "boundary": "Landmarks and headings are design practices; shell and documentation templates are compositions, not single widgets."
+    },
+    {
+      "id": "fam-refusal-and-exit",
+      "name": "Refusal, cancellation and exit",
+      "scope": "Leave, refuse or cancel without unnecessary obstacles.",
+      "boundary": "Rapid safety exit has privacy and recovery implications that ordinary cancellation does not."
+    },
+    {
+      "id": "fam-commands",
+      "name": "Actions and command controls",
+      "scope": "Invoke a command, group actions or discover shortcuts and overflow.",
+      "boundary": "A button triggers; a command menu/toolbar has a different focus model; a palette composes search and command execution. Navigation overflow may use ordinary links."
+    },
+    {
+      "id": "fam-selection",
+      "name": "Choice and selection controls",
+      "scope": "Select values, modes, options or immediate settings.",
+      "boundary": "Do not interchange switches, pressed toggles, independent checkboxes, radios, native select, listbox and combobox; selection cards inherit the appropriate contract."
+    },
+    {
+      "id": "fam-values-and-measurement",
+      "name": "Values, ratings and measurement",
+      "scope": "Choose or inspect a value, quantity, rating, colour or measurement.",
+      "boundary": "A value slider is not a carousel; a meter reports a measurement, not task completion. Rating may be display-only or interactive."
+    },
+    {
+      "id": "fam-direct-manipulation",
+      "name": "Direct manipulation",
+      "scope": "Move, reorder or manipulate a selection with equivalent controls.",
+      "boundary": "Image cropping requires size, position and keyboard alternatives beyond moving an item."
+    },
+    {
+      "id": "fam-form-fields",
+      "name": "Forms and input fields",
+      "scope": "Collect structured information through accessible native or custom fields.",
+      "boundary": "Field-specific purpose, validation, privacy, autofill and format requirements remain explicit; password and code entry have additional authentication constraints."
+    },
+    {
+      "id": "fam-files",
+      "name": "File upload and management",
+      "scope": "Attach, inspect, replace, remove or otherwise manage files.",
+      "boundary": "An upload lifecycle differs from managing files already present; progress and error feedback are dependencies."
+    },
+    {
+      "id": "fam-date-and-time",
+      "name": "Date and time entry",
+      "scope": "Enter or select dates, times and intervals.",
+      "boundary": "Typed entry and picker interaction require distinct keyboard, formatting, locale and timezone handling."
+    },
+    {
+      "id": "fam-form-error-recovery",
+      "name": "Form error recovery",
+      "scope": "Find errors, correct entries and resume submission.",
+      "boundary": "Field feedback and an error summary are complementary, not interchangeable; retain focus and error-link behaviour."
+    },
+    {
+      "id": "fam-review-and-confirm",
+      "name": "Review before commitment",
+      "scope": "Inspect, amend and confirm consequential information or actions.",
+      "boundary": "Generic check-answers, changed-detail review and agent delegation have different authorisation and re-confirmation conditions."
+    },
+    {
+      "id": "fam-editing",
+      "name": "Editing and reversible actions",
+      "scope": "Edit content, structured expressions or tokens and reverse changes.",
+      "boundary": "An editor suggestion is not a search box; a rich editor, token field and expression builder have distinct insertion and navigation semantics."
+    },
+    {
+      "id": "fam-authentication",
+      "name": "Authentication and account access",
+      "scope": "Create an account, verify access, sign in and recover access.",
+      "boundary": "Enrolment, verification and reset are distinct stages, and password/code fields are dependencies."
+    },
+    {
+      "id": "fam-service-journeys",
+      "name": "Service entry and task progression",
+      "scope": "Understand eligibility, proceed through service tasks, locate the next action or seek care.",
+      "boundary": "Step indicator describes position, not completion of running work. Care signposting needs specialist ownership."
+    },
+    {
+      "id": "fam-feedback-and-support",
+      "name": "Customer feedback and support",
+      "scope": "Offer service feedback or reach a support route.",
+      "boundary": "Giving feedback is different from obtaining assistance; support can be a fallback from chat."
+    },
+    {
+      "id": "fam-disclosure",
+      "name": "Disclosure and in-place views",
+      "scope": "Reveal, hide or switch content without navigating to a new destination.",
+      "boundary": "Accordion coordinates disclosure sections; tabs change selected panel; text previews need reading continuity. Do not treat navigation tabs as ARIA tabs."
+    },
+    {
+      "id": "fam-browsing-previews",
+      "name": "Cards, galleries and carousels",
+      "scope": "Browse or preview related content, media or actions.",
+      "boundary": "Carousel browsing differs from value selection; selectable cards use choice semantics; galleries are not necessarily media players."
+    },
+    {
+      "id": "fam-supplementary-information",
+      "name": "Supplementary information panels",
+      "scope": "Find supplementary help or contextual information without losing the task.",
+      "boundary": "Tooltips are brief non-interactive help; hover cards and toggletips need dedicated touch, focus, trigger and dismissal rules."
+    },
+    {
+      "id": "fam-overlays-and-onboarding",
+      "name": "Dialogs, drawers and onboarding",
+      "scope": "Open a focused interaction, supplementary surface or feature introduction.",
+      "boundary": "Modal/non-modal focus containment, return and background access differ; tours must not trap people."
+    },
+    {
+      "id": "fam-collections",
+      "name": "Lists, tables, trees and workspace collections",
+      "scope": "Read, navigate, manage or edit collections and structured records.",
+      "boundary": "A table is not necessarily an interactive grid; tree, treegrid and spreadsheet differ in keyboard and editing models; feeds and boards need continuity."
+    },
+    {
+      "id": "fam-data-visualisation",
+      "name": "Data visualisation",
+      "scope": "Understand relationships, geographical information and measures across views.",
+      "boundary": "Maps, trace waterfalls and dashboards require specialised alternatives and interaction; do not assume one chart implementation covers all."
+    },
+    {
+      "id": "fam-content-presentation",
+      "name": "Content and visual presentation",
+      "scope": "Communicate the meaning or structure of images, icons, quotes, code and separators.",
+      "boundary": "Identity and code presentation have distinct requirements; semantic separators differ from resize handles."
+    },
+    {
+      "id": "fam-metadata-and-status-labels",
+      "name": "Metadata, badges and counters",
+      "scope": "Recognise contextual status, identifiers, quantities or associated metadata.",
+      "boundary": "Passive badges and counts are not selectable or removable chips; currency notices describe content freshness."
+    },
+    {
+      "id": "fam-layout-and-scrolling",
+      "name": "Layout, embedding and scrolling",
+      "scope": "Reach content across panes, scroll regions and embedded surfaces.",
+      "boundary": "Gesture refresh needs a non-gesture route; preserve focus visibility at zoom and distinguish hosting from control behaviour."
+    },
+    {
+      "id": "fam-commerce",
+      "name": "Commerce journey",
+      "scope": "Inspect, save, review and purchase products.",
+      "boundary": "Product detail, wishlist price changes, basket and checkout are different tasks with distinct commitment and price transparency requirements."
+    },
+    {
+      "id": "fam-notifications-and-status",
+      "name": "Notifications and status messages",
+      "scope": "Receive, revisit and act on task or service updates.",
+      "boundary": "Transient toast is not a durable notification centre; live announcements are an implementation mechanism, not a replacement for visible feedback."
+    },
+    {
+      "id": "fam-service-states",
+      "name": "Empty, error and degraded service states",
+      "scope": "Understand absent or unavailable content and recover.",
+      "boundary": "Empty, unavailable and partially available states need different explanations and alternative routes."
+    },
+    {
+      "id": "fam-confirmation-and-receipts",
+      "name": "Confirmation and submission records",
+      "scope": "Confirm an outcome, retain reference details and locate next steps.",
+      "boundary": "A confirmation screen is not itself proof of a durable receipt; preserve review and recovery."
+    },
+    {
+      "id": "fam-progress-and-loading",
+      "name": "Progress and loading indicators",
+      "scope": "Understand whether work is running and how far it has progressed.",
+      "boundary": "Measured/indeterminate work, spinner and skeleton are presentation and feedback variants; a step indicator or meter is not task progress."
+    },
+    {
+      "id": "fam-consent-and-preferences",
+      "name": "Consent, permission and preferences",
+      "scope": "Choose, revisit or withdraw permissions and preferences.",
+      "boundary": "Cookie consent, contact channel settings and platform permission requests have different effects and recovery routes."
+    },
+    {
+      "id": "fam-conversation",
+      "name": "Conversational interfaces",
+      "scope": "Send messages, clarify ambiguous intent and recover from conversational failure.",
+      "boundary": "Fallback and clarification are capabilities, not substitutes for a composer; consequential actions need review."
+    },
+    {
+      "id": "fam-agent-delegation",
+      "name": "AI transparency and delegation",
+      "scope": "Recognise AI involvement and delegate work with legible ownership and control.",
+      "boundary": "AI disclosure is not consent or authorisation; route consequential actions to review and support."
+    },
+    {
+      "id": "fam-sharing-and-output",
+      "name": "Sharing, copying and output",
+      "scope": "Transfer, copy, share or print information in a chosen form.",
+      "boundary": "Copy feedback, share destinations and print selection each have distinct privacy and recovery requirements."
+    },
+    {
+      "id": "fam-media-player-controls",
+      "name": "Media player controls",
+      "scope": "Play, pause, seek and control audio or video, and choose available access services.",
+      "boundary": "Video and audio share playback controls; captions, audio description, tracks and alternatives apply only when relevant and available. Audio-only coverage is still partial."
+    },
+    {
+      "id": "fam-saving-and-resuming",
+      "name": "Saving, resuming and reminders",
+      "scope": "Commit or retain work, return later or choose a reminder.",
+      "boundary": "Save changes, draft persistence and reminders have different consequences, persistence limits and recovery routes."
+    },
+    {
+      "id": "fam-os-surfaces",
+      "name": "Operating-system surfaces",
+      "scope": "Access and manage system-level controls and surfaces.",
+      "boundary": "Specialist platform ownership remains under scope review; not web implementation contracts."
+    }
+  ],
+  "taxonomy_review": {
+    "schema_version": "1.0",
+    "review_date": "2026-12-31",
+    "reviewed_revision": "35e0ffad731c4436b406a934cc9c8d6a1f789b0f",
+    "status": "review draft",
+    "scope": "Editorial discovery taxonomy only. All pre-existing pattern IDs, source evidence, variants, risk associations and Phase 1 coverage assessments are retained. Family membership does not imply interchangeable semantics or full family-wide coverage. No existing ID is deprecated, redirected or deleted.",
+    "record_kinds": {
+      "interaction_contract": "Independent user interaction or presentation contract.",
+      "behaviour_variant": "Named variant of a family; retain its task and any distinct requirements.",
+      "capability": "A task-specific capability that can be provided as part of a wider pattern or journey.",
+      "state": "A distinguishable condition of a service or interface.",
+      "composition": "A composed template, component or workspace which uses multiple contracts.",
+      "journey": "A task spanning one or more interactions or steps.",
+      "design_practice": "A structural, presentation or semantic practice shared by patterns.",
+      "implementation_mechanism": "A technical mechanism supporting a task; not an independent user task.",
+      "platform_pattern": "Platform-specific pattern with unresolved specialist ownership."
+    },
+    "term_types": {
+      "synonym": "Source-supported alternative name for the same record scope; always resolve to the existing ID.",
+      "narrower_term": "Source-supported variant or contextual label; resolve to the record but preserve its applicability boundary."
+    },
+    "ambiguous_terms": [
+      {
+        "term": "menu",
+        "pattern_ids": [
+          "pat-site-or-app-navigation",
+          "pat-menu",
+          "pat-link-disclosure-menu"
+        ],
+        "note": "Ordinary destination links, command menus and disclosure navigation have different semantics."
+      },
+      {
+        "term": "tab",
+        "pattern_ids": [
+          "pat-tabs",
+          "pat-tab-style-navigation"
+        ],
+        "note": "A tab panel and a tab-styled page link are different interactions."
+      },
+      {
+        "term": "tabs",
+        "pattern_ids": [
+          "pat-tabs",
+          "pat-tab-style-navigation"
+        ],
+        "note": "Choose in-context panels or distinct destinations from the actual task."
+      },
+      {
+        "term": "slider",
+        "pattern_ids": [
+          "pat-slider",
+          "pat-carousel"
+        ],
+        "note": "Value selection versus browsing a sequence of content."
+      },
+      {
+        "term": "toggle",
+        "pattern_ids": [
+          "pat-toggle-button",
+          "pat-switch",
+          "pat-checkbox",
+          "pat-disclosure"
+        ],
+        "note": "A pressed tool, immediate setting, independent choice or show/hide control; determine the effect."
+      },
+      {
+        "term": "stepper",
+        "pattern_ids": [
+          "pat-numeric-stepper",
+          "pat-step-indicator"
+        ],
+        "note": "Numeric increments versus position in a process."
+      },
+      {
+        "term": "progress indicator",
+        "pattern_ids": [
+          "pat-progress-bar-or-gauge",
+          "pat-step-indicator",
+          "pat-loading-feedback"
+        ],
+        "note": "Source terminology spans running work, steps and indeterminate feedback."
+      },
+      {
+        "term": "gauge",
+        "pattern_ids": [
+          "pat-progress-bar-or-gauge",
+          "pat-meter"
+        ],
+        "note": "Task progress versus a bounded measurement."
+      },
+      {
+        "term": "grid",
+        "pattern_ids": [
+          "pat-table",
+          "pat-tree-grid",
+          "pat-interactive-grid",
+          "pat-spreadsheet"
+        ],
+        "note": "Static table, hierarchical grid, interactive grid or editable spreadsheet."
+      },
+      {
+        "term": "notification",
+        "pattern_ids": [
+          "pat-inline-notice",
+          "pat-page-notice",
+          "pat-toast-or-snackbar",
+          "pat-notification-centre",
+          "pat-system-notification"
+        ],
+        "note": "Inline or service-level notice, transient toast, history or OS notification."
+      },
+      {
+        "term": "notifications",
+        "pattern_ids": [
+          "pat-inline-notice",
+          "pat-page-notice",
+          "pat-toast-or-snackbar",
+          "pat-notification-centre",
+          "pat-system-notification"
+        ],
+        "note": "Identify placement, persistence and authority before routing."
+      },
+      {
+        "term": "panel",
+        "pattern_ids": [
+          "pat-disclosure-popover",
+          "pat-dialog",
+          "pat-drawer-or-sheet",
+          "pat-layout-panel-and-split-view"
+        ],
+        "note": "Supplementary information, focused dialog, drawer or layout region."
+      },
+      {
+        "term": "card",
+        "pattern_ids": [
+          "pat-visual-option-card",
+          "pat-card",
+          "pat-hover-card"
+        ],
+        "note": "Selectable option, content preview or hover-triggered supplementary information."
+      },
+      {
+        "term": "popover",
+        "pattern_ids": [
+          "pat-disclosure-popover",
+          "pat-hover-card",
+          "pat-toggletip",
+          "pat-dialog"
+        ],
+        "note": "Presentation or opening mechanism does not determine interaction or modality."
+      },
+      {
+        "term": "fallback",
+        "pattern_ids": [
+          "pat-contact-service-support",
+          "pat-service-error-page",
+          "pat-partial-service-availability",
+          "pat-conversational-fallback"
+        ],
+        "note": "Service recovery, support, degraded service or conversation recovery."
+      },
+      {
+        "term": "label",
+        "pattern_ids": [
+          "pat-badge-and-status-label",
+          "pat-field-label"
+        ],
+        "note": "Passive status display versus identifying an input."
+      },
+      {
+        "term": "section",
+        "pattern_ids": [
+          "pat-content-region",
+          "pat-disclosure"
+        ],
+        "note": "A structural region versus an expandable region."
+      },
+      {
+        "term": "alert",
+        "pattern_ids": [
+          "pat-inline-notice",
+          "pat-page-notice",
+          "pat-dialog",
+          "pat-toast-or-snackbar"
+        ],
+        "note": "Identify scope, persistence, urgency and whether a response is required."
+      },
+      {
+        "term": "progress",
+        "pattern_ids": [
+          "pat-progress-bar-or-gauge",
+          "pat-step-indicator",
+          "pat-loading-feedback"
+        ],
+        "note": "Running work and journey position are different."
+      },
+      {
+        "term": "information panel",
+        "pattern_ids": [
+          "pat-disclosure-popover",
+          "pat-drawer-or-sheet",
+          "pat-layout-panel-and-split-view"
+        ],
+        "note": "Related supplementary or layout panels may have different focus rules."
+      }
+    ],
+    "lookup_policy": "Exact registered IDs resolve directly. Normalised names and source-supported terms return candidates; known ambiguous terms require a task-based choice. Family names resolve as discovery groups, not implementation contracts. No automatic fuzzy or source-title synonym inference."
   }
 }
