@@ -27,6 +27,8 @@ Selecting an option by click or tap commits the same value as keyboard selection
 
 Discourage stale choices by clearing or replacing them when the query changes. Ignore replies for an earlier query. Provide a usable text or server-backed selection route if the suggestion service is unavailable. Preserve text editing and input-method composition.
 
+For token fields, caret-triggered suggestions, use the applicable variant in the owning guide. Verify the actual editing state, correction, cancellation and commitment or insertion outcome.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -74,6 +76,20 @@ Feature: Combobox
     When the person presses Enter
     Then the active option's value appears in the input and the popup closes
     And focus stays on the input and aria-expanded is false
+
+  @COMBOBOX-07
+  Scenario: Enter and remove individual tokens
+    Given a labelled multi-value field accepts typed or suggested tokens and has a duplicate or limit rule
+    When the person adds tokens by keyboard and touch, pastes several values, removes one and corrects rejected input
+    Then each accepted value and removal target is identifiable, focus stays useful and ordinary text editing remains available
+    And only the intended current token set is submitted, without silent loss or extra submission on insertion
+
+  @COMBOBOX-08
+  Scenario: Insert a suggestion at the current caret
+    Given an editor offers suggestions for an active trigger range and an alternative insertion action
+    When the person moves the caret, dismisses stale suggestions, reopens and explicitly selects a current suggestion
+    Then only the intended range is replaced and surrounding text and caret are preserved
+    And dismissal or stale results do not insert content, submit a message or execute a command
 ```
 
 ## Retrieval pack
@@ -84,9 +100,12 @@ Feature: Combobox
 - [Forms error messages](../../practices/forms.md#error-messages)
 - [Focus indication](../../practices/focus.md#focus-indication)
 
+- [Token fields](guide.md#token-fields)
+- [Caret-triggered suggestions](guide.md#caret-triggered-suggestions)
+
 ## Verification and acceptance
 
-Use the local scenarios for the editable listbox variant. The current [Search tests](../search/guide.md#testing-approach-and-act-scripts) cover linked suggestions. Use the [testing matrix](../../testing-matrix/README.md#allocate-execution) for keyboard, naming and evidence methods.
+Use the original local scenarios for the editable listbox variant. For token fields and caret-triggered suggestions, apply checks 07–08 and the chosen popup or editor contract; do not apply the single-value submission behaviour to a multiline editor. The current [Search tests](../search/guide.md#testing-approach-and-act-scripts) cover linked suggestions. Use the [testing matrix](../../testing-matrix/README.md#allocate-execution) for keyboard, naming and evidence methods.
 
 | Scenario | Verification and evidence |
 | --- | --- |
@@ -96,5 +115,7 @@ Use the local scenarios for the editable listbox variant. The current [Search te
 | COMBOBOX-03 | Browser and touch. Record selected value and observed activation. |
 | COMBOBOX-04 | Technical tester. Record the error, association, retained text and final value. |
 | COMBOBOX-05 | Browser. Preserve query and response traces and evidence of the fallback. |
+| COMBOBOX-07 | Test typed, suggested and pasted values, duplicates, limits, invalid input, removal, focus, reflow, failed suggestions and actual submission. [Guide procedure and expected result](guide.md#combobox-07) |
+| COMBOBOX-08 | Test multiline text, trigger literals, selection, input composition, out-of-order results, changed caret or document, keyboard/touch insertion, dismissal, fallback and undo. [Guide procedure and expected result](guide.md#combobox-08) |
 
 For each applicable scenario record the host build, fixture, expected and observed outcome, and evidence. Record exclusions and incomplete checks with a reason.

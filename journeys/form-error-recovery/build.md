@@ -31,6 +31,8 @@ For specialised field variants use the [HTML Form Elements guide](https://github
 
 For selection and attachment variants, verify the selected values and actual file lifecycle, distinguish pending from accepted state and preserve usable correction and fallback.
 
+Use the editing contracts in [Forms](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/practices/forms.md) for inline editing, rich text and expression builders. Verify the actual editing state, correction, cancellation and commitment or insertion outcome.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -173,6 +175,27 @@ Feature: Form Error Recovery
     When the person opens or downloads the file, replaces it and attempts removal or encounters a failure
     Then the file and action names, preview alternatives and actual outcome are understandable
     And focus remains logical, authorised access is enforced and last confirmed state or explicit uncertainty is preserved on failure
+
+  @FORM-RECOVERY-21
+  Scenario: Edit a value in its current context
+    Given a displayed value has a named Edit control and the service supports save failure
+    When the person opens the editor, modifies the value, cancels and then repeats with an invalid or failed save before correcting it
+    Then the original value survives cancellation and the proposed value survives a failed save for correction
+    And only the intended confirmed edit becomes the displayed value and focus has a logical destination
+
+  @FORM-RECOVERY-22
+  Scenario: Author and review accessible rich text
+    Given an editor supports text, headings, links and formatting such as bold
+    When the person types and selects text, uses the formatting controls, inserts or cancels a link, and saves or retries
+    Then the editor and controls remain identifiable, the intended selection and editing position are preserved and formatting states reflect actual content
+    And saved output retains intended semantic structure and no essential text entry or exit depends on a gesture
+
+  @FORM-RECOVERY-23
+  Scenario: Build and correct an expression without applying it inadvertently
+    Given a builder supports operands, operators and grouped conditions and provides a test preview
+    When the person adds and changes conditions, corrects an invalid expression, previews the result and then explicitly applies it
+    Then the actual expression and readable structure agree and errors identify the affected part
+    And preview never applies the rule and only a valid authorised intended expression is committed
 ```
 
 ## Retrieval pack
@@ -194,6 +217,10 @@ Feature: Form Error Recovery
 - [File upload](../../practices/forms.md#file-upload)
 - [File preview and management](../../practices/forms.md#file-preview-and-management)
 - [Focus indication](../../practices/focus.md#focus-indication)
+
+- [Inline editing](../../practices/forms.md#inline-editing)
+- [Rich text editors](../../practices/forms.md#rich-text-editors)
+- [Expression builders](../../practices/forms.md#expression-builders)
 
 ## Verification and acceptance
 
@@ -221,5 +248,8 @@ Use the local scenarios for summary focus and recovery. Apply the [supplied Form
 | FORM-RECOVERY-18 | Test radio and checkbox variants, separate actions, image failure and magnification. |
 | FORM-RECOVERY-19 | Use synthetic accepted/rejected files, interrupted upload, cancel and scripts blocked. |
 | FORM-RECOVERY-20 | Test preview accessibility, download, replacement, removal, denied access and failed request. |
+| FORM-RECOVERY-21 | Test read/edit states, field naming, keyboard, touch, multiline behaviour, failed save, concurrent change and cancellation. [Guide procedure and expected result](guide.md#form-recovery-21) |
+| FORM-RECOVERY-22 | Test keyboard and screen reader editing, selection, pasted content, format state, link dialog, undo, failure and resulting semantic document; compare supported alternate route. [Guide procedure and expected result](guide.md#form-recovery-22) |
+| FORM-RECOVERY-23 | Test nested groups, precedence, invalid syntax or types, stale references, accessible move controls, equivalent route, preview and explicit application with synthetic data. [Guide procedure and expected result](guide.md#form-recovery-23) |
 
 For each applicable scenario record the host build, fixture, expected and observed outcome, and evidence. Record exclusions and incomplete checks with a reason.

@@ -11,6 +11,7 @@ description: "Help people find, correct and resubmit form errors without losing 
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [Recover from editing errors](#recover-from-editing-errors)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -51,6 +52,10 @@ Use the [specialised field guidance](../../practices/html-form-elements.md#speci
 
 Use [Specialised selection controls](../../practices/html-form-elements.md#specialised-selection-controls) for the choice model and [File upload](../../practices/forms.md#file-upload) and [File preview and management](../../practices/forms.md#file-preview-and-management) for attachment states. Test the actual stored selection or attachment rather than only the visual state. Retain accepted choices and files where authorised; explain unavailability, failed transfer or upload and give a correction route. Do not report a pending or failed operation as acceptance.
 
+### Recover from editing errors
+
+Follow [Inline editing](../../practices/forms.md#inline-editing), [Rich text editors](../../practices/forms.md#rich-text-editors) and [Expression builders](../../practices/forms.md#expression-builders) for their owning contracts. Preserve the editable draft, meaningful selection or caret and unchanged values after a failed edit, and keep cancellation, preview and commitment separate. Test the applicable state and outcome using checks 21–23.
+
 ## Build this pattern
 
 [Build Form Error Recovery](build.md) using the prompt, acceptance scenarios and verification plan. Confirm the host variant and its supported inputs before implementation.
@@ -83,6 +88,9 @@ The following IDs identify Cosmos verification procedures. Record the tested var
 | FORM-RECOVERY-18 | Test radio and checkbox variants, separate actions, image failure and magnification. | Choice, focus, description and secondary actions remain distinct and usable. |
 | FORM-RECOVERY-19 | Use synthetic accepted/rejected files, interrupted upload, cancel and scripts blocked. | Limits, progress and errors are clear; successful attachments survive and the fallback remains usable. |
 | FORM-RECOVERY-20 | Test preview accessibility, download, replacement, removal, denied access and failed request. | The person can review and manage the intended file; focus, data protection and confirmed state remain consistent. |
+| <span id="form-recovery-21"></span> FORM-RECOVERY-21 | Test read/edit states, field naming, keyboard, touch, multiline behaviour, failed save, concurrent change and cancellation. | Edit and cancel are discoverable; validation and save outcome agree with the displayed value. |
+| <span id="form-recovery-22"></span> FORM-RECOVERY-22 | Test keyboard and screen reader editing, selection, pasted content, format state, link dialog, undo, failure and resulting semantic document; compare supported alternate route. | The editing route and actual output are usable and the chosen formatting is retained without unintended changes. |
+| <span id="form-recovery-23"></span> FORM-RECOVERY-23 | Test nested groups, precedence, invalid syntax or types, stale references, accessible move controls, equivalent route, preview and explicit application with synthetic data. | The person can inspect and correct the expression and distinguish preview from execution. |
 
 ## Sources
 

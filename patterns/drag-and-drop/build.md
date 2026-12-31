@@ -17,6 +17,8 @@ Build Drag and Drop to accessible moves, reordering and alternatives to dragging
 
 Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/contracts/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Drag and Drop matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
 
+For image croppers, use the applicable variant in the owning guide. Verify the actual editing state, correction, cancellation and commitment or insertion outcome.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -80,6 +82,13 @@ Feature: Drag and Drop
     When the person opens the page with scripts blocked
     Then content remains available
     And essential editing has a working fallback
+
+  @DRAG-AND-DROP-08
+  Scenario: Adjust and apply the same crop without dragging
+    Given an image has a known source geometry and the cropper supports movement, resizing and an aspect ratio
+    When the person adjusts the crop with keyboard controls and separately through single clicks or taps, previews, cancels and applies the chosen crop
+    Then the accessible values, preview and resulting crop match across equivalent routes within valid bounds
+    And cancel preserves the previous accepted image and failure retains the editable crop without claiming completion
 ```
 
 ## Retrieval pack
@@ -96,6 +105,8 @@ Feature: Drag and Drop
 - [Cancel or recover](guide.md#cancel-or-recover)
 - [Keep a usable baseline](guide.md#keep-a-usable-baseline)
 
+- [Image croppers](guide.md#image-croppers)
+
 ## Verification and acceptance
 
 Run the click or tap alternative independently from keyboard operation. Apply the file-picker case only to file-drop variants. Record the source, destination, order and resulting state after cancel or retry. [QA applicability and review](../../qa/Review.md#contradictions-and-applicability).
@@ -110,5 +121,7 @@ Move, reorder, cancel and undo using keyboard and a single pointer without dragg
 - `DRAG-AND-DROP-06` · [Guide procedure and expected result](guide.md#drag-and-drop-06)
 
 - `DRAG-AND-DROP-07` · Use the verification sequence for `DRAG-AND-DROP-05` above.
+
+- `DRAG-AND-DROP-08` · Use a synthetic known-size image; compare input routes, geometry, orientation, reset, cancel, actual output, failure, zoom and reflow; assess subjective framing support separately. [Guide procedure and expected result](guide.md#drag-and-drop-08)
 
 Use the [manual and ACT procedures](guide.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

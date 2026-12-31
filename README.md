@@ -69,8 +69,8 @@ Reusable components and service journeys that help people complete a specific ta
 
 - [Calendars and Date Pickers](patterns/calendars-and-date-pickers/guide.md) — date entry, calendar selection and availability.
 - [Data Tables](patterns/data-tables/guide.md) — keep headers and values associated when people compare or sort data.
-- [Combobox](patterns/combobox/guide.md) — help people choose a value from a list of suggestions while typing.
-- [Drag and Drop](patterns/drag-and-drop/guide.md) — accessible moves, reordering and alternatives to dragging.
+- [Combobox](patterns/combobox/guide.md) — help people choose a value from suggestions, enter tokens and insert caret-triggered references.
+- [Drag and Drop](patterns/drag-and-drop/guide.md) — accessible moves, reordering, image cropping and alternatives to dragging.
 - [Rating Stars](patterns/rating-stars/guide.md) — show the score and scale, or let people choose a rating.
 - [Media Player Controls (Video Controls)](patterns/video-controls/guide.md) — make audio and video playback, seeking and applicable access services operable.
 
@@ -95,7 +95,7 @@ Reusable components and service journeys that help people complete a specific ta
 - [Call to Action](patterns/call-to-action/guide.md) — help people recognise and use actions, including grouped commands, menus, toolbars, overflow and launchers.
 - [Refusal, Cancellation and Exit](journeys/refusal-cancellation-and-exit/guide.md) — let people decline an offer, leave a task or cancel a service.
 - [Reminders and Saved Actions](journeys/reminders-and-saved-actions/guide.md) — optional reminders and a reliable route back.
-- [Saving and Resuming a Task](journeys/saving-and-resuming-a-task/guide.md) — service entry, eligibility, task lists, multi-step journeys, draft feedback, return routes and recovery.
+- [Saving and Resuming a Task](journeys/saving-and-resuming-a-task/guide.md) — service entry, eligibility, task lists, multi-step journeys, saving changes, undo and redo, draft feedback, return routes and recovery.
 - [Showing What Changed Before Confirmation](journeys/showing-what-changed-before-confirmation/guide.md) — check answers, review changed details and approve delegated actions before committing.
 
 ### Design Practices
@@ -132,7 +132,7 @@ Principles and techniques that apply across components, pages and journeys.
 
 #### Form design
 
-- [Forms](practices/forms.md) — help people enter information, manage text limits and files, correct errors and submit.
+- [Forms](practices/forms.md) — help people enter information, edit values and structured content, manage text limits and files, correct errors and submit.
 - [HTML Form Elements](practices/html-form-elements.md) — use native fields, labels and instructions; support specialised formats, sensitive entry and selection controls.
 - [Labels](practices/labels.md) — give controls visible labels and meaningful accessible names.
 

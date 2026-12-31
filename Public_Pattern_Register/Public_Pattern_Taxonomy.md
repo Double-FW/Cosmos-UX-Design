@@ -202,12 +202,12 @@ Family ID: `fam-values-and-measurement`. Choose or inspect a value, quantity, ra
 
 Family ID: `fam-direct-manipulation`. Move, reorder or manipulate a selection with equivalent controls.
 
-**Boundary:** Image cropping requires size, position and keyboard alternatives beyond moving an item.
+**Boundary:** Image cropping requires size, position and keyboard alternatives beyond moving an item. Image cropping edits a region and output geometry; reordering changes item position. Both require applicable non-drag routes.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
 | <span id="pat-drag-and-drop"></span>[Drag and drop](Public_Pattern_Register.md#pat-drag-and-drop) · `pat-drag-and-drop` | Interaction contract | Covered | — | [Image cropper](#pat-image-cropper); [Kanban board](#pat-kanban-board) |
-| <span id="pat-image-cropper"></span>[Image cropper](Public_Pattern_Register.md#pat-image-cropper) · `pat-image-cropper` | Interaction contract | Guidance gap | — | [Drag and drop](#pat-drag-and-drop) |
+| <span id="pat-image-cropper"></span>[Image cropper](Public_Pattern_Register.md#pat-image-cropper) · `pat-image-cropper` | Interaction contract | Covered | — | [Drag and drop](#pat-drag-and-drop) |
 
 <span id="fam-form-fields"></span>
 
@@ -299,16 +299,16 @@ Family ID: `fam-review-and-confirm`. Inspect, amend and confirm consequential in
 
 Family ID: `fam-editing`. Edit content, structured expressions or tokens and reverse changes.
 
-**Boundary:** An editor suggestion is not a search box; a rich editor, token field and expression builder have distinct insertion and navigation semantics.
+**Boundary:** An editor suggestion is not a search box; a rich editor, token field and expression builder have distinct insertion and navigation semantics. Token fields collect distinct values; caret suggestions insert at an editing range. Undo/redo reverses a scoped action, not merely saving or cancelling.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
-| <span id="pat-inline-edit"></span>[Inline edit](Public_Pattern_Register.md#pat-inline-edit) · `pat-inline-edit` | Interaction contract | Guidance gap | Edit In Place | [Save changes](#pat-save-changes) |
-| <span id="pat-rich-text-editor"></span>[Rich text editor](Public_Pattern_Register.md#pat-rich-text-editor) · `pat-rich-text-editor` | Interaction contract | Guidance gap | — | [Caret-triggered suggestions](#pat-caret-triggered-suggestions) |
-| <span id="pat-expression-builder"></span>[Expression builder](Public_Pattern_Register.md#pat-expression-builder) · `pat-expression-builder` | Composition | Guidance gap | — | — |
-| <span id="pat-token-field"></span>[Token field](Public_Pattern_Register.md#pat-token-field) · `pat-token-field` | Interaction contract | Guidance gap | Token Input | [Combobox](#pat-combobox) |
-| <span id="pat-caret-triggered-suggestions"></span>[Caret-triggered suggestions](Public_Pattern_Register.md#pat-caret-triggered-suggestions) · `pat-caret-triggered-suggestions` | Capability | Guidance gap | — | [Combobox](#pat-combobox); [Rich text editor](#pat-rich-text-editor) |
-| <span id="pat-undo-and-redo"></span>[Undo and redo](Public_Pattern_Register.md#pat-undo-and-redo) · `pat-undo-and-redo` | Interaction contract | Guidance gap | — | [Toast or snackbar](#pat-toast-or-snackbar) |
+| <span id="pat-inline-edit"></span>[Inline edit](Public_Pattern_Register.md#pat-inline-edit) · `pat-inline-edit` | Interaction contract | Covered | Edit In Place | [Save changes](#pat-save-changes) |
+| <span id="pat-rich-text-editor"></span>[Rich text editor](Public_Pattern_Register.md#pat-rich-text-editor) · `pat-rich-text-editor` | Interaction contract | Covered | — | [Caret-triggered suggestions](#pat-caret-triggered-suggestions) |
+| <span id="pat-expression-builder"></span>[Expression builder](Public_Pattern_Register.md#pat-expression-builder) · `pat-expression-builder` | Composition | Covered | — | — |
+| <span id="pat-token-field"></span>[Token field](Public_Pattern_Register.md#pat-token-field) · `pat-token-field` | Interaction contract | Covered | Token Input | [Combobox](#pat-combobox) |
+| <span id="pat-caret-triggered-suggestions"></span>[Caret-triggered suggestions](Public_Pattern_Register.md#pat-caret-triggered-suggestions) · `pat-caret-triggered-suggestions` | Capability | Covered | — | [Combobox](#pat-combobox); [Rich text editor](#pat-rich-text-editor) |
+| <span id="pat-undo-and-redo"></span>[Undo and redo](Public_Pattern_Register.md#pat-undo-and-redo) · `pat-undo-and-redo` | Interaction contract | Covered | — | [Toast or snackbar](#pat-toast-or-snackbar) |
 
 <span id="fam-authentication"></span>
 
@@ -644,11 +644,11 @@ Family ID: `fam-media-player-controls`. Play, pause, seek and control audio or v
 
 Family ID: `fam-saving-and-resuming`. Commit or retain work, return later or choose a reminder.
 
-**Boundary:** Save changes, draft persistence and reminders have different consequences, persistence limits and recovery routes.
+**Boundary:** Save changes, draft persistence and reminders have different consequences, persistence limits and recovery routes. Saving changes commits a version to its declared scope; undo/redo is a separate history contract.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
-| <span id="pat-save-changes"></span>[Save changes](Public_Pattern_Register.md#pat-save-changes) · `pat-save-changes` | Interaction contract | Partially covered | Saving (narrower) | [Inline edit](#pat-inline-edit); [Record management](#pat-record-management); [Save and resume a task](#pat-save-and-resume-a-task) |
+| <span id="pat-save-changes"></span>[Save changes](Public_Pattern_Register.md#pat-save-changes) · `pat-save-changes` | Interaction contract | Covered | Saving (narrower) | [Inline edit](#pat-inline-edit); [Record management](#pat-record-management); [Save and resume a task](#pat-save-and-resume-a-task) |
 | <span id="pat-save-and-resume-a-task"></span>[Save and resume a task](Public_Pattern_Register.md#pat-save-and-resume-a-task) · `pat-save-and-resume-a-task` | Journey | Covered | Saving and Resuming a Task | [Authentication](#pat-authentication); [Reminder and saved action](#pat-reminder-and-saved-action); [Save changes](#pat-save-changes) |
 | <span id="pat-reminder-and-saved-action"></span>[Reminder and saved action](Public_Pattern_Register.md#pat-reminder-and-saved-action) · `pat-reminder-and-saved-action` | Journey | Covered | Reminders and Saved Actions | [Save and resume a task](#pat-save-and-resume-a-task) |
 

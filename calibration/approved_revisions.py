@@ -25,8 +25,34 @@ DATE_REVISION = "b668884715aca1f82d4d2b1c9947f058c65b5abe"
 COMMAND_REVISION = "67301e672a8789417aa5c73e297f3237af42599f"
 # PR #157 was squash-merged; all three approved blobs were verified identical on main.
 NAV_REVISION = "f196cb3d8bf48c45172c530ca4619c236e65c74c"
-SERVICE_REVISION = "e5131a8fce94b08b03db97b37cc259707cbf5d5c"
+# PR #158 was squash-merged; all ten approved blobs were verified identical on main.
+SERVICE_REVISION = "82232ac1336ef9041b57f0fb5d67e17f4d6f87ec"
+EDIT_REVISION = "96f1292a16afa0b495090edda86b5e70be30a992"
 APPROVED_REVISIONS = {
+    "build-patterns/Drag and Drop.md": {
+        "path": "patterns/drag-and-drop/build.md",
+        "revision": EDIT_REVISION,
+        "added_scenarios": ["DRAG-AND-DROP-08"],
+        "reason": "Phase 3 batch 10: image cropping verification.",
+    },
+    "Drag and Drop.md": {
+        "path": "patterns/drag-and-drop/guide.md",
+        "revision": EDIT_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 10: image cropping geometry and equivalent non-drag controls.",
+    },
+    "build-patterns/Combobox.md": {
+        "path": "patterns/combobox/build.md",
+        "revision": EDIT_REVISION,
+        "added_scenarios": ["COMBOBOX-07", "COMBOBOX-08"],
+        "reason": "Phase 3 batch 10: two token and caret insertion checks.",
+    },
+    "Combobox.md": {
+        "path": "patterns/combobox/guide.md",
+        "revision": EDIT_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 10: token fields and caret-triggered suggestions.",
+    },
     "build-patterns/Showing What Changed Before Confirmation.md": {
         "path": "journeys/showing-what-changed-before-confirmation/build.md",
         "revision": SERVICE_REVISION,
@@ -53,15 +79,15 @@ APPROVED_REVISIONS = {
     },
     "build-patterns/Saving and Resuming a Task.md": {
         "path": "journeys/saving-and-resuming-a-task/build.md",
-        "revision": SERVICE_REVISION,
-        "added_scenarios": ["SAVING-AND-RESUMING-A-TASK-08", "SAVING-AND-RESUMING-A-TASK-09", "SAVING-AND-RESUMING-A-TASK-10", "SAVING-AND-RESUMING-A-TASK-11"],
-        "reason": "Phase 3 batch 9: four service progression checks.",
+        "revision": EDIT_REVISION,
+        "added_scenarios": ["SAVING-AND-RESUMING-A-TASK-08", "SAVING-AND-RESUMING-A-TASK-09", "SAVING-AND-RESUMING-A-TASK-10", "SAVING-AND-RESUMING-A-TASK-11", "SAVING-AND-RESUMING-A-TASK-12", "SAVING-AND-RESUMING-A-TASK-13"],
+        "reason": "Phase 3 batches 9–10: service progression, undo/redo and save changes checks.",
     },
     "Saving and Resuming a Task.md": {
         "path": "journeys/saving-and-resuming-a-task/guide.md",
-        "revision": SERVICE_REVISION,
+        "revision": EDIT_REVISION,
         "added_scenarios": [],
-        "reason": "Phase 3 batch 9: eligibility, service entry, task lists and multi-step journeys.",
+        "reason": "Phase 3 batches 9–10: eligibility, service entry, task progression, undo/redo and save changes.",
     },
     "Global Navigation.md": {
         "path": "patterns/global-navigation/guide.md",
@@ -137,27 +163,21 @@ APPROVED_REVISIONS = {
     },
     "Forms.md": {
         "path": "practices/forms.md",
-        "revision": FORM_REVISION,
+        "revision": EDIT_REVISION,
         "added_scenarios": [],
-        "reason": "Phase 3 batches 5–6: character and word limits, file upload and management.",
+        "reason": "Phase 3 batches 5–6 and 10: character and word limits, file management and structured editing.",
     },
     "Form Error Recovery.md": {
         "path": "journeys/form-error-recovery/guide.md",
-        "revision": FORM_REVISION,
+        "revision": EDIT_REVISION,
         "added_scenarios": [],
-        "reason": "Phase 3 batches 5–6: specialised and sensitive field, selection and attachment recovery.",
+        "reason": "Phase 3 batches 5–6 and 10: specialised entry, selection, attachment and editing recovery.",
     },
     "build-patterns/Form Error Recovery.md": {
         "path": "journeys/form-error-recovery/build.md",
-        "revision": FORM_REVISION,
-        "added_scenarios": [
-            "FORM-RECOVERY-06", "FORM-RECOVERY-07", "FORM-RECOVERY-08",
-            "FORM-RECOVERY-09", "FORM-RECOVERY-10", "FORM-RECOVERY-11",
-            "FORM-RECOVERY-12", "FORM-RECOVERY-13", "FORM-RECOVERY-14",
-            "FORM-RECOVERY-15", "FORM-RECOVERY-16", "FORM-RECOVERY-17",
-            "FORM-RECOVERY-18", "FORM-RECOVERY-19", "FORM-RECOVERY-20",
-        ],
-        "reason": "Phase 3 batches 5–6: fifteen specialised entry, selection and attachment recovery checks.",
+        "revision": EDIT_REVISION,
+        "added_scenarios": ["FORM-RECOVERY-06", "FORM-RECOVERY-07", "FORM-RECOVERY-08", "FORM-RECOVERY-09", "FORM-RECOVERY-10", "FORM-RECOVERY-11", "FORM-RECOVERY-12", "FORM-RECOVERY-13", "FORM-RECOVERY-14", "FORM-RECOVERY-15", "FORM-RECOVERY-16", "FORM-RECOVERY-17", "FORM-RECOVERY-18", "FORM-RECOVERY-19", "FORM-RECOVERY-20", "FORM-RECOVERY-21", "FORM-RECOVERY-22", "FORM-RECOVERY-23"],
+        "reason": "Phase 3 batches 5–6 and 10: specialised entry, selection, attachment and editing verification scenarios.",
     },
     "Notifications and Status Messages.md": {
         "path": "patterns/notifications-and-status-messages/guide.md",

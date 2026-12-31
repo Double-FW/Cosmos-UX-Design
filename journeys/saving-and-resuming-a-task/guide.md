@@ -11,6 +11,8 @@ description: "Help people pause a task, recover their work and find the next act
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [Undo and redo](#undo-and-redo)
+  - [Save changes](#save-changes)
   - [Eligibility checks](#eligibility-checks)
   - [Service entry](#service-entry)
   - [Task lists](#task-lists)
@@ -91,6 +93,18 @@ Use a multi-step journey when the service needs a meaningful sequence of decisio
 
 Map conditional branches and the state carried between steps. Revalidate affected answers when a previous decision changes and explain any removed or new questions; retain independent valid answers. Avoid claiming a fixed step total if the route depends on answers. Use [Step indicators](../../patterns/progress-indicators/guide.md#step-indicators) when orientation benefits from them; they are not themselves the step navigation. Make browser Back or equivalent platform navigation behave predictably; prevent stale or unauthorised direct access from skipping necessary prerequisites, while providing an explanation and a route to continue. Use [Showing What Changed Before Confirmation](../showing-what-changed-before-confirmation/guide.md#check-answers) for review and correction before committing. Confirm completion only on the actual service outcome, including uncertain or failed submission.
 
+### Undo and redo
+
+Use Undo to reverse an identifiable previous edit or action and Redo to reapply a supported reversed action. Distinguish undo history from saving a draft, deleting a record or cancelling an in-flight operation. Provide discoverable named controls and optional platform-appropriate shortcuts that follow [Keyboard shortcut hints](../../practices/keyboard-navigation.md#keyboard-shortcut-hints). Show what can be undone or redone where useful (for example, Undo crop). Expose unavailable states and meaningful feedback without relying on icons, colour or motion. Preserve the native text editor's undo behaviour where possible; avoid one key binding reversing two separate actions. Define the scope of the history and reasonable edit grouping, such as treating a token insertion or formatting change as one coherent operation.
+
+Apply undo or redo to the exact relevant action and context. Restore the affected content, selection or logical focus and expose the current state, not merely a success toast. After a new edit following Undo, invalidate a redo branch that is no longer applicable; if a multi-branch history is supported, present its choices explicitly. Explain when history expires, is lost on navigation or is limited to the current session. Do not silently undo another person's newer update or apply an obsolete inverse to a changed record; reconcile versions and check authority. For remote or consequential actions, only promise reversal when the service can verify it. If reversal is pending, failed, partial or irreversible, report the actual outcome and provide correction or support; a compensating action is not the same as restoring the prior state. Test repeated undo/redo, boundary, branching, cancellation, failure and cross-session scope independently of save and autosave.
+
+### Save changes
+
+Use Save changes to commit an edited value or set of values to the stated storage scope. Keep editing, unsaved changes, saving, saved, failed and uncertain states distinguishable in persistent text. Explain whether edits are saved automatically, locally, as a draft, or only on an explicit Save action; distinguish saving from publishing, sending or submitting a consequential transaction. Label Save and Discard or Cancel according to their actual effects. Show unsaved work before leaving when its loss matters; offer a choice to stay, save or discard, without blocking users who deliberately leave. Do not require a browser-specific confirmation dialog as the sole explanation or recovery route.
+
+Save the intended version after applicable validation and authority checks. A successful request confirms only the version actually accepted; if new edits occurred while saving, keep those changes and indicate that they are not yet saved. Avoid repeated announcements on autosave and keep focus and editing context. Do not clear unsaved values on validation or request failure; offer retry or an alternative and report uncertain results without claiming success. Prevent older responses or retries from replacing newer confirmed work; use an explicit version check and provide a way to review or reconcile conflicts without silently overwriting another person's changes. Discard restores the last accepted value or clearly explained new baseline and leaves unrelated work intact. If a save has already committed, do not imply that Cancel can undo it; use the separate undo or correction route. For external commitments use [Check answers](../showing-what-changed-before-confirmation/guide.md#check-answers) and any required confirmation. Test navigation, failure, storage scope, race conditions and actual persisted values.
+
 <span id="reference-implementation"></span>
 
 ## Build this pattern
@@ -131,6 +145,8 @@ Use fictitious task data and record the starting state, platform, method and res
 | <span id="saving-and-resuming-a-task-09"></span> Test new, returning, unavailable and direct entry routes, with enlarged text and keyboard or screen reader. | The person can identify the service, decide whether to start and reach the intended route without an unintended commitment. |
 | <span id="saving-and-resuming-a-task-10"></span> Test all task states, independent order, dependency changes, saved return, reflow and screen reader status associations. | The person can choose a permitted next task, recognise changed statuses and resume without submitting inadvertently. |
 | <span id="saving-and-resuming-a-task-11"></span> Test keyboard and screen reader, browser Back, failed validation, branching, direct links, reauthentication where applicable and final review. | Navigation and task context remain predictable and current; editing changes only affected data and steps. |
+| <span id="saving-and-resuming-a-task-12"></span> Test repeated undo/redo, boundary states, new edit after undo, keyboard shortcuts and ordinary controls, scope, concurrent changes and failed reversal. | History is truthful and scoped; the actual content changes only as intended and recovery is clear. |
+| <span id="saving-and-resuming-a-task-13"></span> Test manual and autosave variants, pending edits, late responses, version conflicts, failed requests, discard, navigation warning and reload from promised storage. | The displayed status and persisted value agree; the person retains control over unsaved changes and recovery. |
 
 Use the source evaluations to plan [task resumption](https://github.com/Double-FW/Cognitive-UX-Design/blob/523df2fe9e47f8dd75d30b7920a9179d57a89bba/Interruption_Recovery_and_Task_Continuity.md#mem-rc-01--resume-a-paused-task) and [recovery from stale or expired state](https://github.com/Double-FW/Cognitive-UX-Design/blob/523df2fe9e47f8dd75d30b7920a9179d57a89bba/Interruption_Recovery_and_Task_Continuity.md#mem-rc-02--recover-stale-or-expired-state). The evidence informs what to evaluate. Choose and test a return point in the actual service context.
 
@@ -142,6 +158,9 @@ Apply these proposed rules where their applicability conditions are met. Use the
 - [Button has non-empty accessible name (97a4e1)](../../qa/w3c-act/97a4e1.md)
 
 ## Sources
+
+- [Primer: Saving](https://primer.style/product/ui-patterns/saving/)
+- [Apple: Undo and redo](https://developer.apple.com/design/human-interface-guidelines/undo-and-redo)
 
 - [GOV.UK: Check a service is suitable](https://design-system.service.gov.uk/patterns/check-a-service-is-suitable/)
 - [GOV.UK: Start using a service](https://design-system.service.gov.uk/patterns/start-using-a-service/)

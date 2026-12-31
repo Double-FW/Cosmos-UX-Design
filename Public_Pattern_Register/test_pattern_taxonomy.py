@@ -190,6 +190,25 @@ class TaxonomyTests(unittest.TestCase):
             self.assertEqual((coverage["references"][0]["path"], coverage["references"][0]["fragment"]), (path, fragment))
         self.assertNotEqual(self.resolve("pat-step-indicator")["record"]["family_id"], self.resolve("pat-progress-bar-or-gauge")["record"]["family_id"])
 
+    def test_editing_and_reversible_action_coverage(self):
+        cases = {
+            "pat-inline-edit": ("practices/forms.md", "inline-editing", "fam-editing"),
+            "pat-rich-text-editor": ("practices/forms.md", "rich-text-editors", "fam-editing"),
+            "pat-expression-builder": ("practices/forms.md", "expression-builders", "fam-editing"),
+            "pat-token-field": ("patterns/combobox/guide.md", "token-fields", "fam-editing"),
+            "pat-caret-triggered-suggestions": ("patterns/combobox/guide.md", "caret-triggered-suggestions", "fam-editing"),
+            "pat-undo-and-redo": ("journeys/saving-and-resuming-a-task/guide.md", "undo-and-redo", "fam-editing"),
+            "pat-save-changes": ("journeys/saving-and-resuming-a-task/guide.md", "save-changes", "fam-saving-and-resuming"),
+            "pat-image-cropper": ("patterns/drag-and-drop/guide.md", "image-croppers", "fam-direct-manipulation"),
+        }
+        for pid, (path, fragment, family) in cases.items():
+            record = self.resolve(pid)["record"]
+            self.assertEqual(record["family_id"], family)
+            coverage = record["guidance_coverage"]
+            self.assertEqual(coverage["status"], "covered")
+            self.assertEqual((coverage["references"][0]["path"], coverage["references"][0]["fragment"]), (path, fragment))
+        self.assertNotEqual(self.resolve("pat-undo-and-redo")["record"]["family_id"], self.resolve("pat-save-changes")["record"]["family_id"])
+
     def test_exact_existing_id_wins_over_ambiguous_names(self):
         for pid in self.index[0]:
             with self.subTest(pid=pid):

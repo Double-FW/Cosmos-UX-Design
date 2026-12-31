@@ -39,7 +39,7 @@ class CalibrationTests(unittest.TestCase):
         report = json.loads(output)
         self.assertEqual(report["historical_stubs_checked"], report["mapped_sources"])
         self.assertEqual(report["build_scenarios"], 390)
-        self.assertEqual(report["current_build_scenarios"], 454)
+        self.assertEqual(report["current_build_scenarios"], 462)
 
     def test_approved_navigation_wording_still_guarded(self):
         code, output = self.altered(
@@ -84,6 +84,27 @@ class CalibrationTests(unittest.TestCase):
                                       "https://example.invalid/unapproved", 1))
         self.assertNotEqual(code, 0)
         self.assertIn("Support, Escalation and Handoffs.md link", output)
+
+    def test_approved_editing_wording_still_guarded(self):
+        code, output = self.altered(
+            architecture, "practices/forms.md",
+            lambda text: text + "\nUnapproved rich text editing wording.\n")
+        self.assertNotEqual(code, 0)
+        self.assertIn("Source wording differs: Forms.md", output)
+
+    def test_approved_caret_scenario_still_guarded(self):
+        code, output = self.altered(
+            architecture, "patterns/combobox/build.md",
+            lambda text: text.replace("@COMBOBOX-08", "@UNEXPECTED-08", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Scenario tags differ: build-patterns/Combobox.md", output)
+
+    def test_approved_crop_link_still_guarded(self):
+        code, output = self.altered(
+            links, "patterns/drag-and-drop/guide.md",
+            lambda text: text.replace("guide.md#undo-and-redo", "guide.md#unapproved", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Drag and Drop.md link", output)
 
     def test_current_links(self):
         code, output = self.invoke(links)
