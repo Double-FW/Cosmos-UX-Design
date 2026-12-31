@@ -44,7 +44,7 @@ Reusable components and service journeys that help people complete a specific ta
 - [Load More](patterns/load-more/guide.md) — let people request another batch of results and continue from where they stopped.
 - [Mega Menu](patterns/mega-menu/guide.md) — organise groups of navigation links in expandable panels.
 - [Numbered Pagination](patterns/numbered-pagination/guide.md) — let people open a known page of results and return without losing their query or filters.
-- [Search](patterns/search/guide.md) — label search by scope and make suggestions usable.
+- [Search](patterns/search/guide.md) — label search by scope and make suggestions or command palettes usable.
 - [Site Menus](patterns/site-menus/guide.md) — help people find pages within a site or service.
 
 #### Browsing and revealing content
@@ -92,7 +92,7 @@ Reusable components and service journeys that help people complete a specific ta
 - [Authentication](journeys/authentication/guide.md) — sign-in, verification and account recovery.
 - [Baskets and Checkout](journeys/baskets-and-checkout/guide.md) — basket editing, order review, payment and recovery.
 - [Form Error Recovery](journeys/form-error-recovery/guide.md) — help people find, correct and resubmit form errors without losing valid answers.
-- [Call to Action](patterns/call-to-action/guide.md) — help people recognise and use the next step in a journey.
+- [Call to Action](patterns/call-to-action/guide.md) — help people recognise and use actions, including grouped commands, menus, toolbars, overflow and launchers.
 - [Refusal, Cancellation and Exit](journeys/refusal-cancellation-and-exit/guide.md) — let people decline an offer, leave a task or cancel a service.
 - [Reminders and Saved Actions](journeys/reminders-and-saved-actions/guide.md) — optional reminders and a reliable route back.
 - [Saving and Resuming a Task](journeys/saving-and-resuming-a-task/guide.md) — draft feedback, return routes and recovery.
@@ -127,7 +127,7 @@ Principles and techniques that apply across components, pages and journeys.
 - [Affordances, Signifiers and Design Conventions](practices/affordances-signifiers-and-design-conventions.md) — clues that help people recognise and predict actions.
 - [Dynamic Content](practices/dynamic-content.md) — update content, focus and announcements appropriately.
 - [Focus](practices/focus.md) — keep keyboard focus visible and manage where it moves.
-- [Keyboard Navigation](practices/keyboard-navigation.md) — make tasks operable with a keyboard or equivalent input.
+- [Keyboard Navigation](practices/keyboard-navigation.md) — make tasks operable with a keyboard or equivalent input, with optional discoverable shortcuts.
 - [Progressive Enhancement](practices/progressive-enhancement.md) — keep essential content and actions usable when enhancements fail.
 
 #### Form design

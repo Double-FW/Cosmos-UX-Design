@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
   "source_repository": "Double-FW/Cosmos-UX-Design",
-  "source_revision": "fe05722cebca5af492e5e29999e143fdac98420f",
+  "source_revision": "cf4b94571dfbd10feb9801d5b7cfd61765c6d836",
   "source_count": 127,
   "selection": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified.",
   "sources": [
@@ -430,7 +430,7 @@
         "companion_path": "patterns/call-to-action/guide.md"
       },
       "source_map": "patterns/call-to-action/package.json",
-      "git_blob": "090aac296c006cbba18051b40aee4e36d559c091"
+      "git_blob": "24104846cd73f4017eb248d99c1a51bfa990082b"
     },
     {
       "id": "COS-S030",
@@ -445,7 +445,7 @@
         "companion_path": "patterns/call-to-action/build.md"
       },
       "source_map": "patterns/call-to-action/package.json",
-      "git_blob": "b6d077155c985462a67dfe862f43ab39f0770c8e"
+      "git_blob": "8dd9c266bb0802ee74b33178cc4373621f355f63"
     },
     {
       "id": "COS-S031",
@@ -1180,7 +1180,7 @@
         "companion_path": "patterns/search/guide.md"
       },
       "source_map": "patterns/search/package.json",
-      "git_blob": "c4e878c743255c51a0539a19a4676acfa0b13e55"
+      "git_blob": "e454283fe9368fabccad398332fa2ba22c3bf065"
     },
     {
       "id": "COS-S080",
@@ -1195,7 +1195,7 @@
         "companion_path": "patterns/search/build.md"
       },
       "source_map": "patterns/search/package.json",
-      "git_blob": "c0b47fcce959fbda2e5282c5c4d23e890f9a9579"
+      "git_blob": "f0f234648b8e7852902c63a005499702f44e9002"
     },
     {
       "id": "COS-S081",
@@ -1596,7 +1596,7 @@
         "qualification": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified."
       },
       "source_map": null,
-      "git_blob": "42fdbd32d95e9d1bb043c1b09d53208260d07634"
+      "git_blob": "0dba784e063d39ae9db190996a9ac90cceca4f93"
     },
     {
       "id": "COS-S110",
@@ -1792,7 +1792,7 @@
         "qualification": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified."
       },
       "source_map": null,
-      "git_blob": "f84d239602bc7d4216bae9b661f8e5e1ab8d6c1d"
+      "git_blob": "2bd265016265987e26ec9b44e1bf20b1050fbbde"
     },
     {
       "id": "COS-S125",
@@ -1859,7 +1859,7 @@
     "patterns/badge/package.json": "6444dd63d633ae17342ee8cf8bfa546b90a88cd9",
     "patterns/breadcrumbs/package.json": "30103ff82aaec2f158188493d8790688d3b435b8",
     "patterns/calendars-and-date-pickers/package.json": "44777457f79fd3d050136999dfc947fd2f085530",
-    "patterns/call-to-action/package.json": "03fd70ecb6292fb3a027549c7c2e3a9dca7d59db",
+    "patterns/call-to-action/package.json": "aab13fde1cb73ad9ede716162969375c5328c930",
     "patterns/cards/package.json": "1b379e3a1d4ee4e7705fbca82dffcbaea2ef6e01",
     "patterns/carousels-and-sliders/package.json": "3408874d88f711d294b4133925e485faa3c83243",
     "patterns/charts-graphs-and-maps/package.json": "76b2356056368499a2e991422b80179b9f36d5b6",
@@ -1884,7 +1884,7 @@
     "patterns/progress-indicators/package.json": "76165da4bc40169f7c633f600cb84e390d8dbb4c",
     "patterns/promotional-cards/package.json": "7797b0aad83c608563b22fb96fd24b1cd16aba9b",
     "patterns/rating-stars/package.json": "ebfb86b84df02c72c4103720d90cb8379704790e",
-    "patterns/search/package.json": "e2188bb9bacaad0554bde41981d13b2b6e8a2ce3",
+    "patterns/search/package.json": "f84b28cded47996e388f988849895a6533c188d0",
     "patterns/share-tools/package.json": "a95f747f07a7e4a89b624e06bc8b4814a582ff1f",
     "patterns/site-menus/package.json": "aba7bdd4019437bb9622ef97c2eb3c082d6981c2",
     "patterns/switches-and-toggle-buttons/package.json": "004c2bb210793ef18031b8d07fb0aa16a63ee10e",

@@ -17,6 +17,8 @@ Build Search to label search by scope and make linked suggestions usable. Use th
 
 Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/contracts/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Search matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
 
+For command palette variants distinguish finding a command from executing it. Preserve the ordinary route and the command’s review and confirmation requirements. Verify focus, stale results, cancellation and the actual command outcome.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -109,6 +111,20 @@ Feature: Search
     Given linked suggestions using a non-essential transition are visible and reduced motion is enabled
     When the person clears the query
     Then suggestions disappear without non-essential motion
+
+  @SEARCH-13
+  Scenario: Find and deliberately execute a command
+    Given a command palette offers a labelled query and currently available commands
+    When the person opens the palette, filters commands, navigates the results and explicitly activates one
+    Then only the intended available command is invoked and its outcome or confirmation is clear
+    And query changes and active result movement do not execute a command
+
+  @SEARCH-14
+  Scenario: Dismiss or recover from an unavailable command palette result
+    Given a palette can return empty, failed, stale or changed command results
+    When the person filters, encounters each state and cancels or follows the correction route
+    Then stale results cannot execute and empty, unavailable and failure states are distinguishable
+    And focus returns to the prior logical location on dismissal and an ordinary command route remains available
 ```
 
 ## Retrieval pack
@@ -123,6 +139,8 @@ Feature: Search
 
 - [Open and close search](guide.md#open-and-close-search)
 - [Use suggestions or submit a query](guide.md#use-suggestions-or-submit-a-query)
+
+- [Search command palettes](guide.md#search-command-palettes)
 
 ## Verification and acceptance
 
@@ -145,5 +163,8 @@ Type a query, navigate suggestions, dismiss, submit and handle no results. Autom
 - `SEARCH-11` · Use the verification sequence for `SEARCH-07` above.
 
 - `SEARCH-12` · Use the verification sequence for `SEARCH-09` above.
+
+- `SEARCH-13` · Test visible trigger, keyboard, touch, query, active state and deliberate activation; compare ordinary command route. [Guide procedure and expected result](guide.md#search-13)
+- `SEARCH-14` · Simulate empty, failure and out-of-order result responses and permission changes; test Escape, Close and ordinary fallback. [Guide procedure and expected result](guide.md#search-14)
 
 Use the [manual and ACT procedures](guide.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

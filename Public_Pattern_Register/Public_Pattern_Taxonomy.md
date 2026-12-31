@@ -145,19 +145,19 @@ Family ID: `fam-refusal-and-exit`. Leave, refuse or cancel without unnecessary o
 
 Family ID: `fam-commands`. Invoke a command, group actions or discover shortcuts and overflow.
 
-**Boundary:** A button triggers; a command menu/toolbar has a different focus model; a palette composes search and command execution. Navigation overflow may use ordinary links.
+**Boundary:** A button triggers; a command menu/toolbar has a different focus model; a palette composes search and command execution. Navigation overflow may use ordinary links. Ordinary grouped actions use native tab stops; split buttons separate default from alternatives; composites have explicit keyboard contracts and shortcut hints are optional, not the only route.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
 | <span id="pat-button"></span>[Button](Public_Pattern_Register.md#pat-button) · `pat-button` | Interaction contract | Covered | — | [Icon](#pat-icon); [Link](#pat-link); [Menu](#pat-menu); [Toggle button](#pat-toggle-button) |
-| <span id="pat-button-group"></span>[Button group](Public_Pattern_Register.md#pat-button-group) · `pat-button-group` | Composition | Partially covered | — | — |
-| <span id="pat-split-button"></span>[Split button](Public_Pattern_Register.md#pat-split-button) · `pat-split-button` | Behaviour variant | Partially covered | Combo Button | [Menu](#pat-menu) |
-| <span id="pat-menu"></span>[Menu](Public_Pattern_Register.md#pat-menu) · `pat-menu` | Interaction contract | Guidance gap | Dropdown menu (narrower); Context Menu (narrower); Menubar (narrower) | [Button](#pat-button); [Link disclosure menu](#pat-link-disclosure-menu); [Search command palette](#pat-search-command-palette); [Site or app navigation](#pat-site-or-app-navigation); [Split button](#pat-split-button) |
-| <span id="pat-toolbar"></span>[Toolbar](Public_Pattern_Register.md#pat-toolbar) · `pat-toolbar` | Composition | Guidance gap | — | — |
-| <span id="pat-search-command-palette"></span>[Search command palette](Public_Pattern_Register.md#pat-search-command-palette) · `pat-search-command-palette` | Composition | Guidance gap | CommandPalette | [Menu](#pat-menu) |
-| <span id="pat-overflow-controls"></span>[Overflow controls](Public_Pattern_Register.md#pat-overflow-controls) · `pat-overflow-controls` | Behaviour variant | Partially covered | — | [Site or app navigation](#pat-site-or-app-navigation) |
-| <span id="pat-keyboard-shortcut-hint"></span>[Keyboard shortcut hint](Public_Pattern_Register.md#pat-keyboard-shortcut-hint) · `pat-keyboard-shortcut-hint` | Capability | Partially covered | KeybindingHint | — |
-| <span id="pat-expandable-action-launcher"></span>[Expandable action launcher](Public_Pattern_Register.md#pat-expandable-action-launcher) · `pat-expandable-action-launcher` | Behaviour variant | Partially covered | SpeedDial | [System quick action](#pat-system-quick-action) |
+| <span id="pat-button-group"></span>[Button group](Public_Pattern_Register.md#pat-button-group) · `pat-button-group` | Composition | Covered | — | — |
+| <span id="pat-split-button"></span>[Split button](Public_Pattern_Register.md#pat-split-button) · `pat-split-button` | Behaviour variant | Covered | Combo Button | [Menu](#pat-menu) |
+| <span id="pat-menu"></span>[Menu](Public_Pattern_Register.md#pat-menu) · `pat-menu` | Interaction contract | Covered | Dropdown menu (narrower); Context Menu (narrower); Menubar (narrower) | [Button](#pat-button); [Link disclosure menu](#pat-link-disclosure-menu); [Search command palette](#pat-search-command-palette); [Site or app navigation](#pat-site-or-app-navigation); [Split button](#pat-split-button) |
+| <span id="pat-toolbar"></span>[Toolbar](Public_Pattern_Register.md#pat-toolbar) · `pat-toolbar` | Composition | Covered | — | — |
+| <span id="pat-search-command-palette"></span>[Search command palette](Public_Pattern_Register.md#pat-search-command-palette) · `pat-search-command-palette` | Composition | Covered | CommandPalette | [Menu](#pat-menu) |
+| <span id="pat-overflow-controls"></span>[Overflow controls](Public_Pattern_Register.md#pat-overflow-controls) · `pat-overflow-controls` | Behaviour variant | Covered | — | [Site or app navigation](#pat-site-or-app-navigation) |
+| <span id="pat-keyboard-shortcut-hint"></span>[Keyboard shortcut hint](Public_Pattern_Register.md#pat-keyboard-shortcut-hint) · `pat-keyboard-shortcut-hint` | Capability | Covered | KeybindingHint | — |
+| <span id="pat-expandable-action-launcher"></span>[Expandable action launcher](Public_Pattern_Register.md#pat-expandable-action-launcher) · `pat-expandable-action-launcher` | Behaviour variant | Covered | SpeedDial | [System quick action](#pat-system-quick-action) |
 
 <span id="fam-selection"></span>
 

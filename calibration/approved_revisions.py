@@ -18,9 +18,44 @@ CONTEXT_REVISION = "0e02f95bf12b6d1e9f3ca4fd9ff5563d265bad2c"
 # PR #153 was squash-merged; both approved blobs were verified identical on main.
 STATUS_REVISION = "63bc1f014f57f6b6f8c3242be68f7c93a7d4b186"
 # Batch 6 supersedes the four batch 5 form source files (verified identical on merged main).
-FORM_REVISION = "fe05722cebca5af492e5e29999e143fdac98420f"
-DATE_REVISION = "fe05722cebca5af492e5e29999e143fdac98420f"
+# PR #155 was squash-merged; all six approved form/date blobs were verified identical on main.
+FORM_REVISION = "b668884715aca1f82d4d2b1c9947f058c65b5abe"
+DATE_REVISION = "b668884715aca1f82d4d2b1c9947f058c65b5abe"
+COMMAND_REVISION = "cf4b94571dfbd10feb9801d5b7cfd61765c6d836"
 APPROVED_REVISIONS = {
+    "Call to Action.md": {
+        "path": "patterns/call-to-action/guide.md",
+        "revision": COMMAND_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 7: grouped actions, split buttons, command menus, toolbar, overflow and launchers.",
+    },
+    "build-patterns/Call to Action.md": {
+        "path": "patterns/call-to-action/build.md",
+        "revision": COMMAND_REVISION,
+        "added_scenarios": [
+            "CALL-TO-ACTION-06", "CALL-TO-ACTION-07", "CALL-TO-ACTION-08",
+            "CALL-TO-ACTION-09", "CALL-TO-ACTION-10", "CALL-TO-ACTION-11", "CALL-TO-ACTION-12",
+        ],
+        "reason": "Phase 3 batch 7: seven action and shortcut checks.",
+    },
+    "Search.md": {
+        "path": "patterns/search/guide.md",
+        "revision": COMMAND_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 7: search command palette and deliberate command execution.",
+    },
+    "build-patterns/Search.md": {
+        "path": "patterns/search/build.md",
+        "revision": COMMAND_REVISION,
+        "added_scenarios": ["SEARCH-13", "SEARCH-14"],
+        "reason": "Phase 3 batch 7: two command palette and recovery checks.",
+    },
+    "Keyboard Navigation.md": {
+        "path": "practices/keyboard-navigation.md",
+        "revision": COMMAND_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 7: optional and discoverable shortcut hints.",
+    },
     "Calendars and Date Pickers.md": {
         "path": "patterns/calendars-and-date-pickers/guide.md",
         "revision": DATE_REVISION,
