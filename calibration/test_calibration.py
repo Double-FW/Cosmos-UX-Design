@@ -448,6 +448,13 @@ class CalibrationTests(unittest.TestCase):
         self.assertNotEqual(code, 0)
         self.assertIn("Keyboard Navigation.md link", output)
 
+    def test_already_approved_migration_duplicate_is_rejected(self):
+        code, output = self.altered(
+            links, "journeys/baskets-and-checkout/guide.md",
+            lambda text: text + "\n[Duplicate](https://github.com/Double-FW/Design_Thinking/blob/main/applications/customer-and-commercial-experience/whole-relationship.md)\n")
+        self.assertNotEqual(code, 0)
+        self.assertIn("Expected exactly one documented migration", output)
+
     def test_unapproved_external_link_is_rejected(self):
         code, output = self.altered(
             links, "journeys/baskets-and-checkout/guide.md",
