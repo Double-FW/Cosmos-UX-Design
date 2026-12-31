@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
   "source_repository": "Double-FW/Cosmos-UX-Design",
-  "source_revision": "485846e421027abcef0c6cd53e5546017d261d16",
+  "source_revision": "6e9098c7a36dc90ee1cdd3ec1d2887a8b49d2b3a",
   "source_count": 127,
   "selection": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified.",
   "sources": [
@@ -880,7 +880,7 @@
         "companion_path": "patterns/information-panels/guide.md"
       },
       "source_map": "patterns/information-panels/package.json",
-      "git_blob": "3969f3ddaa0036ed19f6208e80f72c43a37f0ae2"
+      "git_blob": "a3b13abfd0dc5328d61eb1258f3d832cce2b4645"
     },
     {
       "id": "COS-S060",
@@ -895,7 +895,7 @@
         "companion_path": "patterns/information-panels/build.md"
       },
       "source_map": "patterns/information-panels/package.json",
-      "git_blob": "f85d28c2106cb24c0f421580ae6d007d3dbfd40a"
+      "git_blob": "cafc30def1791bca5eda689b241cecc2591707e1"
     },
     {
       "id": "COS-S061",
@@ -1000,7 +1000,7 @@
         "companion_path": "patterns/modal-dialogs/guide.md"
       },
       "source_map": "patterns/modal-dialogs/package.json",
-      "git_blob": "8bf2041d3ed67ad799c6f722870c9d82a3b3b387"
+      "git_blob": "51c0a0d3b624344194936b5cf4dad53fce7152a2"
     },
     {
       "id": "COS-S068",
@@ -1015,7 +1015,7 @@
         "companion_path": "patterns/modal-dialogs/build.md"
       },
       "source_map": "patterns/modal-dialogs/package.json",
-      "git_blob": "b3ab3f76031772748fd24cf3f798fff034ac1b9a"
+      "git_blob": "2d30066d7ab04b2fd27df7fcf6ae4b35b8d90f18"
     },
     {
       "id": "COS-S069",
@@ -1792,7 +1792,7 @@
         "qualification": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified."
       },
       "source_map": null,
-      "git_blob": "7211a4e50e447c2143a696c3a7681159348d3fd0"
+      "git_blob": "0be6c47b115e4a9b3bdf2ad03dc660138895b9c9"
     },
     {
       "id": "COS-S125",
@@ -1874,11 +1874,11 @@
     "patterns/expandable-content-previews/package.json": "91dd74e4f43547d752aca70c11f6ff028f9bf9ee",
     "patterns/filter-and-sort/package.json": "c22094818af49fa85e4b4f3eb47094c09da96930",
     "patterns/global-navigation/package.json": "ecc0a11c806c60d33a503f00f23a355e0fd1f677",
-    "patterns/information-panels/package.json": "73c7680c5f620cf73251c46d948058972edccbcf",
+    "patterns/information-panels/package.json": "814fe337c534ab603b572047c7738124242647d8",
     "patterns/load-more/package.json": "eabd26322f5778a1eb60865f6a1aae8ed18c6078",
     "patterns/mega-menu/package.json": "928c3751a34d1bbff4268fa7f082453566e6fd4a",
     "patterns/metadata-strips/package.json": "4d6e43ef3f65997b81c13ec21ed538806677b5b2",
-    "patterns/modal-dialogs/package.json": "6d6691b09977be0072b704c355f0a878896689ed",
+    "patterns/modal-dialogs/package.json": "34d2fbd3f8f93608861ad2b8ccb0f54da1fcc3fd",
     "patterns/notifications-and-status-messages/package.json": "84120aa0d958c98592df960ac08b32bcbec4749c",
     "patterns/numbered-pagination/package.json": "d7fac24198fd072b8bfb8267d7e41ddf5af5f941",
     "patterns/progress-indicators/package.json": "76165da4bc40169f7c633f600cb84e390d8dbb4c",

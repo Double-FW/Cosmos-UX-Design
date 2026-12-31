@@ -390,12 +390,12 @@ Family ID: `fam-browsing-previews`. Browse or preview related content, media or 
 
 Family ID: `fam-supplementary-information`. Find supplementary help or contextual information without losing the task.
 
-**Boundary:** Tooltips are brief non-interactive help; hover cards and toggletips need dedicated touch, focus, trigger and dismissal rules.
+**Boundary:** Tooltips are brief and non-interactive; requested toggletips and popovers open deliberately; hover cards offer a persistent rich preview and an explicit keyboard/touch route. Information Panels owns the latter three variants.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
 | <span id="pat-disclosure-popover"></span>[Disclosure popover](Public_Pattern_Register.md#pat-disclosure-popover) · `pat-disclosure-popover` | Behaviour variant | Covered | Information Panel; Popover (narrower) | [Dialog](#pat-dialog); [Drawer or sheet](#pat-drawer-or-sheet) |
-| <span id="pat-hover-card"></span>[Hover card](Public_Pattern_Register.md#pat-hover-card) · `pat-hover-card` | Behaviour variant | Partially covered | hovercard | — |
+| <span id="pat-hover-card"></span>[Hover card](Public_Pattern_Register.md#pat-hover-card) · `pat-hover-card` | Behaviour variant | Covered | hovercard | — |
 | <span id="pat-tooltip"></span>[Tooltip](Public_Pattern_Register.md#pat-tooltip) · `pat-tooltip` | Interaction contract | Covered | — | [Supplementary notes](#pat-supplementary-notes); [Toggletip](#pat-toggletip) |
 | <span id="pat-toggletip"></span>[Toggletip](Public_Pattern_Register.md#pat-toggletip) · `pat-toggletip` | Behaviour variant | Covered | Infotip | [Tooltip](#pat-tooltip) |
 
@@ -405,13 +405,13 @@ Family ID: `fam-supplementary-information`. Find supplementary help or contextua
 
 Family ID: `fam-overlays-and-onboarding`. Open a focused interaction, supplementary surface or feature introduction.
 
-**Boundary:** Modal/non-modal focus containment, return and background access differ; tours must not trap people.
+**Boundary:** Modal and non-modal dialogs and drawers differ by page availability, focus containment and return; optional feature tours preserve task access, skip and recovery and route to Information Panels.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
-| <span id="pat-dialog"></span>[Dialog](Public_Pattern_Register.md#pat-dialog) · `pat-dialog` | Interaction contract | Partially covered | Modal dialog (narrower); Alert Dialog (narrower) | [Disclosure popover](#pat-disclosure-popover); [Drawer or sheet](#pat-drawer-or-sheet) |
+| <span id="pat-dialog"></span>[Dialog](Public_Pattern_Register.md#pat-dialog) · `pat-dialog` | Interaction contract | Covered | Modal dialog (narrower); Alert Dialog (narrower) | [Disclosure popover](#pat-disclosure-popover); [Drawer or sheet](#pat-drawer-or-sheet) |
 | <span id="pat-drawer-or-sheet"></span>[Drawer or sheet](Public_Pattern_Register.md#pat-drawer-or-sheet) · `pat-drawer-or-sheet` | Behaviour variant | Covered | Modal bottom sheet (narrower); Drawer (narrower) | [Dialog](#pat-dialog); [Disclosure popover](#pat-disclosure-popover); [Layout panel and split view](#pat-layout-panel-and-split-view) |
-| <span id="pat-tour-or-coachmark"></span>[Tour or coachmark](Public_Pattern_Register.md#pat-tour-or-coachmark) · `pat-tour-or-coachmark` | Composition | Guidance gap | Coachmark (narrower); Spotlight (narrower) | [Contact service support](#pat-contact-service-support) |
+| <span id="pat-tour-or-coachmark"></span>[Tour or coachmark](Public_Pattern_Register.md#pat-tour-or-coachmark) · `pat-tour-or-coachmark` | Composition | Covered | Coachmark (narrower); Spotlight (narrower) | [Contact service support](#pat-contact-service-support) |
 
 <span id="fam-collections"></span>
 

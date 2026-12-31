@@ -2876,6 +2876,55 @@
         "path": "patterns/modal-dialogs/guide.md",
         "source_id": "COS-S068",
         "role": "linked-guidance",
+        "fragments": [
+          "non-modal-dialogs"
+        ],
+        "linked_from": [
+          "patterns/information-panels/guide.md"
+        ]
+      },
+      {
+        "path": "patterns/accordion/guide.md",
+        "source_id": "COS-S022",
+        "role": "linked-guidance",
+        "fragments": [],
+        "linked_from": [
+          "patterns/information-panels/guide.md"
+        ]
+      },
+      {
+        "path": "patterns/tabs/guide.md",
+        "source_id": "COS-S088",
+        "role": "linked-guidance",
+        "fragments": [],
+        "linked_from": [
+          "patterns/information-panels/guide.md"
+        ]
+      },
+      {
+        "path": "patterns/expandable-content-previews/guide.md",
+        "source_id": "COS-S054",
+        "role": "linked-guidance",
+        "fragments": [],
+        "linked_from": [
+          "patterns/information-panels/guide.md"
+        ]
+      },
+      {
+        "path": "patterns/tooltips/guide.md",
+        "source_id": "COS-S090",
+        "role": "linked-guidance",
+        "fragments": [
+          "behaviour"
+        ],
+        "linked_from": [
+          "patterns/information-panels/guide.md"
+        ]
+      },
+      {
+        "path": "patterns/drawer/guide.md",
+        "source_id": "COS-S052",
+        "role": "linked-guidance",
         "fragments": [],
         "linked_from": [
           "patterns/information-panels/guide.md"
@@ -3370,6 +3419,17 @@
         "source_id": "COS-S012",
         "role": "linked-guidance",
         "fragments": [],
+        "linked_from": [
+          "patterns/modal-dialogs/guide.md"
+        ]
+      },
+      {
+        "path": "patterns/drawer/guide.md",
+        "source_id": "COS-S052",
+        "role": "linked-guidance",
+        "fragments": [
+          "non-modal-drawer"
+        ],
         "linked_from": [
           "patterns/modal-dialogs/guide.md"
         ]

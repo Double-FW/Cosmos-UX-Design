@@ -62,8 +62,8 @@ Reusable components and service journeys that help people complete a specific ta
 #### Panels and dialogs
 
 - [Drawer](patterns/drawer/guide.md) — non-modal side panels and modal drawers.
-- [Information Panels](patterns/information-panels/guide.md) — open and dismiss supplementary information without leaving the task.
-- [Modal Dialogs](patterns/modal-dialogs/guide.md) — manage focus, dismissal and return when a task requires a dialog.
+- [Information Panels](patterns/information-panels/guide.md) — contextual panels, requested help, rich previews and optional feature tours.
+- [Dialogs (Modal Dialogs)](patterns/modal-dialogs/guide.md) — modal and non-modal focus, background access, dismissal and return.
 
 #### Data, input and media controls
 

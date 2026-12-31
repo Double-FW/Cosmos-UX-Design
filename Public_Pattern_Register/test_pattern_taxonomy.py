@@ -40,6 +40,25 @@ class TaxonomyTests(unittest.TestCase):
         self.assertNotIn("pat-step-indicator", family["family"]["member_pattern_ids"])
         self.assertNotIn("pat-meter", family["family"]["member_pattern_ids"])
 
+    def test_contextual_information_families_keep_distinct_behaviours(self):
+        expected = {
+            "fam-disclosure": {"pat-accordion", "pat-disclosure", "pat-tabs", "pat-text-truncation"},
+            "fam-supplementary-information": {"pat-disclosure-popover", "pat-hover-card", "pat-tooltip", "pat-toggletip"},
+            "fam-overlays-and-onboarding": {"pat-dialog", "pat-drawer-or-sheet", "pat-tour-or-coachmark"},
+        }
+        for family, members in expected.items():
+            self.assertEqual(set(self.resolve(family)["family"]["member_pattern_ids"]), members)
+            for pid in members:
+                self.assertEqual(self.resolve(pid)["record"]["guidance_coverage"]["status"], "covered")
+        for pid, fragment in {
+            "pat-hover-card": "hover-cards-and-rich-previews",
+            "pat-toggletip": "requested-help-toggletip",
+            "pat-tour-or-coachmark": "feature-tours-and-coachmarks",
+        }.items():
+            self.assertEqual(self.resolve(pid)["record"]["guidance_coverage"]["references"][0]["fragment"], fragment)
+        dialog = self.resolve("pat-dialog")["record"]["guidance_coverage"]["references"]
+        self.assertEqual({ref["fragment"] for ref in dialog}, {"modal-dialog", "non-modal-dialogs"})
+
     def test_exact_existing_id_wins_over_ambiguous_names(self):
         for pid in self.index[0]:
             with self.subTest(pid=pid):

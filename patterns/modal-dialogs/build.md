@@ -17,6 +17,8 @@ Build Modal Dialogs to manage focus, dismissal and return when a task requires a
 
 Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/contracts/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Modal Dialogs matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
 
+For an explicitly non-modal dialog use the native non-modal show method or equivalent named dialog role. Do not set modal state, inert the page or trap focus. Keep the page and dialog available, choose useful initial focus and a visible dismissal control, preserve focus outside the dialog when closing, and avoid silent apply/discard. Test the non-modal variant separately from the existing modal scenarios.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -93,6 +95,21 @@ Feature: Modal Dialogs
     Then its named destination opens
     When the person activates the in-place action in a separate run
     Then its stated operation occurs
+
+  @MODAL-DIALOGS-12
+  Scenario: Work with a named non-modal dialog and the page
+    Given a closed named non-modal secondary dialog and operable page controls
+    When the person opens it and navigates between dialog and page by keyboard, screen reader and pointer
+    Then its role and name are available and focus starts in a useful place
+    And focus is not contained, page content remains usable and focused controls are not obscured at supported layouts
+
+  @MODAL-DIALOGS-13
+  Scenario: Dismiss a non-modal dialog without losing task context
+    Given an open non-modal dialog offers a visible Close control and documented Escape route and contains recoverable input
+    When the person dismisses it with focus inside and in a separate run after moving focus to an available page control
+    Then focus returns to a useful target only if dismissal removes the focused element
+    And dismissal does not silently apply or discard input
+    And the equivalent task route remains available when enhancement fails
 ```
 
 ## Retrieval pack
@@ -105,6 +122,7 @@ Feature: Modal Dialogs
 
 ### Variant and interaction decisions
 
+- [Non-modal dialogs](guide.md#non-modal-dialogs)
 - [Managing focus](guide.md#managing-focus)
 - [Dismissal](guide.md#dismissal)
 - [Interrupting a task](guide.md#interrupting-a-task)
@@ -126,5 +144,8 @@ Verify naming, initial focus, background inertness, Escape, close and return. Us
 - `MODAL-DIALOGS-09` · [Guide procedure and expected result](guide.md#modal-dialogs-09)
 - `MODAL-DIALOGS-10` · [Guide procedure and expected result](guide.md#modal-dialogs-10)
 - `MODAL-DIALOGS-11` · [Guide procedure and expected result](guide.md#modal-dialogs-11)
+
+- `MODAL-DIALOGS-12` · [Guide procedure and expected result](guide.md#modal-dialogs-12)
+- `MODAL-DIALOGS-13` · [Guide procedure and expected result](guide.md#modal-dialogs-13)
 
 Use the [manual and ACT procedures](guide.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

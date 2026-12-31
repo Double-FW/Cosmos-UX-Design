@@ -17,6 +17,8 @@ Build Information Panels to open and dismiss supplementary information without l
 
 Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/contracts/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Information Panels matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
 
+Distinguish the [panel choices](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/information-panels/guide.md#choose-the-interaction) before implementation. For a toggletip, use a named deliberate control and the simple-help or interactive-panel focus contract. For a hover card, preserve the source link, offer a separately named Preview button, keep optional hover/focus previews persistent while the trigger or card is in use, dismiss without reopening automatically and provide a touch and baseline route. For an optional tour or coachmark, identify the target and step, offer user-directed progression and visible exit, preserve task progress and offer a way to revisit help. Do not make the background inactive when someone needs to operate the feature. Handle missing targets, responsive layout and focus explicitly.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -71,6 +73,43 @@ Feature: Information Panels
     When the person opens the page with scripts blocked
     Then the information or its working destination remains available
     And enhancement controls that cannot work are not shown as usable
+
+  @INFORMATION-PANELS-08
+  Scenario: Read a persistent automatic rich preview
+    Given a rich preview can appear on hover or focus and has a documented dismissal route
+    When the person moves the pointer onto the card or moves focus within its trigger/card group and pauses
+    Then appearance does not move focus and the card stays available while being read or operated
+    When the person presses Escape
+    Then the preview closes without trapping focus and does not reopen until conditions change or explicit activation
+
+  @INFORMATION-PANELS-09
+  Scenario: Deliberately open a rich preview without hover
+    Given a source link and separately named Preview button have supplementary content and a baseline route
+    When the person activates Preview by keyboard or touch and uses its controls then dismisses it
+    Then the controls are reachable and focus returns only when needed
+    And the source link still performs its ordinary navigation action
+    And narrow layout and unavailable enhancement retain the equivalent content
+
+  @INFORMATION-PANELS-10
+  Scenario: Request supplementary help
+    Given a named help button controls brief non-interactive content
+    When the person opens the help by keyboard or touch and then dismisses it by the documented route
+    Then visibility and exposed state agree
+    And focus and reading order remain usable and essential instructions remain available
+
+  @INFORMATION-PANELS-11
+  Scenario: Navigate and leave an optional tour
+    Given an optional multi-step tour has a task with entered information and an independently reachable help route
+    When the person starts the tour, uses a target where applicable, moves Next and Back, then skips or closes and reopens it
+    Then each step identifies its feature and position, controls are reachable and progression is user-directed
+    And task access and entered values survive and leaving is not recorded as completion
+
+  @INFORMATION-PANELS-12
+  Scenario: Recover from an unavailable coachmark target
+    Given a coachmark references a feature that can disappear or be obscured on a narrow or enlarged layout
+    When the target becomes unavailable or the layout changes while a task control is focused
+    Then the focused control and target remain usable or the person receives an explicit alternate route
+    And no automatic advancement, lost focus or trapped interaction occurs
 ```
 
 ## Retrieval pack
@@ -79,6 +118,10 @@ Feature: Information Panels
 - [Layout](guide.md#layout) — which visual states and reading order need to survive display changes?
 - [Behaviour](guide.md#behaviour) — which transitions apply to this host?
 - [Original example (historical)](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Information%20Panels.md#reference-implementation) — inspect dependencies and starting state when translating the example.
+- [Choose the interaction](guide.md#choose-the-interaction)
+- [Requested help](guide.md#requested-help-toggletip)
+- [Hover cards](guide.md#hover-cards-and-rich-previews)
+- [Feature tours](guide.md#feature-tours-and-coachmarks)
 - [Sources](guide.md#sources) — check the scope of each technical claim.
 
 ## Verification and acceptance
@@ -95,5 +138,11 @@ Test configured dismissal, reading order, normal page access and return only whe
 - `INFORMATION-PANELS-06` · [Guide procedure and expected result](guide.md#information-panels-06)
 
 - `INFORMATION-PANELS-07` · With outside-click dismissal enabled, move focus to another usable page control and dismiss the open panel. Check that focus remains on that control.
+
+- `INFORMATION-PANELS-08` · [Guide procedure and expected result](guide.md#information-panels-08)
+- `INFORMATION-PANELS-09` · [Guide procedure and expected result](guide.md#information-panels-09)
+- `INFORMATION-PANELS-10` · [Guide procedure and expected result](guide.md#information-panels-10)
+- `INFORMATION-PANELS-11` · [Guide procedure and expected result](guide.md#information-panels-11)
+- `INFORMATION-PANELS-12` · [Guide procedure and expected result](guide.md#information-panels-12)
 
 Use the [manual and ACT procedures](guide.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

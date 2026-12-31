@@ -39,7 +39,7 @@ class CalibrationTests(unittest.TestCase):
         report = json.loads(output)
         self.assertEqual(report["historical_stubs_checked"], report["mapped_sources"])
         self.assertEqual(report["build_scenarios"], 390)
-        self.assertEqual(report["current_build_scenarios"], 398)
+        self.assertEqual(report["current_build_scenarios"], 405)
 
     def test_current_links(self):
         code, output = self.invoke(links)
@@ -122,6 +122,35 @@ class CalibrationTests(unittest.TestCase):
             lambda text: text + "\nUnapproved visibility wording.\n")
         self.assertNotEqual(code, 0)
         self.assertIn("Source wording differs: Visually Hidden Content.md", output)
+
+    def test_approved_information_panel_wording_still_guarded(self):
+        code, output = self.altered(
+            architecture, "patterns/information-panels/guide.md",
+            lambda text: text + "\nUnapproved panel wording.\n")
+        self.assertNotEqual(code, 0)
+        self.assertIn("Source wording differs: Information Panels.md", output)
+
+    def test_approved_new_information_panel_scenario_still_guarded(self):
+        code, output = self.altered(
+            architecture, "patterns/information-panels/build.md",
+            lambda text: text.replace("@INFORMATION-PANELS-12", "@UNEXPECTED-12", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Scenario tags differ: build-patterns/Information Panels.md", output)
+
+    def test_approved_new_dialog_scenario_still_guarded(self):
+        code, output = self.altered(
+            architecture, "patterns/modal-dialogs/build.md",
+            lambda text: text.replace("@MODAL-DIALOGS-13", "@UNEXPECTED-13", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Scenario tags differ: build-patterns/Modal Dialogs.md", output)
+
+    def test_approved_information_panel_link_still_guarded(self):
+        code, output = self.altered(
+            links, "patterns/information-panels/guide.md",
+            lambda text: text.replace("../expandable-content-previews/guide.md",
+                                      "../accordion/guide.md", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Information Panels.md link", output)
 
     def test_unapproved_external_link_is_rejected(self):
         code, output = self.altered(

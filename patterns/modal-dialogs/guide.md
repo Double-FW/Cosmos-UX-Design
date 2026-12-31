@@ -1,9 +1,11 @@
 ---
 title: "Modal Dialogs"
-description: "A guide to making accessible modal dialogs."
+description: "A guide to making accessible modal and non-modal dialogs, including focus, background access and return."
 ---
 
 # Modal Dialogs
+
+This package also covers the explicitly non-modal dialog variant.
 
 ## Contents
 
@@ -11,6 +13,7 @@ description: "A guide to making accessible modal dialogs."
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [Non-modal dialogs](#non-modal-dialogs)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -66,6 +69,14 @@ Use an action dialog when someone needs to make a decision before continuing the
 
 Use a heading that identifies the decision and label each action with its consequence. Preserve access to the underlying task after cancellation. Keep the boundary of the dialog and its controls visible in forced colours.
 
+### Non-modal dialogs
+
+Choose a non-modal dialog for a distinct secondary interaction that needs a named, dialog-like surface while the person can continue using the underlying page, for example a small find or editing tool. If the content can simply expand in place or belongs to a nearby trigger, prefer [Disclosure](../disclosure/guide.md), [Information Panels](../information-panels/guide.md) or a [non-modal drawer](../drawer/guide.md#non-modal-drawer). A dialog is not defined by its appearance or positioning.
+
+Use native `<dialog>` with `show()`, not `showModal()`, for the web non-modal variant; if a custom component is needed, expose `role="dialog"` and an accessible name from a visible heading. Do not set `aria-modal="true"`, inert the main page or trap focus. Keep the rest of the page available by keyboard, pointer and screen reader. If the surface overlaps active page controls, keep them visible and operable on focus, or change the layout to a non-overlapping presentation. Prefer a predictable position in reading order. Give the user a discoverable way to navigate to the dialog and back to the main task if the normal reading and tab order is not sufficient.
+
+When deliberately opened, place focus at a useful heading or first relevant control inside the named dialog, taking the task into account. Provide an operable visible Close or Cancel control and a documented keyboard dismissal route such as Escape when focus is inside. Do not rely on outside-click dismissal or a gesture. Do not intercept Escape belonging to an inner control, or close other surfaces unexpectedly. If dismissal hides the focused element, return to the opener or another logical target; if focus is already on a usable page control, leave it there. Do not conflate dismissal with applying edits; keep recoverable work and make save/discard consequences clear. If scripts fail, retain an inline route or a working destination. Verify actual role, name, page access, state and focus with the intended browser and assistive technology.
+
 <span id="reference-implementation"></span>
 
 ## Build this pattern
@@ -106,9 +117,14 @@ Use a heading that identifies the decision and label each action with its conseq
 2. <span id="modal-dialogs-10"></span> Check initial focus, read the heading and choices, cancel, and resume at the trigger.
 3. <span id="modal-dialogs-11"></span> If a choice leads to another page, check that it is a link and opens the intended destination. If a choice performs an action, check that it is a button and that the expected action completes.
 
+### Checkpoints for non-modal dialogs
+
+- <span id="modal-dialogs-12"></span> Open a named non-modal dialog; inspect role and name, initial focus, Tab and Shift+Tab between dialog and page, screen reader browsing and pointer use of the page. Test narrow layout and zoom. The dialog is identifiable, focus is useful and not contained, page remains operable and focus is not obscured.
+- <span id="modal-dialogs-13"></span> Close using the visible control and documented Escape route with focus inside; repeat after moving focus to a page control. Test unsaved input and unavailable enhancement. Closing restores focus only if needed, does not silently apply or discard entered information and leaves a usable baseline route.
+
 ### Supplied QA scripts
 
-- [Modal Dialog Test Criteria](../../qa/supplied/modal-dialog.md) — Run the multiple-dialog case only for an existing multi-dialog workflow. Prefer one modal at a time and test the actual return-focus path.
+- [Modal Dialog Test Criteria](../../qa/supplied/modal-dialog.md) — Apply only to actual modal variants. Run the multiple-dialog case only for an existing multi-dialog workflow. Prefer one modal at a time and test the actual return-focus path.
 
 Read the [applicability and review notes](../../qa/Review.md) before using these scripts for release decisions.
 

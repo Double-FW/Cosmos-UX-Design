@@ -4,7 +4,7 @@
   "default_retrieval": false,
   "review_only": true,
   "source_repository": "Double-FW/Cosmos-UX-Design",
-  "source_revision": "485846e421027abcef0c6cd53e5546017d261d16",
+  "source_revision": "6e9098c7a36dc90ee1cdd3ec1d2887a8b49d2b3a",
   "repository_licence_blob": "c81c9082482d8d8688d9f604a4194ca30a0320fd",
   "parameters": {
     "min_chars": 400,
@@ -12,14 +12,14 @@
   },
   "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
   "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
-  "chunk_count": 2006,
+  "chunk_count": 2021,
   "source_count": 127,
   "char_count": {
     "min": 7,
-    "median": 404,
+    "median": 405,
     "max": 4210
   },
-  "chunks_below_min": 952,
+  "chunks_below_min": 954,
   "chunks_above_max": 2,
   "sources_without_frontmatter": 11,
   "frontmatter_keys_seen": [
@@ -56,7 +56,7 @@
     "version"
   ],
   "routing_rows": 73,
-  "scenario_count": 436,
+  "scenario_count": 443,
   "scenarios_missing_explicit_verification_binding": [
     "TABS-HISTORY-11"
   ],
@@ -1697,7 +1697,7 @@
     {
       "source_id": "COS-S059",
       "path": "patterns/information-panels/build.md",
-      "chunks": 12,
+      "chunks": 17,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -1725,7 +1725,7 @@
     {
       "source_id": "COS-S060",
       "path": "patterns/information-panels/guide.md",
-      "chunks": 12,
+      "chunks": 18,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -1746,7 +1746,7 @@
         "licence_source_key": null,
         "declared_metadata": {
           "title": "Information Panels",
-          "description": "Let people open and dismiss supplementary information without leaving their current task."
+          "description": "Let people open and dismiss contextual information, rich previews, requested help and optional feature tours without leaving their task."
         }
       }
     },
@@ -1921,7 +1921,7 @@
     {
       "source_id": "COS-S067",
       "path": "patterns/modal-dialogs/build.md",
-      "chunks": 17,
+      "chunks": 19,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -1949,7 +1949,7 @@
     {
       "source_id": "COS-S068",
       "path": "patterns/modal-dialogs/guide.md",
-      "chunks": 20,
+      "chunks": 22,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -1970,7 +1970,7 @@
         "licence_source_key": null,
         "declared_metadata": {
           "title": "Modal Dialogs",
-          "description": "A guide to making accessible modal dialogs."
+          "description": "A guide to making accessible modal and non-modal dialogs, including focus, background access and return."
         }
       }
     },
@@ -3658,64 +3658,64 @@
   "shards": [
     {
       "path": "chunks-001.jsonl.gz",
-      "decoded_sha256": "1b8a45a65b9bc5d45fb3c43c6459ad1f7767d41c69257ce1676651ec4c977cf4",
+      "decoded_sha256": "f422234563311e8d0bbaab5b48a798b4ea1410213da3e599ebbd9206b8f79729",
       "bytes": 747719,
       "records": 198
     },
     {
       "path": "chunks-002.jsonl.gz",
-      "decoded_sha256": "ddf7ba16022e8dd0e9513e23c77cb5b2db9c5cfd8353be8aa8aaf6c808fca010",
+      "decoded_sha256": "b137217879f4b0fa64059eb6873a70c5c894076d67490d54cf0b544af80df2d9",
       "bytes": 742765,
       "records": 219
     },
     {
       "path": "chunks-003.jsonl.gz",
-      "decoded_sha256": "d62edee6eebfa6253638a247a40c818896a433c6052703f6fc695fb90f177de7",
+      "decoded_sha256": "d3d5fa6a8996a06735bf1b26edb6cd689cf4065fbaa3646767949c748eaea992",
       "bytes": 747572,
       "records": 214
     },
     {
       "path": "chunks-004.jsonl.gz",
-      "decoded_sha256": "12fe3f4a36eaecf087b8c249e5b39bc7a900af2696853e0e0003fac8e189579a",
-      "bytes": 746282,
-      "records": 216
+      "decoded_sha256": "40d21f5451299fbbfd541b82393f1375a44bf89b1a034f048bc4367a03313945",
+      "bytes": 748297,
+      "records": 214
     },
     {
       "path": "chunks-005.jsonl.gz",
-      "decoded_sha256": "0724ac391071ad6bd81c5a057b78d1c8337fe85030662a9bf232d9db82771727",
-      "bytes": 741740,
-      "records": 215
+      "decoded_sha256": "b1be12fdef9ca5e6b3f184999619e8ae342e43c296381458600797b9eaf6fb20",
+      "bytes": 746456,
+      "records": 213
     },
     {
       "path": "chunks-006.jsonl.gz",
-      "decoded_sha256": "6c7fb683a395af2eb843a4100d3ec3b54a04dd06dafadd603370f09b772c8029",
-      "bytes": 746444,
-      "records": 220
+      "decoded_sha256": "394a50c12098105df43373b596dcde4f46247e9f24417d250799859fa22534ad",
+      "bytes": 747259,
+      "records": 221
     },
     {
       "path": "chunks-007.jsonl.gz",
-      "decoded_sha256": "df9ca4111450e4f6d599b4329c8b31cbdd061b7519c9daf765b703022271a4d5",
-      "bytes": 748854,
-      "records": 215
+      "decoded_sha256": "f1c2ecfa8b3283f94787e542fa75a53286c57007efe3cb177e59f334ede48141",
+      "bytes": 748259,
+      "records": 211
     },
     {
       "path": "chunks-008.jsonl.gz",
-      "decoded_sha256": "e0e60ce99e6027891138e2d1fbae6f88cedd94a288220cefec9051b3d68412b6",
-      "bytes": 748502,
+      "decoded_sha256": "411569f44a09d388a6cc2bc1f80b1a934800c0951c050ab509e00f17e121ea48",
+      "bytes": 746407,
       "records": 228
     },
     {
       "path": "chunks-009.jsonl.gz",
-      "decoded_sha256": "bca2c94e820513294cc1ec5205b5e5cc39906d2cb7e378d1cbf918e59d4b38a4",
-      "bytes": 747629,
-      "records": 240
+      "decoded_sha256": "35481b6540b0758f6071d083232e7ead041b87a3ef16de5ac1aa5cdc0cce8006",
+      "bytes": 747744,
+      "records": 238
     },
     {
       "path": "chunks-010.jsonl.gz",
-      "decoded_sha256": "d9a834b77e5244cee3ac517d5136f607564b5acf6380c8922321dabe00a66012",
-      "bytes": 259858,
-      "records": 41
+      "decoded_sha256": "365b7cba377bcc703bf4ace886de23b2c57032fd7d6f7c06579fbdff52794e11",
+      "bytes": 329902,
+      "records": 65
     }
   ],
-  "corpus_sha256": "db0c97680c8553f2051429f6db844a2f3209b412ab848f6f8481e2f7b04bfe37"
+  "corpus_sha256": "e43bc436854f3cad8ddfbd0b7654cb60d276cdc84e22353c425d9a8b949e487f"
 }
