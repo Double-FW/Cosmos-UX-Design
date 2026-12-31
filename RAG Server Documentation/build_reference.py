@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build a review-only source snapshot from committed Git objects."""
-import argparse, json, subprocess
+import argparse, json, subprocess, sys
 from pathlib import Path
 OUT=Path(__file__).resolve().parent
 ROOT=OUT.parent
@@ -11,7 +11,8 @@ def blob(rev,path):
     return git('rev-parse',rev+':'+path).decode().strip()
 def candidates(rev):
     paths=git('ls-tree','-r','--name-only','-z',rev).decode().split('\0')
-    return {p for p in paths if any(p.endswith(ext) for ext in CONFIG['candidate_extensions']) and not any(p.startswith(prefix) for prefix in CONFIG['candidate_excluded_prefixes']) and ('*' in CONFIG['candidate_roots'] or ('.' in CONFIG['candidate_roots'] and '/' not in p) or p.split('/')[0] in CONFIG['candidate_roots'])}
+    excluded_paths=set(CONFIG.get('candidate_excluded_paths', []))
+    return {p for p in paths if p not in excluded_paths and any(p.endswith(ext) for ext in CONFIG['candidate_extensions']) and not any(p.startswith(prefix) for prefix in CONFIG['candidate_excluded_prefixes']) and ('*' in CONFIG['candidate_roots'] or ('.' in CONFIG['candidate_roots'] and '/' not in p) or p.split('/')[0] in CONFIG['candidate_roots'])}
 def build(revision):
     rev=git('rev-parse','--verify',revision+'^{commit}').decode().strip()
     approved={s['path'] for s in CONFIG['sources']} | set(CONFIG['reviewed_exclusions'])
@@ -24,7 +25,8 @@ def freshness(revision):
     try:
         git('merge-base','--is-ancestor',old['source_revision'],revision)
         new=build(revision)
-    except (ValueError,subprocess.CalledProcessError):
+    except (ValueError,subprocess.CalledProcessError) as error:
+        print(f'Source freshness check failed: {error}', file=sys.stderr)
         return False
     new['source_revision']=old['source_revision']
     return new==old

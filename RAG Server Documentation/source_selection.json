@@ -1921,6 +1921,9 @@
     ".github/",
     "RAG Server Documentation/"
   ],
+  "candidate_excluded_paths": [
+    "Public_Pattern_Register/Public_Pattern_Taxonomy.md"
+  ],
   "routes": [
     {
       "task": "Accordion",
