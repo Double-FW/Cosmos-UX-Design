@@ -151,6 +151,26 @@ class TaxonomyTests(unittest.TestCase):
         self.assertNotIn("pat-site-or-app-navigation", ids)
         self.assertNotIn("pat-segmented-control", ids)
 
+    def test_navigation_and_page_structure_coverage(self):
+        cases = {
+            "pat-language-selection": ("patterns/global-navigation/guide.md", "language-selection", "fam-navigation"),
+            "pat-app-launcher": ("patterns/global-navigation/guide.md", "app-launchers", "fam-navigation"),
+            "pat-sign-language-content-discovery": ("patterns/global-navigation/guide.md", "sign-language-content-discovery", "fam-navigation"),
+            "pat-alphabetical-index-page": ("patterns/global-navigation/guide.md", "alphabetical-index-pages", "fam-navigation"),
+            "pat-topic-hub": ("patterns/global-navigation/guide.md", "topic-hubs", "fam-navigation"),
+            "pat-page-and-app-shell": ("practices/page-structure.md", "page-and-app-shells", "fam-page-structure"),
+            "pat-public-organisation-identifier": ("practices/page-structure.md", "public-organisation-identifiers", "fam-page-structure"),
+            "pat-documentation-page": ("practices/page-structure.md", "documentation-pages", "fam-page-structure"),
+        }
+        for pid, (path, fragment, family) in cases.items():
+            record = self.resolve(pid)["record"]
+            self.assertEqual(record["family_id"], family)
+            coverage = record["guidance_coverage"]
+            self.assertEqual(coverage["status"], "covered")
+            self.assertEqual((coverage["references"][0]["path"], coverage["references"][0]["fragment"]), (path, fragment))
+        self.assertNotEqual(self.resolve("pat-app-launcher")["record"]["family_id"], self.resolve("pat-expandable-action-launcher")["record"]["family_id"])
+        self.assertNotEqual(self.resolve("pat-sign-language-content-discovery")["record"]["family_id"], self.resolve("pat-media-accessibility-controls")["record"]["family_id"])
+
     def test_exact_existing_id_wins_over_ambiguous_names(self):
         for pid in self.index[0]:
             with self.subTest(pid=pid):

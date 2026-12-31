@@ -76,7 +76,7 @@ This is not implementation, QA or conformance evidence.
 
 Family ID: `fam-navigation`. Find and reach destinations, navigate within a page or choose a content language.
 
-**Boundary:** Tab-styled destination links are not in-place tabs; site navigation is not a command menu; sign-language discovery is not a player control.
+**Boundary:** Tab-styled destination links are not in-place tabs; site navigation is not a command menu; sign-language discovery is not a player control. App launchers navigate between apps or workspaces; language choice, alphabetical indexes and topic hubs have distinct navigation contracts.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
@@ -85,13 +85,13 @@ Family ID: `fam-navigation`. Find and reach destinations, navigate within a page
 | <span id="pat-breadcrumb"></span>[Breadcrumb](Public_Pattern_Register.md#pat-breadcrumb) · `pat-breadcrumb` | Interaction contract | Covered | Breadcrumbs | — |
 | <span id="pat-site-or-app-navigation"></span>[Site or app navigation](Public_Pattern_Register.md#pat-site-or-app-navigation) · `pat-site-or-app-navigation` | Interaction contract | Covered | Global Navigation (narrower); Site Menu (narrower); Side navigation (narrower) | [Menu](#pat-menu); [Overflow controls](#pat-overflow-controls); [Tabs](#pat-tabs) |
 | <span id="pat-in-page-navigation"></span>[In-page navigation](Public_Pattern_Register.md#pat-in-page-navigation) · `pat-in-page-navigation` | Interaction contract | Covered | — | [Tabs](#pat-tabs) |
-| <span id="pat-language-selection"></span>[Language selection](Public_Pattern_Register.md#pat-language-selection) · `pat-language-selection` | Interaction contract | Partially covered | — | — |
-| <span id="pat-app-launcher"></span>[App launcher](Public_Pattern_Register.md#pat-app-launcher) · `pat-app-launcher` | Behaviour variant | Guidance gap | — | — |
+| <span id="pat-language-selection"></span>[Language selection](Public_Pattern_Register.md#pat-language-selection) · `pat-language-selection` | Interaction contract | Covered | — | — |
+| <span id="pat-app-launcher"></span>[App launcher](Public_Pattern_Register.md#pat-app-launcher) · `pat-app-launcher` | Behaviour variant | Covered | — | — |
 | <span id="pat-tab-style-navigation"></span>[Tab-style navigation](Public_Pattern_Register.md#pat-tab-style-navigation) · `pat-tab-style-navigation` | Behaviour variant | Covered | Fake Tabs (narrower) | [Tabs](#pat-tabs) |
 | <span id="pat-link-disclosure-menu"></span>[Link disclosure menu](Public_Pattern_Register.md#pat-link-disclosure-menu) · `pat-link-disclosure-menu` | Behaviour variant | Covered | Fake Menu Button (narrower) | [Disclosure](#pat-disclosure); [Menu](#pat-menu) |
-| <span id="pat-sign-language-content-discovery"></span>[Sign language content discovery](Public_Pattern_Register.md#pat-sign-language-content-discovery) · `pat-sign-language-content-discovery` | Journey | Guidance gap | Find British Sign Language content (narrower) | [Media accessibility controls](#pat-media-accessibility-controls) |
-| <span id="pat-alphabetical-index-page"></span>[Alphabetical index page](Public_Pattern_Register.md#pat-alphabetical-index-page) · `pat-alphabetical-index-page` | Composition | Partially covered | — | — |
-| <span id="pat-topic-hub"></span>[Topic hub](Public_Pattern_Register.md#pat-topic-hub) · `pat-topic-hub` | Composition | Partially covered | — | — |
+| <span id="pat-sign-language-content-discovery"></span>[Sign language content discovery](Public_Pattern_Register.md#pat-sign-language-content-discovery) · `pat-sign-language-content-discovery` | Journey | Covered | Find British Sign Language content (narrower) | [Media accessibility controls](#pat-media-accessibility-controls) |
+| <span id="pat-alphabetical-index-page"></span>[Alphabetical index page](Public_Pattern_Register.md#pat-alphabetical-index-page) · `pat-alphabetical-index-page` | Composition | Covered | — | — |
+| <span id="pat-topic-hub"></span>[Topic hub](Public_Pattern_Register.md#pat-topic-hub) · `pat-topic-hub` | Composition | Covered | — | — |
 
 <span id="fam-collection-discovery"></span>
 
@@ -115,16 +115,16 @@ Family ID: `fam-collection-discovery`. Find, narrow, order and browse a set of r
 
 Family ID: `fam-page-structure`. Find structure, supporting regions, identity and reference content.
 
-**Boundary:** Landmarks and headings are design practices; shell and documentation templates are compositions, not single widgets.
+**Boundary:** Landmarks and headings are design practices; shell and documentation templates are compositions, not single widgets. A public identifier names the accountable organisation and is not evidence of authenticity by appearance alone.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
-| <span id="pat-page-and-app-shell"></span>[Page and app shell](Public_Pattern_Register.md#pat-page-and-app-shell) · `pat-page-and-app-shell` | Composition | Partially covered | — | — |
+| <span id="pat-page-and-app-shell"></span>[Page and app shell](Public_Pattern_Register.md#pat-page-and-app-shell) · `pat-page-and-app-shell` | Composition | Covered | — | — |
 | <span id="pat-footer"></span>[Footer](Public_Pattern_Register.md#pat-footer) · `pat-footer` | Composition | Covered | — | — |
 | <span id="pat-hierarchy-heading"></span>[Hierarchy heading](Public_Pattern_Register.md#pat-hierarchy-heading) · `pat-hierarchy-heading` | Design practice | Covered | Heading | — |
 | <span id="pat-content-region"></span>[Content region](Public_Pattern_Register.md#pat-content-region) · `pat-content-region` | Design practice | Covered | Section (narrower) | — |
-| <span id="pat-public-organisation-identifier"></span>[Public organisation identifier](Public_Pattern_Register.md#pat-public-organisation-identifier) · `pat-public-organisation-identifier` | Composition | Guidance gap | — | — |
-| <span id="pat-documentation-page"></span>[Documentation page](Public_Pattern_Register.md#pat-documentation-page) · `pat-documentation-page` | Composition | Partially covered | — | — |
+| <span id="pat-public-organisation-identifier"></span>[Public organisation identifier](Public_Pattern_Register.md#pat-public-organisation-identifier) · `pat-public-organisation-identifier` | Composition | Covered | — | — |
+| <span id="pat-documentation-page"></span>[Documentation page](Public_Pattern_Register.md#pat-documentation-page) · `pat-documentation-page` | Composition | Covered | — | — |
 
 <span id="fam-refusal-and-exit"></span>
 
