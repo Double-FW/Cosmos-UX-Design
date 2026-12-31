@@ -12616,9 +12616,32 @@
         "pat-system-quick-action--app-shortcuts"
       ],
       "guidance_coverage": {
-        "status": "scope_review",
-        "references": [],
-        "note": "OS-level patterns outside current web-centred Cosmos scope; identify specialist owner rather than promise web implementation."
+        "status": "specialist",
+        "references": [
+          {
+            "path": "patterns/call-to-action/guide.md",
+            "title": "Call to Action",
+            "role": "dependency",
+            "fragment": "expandable-action-launchers"
+          },
+          {
+            "path": "journeys/showing-what-changed-before-confirmation/guide.md",
+            "title": "Showing What Changed Before Confirmation",
+            "role": "dependency",
+            "fragment": "review-before-delegated-action"
+          }
+        ],
+        "note": "Native platform scope; core Cosmos guidance does not own this surface. Keep the app action clearly named, accessible within the app as a fallback, and distinguish launching a task from committing it. Recheck authorisation and any consequential choice after handoff; the OS manages its shortcut surface.",
+        "scope_disposition": {
+          "responsible_role": "Native application shortcuts and OS integration owner",
+          "authority": "Target platform vendor guidance and native product team; the recorded source examples are Apple Human Interface Guidelines. Verify applicable platform/version and assign a named owner at intake.",
+          "source_evidence_ids": [
+            "e3335",
+            "e3370"
+          ],
+          "integration_boundary": "Keep the app action clearly named, accessible within the app as a fallback, and distinguish launching a task from committing it. Recheck authorisation and any consequential choice after handoff; the OS manages its shortcut surface.",
+          "reopen_if": "A new native shortcut or OS invocation route enters the delivery scope."
+        }
       },
       "taxonomy": {
         "family_id": "fam-os-surfaces",
@@ -12655,9 +12678,37 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "scope_review",
-        "references": [],
-        "note": "OS-level patterns outside current web-centred Cosmos scope; identify specialist owner rather than promise web implementation."
+        "status": "specialist",
+        "references": [
+          {
+            "path": "practices/anchors-and-links.md",
+            "title": "Anchors and Links",
+            "role": "dependency",
+            "fragment": "new-tabs"
+          },
+          {
+            "path": "practices/focus.md",
+            "title": "Focus",
+            "role": "dependency",
+            "fragment": "keyboard-navigation"
+          },
+          {
+            "path": "practices/layout.md",
+            "title": "Layout",
+            "role": "dependency",
+            "fragment": "layout-panels-and-split-views"
+          }
+        ],
+        "note": "Native platform scope; core Cosmos guidance does not own this surface. Describe opening another window where applicable; keep in-app navigation, focus, meaningful titles and return routes usable. Native window switching and management are platform responsibilities, not an in-page modal or split pane.",
+        "scope_disposition": {
+          "responsible_role": "Native application window-management and host-platform owner",
+          "authority": "Target platform vendor guidance and native product team; the recorded source examples are Apple Human Interface Guidelines. Verify applicable platform/version and assign a named owner at intake.",
+          "source_evidence_ids": [
+            "e3354"
+          ],
+          "integration_boundary": "Describe opening another window where applicable; keep in-app navigation, focus, meaningful titles and return routes usable. Native window switching and management are platform responsibilities, not an in-page modal or split pane.",
+          "reopen_if": "The product implements or materially controls separate native windows or their lifecycle."
+        }
       },
       "taxonomy": {
         "family_id": "fam-os-surfaces",
@@ -12677,9 +12728,37 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "scope_review",
-        "references": [],
-        "note": "OS-level patterns outside current web-centred Cosmos scope; identify specialist owner rather than promise web implementation."
+        "status": "specialist",
+        "references": [
+          {
+            "path": "practices/html-form-elements.md",
+            "title": "HTML Form Elements",
+            "role": "dependency",
+            "fragment": "html5-input-types"
+          },
+          {
+            "path": "practices/keyboard-navigation.md",
+            "title": "Keyboard Navigation",
+            "role": "dependency",
+            "fragment": "reach-and-operate-each-function"
+          },
+          {
+            "path": "practices/layout.md",
+            "title": "Layout",
+            "role": "dependency",
+            "fragment": "sticky-content"
+          }
+        ],
+        "note": "Native platform scope; core Cosmos guidance does not own this surface. Choose meaningful field types and labels; preserve editing, focus and access to controls when the system keyboard appears. Do not suppress alternative input or build a substitute keyboard merely to reproduce the host. Native keyboard layouts, input methods and assistive technology interoperability need platform review.",
+        "scope_disposition": {
+          "responsible_role": "Native text-input and platform accessibility owner",
+          "authority": "Target platform vendor guidance and native product team; the recorded source examples are Apple Human Interface Guidelines. Verify applicable platform/version and assign a named owner at intake.",
+          "source_evidence_ids": [
+            "e3365"
+          ],
+          "integration_boundary": "Choose meaningful field types and labels; preserve editing, focus and access to controls when the system keyboard appears. Do not suppress alternative input or build a substitute keyboard merely to reproduce the host. Native keyboard layouts, input methods and assistive technology interoperability need platform review.",
+          "reopen_if": "The product supplies a custom input method or owns native keyboard behaviour."
+        }
       },
       "taxonomy": {
         "family_id": "fam-os-surfaces",
@@ -12703,9 +12782,32 @@
         "pat-system-activity-surface--live-activity"
       ],
       "guidance_coverage": {
-        "status": "scope_review",
-        "references": [],
-        "note": "OS-level patterns outside current web-centred Cosmos scope; identify specialist owner rather than promise web implementation."
+        "status": "specialist",
+        "references": [
+          {
+            "path": "patterns/progress-indicators/guide.md",
+            "title": "Progress Indicators",
+            "role": "dependency",
+            "fragment": "updating-existing-content-and-recovery"
+          },
+          {
+            "path": "patterns/notifications-and-status-messages/guide.md",
+            "title": "Notifications and Status Messages",
+            "role": "dependency",
+            "fragment": "persistent-inline-feedback"
+          }
+        ],
+        "note": "Native platform scope; core Cosmos guidance does not own this surface. Maintain meaningful status and a durable in-app route to current information; distinguish pending, stale, failed and completed states. Respect platform permissions and privacy; do not promise delivery, refresh timing or completion from a surface alone.",
+        "scope_disposition": {
+          "responsible_role": "Native background activity and system-surface owner",
+          "authority": "Target platform vendor guidance and native product team; the recorded source examples are Apple Human Interface Guidelines. Verify applicable platform/version and assign a named owner at intake.",
+          "source_evidence_ids": [
+            "e3371",
+            "e3373"
+          ],
+          "integration_boundary": "Maintain meaningful status and a durable in-app route to current information; distinguish pending, stale, failed and completed states. Respect platform permissions and privacy; do not promise delivery, refresh timing or completion from a surface alone.",
+          "reopen_if": "A native complication, live activity or other system-managed activity presentation is supported."
+        }
       },
       "taxonomy": {
         "family_id": "fam-os-surfaces",
@@ -12740,9 +12842,31 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "scope_review",
-        "references": [],
-        "note": "OS-level patterns outside current web-centred Cosmos scope; identify specialist owner rather than promise web implementation."
+        "status": "specialist",
+        "references": [
+          {
+            "path": "patterns/notifications-and-status-messages/guide.md",
+            "title": "Notifications and Status Messages",
+            "role": "dependency",
+            "fragment": "notification-centre"
+          },
+          {
+            "path": "journeys/reminders-and-saved-actions/guide.md",
+            "title": "Reminders and Saved Actions",
+            "role": "dependency",
+            "fragment": "let-people-manage-or-stop-reminders"
+          }
+        ],
+        "note": "Native platform scope; core Cosmos guidance does not own this surface. Keep the service update recoverable inside the app, with clear permission, preferences, action scope and an alternative when delivery is suppressed or unavailable. The OS owns its notification surface; in-page announcements and a service notification centre are distinct.",
+        "scope_disposition": {
+          "responsible_role": "Native notification and permission-policy owner",
+          "authority": "Target platform vendor guidance and native product team; the recorded source examples are Apple Human Interface Guidelines. Verify applicable platform/version and assign a named owner at intake.",
+          "source_evidence_ids": [
+            "e3374"
+          ],
+          "integration_boundary": "Keep the service update recoverable inside the app, with clear permission, preferences, action scope and an alternative when delivery is suppressed or unavailable. The OS owns its notification surface; in-page announcements and a service notification centre are distinct.",
+          "reopen_if": "Push or local native notifications, notification actions or system permission flows enter scope."
+        }
       },
       "taxonomy": {
         "family_id": "fam-os-surfaces",
@@ -12767,9 +12891,38 @@
         "pat-system-widget--tv-top-shelf"
       ],
       "guidance_coverage": {
-        "status": "scope_review",
-        "references": [],
-        "note": "OS-level patterns outside current web-centred Cosmos scope; identify specialist owner rather than promise web implementation."
+        "status": "specialist",
+        "references": [
+          {
+            "path": "patterns/cards/guide.md",
+            "title": "Cards",
+            "role": "dependency",
+            "fragment": "behaviour"
+          },
+          {
+            "path": "patterns/call-to-action/guide.md",
+            "title": "Call to Action",
+            "role": "dependency",
+            "fragment": "behaviour"
+          },
+          {
+            "path": "patterns/metadata-strips/guide.md",
+            "title": "Metadata Strips",
+            "role": "dependency",
+            "fragment": "content-currency-notice"
+          }
+        ],
+        "note": "Native platform scope; core Cosmos guidance does not own this surface. Keep essential content and actions available through the full app; identify stale data, expose meaningful labels and maintain a predictable route to the related item. OS layout, update budgets and native interaction depend on the target platform; a web card is not a system widget.",
+        "scope_disposition": {
+          "responsible_role": "Native widget and system-surface integration owner",
+          "authority": "Target platform vendor guidance and native product team; the recorded source examples are Apple Human Interface Guidelines. Verify applicable platform/version and assign a named owner at intake.",
+          "source_evidence_ids": [
+            "e3377",
+            "e3379"
+          ],
+          "integration_boundary": "Keep essential content and actions available through the full app; identify stale data, expose meaningful labels and maintain a predictable route to the related item. OS layout, update budgets and native interaction depend on the target platform; a web card is not a system widget.",
+          "reopen_if": "The product supplies a native widget, TV surface or other externally hosted app content."
+        }
       },
       "taxonomy": {
         "family_id": "fam-os-surfaces",
@@ -13424,9 +13577,37 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "scope_review",
-        "references": [],
-        "note": "OS-level patterns outside current web-centred Cosmos scope; identify specialist owner rather than promise web implementation."
+        "status": "specialist",
+        "references": [
+          {
+            "path": "practices/layout.md",
+            "title": "Layout",
+            "role": "dependency",
+            "fragment": "layout-panels-and-split-views"
+          },
+          {
+            "path": "journeys/saving-and-resuming-a-task/guide.md",
+            "title": "Saving and Resuming a Task",
+            "role": "dependency",
+            "fragment": "behaviour"
+          },
+          {
+            "path": "journeys/support-escalation-and-handoffs/guide.md",
+            "title": "Support, Escalation and Handoffs",
+            "role": "dependency",
+            "fragment": "carry-the-task-across-a-handoff"
+          }
+        ],
+        "note": "Native platform scope; core Cosmos guidance does not own this surface. Keep task identity, compatible saved state and a recoverable return route when the app is interrupted, resized or backgrounded. Distinguish in-app panels from multiple native app surfaces; actual lifecycle, concurrency and multi-window behaviour need host testing.",
+        "scope_disposition": {
+          "responsible_role": "Native app lifecycle, windowing and platform accessibility owner",
+          "authority": "Target platform vendor guidance and native product team; the recorded source examples are Apple Human Interface Guidelines. Verify applicable platform/version and assign a named owner at intake.",
+          "source_evidence_ids": [
+            "e3782"
+          ],
+          "integration_boundary": "Keep task identity, compatible saved state and a recoverable return route when the app is interrupted, resized or backgrounded. Distinguish in-app panels from multiple native app surfaces; actual lifecycle, concurrency and multi-window behaviour need host testing.",
+          "reopen_if": "The product supports native multitasking, task switching or multiple active windows."
+        }
       },
       "taxonomy": {
         "family_id": "fam-os-surfaces",
@@ -63241,22 +63422,31 @@
   "dependencies": [],
   "risk_register": "Public_Pattern_Risk_Register.md",
   "guidance_coverage_review": {
-    "schema_version": "1.0",
-    "review_date": "2026-12-30",
-    "reviewed_revision": "eb3c09d0745e06d71a54f80d287a6c6cac2ae3db",
+    "schema_version": "1.1",
+    "review_date": "2026-12-31",
+    "reviewed_revision": "ab89ae8d394ad5bb775a813e87e2e2eb8172275a",
     "status": "review draft",
-    "scope": "Editorial review of core user task against Cosmos guidance; source evidence, variant records and conditional risks remain separate. Does not establish complete variant coverage, implementation, test execution or conformance.",
+    "scope": "Editorial review of the core user task against web-centred Cosmos guidance; native OS-owned surfaces are assigned specialist scope with applicable Cosmos integration dependencies. Source evidence, variants and conditional risks remain separate. Does not establish complete variant coverage, implementation, test execution or conformance.",
     "statuses": {
       "covered": "Substantive Cosmos guidance covers the core user task.",
       "partial": "Relevant guidance covers part of the task or variants; a further contract is needed.",
       "gap": "No substantive internal guidance was identified; any linked documents are dependencies only.",
-      "scope_review": "Ownership or platform applicability needs review."
+      "scope_review": "Ownership or platform applicability needs review.",
+      "specialist": "Outside the current Cosmos owning-guidance scope; native platform/product specialist ownership route identified. Related Cosmos references are dependencies only, not full coverage."
     },
     "reference_roles": {
       "guidance": "Substantive guidance for the core task; may be a package or shared practice.",
       "partial_guidance": "Related guidance covering part of the task; read the note.",
       "dependency": "Related foundation or prerequisite; not coverage of this task.",
       "review_draft": "Register-local review material; not an approved indexed package or execution evidence."
+    },
+    "initial_review_date": "2026-12-30",
+    "initial_reviewed_revision": "eb3c09d0745e06d71a54f80d287a6c6cac2ae3db",
+    "closure": {
+      "status": "scope review completed; editorial coverage review draft",
+      "basis": "Batch 16 closes the current register assessment at the reviewed main revision; native platform decisions are recorded in this change. Coverage denominator is covered + partial + gap; specialist records are retained but excluded. A scope_review record is unresolved and prevents closure.",
+      "owner_assignment": "Responsible roles are recommendations for the product delivery team, not confirmed named owners or promises of coverage by another Double-FW repository.",
+      "source_limit": "Existing register evidence identifies Apple Human Interface Guidelines; verify the applicable vendor guidance and supported platform version before adopting. No independent audit of all external source pages or platform implementation is claimed."
     }
   },
   "pattern_families": [
@@ -63486,7 +63676,7 @@
       "id": "fam-os-surfaces",
       "name": "Operating-system surfaces",
       "scope": "Access and manage system-level controls and surfaces.",
-      "boundary": "Specialist platform ownership remains under scope review; not web implementation contracts."
+      "boundary": "Specialist platform ownership remains under scope review; not web implementation contracts. The seven retained native system-surface records have specialist scope, not core Cosmos coverage. The in-app integration dependencies do not establish platform implementation ownership or equivalence."
     }
   ],
   "taxonomy_review": {

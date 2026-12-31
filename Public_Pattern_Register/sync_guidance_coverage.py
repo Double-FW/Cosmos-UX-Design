@@ -21,6 +21,7 @@ LABELS = {
     "partial": "Partially covered",
     "gap": "Guidance gap",
     "scope_review": "Scope requires review",
+    "specialist": "Specialist scope (external)",
 }
 ROLES = {
     "guidance": "Guidance",
@@ -48,10 +49,11 @@ def anchors(path):
 
 def validate(data):
     review = data["guidance_coverage_review"]
-    require(review["schema_version"] == "1.0", "Unsupported coverage schema")
+    require(review["schema_version"] == "1.1", "Unsupported coverage schema")
     require(set(review["statuses"]) == set(LABELS), "Coverage status mismatch")
     require(set(review["reference_roles"]) == set(ROLES), "Reference role mismatch")
     require(review["status"] == "review draft", "Coverage review status must be explicit")
+    evidence = {entry["id"]: entry for entry in data["evidence"]}
     by_id = {}
     cached_anchors = {}
     for pattern in data["patterns"]:
@@ -100,6 +102,21 @@ def validate(data):
                 f"{pid}: gap cannot claim substantive guidance")
         require(status != "scope_review" or roles <= {"dependency", "review_draft"},
                 f"{pid}: unresolved scope cannot claim substantive guidance")
+        if status == "specialist":
+            require(roles == {"dependency"}, f"{pid}: specialist scope needs dependency-only routes")
+            require(pattern["taxonomy"]["record_kind"] == "platform_pattern",
+                    f"{pid}: specialist scope requires a platform pattern")
+            disposition = coverage.get("scope_disposition", {})
+            for field in ("responsible_role", "authority", "integration_boundary", "reopen_if"):
+                require(isinstance(disposition.get(field), str) and disposition[field].strip(),
+                        f"{pid}: missing specialist {field}")
+            source_ids = disposition.get("source_evidence_ids", [])
+            require(isinstance(source_ids, list) and source_ids and len(set(source_ids)) == len(source_ids)
+                    and set(source_ids) <= set(pattern["evidence"])
+                    and all(i in evidence and evidence[i]["pattern_id"] == pid for i in source_ids),
+                    f"{pid}: specialist source evidence missing or unrelated")
+        else:
+            require("scope_disposition" not in coverage, f"{pid}: unexpected specialist disposition")
         by_id[pid] = coverage
     require(by_id, "No canonical patterns")
     return by_id
@@ -119,11 +136,17 @@ def render_cell(coverage):
         if ref["role"] != "guidance":
             label = ROLES[ref["role"]] + ": " + label
         links.append(f"[{label}]({path})")
-    return " · ".join([f"**{LABELS[coverage['status']]}**", *links, escape_cell(coverage["note"])])
+    fields = [f"**{LABELS[coverage['status']]}**", *links, escape_cell(coverage["note"])]
+    if coverage["status"] == "specialist":
+        disposition = coverage["scope_disposition"]
+        fields += ["Responsible role: " + escape_cell(disposition["responsible_role"]),
+                   "Reopen if: " + escape_cell(disposition["reopen_if"])]
+    return " · ".join(fields)
 
 
 def summary(by_id):
     counts = Counter(c["status"] for c in by_id.values())
+    in_scope = sum(counts[s] for s in ("covered", "partial", "gap"))
     lines = [
         START, "## Cosmos guidance coverage", "",
         "Editorial review of the core user task, not proof of full variant coverage,",
@@ -136,7 +159,13 @@ def summary(by_id):
         f"| Partially covered | {counts['partial']} | Relevant guidance, with missing behaviour or variants. |",
         f"| Guidance gap | {counts['gap']} | No substantive internal guidance identified for the task. |",
         f"| Scope requires review | {counts['scope_review']} | Platform or ownership needs review. |",
+        f"| Specialist scope (external) | {counts['specialist']} | Native platform ownership route; excluded from Cosmos coverage, not counted as covered. |",
+        f"| In-scope guidance records | {in_scope} | Covered + partially covered + guidance gap. |",
         f"| Total | {len(by_id)} | Canonical IDs retained. |",
+        "",
+        f"In-scope guidance coverage: {counts['covered']}/{in_scope} ({100 * counts['covered'] / in_scope:.1f}%)." if in_scope else "In-scope guidance coverage: not applicable (no in-scope records).",
+        f"Unresolved scope records: {counts['scope_review']}. Specialist records remain in the total.",
+        "Specialist ownership identifies the responsible role, not a named assignment or verified implementation.",
         "", "The links and notes in the pattern tables below are generated from the",
         "[JSON register](Public_Pattern_Register.json). See [maintenance instructions](README.md)",
         "for how to update and validate them.", END, "",

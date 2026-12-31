@@ -658,17 +658,17 @@ Family ID: `fam-saving-and-resuming`. Commit or retain work, return later or cho
 
 Family ID: `fam-os-surfaces`. Access and manage system-level controls and surfaces.
 
-**Boundary:** Specialist platform ownership remains under scope review; not web implementation contracts.
+**Boundary:** Specialist platform ownership remains under scope review; not web implementation contracts. The seven retained native system-surface records have specialist scope, not core Cosmos coverage. The in-app integration dependencies do not establish platform implementation ownership or equivalence.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
-| <span id="pat-system-quick-action"></span>[System quick action](Public_Pattern_Register.md#pat-system-quick-action) · `pat-system-quick-action` | Platform pattern | Scope requires review | Home Screen quick actions (narrower); App Shortcuts (narrower) | [Expandable action launcher](#pat-expandable-action-launcher) |
-| <span id="pat-window"></span>[Window](Public_Pattern_Register.md#pat-window) · `pat-window` | Platform pattern | Scope requires review | — | — |
-| <span id="pat-virtual-keyboard"></span>[Virtual keyboard](Public_Pattern_Register.md#pat-virtual-keyboard) · `pat-virtual-keyboard` | Platform pattern | Scope requires review | — | — |
-| <span id="pat-system-activity-surface"></span>[System activity surface](Public_Pattern_Register.md#pat-system-activity-surface) · `pat-system-activity-surface` | Platform pattern | Scope requires review | Live Activities (narrower); Complications (narrower) | — |
-| <span id="pat-system-notification"></span>[System notification](Public_Pattern_Register.md#pat-system-notification) · `pat-system-notification` | Platform pattern | Scope requires review | — | [Notification centre](#pat-notification-centre) |
-| <span id="pat-system-widget"></span>[System widget](Public_Pattern_Register.md#pat-system-widget) · `pat-system-widget` | Platform pattern | Scope requires review | Widgets (narrower); Top Shelf (narrower) | — |
-| <span id="pat-multitasking"></span>[Multitasking](Public_Pattern_Register.md#pat-multitasking) · `pat-multitasking` | Platform pattern | Scope requires review | — | — |
+| <span id="pat-system-quick-action"></span>[System quick action](Public_Pattern_Register.md#pat-system-quick-action) · `pat-system-quick-action` | Platform pattern | Specialist scope (external) | Home Screen quick actions (narrower); App Shortcuts (narrower) | [Expandable action launcher](#pat-expandable-action-launcher) |
+| <span id="pat-window"></span>[Window](Public_Pattern_Register.md#pat-window) · `pat-window` | Platform pattern | Specialist scope (external) | — | — |
+| <span id="pat-virtual-keyboard"></span>[Virtual keyboard](Public_Pattern_Register.md#pat-virtual-keyboard) · `pat-virtual-keyboard` | Platform pattern | Specialist scope (external) | — | — |
+| <span id="pat-system-activity-surface"></span>[System activity surface](Public_Pattern_Register.md#pat-system-activity-surface) · `pat-system-activity-surface` | Platform pattern | Specialist scope (external) | Live Activities (narrower); Complications (narrower) | — |
+| <span id="pat-system-notification"></span>[System notification](Public_Pattern_Register.md#pat-system-notification) · `pat-system-notification` | Platform pattern | Specialist scope (external) | — | [Notification centre](#pat-notification-centre) |
+| <span id="pat-system-widget"></span>[System widget](Public_Pattern_Register.md#pat-system-widget) · `pat-system-widget` | Platform pattern | Specialist scope (external) | Widgets (narrower); Top Shelf (narrower) | — |
+| <span id="pat-multitasking"></span>[Multitasking](Public_Pattern_Register.md#pat-multitasking) · `pat-multitasking` | Platform pattern | Specialist scope (external) | — | — |
 
 ## Ambiguous terms
 

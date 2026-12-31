@@ -78,6 +78,7 @@ class Cosmos(unittest.TestCase):
                 missing.append(x['canonical_record_id'])
             else:self.assertEqual(ctx['verification_binding_status'],'linked')
         self.assertEqual(sorted(missing),self.manifest['scenarios_missing_explicit_verification_binding'])
+        self.assertEqual(missing, [], 'Every owned scenario must have explicit verification binding')
     def test_calibration_routes(self):
         cases=json.loads((P.parent/'calibration/retrieval-cases.json').read_text())['cases']
         for case in cases:

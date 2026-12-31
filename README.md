@@ -27,6 +27,10 @@ The former root and `build-patterns/` paths contain compatibility pages that lin
 
 [RAG ingestion and assurance package](RAG%20Server%20Documentation/README.md) provides the opt-in, review-only pinned passage corpus, exact scenario IDs, companion verification pointers, task routes and reproducible retrieval evaluations. Use it alongside the existing package interface, not as proof of implementation or test execution. Default production retrieval remains empty.
 
+## Public pattern register and scope
+
+The [public pattern register](Public_Pattern_Register/Public_Pattern_Register.md) and [pattern taxonomy](Public_Pattern_Register/Public_Pattern_Taxonomy.md) are review-only discovery and coverage assessment aids. All 175 currently in-scope core user tasks have substantive Cosmos guidance; seven native OS surfaces retain specialist scope with explicit integration dependencies. These are not additional Cosmos implementation packages. Consult the target platform guidance and assign a native product owner when those surfaces enter a host task. Counts are editorial, not executed test or conformance results. See the [scope and maintenance instructions](Public_Pattern_Register/README.md#final-scope-disposition).
+
 ## Guide index
 
 - [Design Patterns](#design-patterns) — reusable components and service journeys.

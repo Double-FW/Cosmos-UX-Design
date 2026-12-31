@@ -37,8 +37,16 @@ IDENTITY_REVISION = "08c39a37be65edd1f32bd045a17aff1c4db256d2"
 LAYOUT_REVISION = "cc1ee066f8696077a9f55b8ecdf6c918728c43df"
 # PR #163 was squash-merged; all thirteen approved source blobs match merged main.
 VALUE_REVISION = "de6d40d6f2a0af81c54376c3b6c6a814ba242b43"
-SPECIALIST_REVISION = "f4fc79239b4301b8fe3ddcce95530d5b03f5fbfd"
+# PR #164 was squash-merged; all eight approved source blobs match merged main.
+SPECIALIST_REVISION = "ab89ae8d394ad5bb775a813e87e2e2eb8172275a"
+ASSURANCE_REVISION = "bca49e53e28467614b10cf067920cab7ac9ffd7a"
 APPROVED_REVISIONS = {
+    "build-patterns/Tabs.md": {
+        "path": "patterns/tabs/build.md",
+        "revision": ASSURANCE_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 16: explicit verification row for existing TABS-HISTORY-11; no scenario additions or wording changes.",
+    },
     "Baskets and Checkout.md": {
         "path": "journeys/baskets-and-checkout/guide.md",
         "revision": SPECIALIST_REVISION,
