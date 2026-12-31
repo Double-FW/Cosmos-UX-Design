@@ -4,7 +4,7 @@
   "default_retrieval": false,
   "review_only": true,
   "source_repository": "Double-FW/Cosmos-UX-Design",
-  "source_revision": "2f73e4fdb93d9a10d6b9e7c3274082d2fddeb2a7",
+  "source_revision": "f4fc79239b4301b8fe3ddcce95530d5b03f5fbfd",
   "repository_licence_blob": "c81c9082482d8d8688d9f604a4194ca30a0320fd",
   "parameters": {
     "min_chars": 400,
@@ -12,11 +12,11 @@
   },
   "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
   "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
-  "chunk_count": 2249,
+  "chunk_count": 2267,
   "source_count": 127,
   "char_count": {
     "min": 7,
-    "median": 428,
+    "median": 430,
     "max": 4210
   },
   "chunks_below_min": 956,
@@ -56,7 +56,7 @@
     "version"
   ],
   "routing_rows": 73,
-  "scenario_count": 532,
+  "scenario_count": 539,
   "scenarios_missing_explicit_verification_binding": [
     "TABS-HISTORY-11"
   ],
@@ -243,7 +243,7 @@
     {
       "source_id": "COS-S007",
       "path": "journeys/baskets-and-checkout/build.md",
-      "chunks": 14,
+      "chunks": 16,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -271,7 +271,7 @@
     {
       "source_id": "COS-S008",
       "path": "journeys/baskets-and-checkout/guide.md",
-      "chunks": 15,
+      "chunks": 18,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -1027,7 +1027,7 @@
     {
       "source_id": "COS-S035",
       "path": "patterns/charts-graphs-and-maps/build.md",
-      "chunks": 13,
+      "chunks": 15,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -1055,7 +1055,7 @@
     {
       "source_id": "COS-S036",
       "path": "patterns/charts-graphs-and-maps/guide.md",
-      "chunks": 17,
+      "chunks": 20,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -1083,7 +1083,7 @@
     {
       "source_id": "COS-S037",
       "path": "patterns/chatbots/build.md",
-      "chunks": 18,
+      "chunks": 19,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -1111,7 +1111,7 @@
     {
       "source_id": "COS-S038",
       "path": "patterns/chatbots/guide.md",
-      "chunks": 15,
+      "chunks": 17,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -2313,7 +2313,7 @@
     {
       "source_id": "COS-S081",
       "path": "patterns/share-tools/build.md",
-      "chunks": 14,
+      "chunks": 16,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -2341,7 +2341,7 @@
     {
       "source_id": "COS-S082",
       "path": "patterns/share-tools/guide.md",
-      "chunks": 14,
+      "chunks": 17,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -3658,70 +3658,76 @@
   "shards": [
     {
       "path": "chunks-001.jsonl.gz",
-      "decoded_sha256": "8360fc1a72c7b993a260a81608f10d99c6853456a92b58d48e36676432517294",
-      "bytes": 747485,
-      "records": 186
+      "decoded_sha256": "418a03ae1f58059a6fa55cfccf29db964672f86bf1ede834c0d6d9dc3e611d19",
+      "bytes": 747528,
+      "records": 183
     },
     {
       "path": "chunks-002.jsonl.gz",
-      "decoded_sha256": "b7a8ed4e35112464ca7f6626aca214115ad3ad400fdad36c8ca6fa4d746f1867",
-      "bytes": 749381,
+      "decoded_sha256": "51cc202e5ec77d6c86749962a3817af40fdeec3d4a514492cefc51d460016471",
+      "bytes": 749834,
       "records": 201
     },
     {
       "path": "chunks-003.jsonl.gz",
-      "decoded_sha256": "d734d318f110c208890c29339388fd0e473edfbee9536758de6cfc0bf86bc0de",
-      "bytes": 747798,
-      "records": 206
+      "decoded_sha256": "686d5d8380e3dde1fa0ae4170227d5ca324b279f837422aa9cf1c3ad63276bec",
+      "bytes": 746155,
+      "records": 205
     },
     {
       "path": "chunks-004.jsonl.gz",
-      "decoded_sha256": "4a4cadd3726a3ed73ea5b095a2c10a703d8bb0c1fd4d221be53d4f68dcce6f40",
-      "bytes": 749189,
-      "records": 207
-    },
-    {
-      "path": "chunks-005.jsonl.gz",
-      "decoded_sha256": "395b9a45b43bc4dba504eb1f8eea6423dd7f45fb5f33f5ee821f9a53baca8f4a",
-      "bytes": 746175,
+      "decoded_sha256": "b694d6a423eb4c0bf9ba0a18e3d1a6a1cefaa4f2c810bef03b09388b6d71efad",
+      "bytes": 746576,
       "records": 200
     },
     {
+      "path": "chunks-005.jsonl.gz",
+      "decoded_sha256": "d9837f6dde69de8d0849a9e03af6db1c1f97fc9369d7ecc0ca5f0cf43c2d9740",
+      "bytes": 747383,
+      "records": 206
+    },
+    {
       "path": "chunks-006.jsonl.gz",
-      "decoded_sha256": "0089bbd6c269ad784bede21ee04d6b412c0e7c89286f675d8a8a0b8da484e2e5",
-      "bytes": 747178,
-      "records": 209
+      "decoded_sha256": "d01474d4c51053d698e586bf5490aedb3d5247445e2cbb9b587c335174491620",
+      "bytes": 747205,
+      "records": 205
     },
     {
       "path": "chunks-007.jsonl.gz",
-      "decoded_sha256": "d029af3050d2390027d796d12fa3a3e213f743a0c2237d98071352fa6952b55f",
-      "bytes": 749619,
-      "records": 217
+      "decoded_sha256": "bcc364fd49b6728972607ab1378085a6f7f388905263e0aefd5984a467d4e82e",
+      "bytes": 747773,
+      "records": 214
     },
     {
       "path": "chunks-008.jsonl.gz",
-      "decoded_sha256": "65e8ba792582bbdbd8fd8980a436fac454bdf5118d42034be9e0fde3e0ad4d11",
-      "bytes": 747903,
-      "records": 210
+      "decoded_sha256": "d55cbe36edf09fe014d641f85b6dbefdf5f40bfeb21db0fa9a2bb3fe60136bfb",
+      "bytes": 749620,
+      "records": 212
     },
     {
       "path": "chunks-009.jsonl.gz",
-      "decoded_sha256": "f54299b7f0f0d927e3be3e9de9cacab97051b25b1dd486aeed0ee51e3a375330",
-      "bytes": 748434,
+      "decoded_sha256": "547597b14576d1f4daa72127173c5793e9a07808a9d967074d937d8ec0963275",
+      "bytes": 748524,
       "records": 205
     },
     {
       "path": "chunks-010.jsonl.gz",
-      "decoded_sha256": "6dcb016d99805dde40ee6a21f1e6ec07498a74af40d3fc4c896bc6c3258b728e",
-      "bytes": 748939,
-      "records": 210
+      "decoded_sha256": "dcb782129409c1782939435537b29977d86397a0f5ff55a99d282c9d04bd61a1",
+      "bytes": 749030,
+      "records": 200
     },
     {
       "path": "chunks-011.jsonl.gz",
-      "decoded_sha256": "e9740b11e17ef418dfb1c933db333428f7eeb42c0561604f7dc97f9f7a047cf6",
-      "bytes": 694654,
-      "records": 198
+      "decoded_sha256": "eaf96329125012cdea7400435d3768843b3654a857e3caf08ae4b0ecc4756e25",
+      "bytes": 747096,
+      "records": 226
+    },
+    {
+      "path": "chunks-012.jsonl.gz",
+      "decoded_sha256": "fc4f516e4655f451376346a3370c1d3c3bac929015b0a52b45eb873f6d433fdd",
+      "bytes": 50310,
+      "records": 10
     }
   ],
-  "corpus_sha256": "50c3301ba4ca06738cd144264bed5e227a7a7857ef428f56a67f3b27ac8ded60"
+  "corpus_sha256": "748caffd615b0ed18da121572ef8c171d66a52d91b0a504ad25d9f0bc311f7c5"
 }

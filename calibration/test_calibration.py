@@ -39,7 +39,7 @@ class CalibrationTests(unittest.TestCase):
         report = json.loads(output)
         self.assertEqual(report["historical_stubs_checked"], report["mapped_sources"])
         self.assertEqual(report["build_scenarios"], 390)
-        self.assertEqual(report["current_build_scenarios"], 492)
+        self.assertEqual(report["current_build_scenarios"], 499)
 
     def test_approved_navigation_wording_still_guarded(self):
         code, output = self.altered(
@@ -206,6 +206,27 @@ class CalibrationTests(unittest.TestCase):
             lambda text: text.replace("@BADGE-16", "@UNEXPECTED-16", 1))
         self.assertNotEqual(code, 0)
         self.assertIn("Scenario tags differ: build-patterns/Badge.md", output)
+
+    def test_approved_dashboard_wording_still_guarded(self):
+        code, output = self.altered(
+            architecture, "patterns/charts-graphs-and-maps/guide.md",
+            lambda text: text + "\nUnapproved dashboard wording.\n")
+        self.assertNotEqual(code, 0)
+        self.assertIn("Source wording differs: Charts, Graphs and Maps.md", output)
+
+    def test_approved_print_scenario_still_guarded(self):
+        code, output = self.altered(
+            architecture, "patterns/share-tools/build.md",
+            lambda text: text.replace("@SHARE-TOOLS-10", "@UNEXPECTED-10", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Scenario tags differ: build-patterns/Share Tools.md", output)
+
+    def test_approved_clarification_scenario_still_guarded(self):
+        code, output = self.altered(
+            architecture, "patterns/chatbots/build.md",
+            lambda text: text.replace("@CHATBOTS-13", "@UNEXPECTED-13", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Scenario tags differ: build-patterns/Chatbots.md", output)
 
     def test_current_links(self):
         code, output = self.invoke(links)

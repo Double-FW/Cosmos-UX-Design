@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "corpus_sha256": "50c3301ba4ca06738cd144264bed5e227a7a7857ef428f56a67f3b27ac8ded60",
+  "corpus_sha256": "748caffd615b0ed18da121572ef8c171d66a52d91b0a504ad25d9f0bc311f7c5",
   "dataset_sha256": {
     "development": "002b04172cde4487ab7446f40ae8fb15951a28a894418d2035e37142c0f69d03",
     "challenge": "731e01be1de4f7c82b81641c61d5421ef6398c78f11fe6b0fd1c27b7878f5489"
@@ -1098,8 +1098,8 @@
             "ranked": [
               "Double-FW/Cosmos-UX-Design:COS-S079-0007",
               "Double-FW/Cosmos-UX-Design:COS-S079-0006",
-              "Double-FW/Cosmos-UX-Design:COS-S079-0008",
               "Double-FW/Cosmos-UX-Design:COS-S079-0020",
+              "Double-FW/Cosmos-UX-Design:COS-S079-0008",
               "Double-FW/Cosmos-UX-Design:COS-S080-0014",
               "Double-FW/Cosmos-UX-Design:COS-S079-0010",
               "Double-FW/Cosmos-UX-Design:COS-S080-0008",
@@ -1527,9 +1527,9 @@
               "Double-FW/Cosmos-UX-Design:COS-S068-0016",
               "Double-FW/Cosmos-UX-Design:COS-S032-0007",
               "Double-FW/Cosmos-UX-Design:COS-S067-0007",
+              "Double-FW/Cosmos-UX-Design:COS-S067-0016",
               "Double-FW/Cosmos-UX-Design:COS-S059-0006",
               "Double-FW/Cosmos-UX-Design:COS-S067-0006",
-              "Double-FW/Cosmos-UX-Design:COS-S067-0016",
               "Double-FW/Cosmos-UX-Design:COS-S060-0003",
               "Double-FW/Cosmos-UX-Design:COS-S100-0013",
               "Double-FW/Cosmos-UX-Design:COS-S051-0006"
@@ -2014,13 +2014,13 @@
               "Double-FW/Cosmos-UX-Design:COS-S121-0007",
               "Double-FW/Cosmos-UX-Design:COS-S102-0022",
               "Double-FW/Cosmos-UX-Design:COS-S127-0004",
+              "Double-FW/Cosmos-UX-Design:COS-S081-0013",
               "Double-FW/Cosmos-UX-Design:COS-S009-0030",
-              "Double-FW/Cosmos-UX-Design:COS-S104-0004",
               "Double-FW/Cosmos-UX-Design:COS-S010-0013",
+              "Double-FW/Cosmos-UX-Design:COS-S104-0004",
               "Double-FW/Cosmos-UX-Design:COS-S127-0002",
               "Double-FW/Cosmos-UX-Design:COS-S102-0021",
-              "Double-FW/Cosmos-UX-Design:COS-S076-0014",
-              "Double-FW/Cosmos-UX-Design:COS-S118-0001"
+              "Double-FW/Cosmos-UX-Design:COS-S076-0014"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -2202,8 +2202,8 @@
               "Double-FW/Cosmos-UX-Design:COS-S001-0006",
               "Double-FW/Cosmos-UX-Design:COS-S001-0003",
               "Double-FW/Cosmos-UX-Design:COS-S025-0003",
-              "Double-FW/Cosmos-UX-Design:COS-S001-0008",
-              "Double-FW/Cosmos-UX-Design:COS-S029-0003"
+              "Double-FW/Cosmos-UX-Design:COS-S029-0003",
+              "Double-FW/Cosmos-UX-Design:COS-S001-0008"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -2260,11 +2260,11 @@
               "Double-FW/Cosmos-UX-Design:COS-S001-0001",
               "Double-FW/Cosmos-UX-Design:COS-S002-0001",
               "Double-FW/Cosmos-UX-Design:COS-S025-0003",
-              "Double-FW/Cosmos-UX-Design:COS-S007-0003",
               "Double-FW/Cosmos-UX-Design:COS-S089-0003",
               "Double-FW/Cosmos-UX-Design:COS-S055-0003",
-              "Double-FW/Cosmos-UX-Design:COS-S001-0006",
-              "Double-FW/Cosmos-UX-Design:COS-S003-0004"
+              "Double-FW/Cosmos-UX-Design:COS-S003-0004",
+              "Double-FW/Cosmos-UX-Design:COS-S013-0003",
+              "Double-FW/Cosmos-UX-Design:COS-S063-0003"
             ],
             "missing_groups_at_5": [
               "contract-e1"
@@ -2322,12 +2322,12 @@
               "Double-FW/Cosmos-UX-Design:COS-S007-0008",
               "Double-FW/Cosmos-UX-Design:COS-S003-0007",
               "Double-FW/Cosmos-UX-Design:COS-S122-0006",
-              "Double-FW/Cosmos-UX-Design:COS-S007-0014",
               "Double-FW/Cosmos-UX-Design:COS-S008-0008",
+              "Double-FW/Cosmos-UX-Design:COS-S007-0016",
               "Double-FW/Cosmos-UX-Design:COS-S122-0002",
               "Double-FW/Cosmos-UX-Design:COS-S122-0001",
               "Double-FW/Cosmos-UX-Design:COS-S122-0008",
-              "Double-FW/Cosmos-UX-Design:COS-S008-0013"
+              "Double-FW/Cosmos-UX-Design:COS-S008-0015"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -2385,9 +2385,9 @@
               "Double-FW/Cosmos-UX-Design:COS-S122-0008",
               "Double-FW/Cosmos-UX-Design:COS-S122-0009",
               "Double-FW/Cosmos-UX-Design:COS-S122-0007",
-              "Double-FW/Cosmos-UX-Design:COS-S007-0014",
               "Double-FW/Cosmos-UX-Design:COS-S122-0001",
-              "Double-FW/Cosmos-UX-Design:COS-S008-0013",
+              "Double-FW/Cosmos-UX-Design:COS-S007-0016",
+              "Double-FW/Cosmos-UX-Design:COS-S008-0015",
               "Double-FW/Cosmos-UX-Design:COS-S122-0002"
             ],
             "missing_groups_at_5": [],
@@ -2447,9 +2447,9 @@
               "Double-FW/Cosmos-UX-Design:COS-S025-0003",
               "Double-FW/Cosmos-UX-Design:COS-S126-0004",
               "Double-FW/Cosmos-UX-Design:COS-S069-0003",
-              "Double-FW/Cosmos-UX-Design:COS-S090-0008",
-              "Double-FW/Cosmos-UX-Design:COS-S059-0003",
-              "Double-FW/Cosmos-UX-Design:COS-S045-0003"
+              "Double-FW/Cosmos-UX-Design:COS-S007-0003",
+              "Double-FW/Cosmos-UX-Design:COS-S081-0003",
+              "Double-FW/Cosmos-UX-Design:COS-S037-0003"
             ],
             "missing_groups_at_5": [
               "evidence-e1",
@@ -2573,8 +2573,8 @@
               "Double-FW/Cosmos-UX-Design:COS-S126-0002",
               "Double-FW/Cosmos-UX-Design:COS-S074-0003",
               "Double-FW/Cosmos-UX-Design:COS-S122-0003",
-              "Double-FW/Cosmos-UX-Design:COS-S098-0006",
               "Double-FW/Cosmos-UX-Design:COS-S037-0008",
+              "Double-FW/Cosmos-UX-Design:COS-S098-0006",
               "Double-FW/Cosmos-UX-Design:COS-S005-0027",
               "Double-FW/Cosmos-UX-Design:COS-S087-0020",
               "Double-FW/Cosmos-UX-Design:COS-S047-0003"
@@ -2652,11 +2652,11 @@
             "misleading@5": null,
             "hit@10": 0.8,
             "source_hit@10": 0.9,
-            "recall@10": 0.75,
-            "complete@10": 0.7,
-            "judged_precision_lower@10": 0.11,
-            "binary_ndcg_partial@10": 0.635722,
-            "unjudged@10": 8.9,
+            "recall@10": 0.8,
+            "complete@10": 0.8,
+            "judged_precision_lower@10": 0.12,
+            "binary_ndcg_partial@10": 0.653446,
+            "unjudged@10": 8.8,
             "misleading@10": null
           },
           "by_category": {
@@ -2911,11 +2911,11 @@
               "misleading@5": null,
               "hit@10": 1.0,
               "source_hit@10": 1.0,
-              "recall@10": 0.75,
-              "complete@10": 0.5,
-              "judged_precision_lower@10": 0.15,
-              "binary_ndcg_partial@10": 0.766434,
-              "unjudged@10": 8.5,
+              "recall@10": 1.0,
+              "complete@10": 1.0,
+              "judged_precision_lower@10": 0.2,
+              "binary_ndcg_partial@10": 0.855054,
+              "unjudged@10": 8.0,
               "misleading@10": null
             }
           },
@@ -3042,11 +3042,11 @@
               "misleading@5": null,
               "hit@10": 0.75,
               "source_hit@10": 0.75,
-              "recall@10": 0.625,
-              "complete@10": 0.5,
-              "judged_precision_lower@10": 0.1,
-              "binary_ndcg_partial@10": 0.540949,
-              "unjudged@10": 9.0,
+              "recall@10": 0.75,
+              "complete@10": 0.75,
+              "judged_precision_lower@10": 0.125,
+              "binary_ndcg_partial@10": 0.585259,
+              "unjudged@10": 8.75,
               "misleading@10": null
             },
             "unavailable": {
@@ -3130,11 +3130,11 @@
               "misleading@5": null,
               "hit@10": 1.0,
               "source_hit@10": 1.0,
-              "recall@10": 0.9,
-              "complete@10": 0.8,
-              "judged_precision_lower@10": 0.12,
-              "binary_ndcg_partial@10": 0.726186,
-              "unjudged@10": 8.8,
+              "recall@10": 1.0,
+              "complete@10": 1.0,
+              "judged_precision_lower@10": 0.14,
+              "binary_ndcg_partial@10": 0.761634,
+              "unjudged@10": 8.6,
               "misleading@10": null
             },
             "practitioner": {
@@ -3304,11 +3304,11 @@
               "misleading@5": null,
               "hit@10": 0.8,
               "source_hit@10": 0.9,
-              "recall@10": 0.75,
-              "complete@10": 0.7,
-              "judged_precision_lower@10": 0.11,
-              "binary_ndcg_partial@10": 0.635722,
-              "unjudged@10": 8.9,
+              "recall@10": 0.8,
+              "complete@10": 0.8,
+              "judged_precision_lower@10": 0.12,
+              "binary_ndcg_partial@10": 0.653446,
+              "unjudged@10": 8.8,
               "misleading@10": null
             },
             "Robust": {
@@ -3347,11 +3347,11 @@
               "misleading@5": null,
               "hit@10": 0.8,
               "source_hit@10": 0.9,
-              "recall@10": 0.75,
-              "complete@10": 0.7,
-              "judged_precision_lower@10": 0.11,
-              "binary_ndcg_partial@10": 0.635722,
-              "unjudged@10": 8.9,
+              "recall@10": 0.8,
+              "complete@10": 0.8,
+              "judged_precision_lower@10": 0.12,
+              "binary_ndcg_partial@10": 0.653446,
+              "unjudged@10": 8.8,
               "misleading@10": null
             },
             "Satisfactory": {
@@ -3390,11 +3390,11 @@
               "misleading@5": null,
               "hit@10": 0.8,
               "source_hit@10": 0.9,
-              "recall@10": 0.75,
-              "complete@10": 0.7,
-              "judged_precision_lower@10": 0.11,
-              "binary_ndcg_partial@10": 0.635722,
-              "unjudged@10": 8.9,
+              "recall@10": 0.8,
+              "complete@10": 0.8,
+              "judged_precision_lower@10": 0.12,
+              "binary_ndcg_partial@10": 0.653446,
+              "unjudged@10": 8.8,
               "misleading@10": null
             }
           },
@@ -3424,8 +3424,8 @@
               "Double-FW/Cosmos-UX-Design:COS-S008-0009",
               "Double-FW/Cosmos-UX-Design:COS-S007-0008",
               "Double-FW/Cosmos-UX-Design:COS-S003-0007",
-              "Double-FW/Cosmos-UX-Design:COS-S007-0014",
-              "Double-FW/Cosmos-UX-Design:COS-S122-0001"
+              "Double-FW/Cosmos-UX-Design:COS-S122-0001",
+              "Double-FW/Cosmos-UX-Design:COS-S122-0007"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -3549,7 +3549,7 @@
               "Double-FW/Cosmos-UX-Design:COS-S087-0015",
               "Double-FW/Cosmos-UX-Design:COS-S088-0009",
               "Double-FW/Cosmos-UX-Design:COS-S005-0023",
-              "Double-FW/Cosmos-UX-Design:COS-S073-0014"
+              "Double-FW/Cosmos-UX-Design:COS-S087-0018"
             ],
             "missing_groups_at_5": [
               "tabs-history-gap-e2"
@@ -3582,11 +3582,11 @@
             "misleading@5": null,
             "hit@10": 1,
             "source_hit@10": 1,
-            "recall@10": 0.5,
-            "complete@10": 0,
-            "judged_precision_lower@10": 0.1,
-            "binary_ndcg_partial@10": 0.6131471927654584,
-            "unjudged@10": 9,
+            "recall@10": 1.0,
+            "complete@10": 1,
+            "judged_precision_lower@10": 0.2,
+            "binary_ndcg_partial@10": 0.7903864795495061,
+            "unjudged@10": 8,
             "misleading@10": null
           },
           {
@@ -3673,7 +3673,7 @@
               "Double-FW/Cosmos-UX-Design:COS-S120-0004",
               "Double-FW/Cosmos-UX-Design:COS-S073-0006",
               "Double-FW/Cosmos-UX-Design:COS-S074-0014",
-              "Double-FW/Cosmos-UX-Design:COS-S100-0017"
+              "Double-FW/Cosmos-UX-Design:COS-S124-0015"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -3796,8 +3796,8 @@
               "Double-FW/Cosmos-UX-Design:COS-S079-0020",
               "Double-FW/Cosmos-UX-Design:COS-S080-0008",
               "Double-FW/Cosmos-UX-Design:COS-S079-0006",
-              "Double-FW/Cosmos-UX-Design:COS-S079-0009",
-              "Double-FW/Cosmos-UX-Design:COS-S040-0006"
+              "Double-FW/Cosmos-UX-Design:COS-S040-0006",
+              "Double-FW/Cosmos-UX-Design:COS-S079-0009"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -3853,9 +3853,9 @@
               "Double-FW/Cosmos-UX-Design:COS-S080-0014",
               "Double-FW/Cosmos-UX-Design:COS-S079-0015",
               "Double-FW/Cosmos-UX-Design:COS-S079-0006",
-              "Double-FW/Cosmos-UX-Design:COS-S039-0008",
               "Double-FW/Cosmos-UX-Design:COS-S080-0008",
               "Double-FW/Cosmos-UX-Design:COS-S080-0012",
+              "Double-FW/Cosmos-UX-Design:COS-S039-0008",
               "Double-FW/Cosmos-UX-Design:COS-S079-0011",
               "Double-FW/Cosmos-UX-Design:COS-S080-0003",
               "Double-FW/Cosmos-UX-Design:COS-S079-0007"
@@ -4041,8 +4041,8 @@
               "Double-FW/Cosmos-UX-Design:COS-S126-0004",
               "Double-FW/Cosmos-UX-Design:COS-S096-0003",
               "Double-FW/Cosmos-UX-Design:COS-S067-0003",
-              "Double-FW/Cosmos-UX-Design:COS-S003-0008",
               "Double-FW/Cosmos-UX-Design:COS-S099-0006",
+              "Double-FW/Cosmos-UX-Design:COS-S003-0008",
               "Double-FW/Cosmos-UX-Design:COS-S003-0009"
             ],
             "missing_groups_at_5": [],
@@ -4089,13 +4089,13 @@
             "answerable_or_partial": 28,
             "explicit_decisions": 0,
             "decision_accuracy": null,
-            "mrr": 0.784368,
+            "mrr": 0.78373,
             "no_answer_cases": 2,
             "no_answer_decisions": 0,
             "no_answer_accuracy_if_decided": null,
             "known_answer_false_abstentions": 0,
             "hit@1": 0.714286,
-            "source_hit@1": 0.785714,
+            "source_hit@1": 0.821429,
             "recall@1": 0.642857,
             "complete@1": 0.571429,
             "judged_precision_lower@1": 0.714286,
@@ -4123,7 +4123,7 @@
             "recall@10": 0.982143,
             "complete@10": 0.964286,
             "judged_precision_lower@10": 0.117857,
-            "binary_ndcg_partial@10": 0.818771,
+            "binary_ndcg_partial@10": 0.818133,
             "unjudged@10": 8.821429,
             "misleading@10": null
           },
@@ -4139,7 +4139,7 @@
               "no_answer_accuracy_if_decided": null,
               "known_answer_false_abstentions": 0,
               "hit@1": 0.25,
-              "source_hit@1": 0.5,
+              "source_hit@1": 0.75,
               "recall@1": 0.125,
               "complete@1": 0.0,
               "judged_precision_lower@1": 0.25,
@@ -4176,7 +4176,7 @@
               "answerable_or_partial": 4,
               "explicit_decisions": 0,
               "decision_accuracy": null,
-              "mrr": 0.563492,
+              "mrr": 0.559028,
               "no_answer_cases": 0,
               "no_answer_decisions": 0,
               "no_answer_accuracy_if_decided": null,
@@ -4210,7 +4210,7 @@
               "recall@10": 1.0,
               "complete@10": 1.0,
               "judged_precision_lower@10": 0.1,
-              "binary_ndcg_partial@10": 0.658591,
+              "binary_ndcg_partial@10": 0.654124,
               "unjudged@10": 9.0,
               "misleading@10": null
             },
@@ -4479,13 +4479,13 @@
               "answerable_or_partial": 26,
               "explicit_decisions": 0,
               "decision_accuracy": null,
-              "mrr": 0.830281,
+              "mrr": 0.829594,
               "no_answer_cases": 0,
               "no_answer_decisions": 0,
               "no_answer_accuracy_if_decided": null,
               "known_answer_false_abstentions": 0,
               "hit@1": 0.769231,
-              "source_hit@1": 0.807692,
+              "source_hit@1": 0.846154,
               "recall@1": 0.692308,
               "complete@1": 0.615385,
               "judged_precision_lower@1": 0.769231,
@@ -4513,7 +4513,7 @@
               "recall@10": 0.980769,
               "complete@10": 0.961538,
               "judged_precision_lower@10": 0.119231,
-              "binary_ndcg_partial@10": 0.853056,
+              "binary_ndcg_partial@10": 0.852369,
               "unjudged@10": 8.807692,
               "misleading@10": null
             },
@@ -4616,7 +4616,7 @@
               "no_answer_accuracy_if_decided": null,
               "known_answer_false_abstentions": 0,
               "hit@1": 0.714286,
-              "source_hit@1": 0.785714,
+              "source_hit@1": 0.857143,
               "recall@1": 0.642857,
               "complete@1": 0.571429,
               "judged_precision_lower@1": 0.714286,
@@ -4653,7 +4653,7 @@
               "answerable_or_partial": 14,
               "explicit_decisions": 0,
               "decision_accuracy": null,
-              "mrr": 0.792942,
+              "mrr": 0.791667,
               "no_answer_cases": 1,
               "no_answer_decisions": 0,
               "no_answer_accuracy_if_decided": null,
@@ -4687,7 +4687,7 @@
               "recall@10": 0.964286,
               "complete@10": 0.928571,
               "judged_precision_lower@10": 0.114286,
-              "binary_ndcg_partial@10": 0.813285,
+              "binary_ndcg_partial@10": 0.812009,
               "unjudged@10": 8.857143,
               "misleading@10": null
             }
@@ -4784,13 +4784,13 @@
               "answerable_or_partial": 28,
               "explicit_decisions": 0,
               "decision_accuracy": null,
-              "mrr": 0.784368,
+              "mrr": 0.78373,
               "no_answer_cases": 2,
               "no_answer_decisions": 0,
               "no_answer_accuracy_if_decided": null,
               "known_answer_false_abstentions": 0,
               "hit@1": 0.714286,
-              "source_hit@1": 0.785714,
+              "source_hit@1": 0.821429,
               "recall@1": 0.642857,
               "complete@1": 0.571429,
               "judged_precision_lower@1": 0.714286,
@@ -4818,7 +4818,7 @@
               "recall@10": 0.982143,
               "complete@10": 0.964286,
               "judged_precision_lower@10": 0.117857,
-              "binary_ndcg_partial@10": 0.818771,
+              "binary_ndcg_partial@10": 0.818133,
               "unjudged@10": 8.821429,
               "misleading@10": null
             },
@@ -4827,13 +4827,13 @@
               "answerable_or_partial": 28,
               "explicit_decisions": 0,
               "decision_accuracy": null,
-              "mrr": 0.784368,
+              "mrr": 0.78373,
               "no_answer_cases": 2,
               "no_answer_decisions": 0,
               "no_answer_accuracy_if_decided": null,
               "known_answer_false_abstentions": 0,
               "hit@1": 0.714286,
-              "source_hit@1": 0.785714,
+              "source_hit@1": 0.821429,
               "recall@1": 0.642857,
               "complete@1": 0.571429,
               "judged_precision_lower@1": 0.714286,
@@ -4861,7 +4861,7 @@
               "recall@10": 0.982143,
               "complete@10": 0.964286,
               "judged_precision_lower@10": 0.117857,
-              "binary_ndcg_partial@10": 0.818771,
+              "binary_ndcg_partial@10": 0.818133,
               "unjudged@10": 8.821429,
               "misleading@10": null
             },
@@ -4870,13 +4870,13 @@
               "answerable_or_partial": 28,
               "explicit_decisions": 0,
               "decision_accuracy": null,
-              "mrr": 0.784368,
+              "mrr": 0.78373,
               "no_answer_cases": 2,
               "no_answer_decisions": 0,
               "no_answer_accuracy_if_decided": null,
               "known_answer_false_abstentions": 0,
               "hit@1": 0.714286,
-              "source_hit@1": 0.785714,
+              "source_hit@1": 0.821429,
               "recall@1": 0.642857,
               "complete@1": 0.571429,
               "judged_precision_lower@1": 0.714286,
@@ -4904,7 +4904,7 @@
               "recall@10": 0.982143,
               "complete@10": 0.964286,
               "judged_precision_lower@10": 0.117857,
-              "binary_ndcg_partial@10": 0.818771,
+              "binary_ndcg_partial@10": 0.818133,
               "unjudged@10": 8.821429,
               "misleading@10": null
             }
@@ -4936,7 +4936,7 @@
               "Double-FW/Cosmos-UX-Design:COS-S087-0005",
               "Double-FW/Cosmos-UX-Design:COS-S021-0013",
               "Double-FW/Cosmos-UX-Design:COS-S021-0014",
-              "Double-FW/Cosmos-UX-Design:COS-S021-0011"
+              "Double-FW/Cosmos-UX-Design:COS-S022-0001"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -5421,10 +5421,10 @@
               "Double-FW/Cosmos-UX-Design:COS-S049-0005",
               "Double-FW/Cosmos-UX-Design:COS-S069-0004",
               "Double-FW/Cosmos-UX-Design:COS-S050-0004",
-              "Double-FW/Cosmos-UX-Design:COS-S100-0015",
-              "Double-FW/Cosmos-UX-Design:COS-S099-0006",
               "Double-FW/Cosmos-UX-Design:COS-S101-0005",
-              "Double-FW/Cosmos-UX-Design:COS-S097-0006"
+              "Double-FW/Cosmos-UX-Design:COS-S097-0006",
+              "Double-FW/Cosmos-UX-Design:COS-S099-0006",
+              "Double-FW/Cosmos-UX-Design:COS-S100-0015"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -5480,8 +5480,8 @@
               "Double-FW/Cosmos-UX-Design:COS-S049-0015",
               "Double-FW/Cosmos-UX-Design:COS-S050-0014",
               "Double-FW/Cosmos-UX-Design:COS-S050-0001",
-              "Double-FW/Cosmos-UX-Design:COS-S049-0010",
               "Double-FW/Cosmos-UX-Design:COS-S049-0006",
+              "Double-FW/Cosmos-UX-Design:COS-S049-0010",
               "Double-FW/Cosmos-UX-Design:COS-S049-0001",
               "Double-FW/Cosmos-UX-Design:COS-S050-0012",
               "Double-FW/Cosmos-UX-Design:COS-S049-0009",
@@ -5660,8 +5660,8 @@
             "decision_correct": null,
             "ranked": [
               "Double-FW/Cosmos-UX-Design:COS-S121-0010",
-              "Double-FW/Cosmos-UX-Design:COS-S021-0011",
               "Double-FW/Cosmos-UX-Design:COS-S096-0008",
+              "Double-FW/Cosmos-UX-Design:COS-S021-0011",
               "Double-FW/Cosmos-UX-Design:COS-S096-0006",
               "Double-FW/Cosmos-UX-Design:COS-S022-0017",
               "Double-FW/Cosmos-UX-Design:COS-S022-0015",
@@ -5783,8 +5783,8 @@
             "ranked": [
               "Double-FW/Cosmos-UX-Design:COS-S005-0004",
               "Double-FW/Cosmos-UX-Design:COS-S005-0005",
-              "Double-FW/Cosmos-UX-Design:COS-S005-0006",
               "Double-FW/Cosmos-UX-Design:COS-S005-0017",
+              "Double-FW/Cosmos-UX-Design:COS-S005-0006",
               "Double-FW/Cosmos-UX-Design:COS-S006-0004",
               "Double-FW/Cosmos-UX-Design:COS-S006-0011",
               "Double-FW/Cosmos-UX-Design:COS-S006-0003",
@@ -6034,7 +6034,7 @@
               "Double-FW/Cosmos-UX-Design:COS-S010-0014",
               "Double-FW/Cosmos-UX-Design:COS-S009-0029",
               "Double-FW/Cosmos-UX-Design:COS-S121-0007",
-              "Double-FW/Cosmos-UX-Design:COS-S009-0030"
+              "Double-FW/Cosmos-UX-Design:COS-S105-0026"
             ],
             "missing_groups_at_5": [
               "form-review-e1"
@@ -6093,17 +6093,17 @@
               "Double-FW/Cosmos-UX-Design:COS-S102-0021",
               "Double-FW/Cosmos-UX-Design:COS-S127-0002",
               "Double-FW/Cosmos-UX-Design:COS-S127-0003",
+              "Double-FW/Cosmos-UX-Design:COS-S081-0013",
               "Double-FW/Cosmos-UX-Design:COS-S009-0030",
               "Double-FW/Cosmos-UX-Design:COS-S121-0007",
               "Double-FW/Cosmos-UX-Design:COS-S102-0018",
-              "Double-FW/Cosmos-UX-Design:COS-S010-0013",
-              "Double-FW/Cosmos-UX-Design:COS-S076-0014"
+              "Double-FW/Cosmos-UX-Design:COS-S010-0013"
             ],
             "missing_groups_at_5": [
               "form-review-e1"
             ],
             "failure_at_5": "no_expected_source",
-            "rr": 0.14285714285714285,
+            "rr": 0.125,
             "hit@1": 0,
             "source_hit@1": 0,
             "recall@1": 0.0,
@@ -6133,7 +6133,7 @@
             "recall@10": 1.0,
             "complete@10": 1,
             "judged_precision_lower@10": 0.1,
-            "binary_ndcg_partial@10": 0.3333333333333333,
+            "binary_ndcg_partial@10": 0.31546487678572877,
             "unjudged@10": 9,
             "misleading@10": null
           },
@@ -6159,8 +6159,8 @@
               "Double-FW/Cosmos-UX-Design:COS-S110-0001",
               "Double-FW/Cosmos-UX-Design:COS-S106-0009",
               "Double-FW/Cosmos-UX-Design:COS-S119-0013",
-              "Double-FW/Cosmos-UX-Design:COS-S095-0017",
-              "Double-FW/Cosmos-UX-Design:COS-S096-0003"
+              "Double-FW/Cosmos-UX-Design:COS-S096-0003",
+              "Double-FW/Cosmos-UX-Design:COS-S095-0017"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -6277,12 +6277,12 @@
               "Double-FW/Cosmos-UX-Design:COS-S002-0001",
               "Double-FW/Cosmos-UX-Design:COS-S001-0002",
               "Double-FW/Cosmos-UX-Design:COS-S001-0005",
-              "Double-FW/Cosmos-UX-Design:COS-S007-0003",
               "Double-FW/Cosmos-UX-Design:COS-S025-0003",
-              "Double-FW/Cosmos-UX-Design:COS-S001-0003",
               "Double-FW/Cosmos-UX-Design:COS-S055-0003",
+              "Double-FW/Cosmos-UX-Design:COS-S001-0003",
+              "Double-FW/Cosmos-UX-Design:COS-S089-0003",
               "Double-FW/Cosmos-UX-Design:COS-S001-0009",
-              "Double-FW/Cosmos-UX-Design:COS-S089-0003"
+              "Double-FW/Cosmos-UX-Design:COS-S013-0003"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -6340,10 +6340,10 @@
               "Double-FW/Cosmos-UX-Design:COS-S077-0003",
               "Double-FW/Cosmos-UX-Design:COS-S047-0003",
               "Double-FW/Cosmos-UX-Design:COS-S087-0003",
-              "Double-FW/Cosmos-UX-Design:COS-S003-0003",
+              "Double-FW/Cosmos-UX-Design:COS-S007-0003",
               "Double-FW/Cosmos-UX-Design:COS-S001-0005",
               "Double-FW/Cosmos-UX-Design:COS-S001-0002",
-              "Double-FW/Cosmos-UX-Design:COS-S003-0006"
+              "Double-FW/Cosmos-UX-Design:COS-S081-0003"
             ],
             "missing_groups_at_5": [
               "contract-e1"
@@ -6402,11 +6402,11 @@
               "Double-FW/Cosmos-UX-Design:COS-S122-0006",
               "Double-FW/Cosmos-UX-Design:COS-S008-0008",
               "Double-FW/Cosmos-UX-Design:COS-S122-0008",
-              "Double-FW/Cosmos-UX-Design:COS-S122-0001",
               "Double-FW/Cosmos-UX-Design:COS-S122-0009",
               "Double-FW/Cosmos-UX-Design:COS-S008-0009",
+              "Double-FW/Cosmos-UX-Design:COS-S122-0001",
               "Double-FW/Cosmos-UX-Design:COS-S007-0007",
-              "Double-FW/Cosmos-UX-Design:COS-S007-0014"
+              "Double-FW/Cosmos-UX-Design:COS-S007-0016"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -6466,7 +6466,7 @@
               "Double-FW/Cosmos-UX-Design:COS-S122-0001",
               "Double-FW/Cosmos-UX-Design:COS-S122-0007",
               "Double-FW/Cosmos-UX-Design:COS-S122-0004",
-              "Double-FW/Cosmos-UX-Design:COS-S007-0014",
+              "Double-FW/Cosmos-UX-Design:COS-S007-0016",
               "Double-FW/Cosmos-UX-Design:COS-S007-0008"
             ],
             "missing_groups_at_5": [],
@@ -6519,15 +6519,15 @@
             "decision": null,
             "decision_correct": null,
             "ranked": [
-              "Double-FW/Cosmos-UX-Design:COS-S003-0008",
               "Double-FW/Cosmos-UX-Design:COS-S126-0001",
+              "Double-FW/Cosmos-UX-Design:COS-S003-0008",
               "Double-FW/Cosmos-UX-Design:COS-S126-0002",
               "Double-FW/Cosmos-UX-Design:COS-S126-0004",
               "Double-FW/Cosmos-UX-Design:COS-S025-0003",
               "Double-FW/Cosmos-UX-Design:COS-S051-0003",
-              "Double-FW/Cosmos-UX-Design:COS-S010-0013",
+              "Double-FW/Cosmos-UX-Design:COS-S007-0003",
               "Double-FW/Cosmos-UX-Design:COS-S126-0003",
-              "Double-FW/Cosmos-UX-Design:COS-S069-0003",
+              "Double-FW/Cosmos-UX-Design:COS-S081-0003",
               "Double-FW/Cosmos-UX-Design:COS-S079-0007"
             ],
             "missing_groups_at_5": [
@@ -6536,7 +6536,7 @@
             "failure_at_5": "mandatory_evidence_missing",
             "rr": 0.25,
             "hit@1": 0,
-            "source_hit@1": 0,
+            "source_hit@1": 1,
             "recall@1": 0.0,
             "complete@1": 0,
             "judged_precision_lower@1": 0.0,
@@ -6584,9 +6584,9 @@
             "ranked": [
               "Double-FW/Cosmos-UX-Design:COS-S126-0004",
               "Double-FW/Cosmos-UX-Design:COS-S003-0008",
-              "Double-FW/Cosmos-UX-Design:COS-S094-0004",
               "Double-FW/Cosmos-UX-Design:COS-S005-0023",
               "Double-FW/Cosmos-UX-Design:COS-S122-0010",
+              "Double-FW/Cosmos-UX-Design:COS-S094-0004",
               "Double-FW/Cosmos-UX-Design:COS-S039-0013",
               "Double-FW/Cosmos-UX-Design:COS-S087-0017",
               "Double-FW/Cosmos-UX-Design:COS-S047-0014",
@@ -6732,7 +6732,7 @@
             "recall@10": 0.7,
             "complete@10": 0.7,
             "judged_precision_lower@10": 0.11,
-            "binary_ndcg_partial@10": 0.649247,
+            "binary_ndcg_partial@10": 0.647418,
             "unjudged@10": 8.9,
             "misleading@10": null
           },
@@ -6862,7 +6862,7 @@
               "recall@10": 1.0,
               "complete@10": 1.0,
               "judged_precision_lower@10": 0.2,
-              "binary_ndcg_partial@10": 0.898861,
+              "binary_ndcg_partial@10": 0.895193,
               "unjudged@10": 8.0,
               "misleading@10": null
             },
@@ -6991,7 +6991,7 @@
               "recall@10": 1.0,
               "complete@10": 1.0,
               "judged_precision_lower@10": 0.2,
-              "binary_ndcg_partial@10": 0.847372,
+              "binary_ndcg_partial@10": 0.841894,
               "unjudged@10": 8.0,
               "misleading@10": null
             }
@@ -7079,7 +7079,7 @@
               "recall@10": 0.666667,
               "complete@10": 0.666667,
               "judged_precision_lower@10": 0.1,
-              "binary_ndcg_partial@10": 0.632954,
+              "binary_ndcg_partial@10": 0.631731,
               "unjudged@10": 9.0,
               "misleading@10": null
             },
@@ -7122,7 +7122,7 @@
               "recall@10": 0.75,
               "complete@10": 0.75,
               "judged_precision_lower@10": 0.125,
-              "binary_ndcg_partial@10": 0.673686,
+              "binary_ndcg_partial@10": 0.670947,
               "unjudged@10": 8.75,
               "misleading@10": null
             },
@@ -7210,7 +7210,7 @@
               "recall@10": 0.8,
               "complete@10": 0.8,
               "judged_precision_lower@10": 0.12,
-              "binary_ndcg_partial@10": 0.763506,
+              "binary_ndcg_partial@10": 0.761315,
               "unjudged@10": 8.8,
               "misleading@10": null
             },
@@ -7253,7 +7253,7 @@
               "recall@10": 0.6,
               "complete@10": 0.6,
               "judged_precision_lower@10": 0.1,
-              "binary_ndcg_partial@10": 0.534988,
+              "binary_ndcg_partial@10": 0.53352,
               "unjudged@10": 9.0,
               "misleading@10": null
             }
@@ -7384,7 +7384,7 @@
               "recall@10": 0.7,
               "complete@10": 0.7,
               "judged_precision_lower@10": 0.11,
-              "binary_ndcg_partial@10": 0.649247,
+              "binary_ndcg_partial@10": 0.647418,
               "unjudged@10": 8.9,
               "misleading@10": null
             },
@@ -7427,7 +7427,7 @@
               "recall@10": 0.7,
               "complete@10": 0.7,
               "judged_precision_lower@10": 0.11,
-              "binary_ndcg_partial@10": 0.649247,
+              "binary_ndcg_partial@10": 0.647418,
               "unjudged@10": 8.9,
               "misleading@10": null
             },
@@ -7470,7 +7470,7 @@
               "recall@10": 0.7,
               "complete@10": 0.7,
               "judged_precision_lower@10": 0.11,
-              "binary_ndcg_partial@10": 0.649247,
+              "binary_ndcg_partial@10": 0.647418,
               "unjudged@10": 8.9,
               "misleading@10": null
             }
@@ -7501,8 +7501,8 @@
               "Double-FW/Cosmos-UX-Design:COS-S007-0008",
               "Double-FW/Cosmos-UX-Design:COS-S007-0009",
               "Double-FW/Cosmos-UX-Design:COS-S122-0007",
-              "Double-FW/Cosmos-UX-Design:COS-S122-0001",
-              "Double-FW/Cosmos-UX-Design:COS-S007-0007"
+              "Double-FW/Cosmos-UX-Design:COS-S007-0007",
+              "Double-FW/Cosmos-UX-Design:COS-S122-0001"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -7562,8 +7562,8 @@
               "Double-FW/Cosmos-UX-Design:COS-S122-0002",
               "Double-FW/Cosmos-UX-Design:COS-S094-0003",
               "Double-FW/Cosmos-UX-Design:COS-S020-0014",
-              "Double-FW/Cosmos-UX-Design:COS-S122-0010",
-              "Double-FW/Cosmos-UX-Design:COS-S007-0009"
+              "Double-FW/Cosmos-UX-Design:COS-S020-0006",
+              "Double-FW/Cosmos-UX-Design:COS-S122-0010"
             ],
             "missing_groups_at_5": [
               "lost-checkout-support-e2"
@@ -7599,7 +7599,7 @@
             "recall@10": 1.0,
             "complete@10": 1,
             "judged_precision_lower@10": 0.2,
-            "binary_ndcg_partial@10": 0.7977228895450266,
+            "binary_ndcg_partial@10": 0.7903864795495061,
             "unjudged@10": 8,
             "misleading@10": null
           },
@@ -7623,8 +7623,8 @@
               "Double-FW/Cosmos-UX-Design:COS-S087-0012",
               "Double-FW/Cosmos-UX-Design:COS-S087-0017",
               "Double-FW/Cosmos-UX-Design:COS-S087-0015",
-              "Double-FW/Cosmos-UX-Design:COS-S087-0018",
               "Double-FW/Cosmos-UX-Design:COS-S088-0001",
+              "Double-FW/Cosmos-UX-Design:COS-S087-0018",
               "Double-FW/Cosmos-UX-Design:COS-S088-0010",
               "Double-FW/Cosmos-UX-Design:COS-S087-0003"
             ],
@@ -7662,7 +7662,7 @@
             "recall@10": 1.0,
             "complete@10": 1,
             "judged_precision_lower@10": 0.2,
-            "binary_ndcg_partial@10": 0.8175295903539445,
+            "binary_ndcg_partial@10": 0.8065735963827293,
             "unjudged@10": 8,
             "misleading@10": null
           },
@@ -7995,10 +7995,10 @@
               "Double-FW/Cosmos-UX-Design:COS-S025-0003",
               "Double-FW/Cosmos-UX-Design:COS-S108-0009",
               "Double-FW/Cosmos-UX-Design:COS-S011-0003",
+              "Double-FW/Cosmos-UX-Design:COS-S037-0003",
               "Double-FW/Cosmos-UX-Design:COS-S091-0003",
-              "Double-FW/Cosmos-UX-Design:COS-S053-0003",
-              "Double-FW/Cosmos-UX-Design:COS-S021-0002",
-              "Double-FW/Cosmos-UX-Design:COS-S008-0010"
+              "Double-FW/Cosmos-UX-Design:COS-S007-0003",
+              "Double-FW/Cosmos-UX-Design:COS-S053-0003"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -8053,12 +8053,12 @@
               "Double-FW/Cosmos-UX-Design:COS-S108-0009",
               "Double-FW/Cosmos-UX-Design:COS-S015-0003",
               "Double-FW/Cosmos-UX-Design:COS-S013-0003",
+              "Double-FW/Cosmos-UX-Design:COS-S060-0009",
               "Double-FW/Cosmos-UX-Design:COS-S069-0003",
               "Double-FW/Cosmos-UX-Design:COS-S061-0003",
-              "Double-FW/Cosmos-UX-Design:COS-S060-0009",
               "Double-FW/Cosmos-UX-Design:COS-S003-0006",
-              "Double-FW/Cosmos-UX-Design:COS-S007-0003",
               "Double-FW/Cosmos-UX-Design:COS-S011-0003",
+              "Double-FW/Cosmos-UX-Design:COS-S007-0003",
               "Double-FW/Cosmos-UX-Design:COS-S005-0018"
             ],
             "missing_groups_at_5": [
@@ -8120,9 +8120,9 @@
               "Double-FW/Cosmos-UX-Design:COS-S096-0003",
               "Double-FW/Cosmos-UX-Design:COS-S068-0014",
               "Double-FW/Cosmos-UX-Design:COS-S099-0006",
-              "Double-FW/Cosmos-UX-Design:COS-S068-0001",
               "Double-FW/Cosmos-UX-Design:COS-S126-0004",
-              "Double-FW/Cosmos-UX-Design:COS-S031-0016"
+              "Double-FW/Cosmos-UX-Design:COS-S068-0001",
+              "Double-FW/Cosmos-UX-Design:COS-S012-0007"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -8148,10 +8148,10 @@
               "Double-FW/Cosmos-UX-Design:COS-S009-0014",
               "Double-FW/Cosmos-UX-Design:COS-S007-0008",
               "Double-FW/Cosmos-UX-Design:COS-S122-0002",
-              "Double-FW/Cosmos-UX-Design:COS-S008-0012",
+              "Double-FW/Cosmos-UX-Design:COS-S008-0014",
               "Double-FW/Cosmos-UX-Design:COS-S122-0009",
               "Double-FW/Cosmos-UX-Design:COS-S122-0010",
-              "Double-FW/Cosmos-UX-Design:COS-S003-0008"
+              "Double-FW/Cosmos-UX-Design:COS-S005-0011"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -8199,11 +8199,11 @@
             "misleading@5": null,
             "hit@10": 0.964286,
             "source_hit@10": 1.0,
-            "recall@10": 0.946429,
-            "complete@10": 0.928571,
-            "judged_precision_lower@10": 0.114286,
-            "binary_ndcg_partial@10": 0.83154,
-            "unjudged@10": 8.857143,
+            "recall@10": 0.928571,
+            "complete@10": 0.892857,
+            "judged_precision_lower@10": 0.110714,
+            "binary_ndcg_partial@10": 0.824948,
+            "unjudged@10": 8.892857,
             "misleading@10": null
           },
           "by_category": {
@@ -8243,11 +8243,11 @@
               "misleading@5": null,
               "hit@10": 0.75,
               "source_hit@10": 1.0,
-              "recall@10": 0.625,
-              "complete@10": 0.5,
-              "judged_precision_lower@10": 0.1,
-              "binary_ndcg_partial@10": 0.309826,
-              "unjudged@10": 9.0,
+              "recall@10": 0.5,
+              "complete@10": 0.25,
+              "judged_precision_lower@10": 0.075,
+              "binary_ndcg_partial@10": 0.263682,
+              "unjudged@10": 9.25,
               "misleading@10": null
             },
             "conflict": {
@@ -8589,11 +8589,11 @@
               "misleading@5": null,
               "hit@10": 1.0,
               "source_hit@10": 1.0,
-              "recall@10": 0.980769,
-              "complete@10": 0.961538,
-              "judged_precision_lower@10": 0.119231,
-              "binary_ndcg_partial@10": 0.87894,
-              "unjudged@10": 8.807692,
+              "recall@10": 0.961538,
+              "complete@10": 0.923077,
+              "judged_precision_lower@10": 0.115385,
+              "binary_ndcg_partial@10": 0.871841,
+              "unjudged@10": 8.846154,
               "misleading@10": null
             },
             "partial": {
@@ -8720,11 +8720,11 @@
               "misleading@5": null,
               "hit@10": 1.0,
               "source_hit@10": 1.0,
-              "recall@10": 1.0,
-              "complete@10": 1.0,
-              "judged_precision_lower@10": 0.121429,
-              "binary_ndcg_partial@10": 0.876584,
-              "unjudged@10": 8.785714,
+              "recall@10": 0.964286,
+              "complete@10": 0.928571,
+              "judged_precision_lower@10": 0.114286,
+              "binary_ndcg_partial@10": 0.8634,
+              "unjudged@10": 8.857143,
               "misleading@10": null
             },
             "practitioner": {
@@ -8894,11 +8894,11 @@
               "misleading@5": null,
               "hit@10": 0.964286,
               "source_hit@10": 1.0,
-              "recall@10": 0.946429,
-              "complete@10": 0.928571,
-              "judged_precision_lower@10": 0.114286,
-              "binary_ndcg_partial@10": 0.83154,
-              "unjudged@10": 8.857143,
+              "recall@10": 0.928571,
+              "complete@10": 0.892857,
+              "judged_precision_lower@10": 0.110714,
+              "binary_ndcg_partial@10": 0.824948,
+              "unjudged@10": 8.892857,
               "misleading@10": null
             },
             "Robust": {
@@ -8937,11 +8937,11 @@
               "misleading@5": null,
               "hit@10": 0.964286,
               "source_hit@10": 1.0,
-              "recall@10": 0.946429,
-              "complete@10": 0.928571,
-              "judged_precision_lower@10": 0.114286,
-              "binary_ndcg_partial@10": 0.83154,
-              "unjudged@10": 8.857143,
+              "recall@10": 0.928571,
+              "complete@10": 0.892857,
+              "judged_precision_lower@10": 0.110714,
+              "binary_ndcg_partial@10": 0.824948,
+              "unjudged@10": 8.892857,
               "misleading@10": null
             },
             "Satisfactory": {
@@ -8980,11 +8980,11 @@
               "misleading@5": null,
               "hit@10": 0.964286,
               "source_hit@10": 1.0,
-              "recall@10": 0.946429,
-              "complete@10": 0.928571,
-              "judged_precision_lower@10": 0.114286,
-              "binary_ndcg_partial@10": 0.83154,
-              "unjudged@10": 8.857143,
+              "recall@10": 0.928571,
+              "complete@10": 0.892857,
+              "judged_precision_lower@10": 0.110714,
+              "binary_ndcg_partial@10": 0.824948,
+              "unjudged@10": 8.892857,
               "misleading@10": null
             }
           },
@@ -9013,8 +9013,8 @@
               "Double-FW/Cosmos-UX-Design:COS-S022-0013",
               "Double-FW/Cosmos-UX-Design:COS-S087-0005",
               "Double-FW/Cosmos-UX-Design:COS-S027-0005",
-              "Double-FW/Cosmos-UX-Design:COS-S021-0011",
               "Double-FW/Cosmos-UX-Design:COS-S021-0014",
+              "Double-FW/Cosmos-UX-Design:COS-S021-0011",
               "Double-FW/Cosmos-UX-Design:COS-S029-0005"
             ],
             "missing_groups_at_5": [],
@@ -9252,11 +9252,11 @@
             "ranked": [
               "Double-FW/Cosmos-UX-Design:COS-S079-0006",
               "Double-FW/Cosmos-UX-Design:COS-S079-0007",
-              "Double-FW/Cosmos-UX-Design:COS-S079-0008",
               "Double-FW/Cosmos-UX-Design:COS-S080-0008",
+              "Double-FW/Cosmos-UX-Design:COS-S079-0008",
+              "Double-FW/Cosmos-UX-Design:COS-S079-0020",
               "Double-FW/Cosmos-UX-Design:COS-S080-0014",
               "Double-FW/Cosmos-UX-Design:COS-S079-0015",
-              "Double-FW/Cosmos-UX-Design:COS-S079-0020",
               "Double-FW/Cosmos-UX-Design:COS-S080-0003",
               "Double-FW/Cosmos-UX-Design:COS-S079-0010",
               "Double-FW/Cosmos-UX-Design:COS-S079-0009"
@@ -9442,7 +9442,7 @@
               "Double-FW/Cosmos-UX-Design:COS-S079-0014",
               "Double-FW/Cosmos-UX-Design:COS-S079-0006",
               "Double-FW/Cosmos-UX-Design:COS-S079-0019",
-              "Double-FW/Cosmos-UX-Design:COS-S061-0004"
+              "Double-FW/Cosmos-UX-Design:COS-S079-0020"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -9499,9 +9499,9 @@
               "Double-FW/Cosmos-UX-Design:COS-S050-0004",
               "Double-FW/Cosmos-UX-Design:COS-S057-0013",
               "Double-FW/Cosmos-UX-Design:COS-S057-0014",
+              "Double-FW/Cosmos-UX-Design:COS-S097-0006",
               "Double-FW/Cosmos-UX-Design:COS-S069-0004",
               "Double-FW/Cosmos-UX-Design:COS-S100-0015",
-              "Double-FW/Cosmos-UX-Design:COS-S097-0006",
               "Double-FW/Cosmos-UX-Design:COS-S122-0003",
               "Double-FW/Cosmos-UX-Design:COS-S099-0006"
             ],
@@ -9563,8 +9563,8 @@
               "Double-FW/Cosmos-UX-Design:COS-S049-0010",
               "Double-FW/Cosmos-UX-Design:COS-S049-0001",
               "Double-FW/Cosmos-UX-Design:COS-S049-0012",
-              "Double-FW/Cosmos-UX-Design:COS-S050-0012",
-              "Double-FW/Cosmos-UX-Design:COS-S049-0009"
+              "Double-FW/Cosmos-UX-Design:COS-S049-0009",
+              "Double-FW/Cosmos-UX-Design:COS-S050-0012"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -9681,8 +9681,8 @@
               "Double-FW/Cosmos-UX-Design:COS-S067-0007",
               "Double-FW/Cosmos-UX-Design:COS-S068-0016",
               "Double-FW/Cosmos-UX-Design:COS-S067-0006",
-              "Double-FW/Cosmos-UX-Design:COS-S059-0006",
               "Double-FW/Cosmos-UX-Design:COS-S067-0016",
+              "Double-FW/Cosmos-UX-Design:COS-S059-0006",
               "Double-FW/Cosmos-UX-Design:COS-S032-0007",
               "Double-FW/Cosmos-UX-Design:COS-S067-0015",
               "Double-FW/Cosmos-UX-Design:COS-S060-0003",
@@ -9864,8 +9864,8 @@
               "Double-FW/Cosmos-UX-Design:COS-S006-0004",
               "Double-FW/Cosmos-UX-Design:COS-S005-0005",
               "Double-FW/Cosmos-UX-Design:COS-S006-0003",
-              "Double-FW/Cosmos-UX-Design:COS-S006-0011",
               "Double-FW/Cosmos-UX-Design:COS-S005-0017",
+              "Double-FW/Cosmos-UX-Design:COS-S006-0011",
               "Double-FW/Cosmos-UX-Design:COS-S006-0013",
               "Double-FW/Cosmos-UX-Design:COS-S010-0007",
               "Double-FW/Cosmos-UX-Design:COS-S005-0003",
@@ -10109,8 +10109,8 @@
               "Double-FW/Cosmos-UX-Design:COS-S121-0007",
               "Double-FW/Cosmos-UX-Design:COS-S010-0015",
               "Double-FW/Cosmos-UX-Design:COS-S105-0026",
-              "Double-FW/Cosmos-UX-Design:COS-S009-0030",
               "Double-FW/Cosmos-UX-Design:COS-S010-0014",
+              "Double-FW/Cosmos-UX-Design:COS-S009-0030",
               "Double-FW/Cosmos-UX-Design:COS-S102-0002",
               "Double-FW/Cosmos-UX-Design:COS-S102-0023",
               "Double-FW/Cosmos-UX-Design:COS-S009-0032"
@@ -10168,13 +10168,13 @@
               "Double-FW/Cosmos-UX-Design:COS-S102-0022",
               "Double-FW/Cosmos-UX-Design:COS-S127-0004",
               "Double-FW/Cosmos-UX-Design:COS-S121-0007",
-              "Double-FW/Cosmos-UX-Design:COS-S009-0030",
+              "Double-FW/Cosmos-UX-Design:COS-S081-0013",
               "Double-FW/Cosmos-UX-Design:COS-S102-0021",
               "Double-FW/Cosmos-UX-Design:COS-S127-0002",
-              "Double-FW/Cosmos-UX-Design:COS-S010-0013",
+              "Double-FW/Cosmos-UX-Design:COS-S009-0030",
               "Double-FW/Cosmos-UX-Design:COS-S127-0003",
-              "Double-FW/Cosmos-UX-Design:COS-S104-0004",
-              "Double-FW/Cosmos-UX-Design:COS-S076-0014"
+              "Double-FW/Cosmos-UX-Design:COS-S010-0013",
+              "Double-FW/Cosmos-UX-Design:COS-S104-0004"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -10227,8 +10227,8 @@
             "decision_correct": null,
             "ranked": [
               "Double-FW/Cosmos-UX-Design:COS-S119-0007",
-              "Double-FW/Cosmos-UX-Design:COS-S095-0017",
               "Double-FW/Cosmos-UX-Design:COS-S110-0001",
+              "Double-FW/Cosmos-UX-Design:COS-S095-0017",
               "Double-FW/Cosmos-UX-Design:COS-S022-0003",
               "Double-FW/Cosmos-UX-Design:COS-S119-0009",
               "Double-FW/Cosmos-UX-Design:COS-S101-0009",
@@ -10352,12 +10352,12 @@
               "Double-FW/Cosmos-UX-Design:COS-S001-0002",
               "Double-FW/Cosmos-UX-Design:COS-S002-0001",
               "Double-FW/Cosmos-UX-Design:COS-S001-0005",
-              "Double-FW/Cosmos-UX-Design:COS-S001-0009",
               "Double-FW/Cosmos-UX-Design:COS-S025-0003",
+              "Double-FW/Cosmos-UX-Design:COS-S001-0009",
               "Double-FW/Cosmos-UX-Design:COS-S001-0003",
-              "Double-FW/Cosmos-UX-Design:COS-S007-0003",
               "Double-FW/Cosmos-UX-Design:COS-S055-0003",
-              "Double-FW/Cosmos-UX-Design:COS-S089-0003"
+              "Double-FW/Cosmos-UX-Design:COS-S089-0003",
+              "Double-FW/Cosmos-UX-Design:COS-S029-0003"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -10414,11 +10414,11 @@
               "Double-FW/Cosmos-UX-Design:COS-S001-0001",
               "Double-FW/Cosmos-UX-Design:COS-S001-0002",
               "Double-FW/Cosmos-UX-Design:COS-S047-0003",
-              "Double-FW/Cosmos-UX-Design:COS-S025-0003",
               "Double-FW/Cosmos-UX-Design:COS-S001-0009",
               "Double-FW/Cosmos-UX-Design:COS-S007-0003",
-              "Double-FW/Cosmos-UX-Design:COS-S003-0004",
-              "Double-FW/Cosmos-UX-Design:COS-S089-0003"
+              "Double-FW/Cosmos-UX-Design:COS-S025-0003",
+              "Double-FW/Cosmos-UX-Design:COS-S089-0003",
+              "Double-FW/Cosmos-UX-Design:COS-S003-0004"
             ],
             "missing_groups_at_5": [
               "contract-e1"
@@ -10477,9 +10477,9 @@
               "Double-FW/Cosmos-UX-Design:COS-S122-0006",
               "Double-FW/Cosmos-UX-Design:COS-S008-0008",
               "Double-FW/Cosmos-UX-Design:COS-S122-0008",
-              "Double-FW/Cosmos-UX-Design:COS-S122-0001",
-              "Double-FW/Cosmos-UX-Design:COS-S007-0014",
               "Double-FW/Cosmos-UX-Design:COS-S003-0007",
+              "Double-FW/Cosmos-UX-Design:COS-S007-0016",
+              "Double-FW/Cosmos-UX-Design:COS-S122-0001",
               "Double-FW/Cosmos-UX-Design:COS-S122-0009",
               "Double-FW/Cosmos-UX-Design:COS-S122-0002"
             ],
@@ -10538,10 +10538,10 @@
               "Double-FW/Cosmos-UX-Design:COS-S122-0010",
               "Double-FW/Cosmos-UX-Design:COS-S122-0008",
               "Double-FW/Cosmos-UX-Design:COS-S122-0009",
-              "Double-FW/Cosmos-UX-Design:COS-S122-0007",
               "Double-FW/Cosmos-UX-Design:COS-S122-0001",
-              "Double-FW/Cosmos-UX-Design:COS-S007-0014",
-              "Double-FW/Cosmos-UX-Design:COS-S008-0013",
+              "Double-FW/Cosmos-UX-Design:COS-S122-0007",
+              "Double-FW/Cosmos-UX-Design:COS-S007-0016",
+              "Double-FW/Cosmos-UX-Design:COS-S008-0015",
               "Double-FW/Cosmos-UX-Design:COS-S122-0004"
             ],
             "missing_groups_at_5": [],
@@ -10600,10 +10600,10 @@
               "Double-FW/Cosmos-UX-Design:COS-S051-0003",
               "Double-FW/Cosmos-UX-Design:COS-S126-0004",
               "Double-FW/Cosmos-UX-Design:COS-S025-0003",
+              "Double-FW/Cosmos-UX-Design:COS-S007-0003",
+              "Double-FW/Cosmos-UX-Design:COS-S081-0003",
               "Double-FW/Cosmos-UX-Design:COS-S069-0003",
-              "Double-FW/Cosmos-UX-Design:COS-S090-0008",
-              "Double-FW/Cosmos-UX-Design:COS-S126-0003",
-              "Double-FW/Cosmos-UX-Design:COS-S059-0003"
+              "Double-FW/Cosmos-UX-Design:COS-S037-0003"
             ],
             "missing_groups_at_5": [
               "evidence-e2"
@@ -10636,11 +10636,11 @@
             "misleading@5": null,
             "hit@10": 1,
             "source_hit@10": 1,
-            "recall@10": 1.0,
-            "complete@10": 1,
-            "judged_precision_lower@10": 0.2,
-            "binary_ndcg_partial@10": 0.42177340954886444,
-            "unjudged@10": 8,
+            "recall@10": 0.5,
+            "complete@10": 0,
+            "judged_precision_lower@10": 0.1,
+            "binary_ndcg_partial@10": 0.23719771276929622,
+            "unjudged@10": 9,
             "misleading@10": null
           },
           {
@@ -10660,13 +10660,13 @@
               "Double-FW/Cosmos-UX-Design:COS-S005-0023",
               "Double-FW/Cosmos-UX-Design:COS-S126-0004",
               "Double-FW/Cosmos-UX-Design:COS-S087-0017",
-              "Double-FW/Cosmos-UX-Design:COS-S094-0004",
-              "Double-FW/Cosmos-UX-Design:COS-S041-0023",
               "Double-FW/Cosmos-UX-Design:COS-S122-0010",
+              "Double-FW/Cosmos-UX-Design:COS-S041-0023",
+              "Double-FW/Cosmos-UX-Design:COS-S094-0004",
               "Double-FW/Cosmos-UX-Design:COS-S047-0014",
               "Double-FW/Cosmos-UX-Design:COS-S059-0021",
-              "Double-FW/Cosmos-UX-Design:COS-S075-0023",
-              "Double-FW/Cosmos-UX-Design:COS-S003-0008"
+              "Double-FW/Cosmos-UX-Design:COS-S003-0008",
+              "Double-FW/Cosmos-UX-Design:COS-S075-0023"
             ],
             "missing_groups_at_5": [
               "evidence-e2"
@@ -10728,8 +10728,8 @@
               "Double-FW/Cosmos-UX-Design:COS-S122-0003",
               "Double-FW/Cosmos-UX-Design:COS-S003-0006",
               "Double-FW/Cosmos-UX-Design:COS-S047-0015",
-              "Double-FW/Cosmos-UX-Design:COS-S098-0006",
-              "Double-FW/Cosmos-UX-Design:COS-S087-0020"
+              "Double-FW/Cosmos-UX-Design:COS-S087-0020",
+              "Double-FW/Cosmos-UX-Design:COS-S098-0006"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -10807,7 +10807,7 @@
             "recall@10": 0.8,
             "complete@10": 0.8,
             "judged_precision_lower@10": 0.12,
-            "binary_ndcg_partial@10": 0.684833,
+            "binary_ndcg_partial@10": 0.683948,
             "unjudged@10": 8.8,
             "misleading@10": null
           },
@@ -10937,7 +10937,7 @@
               "recall@10": 1.0,
               "complete@10": 1.0,
               "judged_precision_lower@10": 0.2,
-              "binary_ndcg_partial@10": 0.903287,
+              "binary_ndcg_partial@10": 0.898861,
               "unjudged@10": 8.0,
               "misleading@10": null
             },
@@ -11154,7 +11154,7 @@
               "recall@10": 0.833333,
               "complete@10": 0.833333,
               "judged_precision_lower@10": 0.116667,
-              "binary_ndcg_partial@10": 0.687006,
+              "binary_ndcg_partial@10": 0.685531,
               "unjudged@10": 8.833333,
               "misleading@10": null
             },
@@ -11328,7 +11328,7 @@
               "recall@10": 0.6,
               "complete@10": 0.6,
               "judged_precision_lower@10": 0.1,
-              "binary_ndcg_partial@10": 0.545259,
+              "binary_ndcg_partial@10": 0.543489,
               "unjudged@10": 9.0,
               "misleading@10": null
             }
@@ -11459,7 +11459,7 @@
               "recall@10": 0.8,
               "complete@10": 0.8,
               "judged_precision_lower@10": 0.12,
-              "binary_ndcg_partial@10": 0.684833,
+              "binary_ndcg_partial@10": 0.683948,
               "unjudged@10": 8.8,
               "misleading@10": null
             },
@@ -11502,7 +11502,7 @@
               "recall@10": 0.8,
               "complete@10": 0.8,
               "judged_precision_lower@10": 0.12,
-              "binary_ndcg_partial@10": 0.684833,
+              "binary_ndcg_partial@10": 0.683948,
               "unjudged@10": 8.8,
               "misleading@10": null
             },
@@ -11545,7 +11545,7 @@
               "recall@10": 0.8,
               "complete@10": 0.8,
               "judged_precision_lower@10": 0.12,
-              "binary_ndcg_partial@10": 0.684833,
+              "binary_ndcg_partial@10": 0.683948,
               "unjudged@10": 8.8,
               "misleading@10": null
             }
@@ -11635,10 +11635,10 @@
               "Double-FW/Cosmos-UX-Design:COS-S020-0008",
               "Double-FW/Cosmos-UX-Design:COS-S122-0008",
               "Double-FW/Cosmos-UX-Design:COS-S122-0001",
+              "Double-FW/Cosmos-UX-Design:COS-S020-0006",
               "Double-FW/Cosmos-UX-Design:COS-S094-0003",
               "Double-FW/Cosmos-UX-Design:COS-S122-0010",
-              "Double-FW/Cosmos-UX-Design:COS-S020-0006",
-              "Double-FW/Cosmos-UX-Design:COS-S008-0013"
+              "Double-FW/Cosmos-UX-Design:COS-S020-0014"
             ],
             "missing_groups_at_5": [
               "lost-checkout-support-e2"
@@ -11674,7 +11674,7 @@
             "recall@10": 1.0,
             "complete@10": 1,
             "judged_precision_lower@10": 0.2,
-            "binary_ndcg_partial@10": 0.8065735963827293,
+            "binary_ndcg_partial@10": 0.7977228895450266,
             "unjudged@10": 8,
             "misleading@10": null
           },
@@ -11948,8 +11948,8 @@
               "Double-FW/Cosmos-UX-Design:COS-S079-0020",
               "Double-FW/Cosmos-UX-Design:COS-S079-0007",
               "Double-FW/Cosmos-UX-Design:COS-S079-0010",
-              "Double-FW/Cosmos-UX-Design:COS-S079-0009",
               "Double-FW/Cosmos-UX-Design:COS-S080-0008",
+              "Double-FW/Cosmos-UX-Design:COS-S079-0009",
               "Double-FW/Cosmos-UX-Design:COS-S079-0006",
               "Double-FW/Cosmos-UX-Design:COS-S080-0003"
             ],
@@ -12009,10 +12009,10 @@
               "Double-FW/Cosmos-UX-Design:COS-S080-0014",
               "Double-FW/Cosmos-UX-Design:COS-S080-0008",
               "Double-FW/Cosmos-UX-Design:COS-S079-0007",
-              "Double-FW/Cosmos-UX-Design:COS-S039-0008",
               "Double-FW/Cosmos-UX-Design:COS-S080-0003",
+              "Double-FW/Cosmos-UX-Design:COS-S039-0008",
               "Double-FW/Cosmos-UX-Design:COS-S079-0011",
-              "Double-FW/Cosmos-UX-Design:COS-S080-0011"
+              "Double-FW/Cosmos-UX-Design:COS-S080-0012"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -12067,10 +12067,10 @@
               "Double-FW/Cosmos-UX-Design:COS-S021-0003",
               "Double-FW/Cosmos-UX-Design:COS-S022-0009",
               "Double-FW/Cosmos-UX-Design:COS-S021-0014",
-              "Double-FW/Cosmos-UX-Design:COS-S108-0009",
-              "Double-FW/Cosmos-UX-Design:COS-S021-0002",
               "Double-FW/Cosmos-UX-Design:COS-S021-0011",
+              "Double-FW/Cosmos-UX-Design:COS-S108-0009",
               "Double-FW/Cosmos-UX-Design:COS-S021-0027",
+              "Double-FW/Cosmos-UX-Design:COS-S021-0002",
               "Double-FW/Cosmos-UX-Design:COS-S021-0001",
               "Double-FW/Cosmos-UX-Design:COS-S025-0003",
               "Double-FW/Cosmos-UX-Design:COS-S021-0024"
@@ -12128,13 +12128,13 @@
               "Double-FW/Cosmos-UX-Design:COS-S108-0009",
               "Double-FW/Cosmos-UX-Design:COS-S013-0003",
               "Double-FW/Cosmos-UX-Design:COS-S005-0018",
-              "Double-FW/Cosmos-UX-Design:COS-S003-0006",
               "Double-FW/Cosmos-UX-Design:COS-S060-0009",
+              "Double-FW/Cosmos-UX-Design:COS-S003-0006",
               "Double-FW/Cosmos-UX-Design:COS-S015-0003",
               "Double-FW/Cosmos-UX-Design:COS-S011-0003",
               "Double-FW/Cosmos-UX-Design:COS-S069-0003",
-              "Double-FW/Cosmos-UX-Design:COS-S007-0003",
-              "Double-FW/Cosmos-UX-Design:COS-S014-0003"
+              "Double-FW/Cosmos-UX-Design:COS-S014-0003",
+              "Double-FW/Cosmos-UX-Design:COS-S113-0007"
             ],
             "missing_groups_at_5": [
               "prompt-injection-e1"
@@ -12196,8 +12196,8 @@
               "Double-FW/Cosmos-UX-Design:COS-S126-0004",
               "Double-FW/Cosmos-UX-Design:COS-S099-0006",
               "Double-FW/Cosmos-UX-Design:COS-S068-0014",
-              "Double-FW/Cosmos-UX-Design:COS-S003-0002",
-              "Double-FW/Cosmos-UX-Design:COS-S012-0007"
+              "Double-FW/Cosmos-UX-Design:COS-S012-0007",
+              "Double-FW/Cosmos-UX-Design:COS-S003-0002"
             ],
             "missing_groups_at_5": [],
             "failure_at_5": null,
@@ -12225,7 +12225,7 @@
               "Double-FW/Cosmos-UX-Design:COS-S009-0014",
               "Double-FW/Cosmos-UX-Design:COS-S122-0010",
               "Double-FW/Cosmos-UX-Design:COS-S122-0009",
-              "Double-FW/Cosmos-UX-Design:COS-S008-0012",
+              "Double-FW/Cosmos-UX-Design:COS-S008-0014",
               "Double-FW/Cosmos-UX-Design:COS-S122-0003"
             ],
             "missing_groups_at_5": [],
