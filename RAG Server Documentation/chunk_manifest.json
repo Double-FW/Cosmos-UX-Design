@@ -4,7 +4,7 @@
   "default_retrieval": false,
   "review_only": true,
   "source_repository": "Double-FW/Cosmos-UX-Design",
-  "source_revision": "67566313ff4782ef281e813c24240ff64534ff49",
+  "source_revision": "a0033fb693d901a99ac17e8775f7c824fcf986e1",
   "repository_licence_blob": "c81c9082482d8d8688d9f604a4194ca30a0320fd",
   "parameters": {
     "min_chars": 400,
@@ -12,14 +12,14 @@
   },
   "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
   "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
-  "chunk_count": 2196,
+  "chunk_count": 2224,
   "source_count": 127,
   "char_count": {
     "min": 7,
-    "median": 419,
+    "median": 423,
     "max": 4210
   },
-  "chunks_below_min": 954,
+  "chunks_below_min": 955,
   "chunks_above_max": 3,
   "sources_without_frontmatter": 11,
   "frontmatter_keys_seen": [
@@ -56,7 +56,7 @@
     "version"
   ],
   "routing_rows": 73,
-  "scenario_count": 516,
+  "scenario_count": 524,
   "scenarios_missing_explicit_verification_binding": [
     "TABS-HISTORY-11"
   ],
@@ -1027,7 +1027,7 @@
     {
       "source_id": "COS-S035",
       "path": "patterns/charts-graphs-and-maps/build.md",
-      "chunks": 12,
+      "chunks": 13,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -1055,7 +1055,7 @@
     {
       "source_id": "COS-S036",
       "path": "patterns/charts-graphs-and-maps/guide.md",
-      "chunks": 15,
+      "chunks": 17,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -1473,7 +1473,7 @@
     {
       "source_id": "COS-S051",
       "path": "patterns/drawer/build.md",
-      "chunks": 15,
+      "chunks": 18,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -1501,7 +1501,7 @@
     {
       "source_id": "COS-S052",
       "path": "patterns/drawer/guide.md",
-      "chunks": 16,
+      "chunks": 18,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -1697,7 +1697,7 @@
     {
       "source_id": "COS-S059",
       "path": "patterns/information-panels/build.md",
-      "chunks": 17,
+      "chunks": 21,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -1725,7 +1725,7 @@
     {
       "source_id": "COS-S060",
       "path": "patterns/information-panels/guide.md",
-      "chunks": 18,
+      "chunks": 20,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -1977,7 +1977,7 @@
     {
       "source_id": "COS-S069",
       "path": "patterns/notifications-and-status-messages/build.md",
-      "chunks": 26,
+      "chunks": 27,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -2005,7 +2005,7 @@
     {
       "source_id": "COS-S070",
       "path": "patterns/notifications-and-status-messages/guide.md",
-      "chunks": 24,
+      "chunks": 26,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -2843,7 +2843,7 @@
     {
       "source_id": "COS-S100",
       "path": "practices/dynamic-content.md",
-      "chunks": 17,
+      "chunks": 18,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -3179,7 +3179,7 @@
     {
       "source_id": "COS-S112",
       "path": "practices/layout.md",
-      "chunks": 8,
+      "chunks": 14,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -3207,7 +3207,7 @@
     {
       "source_id": "COS-S113",
       "path": "practices/making-important-information-stand-out.md",
-      "chunks": 11,
+      "chunks": 12,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -3347,7 +3347,7 @@
     {
       "source_id": "COS-S118",
       "path": "practices/typography.md",
-      "chunks": 33,
+      "chunks": 35,
       "frontmatter_present": true,
       "metadata_gaps": [
         "status",
@@ -3576,7 +3576,7 @@
     {
       "source_id": "COS-S125",
       "path": "testing-matrix/Design Practices.md",
-      "chunks": 13,
+      "chunks": 14,
       "frontmatter_present": false,
       "metadata_gaps": [
         "title",
@@ -3658,70 +3658,70 @@
   "shards": [
     {
       "path": "chunks-001.jsonl.gz",
-      "decoded_sha256": "ee6310842bb39bc9824348359a3203d5f36737011af1d87cd3608ae6258229ba",
+      "decoded_sha256": "658b53712961d8ad2adf63b1bf7d053c7b5ae3a52c9444883c9b55b6f9b87c2b",
       "bytes": 748367,
       "records": 187
     },
     {
       "path": "chunks-002.jsonl.gz",
-      "decoded_sha256": "a6f4f2ed1db5cbc0394c046f2d66491be6cd3867bdc64cad9e06eaeea5a570f3",
+      "decoded_sha256": "41e06fcd5d98f3ae30de8a9cd1fcb6946cebe21e2449a9bbc7d787040876f8c0",
       "bytes": 749499,
       "records": 201
     },
     {
       "path": "chunks-003.jsonl.gz",
-      "decoded_sha256": "4e16eeaee476d0b721479504a8e37e3e4e89af8c97b25212f86093b7ea67fe60",
-      "bytes": 749113,
+      "decoded_sha256": "4e816dd408593c851fa9f7141c8a815a529c9f73cd17aeb3be49a9cbc7767d18",
+      "bytes": 748604,
       "records": 209
     },
     {
       "path": "chunks-004.jsonl.gz",
-      "decoded_sha256": "52947e0632738323f01cf35548378bd1c55cdbbf5660c2835342fde0b4862ddf",
-      "bytes": 743883,
+      "decoded_sha256": "18b4d4795f3757c2d345ef9b2300acd4bb719f544294dc898d6f1cd05c018686",
+      "bytes": 747194,
       "records": 206
     },
     {
       "path": "chunks-005.jsonl.gz",
-      "decoded_sha256": "c4b826c905040860ddfe9ae2da7e86e5634cf0e4f1d7ba6e15da855ec28d9419",
-      "bytes": 749907,
-      "records": 204
+      "decoded_sha256": "a03b1b3b6141d78c5db8f05421271224d6863eaa650539b2b27b6eeeaf6f05df",
+      "bytes": 747835,
+      "records": 200
     },
     {
       "path": "chunks-006.jsonl.gz",
-      "decoded_sha256": "5b8b7496b8cd2fef35d34c25f281d15b1c587c827461f1eb6f1971966f833e80",
-      "bytes": 747197,
-      "records": 208
+      "decoded_sha256": "f5f5e8cf7d58f61b35d55ed7000a35c97a2cb0b4ed43afe7edf5a38b44f6fd5b",
+      "bytes": 748365,
+      "records": 209
     },
     {
       "path": "chunks-007.jsonl.gz",
-      "decoded_sha256": "893bcc91ab1c0e8ec080b2c103bed48a8b64fb8736f743438d4b33b6f3d5cfe4",
-      "bytes": 747616,
-      "records": 220
+      "decoded_sha256": "10f17a315f2ffb417a1ced3ab44d476e9798f4b70b9b0283df93b7095293d03e",
+      "bytes": 748130,
+      "records": 219
     },
     {
       "path": "chunks-008.jsonl.gz",
-      "decoded_sha256": "76ca7e025073d269dd11b5de299ec699617ab416ddcc5aa11182535733184b5f",
-      "bytes": 745727,
-      "records": 213
+      "decoded_sha256": "f292cc36fec11c1cdf528dec61bd3cd8aa4bceac79c70e72822c7043f3cd1d4d",
+      "bytes": 749704,
+      "records": 212
     },
     {
       "path": "chunks-009.jsonl.gz",
-      "decoded_sha256": "eea853698d16312a9f96a2207472f90cf2eee8aec5b47a2dea371c4540a37282",
-      "bytes": 749613,
-      "records": 211
+      "decoded_sha256": "8bde9f8ca377cfe556c6eaa386995f9e21edc137753037f9f6e461c2c9df4e60",
+      "bytes": 749194,
+      "records": 203
     },
     {
       "path": "chunks-010.jsonl.gz",
-      "decoded_sha256": "b0928eae35ce59fcbc0ba0e86068d2b77c32586ca47f2021bbe908ed9ba80ee4",
-      "bytes": 748163,
-      "records": 230
+      "decoded_sha256": "8dece5dfe20aacbbb832f0cb6351f81151240822c29a2de4b18a0800d9f451f0",
+      "bytes": 749335,
+      "records": 223
     },
     {
       "path": "chunks-011.jsonl.gz",
-      "decoded_sha256": "9c4b73ba97e1e7f9eaeb5c134aa237b8ed210f5d1342ca0d65eeaee263f827e1",
-      "bytes": 447907,
-      "records": 107
+      "decoded_sha256": "9460de93834708cae65099279e1ff46aae629539cef8da4d015f7947e15ec1e9",
+      "bytes": 577776,
+      "records": 155
     }
   ],
-  "corpus_sha256": "b3837cc6239c8f7bf5ca4c77d24b2a3e903e45b89b5f3dd4cf01f75eeecc9246"
+  "corpus_sha256": "1015571212f2e9d3c05d4b6460ea324fc95508906de8e4e24aabcb6c8696d337"
 }

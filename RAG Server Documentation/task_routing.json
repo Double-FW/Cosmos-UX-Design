@@ -1358,6 +1358,18 @@
         ]
       },
       {
+        "path": "practices/layout.md",
+        "source_id": "COS-S112",
+        "role": "linked-guidance",
+        "fragments": [
+          "embedded-content"
+        ],
+        "linked_from": [
+          "patterns/charts-graphs-and-maps/guide.md",
+          "patterns/charts-graphs-and-maps/build.md"
+        ]
+      },
+      {
         "path": "qa/supplied/alternative-text.md",
         "dependency_blob": "bc180c68b7626bc9a941cbbf31cfca2476418b08",
         "role": "dependency-review-only",
@@ -2403,6 +2415,20 @@
         ]
       },
       {
+        "path": "practices/layout.md",
+        "source_id": "COS-S112",
+        "role": "linked-guidance",
+        "fragments": [
+          "layout-panels-and-split-views",
+          "scroll-regions",
+          "sticky-content"
+        ],
+        "linked_from": [
+          "patterns/drawer/guide.md",
+          "patterns/drawer/build.md"
+        ]
+      },
+      {
         "path": "qa/supplied/modal-dialog.md",
         "dependency_blob": "34b3a5d80a385f335d7a11527beaf9238b253ef3",
         "role": "dependency-review-only",
@@ -3114,6 +3140,42 @@
         ]
       },
       {
+        "path": "practices/layout.md",
+        "source_id": "COS-S112",
+        "role": "linked-guidance",
+        "fragments": [
+          "separators"
+        ],
+        "linked_from": [
+          "patterns/information-panels/guide.md",
+          "patterns/information-panels/build.md"
+        ]
+      },
+      {
+        "path": "practices/typography.md",
+        "source_id": "COS-S118",
+        "role": "linked-guidance",
+        "fragments": [
+          "code-examples"
+        ],
+        "linked_from": [
+          "patterns/information-panels/guide.md",
+          "patterns/information-panels/build.md"
+        ]
+      },
+      {
+        "path": "practices/making-important-information-stand-out.md",
+        "source_id": "COS-S113",
+        "role": "linked-guidance",
+        "fragments": [
+          "quotes-and-callout-text"
+        ],
+        "linked_from": [
+          "patterns/information-panels/guide.md",
+          "patterns/information-panels/build.md"
+        ]
+      },
+      {
         "path": "qa/supplied/modal-dialog.md",
         "dependency_blob": "34b3a5d80a385f335d7a11527beaf9238b253ef3",
         "role": "dependency-review-only",
@@ -3798,10 +3860,12 @@
         "source_id": "COS-S100",
         "role": "linked-guidance",
         "fragments": [
+          "pull-to-refresh",
           "announcing-status-updates"
         ],
         "linked_from": [
-          "patterns/notifications-and-status-messages/guide.md"
+          "patterns/notifications-and-status-messages/guide.md",
+          "patterns/notifications-and-status-messages/build.md"
         ]
       },
       {
@@ -6792,7 +6856,8 @@
         "source_id": "COS-S070",
         "role": "linked-guidance",
         "fragments": [
-          "why-avoid-toasts"
+          "why-avoid-toasts",
+          "notifications-and-status-messages-20"
         ],
         "linked_from": [
           "practices/dynamic-content.md"
@@ -8058,7 +8123,71 @@
         "path": "patterns/data-tables/guide.md",
         "source_id": "COS-S046",
         "role": "linked-guidance",
+        "fragments": [
+          "scrolling-and-sticky-headers"
+        ],
+        "linked_from": [
+          "practices/layout.md"
+        ]
+      },
+      {
+        "path": "patterns/drawer/guide.md",
+        "source_id": "COS-S052",
+        "role": "linked-guidance",
+        "fragments": [
+          "drawer-10"
+        ],
+        "linked_from": [
+          "practices/layout.md"
+        ]
+      },
+      {
+        "path": "patterns/modal-dialogs/guide.md",
+        "source_id": "COS-S068",
+        "role": "linked-guidance",
         "fragments": [],
+        "linked_from": [
+          "practices/layout.md"
+        ]
+      },
+      {
+        "path": "qa/w3c-act/0ssw9k.md",
+        "dependency_blob": "ef7af9feb508a09e25acc427396a0372ff575da2",
+        "role": "dependency-review-only",
+        "fragments": [],
+        "linked_from": [
+          "practices/layout.md"
+        ]
+      },
+      {
+        "path": "practices/informed-choice-and-preferences.md",
+        "source_id": "COS-S108",
+        "role": "linked-guidance",
+        "fragments": [
+          "permission-requests"
+        ],
+        "linked_from": [
+          "practices/layout.md"
+        ]
+      },
+      {
+        "path": "patterns/charts-graphs-and-maps/guide.md",
+        "source_id": "COS-S036",
+        "role": "linked-guidance",
+        "fragments": [
+          "cgm-08"
+        ],
+        "linked_from": [
+          "practices/layout.md"
+        ]
+      },
+      {
+        "path": "patterns/information-panels/guide.md",
+        "source_id": "COS-S060",
+        "role": "linked-guidance",
+        "fragments": [
+          "information-panels-13"
+        ],
         "linked_from": [
           "practices/layout.md"
         ]
@@ -8160,6 +8289,17 @@
         "role": "linked-guidance",
         "fragments": [
           "announcing-status-updates"
+        ],
+        "linked_from": [
+          "practices/making-important-information-stand-out.md"
+        ]
+      },
+      {
+        "path": "patterns/information-panels/guide.md",
+        "source_id": "COS-S060",
+        "role": "linked-guidance",
+        "fragments": [
+          "information-panels-15"
         ],
         "linked_from": [
           "practices/making-important-information-stand-out.md"
@@ -8564,7 +8704,9 @@
         "path": "practices/layout.md",
         "source_id": "COS-S112",
         "role": "linked-guidance",
-        "fragments": [],
+        "fragments": [
+          "scroll-regions"
+        ],
         "linked_from": [
           "practices/typography.md"
         ]
@@ -8574,6 +8716,17 @@
         "source_id": "COS-S115",
         "role": "linked-guidance",
         "fragments": [],
+        "linked_from": [
+          "practices/typography.md"
+        ]
+      },
+      {
+        "path": "patterns/information-panels/guide.md",
+        "source_id": "COS-S060",
+        "role": "linked-guidance",
+        "fragments": [
+          "information-panels-14"
+        ],
         "linked_from": [
           "practices/typography.md"
         ]

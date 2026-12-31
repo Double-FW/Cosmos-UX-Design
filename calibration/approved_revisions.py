@@ -31,8 +31,58 @@ SERVICE_REVISION = "82232ac1336ef9041b57f0fb5d67e17f4d6f87ec"
 EDIT_REVISION = "6bbcad2df0dd7a19a308105191813f6ceb3e4eed"
 # PR #160 was squash-merged; all seven approved source blobs match merged main.
 COLLECTION_REVISION = "50c09dfe81f6485dac80baadd6973645778152a7"
-IDENTITY_REVISION = "67566313ff4782ef281e813c24240ff64534ff49"
+# PR #161 was squash-merged; all nine approved source blobs match merged main.
+IDENTITY_REVISION = "08c39a37be65edd1f32bd045a17aff1c4db256d2"
+LAYOUT_REVISION = "a0033fb693d901a99ac17e8775f7c824fcf986e1"
 APPROVED_REVISIONS = {
+    "Layout.md": {
+        "path": "practices/layout.md",
+        "revision": LAYOUT_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 13: layout, embedding and content presentation guidance and checks.",
+    },
+    "Dynamic Content.md": {
+        "path": "practices/dynamic-content.md",
+        "revision": LAYOUT_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 13: layout, embedding and content presentation guidance and checks.",
+    },
+    "Typography.md": {
+        "path": "practices/typography.md",
+        "revision": LAYOUT_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 13: layout, embedding and content presentation guidance and checks.",
+    },
+    "Making Important Information Stand Out.md": {
+        "path": "practices/making-important-information-stand-out.md",
+        "revision": LAYOUT_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 13: layout, embedding and content presentation guidance and checks.",
+    },
+    "Drawer.md": {
+        "path": "patterns/drawer/guide.md",
+        "revision": LAYOUT_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 13: layout, embedding and content presentation guidance and checks.",
+    },
+    "build-patterns/Drawer.md": {
+        "path": "patterns/drawer/build.md",
+        "revision": LAYOUT_REVISION,
+        "added_scenarios": ["DRAWER-10", "DRAWER-11", "DRAWER-12"],
+        "reason": "Phase 3 batch 13: layout, embedding and content presentation guidance and checks.",
+    },
+    "Charts, Graphs and Maps.md": {
+        "path": "patterns/charts-graphs-and-maps/guide.md",
+        "revision": LAYOUT_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 13: layout, embedding and content presentation guidance and checks.",
+    },
+    "build-patterns/Charts, Graphs and Maps.md": {
+        "path": "patterns/charts-graphs-and-maps/build.md",
+        "revision": LAYOUT_REVISION,
+        "added_scenarios": ["CGM-08"],
+        "reason": "Phase 3 batch 13: layout, embedding and content presentation guidance and checks.",
+    },
     "Authentication.md": {
         "path": "journeys/authentication/guide.md",
         "revision": IDENTITY_REVISION,
@@ -251,35 +301,35 @@ APPROVED_REVISIONS = {
     },
     "Notifications and Status Messages.md": {
         "path": "patterns/notifications-and-status-messages/guide.md",
-        "revision": STATUS_REVISION,
+        "revision": LAYOUT_REVISION,
         "added_scenarios": [],
-        "reason": "Phase 3 batch 4: service notices, empty/error/degraded states and submission outcomes.",
+        "reason": "Phase 3 batch 13: layout/content variant and acceptance checks; preserves previously approved guidance and scenarios.",
     },
     "build-patterns/Notifications and Status Messages.md": {
         "path": "patterns/notifications-and-status-messages/build.md",
-        "revision": STATUS_REVISION,
+        "revision": LAYOUT_REVISION,
         "added_scenarios": [
             "NOTIFICATIONS-AND-STATUS-MESSAGES-13", "NOTIFICATIONS-AND-STATUS-MESSAGES-14",
             "NOTIFICATIONS-AND-STATUS-MESSAGES-15", "NOTIFICATIONS-AND-STATUS-MESSAGES-16",
             "NOTIFICATIONS-AND-STATUS-MESSAGES-17", "NOTIFICATIONS-AND-STATUS-MESSAGES-18",
-            "NOTIFICATIONS-AND-STATUS-MESSAGES-19",
+            "NOTIFICATIONS-AND-STATUS-MESSAGES-19", "NOTIFICATIONS-AND-STATUS-MESSAGES-20",
         ],
-        "reason": "Phase 3 batch 4: seven service state and outcome checks.",
+        "reason": "Phase 3 batch 13: layout/content variant and acceptance checks; preserves previously approved guidance and scenarios.",
     },
     "Information Panels.md": {
         "path": "patterns/information-panels/guide.md",
-        "revision": CONTEXT_REVISION,
+        "revision": LAYOUT_REVISION,
         "added_scenarios": [],
-        "reason": "Phase 3 batch 3: explicit contextual-information choices, hover cards, toggletips and feature tours.",
+        "reason": "Phase 3 batch 13: layout/content variant and acceptance checks; preserves previously approved guidance and scenarios.",
     },
     "build-patterns/Information Panels.md": {
         "path": "patterns/information-panels/build.md",
-        "revision": CONTEXT_REVISION,
+        "revision": LAYOUT_REVISION,
         "added_scenarios": [
             "INFORMATION-PANELS-08", "INFORMATION-PANELS-09",
-            "INFORMATION-PANELS-10", "INFORMATION-PANELS-11", "INFORMATION-PANELS-12",
+            "INFORMATION-PANELS-10", "INFORMATION-PANELS-11", "INFORMATION-PANELS-12", "INFORMATION-PANELS-13", "INFORMATION-PANELS-14", "INFORMATION-PANELS-15",
         ],
-        "reason": "Phase 3 batch 3: five planned contextual-information checks.",
+        "reason": "Phase 3 batch 13: layout/content variant and acceptance checks; preserves previously approved guidance and scenarios.",
     },
     "Modal Dialogs.md": {
         "path": "patterns/modal-dialogs/guide.md",

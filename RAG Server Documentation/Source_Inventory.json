@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
   "source_repository": "Double-FW/Cosmos-UX-Design",
-  "source_revision": "67566313ff4782ef281e813c24240ff64534ff49",
+  "source_revision": "a0033fb693d901a99ac17e8775f7c824fcf986e1",
   "source_count": 127,
   "selection": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified.",
   "sources": [
@@ -520,7 +520,7 @@
         "companion_path": "patterns/charts-graphs-and-maps/guide.md"
       },
       "source_map": "patterns/charts-graphs-and-maps/package.json",
-      "git_blob": "f1032b34b7b529a8471a48c4d01c584aeb5247e8"
+      "git_blob": "e07fa0e2b7d92947fc06322869e75c6380667479"
     },
     {
       "id": "COS-S036",
@@ -535,7 +535,7 @@
         "companion_path": "patterns/charts-graphs-and-maps/build.md"
       },
       "source_map": "patterns/charts-graphs-and-maps/package.json",
-      "git_blob": "049e69a6e177391ab478baf0dac3235a9e545d03"
+      "git_blob": "ec589ad23cb6bacc3c4f6aef409c4fdc6cd5016a"
     },
     {
       "id": "COS-S037",
@@ -760,7 +760,7 @@
         "companion_path": "patterns/drawer/guide.md"
       },
       "source_map": "patterns/drawer/package.json",
-      "git_blob": "9c01209533b357db52a664949436e9956f1ce67d"
+      "git_blob": "31d20d387906386548420e0c793097e6b52e1664"
     },
     {
       "id": "COS-S052",
@@ -775,7 +775,7 @@
         "companion_path": "patterns/drawer/build.md"
       },
       "source_map": "patterns/drawer/package.json",
-      "git_blob": "6825f9aabce18a6408a9aff79f5b63ff8b6504eb"
+      "git_blob": "ec2cd9ae0ff57f7141bb8d76d46e63a9dc4a1e49"
     },
     {
       "id": "COS-S053",
@@ -880,7 +880,7 @@
         "companion_path": "patterns/information-panels/guide.md"
       },
       "source_map": "patterns/information-panels/package.json",
-      "git_blob": "a3b13abfd0dc5328d61eb1258f3d832cce2b4645"
+      "git_blob": "d987a0235691f3b59d8055464dff99429a8fe870"
     },
     {
       "id": "COS-S060",
@@ -895,7 +895,7 @@
         "companion_path": "patterns/information-panels/build.md"
       },
       "source_map": "patterns/information-panels/package.json",
-      "git_blob": "cafc30def1791bca5eda689b241cecc2591707e1"
+      "git_blob": "494081b72eb80c2defa5aa1c0a5eb1c918a7be65"
     },
     {
       "id": "COS-S061",
@@ -1030,7 +1030,7 @@
         "companion_path": "patterns/notifications-and-status-messages/guide.md"
       },
       "source_map": "patterns/notifications-and-status-messages/package.json",
-      "git_blob": "8dbbafd66d47c931e3302d6f3d967693f75bd256"
+      "git_blob": "78f49f7e2e7c5c517a8140337887adc936857ce2"
     },
     {
       "id": "COS-S070",
@@ -1045,7 +1045,7 @@
         "companion_path": "patterns/notifications-and-status-messages/build.md"
       },
       "source_map": "patterns/notifications-and-status-messages/package.json",
-      "git_blob": "88c98267e6d30e2d3219218cb301baf8c42415cf"
+      "git_blob": "b30bb34d5cc079e41d6966c63ebb58adc9e636e1"
     },
     {
       "id": "COS-S071",
@@ -1479,7 +1479,7 @@
         "qualification": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified."
       },
       "source_map": null,
-      "git_blob": "22b4de271f73c026cb186bd2816d8bcca9773918"
+      "git_blob": "52f1bd4cde215967e10b4a5389db3644684e88c9"
     },
     {
       "id": "COS-S101",
@@ -1635,7 +1635,7 @@
         "qualification": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified."
       },
       "source_map": null,
-      "git_blob": "92c265b8de242689ed56330238c438fab0f1358e"
+      "git_blob": "7da5f00126b32d00be0ee9d338aec0dd8eba62ed"
     },
     {
       "id": "COS-S113",
@@ -1648,7 +1648,7 @@
         "qualification": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified."
       },
       "source_map": null,
-      "git_blob": "0b8f87db971b97ea42f892a2823a36a2afad08ff"
+      "git_blob": "dfcf26c27b128daa22368d67c490215e460f97de"
     },
     {
       "id": "COS-S114",
@@ -1713,7 +1713,7 @@
         "qualification": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified."
       },
       "source_map": null,
-      "git_blob": "e77ff0da6137124d103a6840aa3827a0701da862"
+      "git_blob": "70588652e6634853cdbbfc49be38c2f26ff7909a"
     },
     {
       "id": "COS-S119",
@@ -1792,7 +1792,7 @@
         "qualification": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified."
       },
       "source_map": null,
-      "git_blob": "4753213caf513e536f64ea3b0cf164e46f9fed93"
+      "git_blob": "e9c4b2d13f7fa59a75299b3d817ddd35d51097bf"
     },
     {
       "id": "COS-S125",
@@ -1805,7 +1805,7 @@
         "qualification": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified."
       },
       "source_map": null,
-      "git_blob": "c2823d2eec26f2104957f7b0174d22e93f141208"
+      "git_blob": "9a5dfcc383e664d1f6c6ae7fb710b7827fd99902"
     },
     {
       "id": "COS-S126",
@@ -1862,7 +1862,7 @@
     "patterns/call-to-action/package.json": "aab13fde1cb73ad9ede716162969375c5328c930",
     "patterns/cards/package.json": "1b379e3a1d4ee4e7705fbca82dffcbaea2ef6e01",
     "patterns/carousels-and-sliders/package.json": "3408874d88f711d294b4133925e485faa3c83243",
-    "patterns/charts-graphs-and-maps/package.json": "76b2356056368499a2e991422b80179b9f36d5b6",
+    "patterns/charts-graphs-and-maps/package.json": "987c488da748eedba85c79c2919490b3cac82bc2",
     "patterns/chatbots/package.json": "4b26ac6b134664481a8e140dba675dfcfc0897f3",
     "patterns/combobox/package.json": "209b5b9380893d982e770b12a9b0e3f27fd32cf3",
     "patterns/comments/package.json": "7f073ffa1fdee3e6dec45cc82ca8e09ad796c759",
@@ -1870,16 +1870,16 @@
     "patterns/data-tables/package.json": "ac7e15f6517ee9b33afaeb1640c68ac202bff3b2",
     "patterns/disclosure/package.json": "e19d5ef795d782d9e0f4e09856c330faa6e60d00",
     "patterns/drag-and-drop/package.json": "c55cfc6b9a67a4425c0341cf256b834172bf0859",
-    "patterns/drawer/package.json": "4d43a865bfb7ae30f46a436fcd96cd5a59ecaf38",
+    "patterns/drawer/package.json": "6a79cf2fdcc28478c72913e6f48207f532cbfaf5",
     "patterns/expandable-content-previews/package.json": "91dd74e4f43547d752aca70c11f6ff028f9bf9ee",
     "patterns/filter-and-sort/package.json": "c22094818af49fa85e4b4f3eb47094c09da96930",
     "patterns/global-navigation/package.json": "911f677f30dbdc3fcd5f2ebbeda0a66b76506b35",
-    "patterns/information-panels/package.json": "814fe337c534ab603b572047c7738124242647d8",
+    "patterns/information-panels/package.json": "8f4ece6867da6cceae40ae122f9f1e5851efb901",
     "patterns/load-more/package.json": "eabd26322f5778a1eb60865f6a1aae8ed18c6078",
     "patterns/mega-menu/package.json": "928c3751a34d1bbff4268fa7f082453566e6fd4a",
     "patterns/metadata-strips/package.json": "4d6e43ef3f65997b81c13ec21ed538806677b5b2",
     "patterns/modal-dialogs/package.json": "34d2fbd3f8f93608861ad2b8ccb0f54da1fcc3fd",
-    "patterns/notifications-and-status-messages/package.json": "36971ab4fde0dccaf809faeb4b882fef80dcd030",
+    "patterns/notifications-and-status-messages/package.json": "a241613a54b3381004c6ab00176862085cde3007",
     "patterns/numbered-pagination/package.json": "d7fac24198fd072b8bfb8267d7e41ddf5af5f941",
     "patterns/progress-indicators/package.json": "f442076ae9a62db51c6506c2f84971314bbef452",
     "patterns/promotional-cards/package.json": "7797b0aad83c608563b22fb96fd24b1cd16aba9b",
