@@ -39,6 +39,7 @@ class CalibrationTests(unittest.TestCase):
         report = json.loads(output)
         self.assertEqual(report["historical_stubs_checked"], report["mapped_sources"])
         self.assertEqual(report["build_scenarios"], 390)
+        self.assertEqual(report["current_build_scenarios"], 394)
 
     def test_current_links(self):
         code, output = self.invoke(links)
@@ -65,6 +66,33 @@ class CalibrationTests(unittest.TestCase):
             lambda text: text + "\nUnapproved wording.\n")
         self.assertNotEqual(code, 0)
         self.assertIn("Source wording differs", output)
+
+    def test_approved_media_wording_still_guarded(self):
+        code, output = self.altered(
+            architecture, "patterns/video-controls/guide.md",
+            lambda text: text + "\nUnapproved media wording.\n")
+        self.assertNotEqual(code, 0)
+        self.assertIn("Source wording differs: Video Controls.md", output)
+
+    def test_approved_new_media_scenario_still_guarded(self):
+        code, output = self.altered(
+            architecture, "patterns/video-controls/build.md",
+            lambda text: text.replace("@VIDEO-CONTROLS-30", "@UNEXPECTED-30", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Scenario tags differ: build-patterns/Video Controls.md", output)
+
+    def test_approved_media_link_still_guarded(self):
+        code, output = self.altered(
+            links, "patterns/video-controls/guide.md",
+            lambda text: text.replace("Accessible_Web_Video_Player_Controls.md",
+                                      "unapproved-destination.md", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Video Controls.md link", output)
+
+    def test_approved_media_path_cannot_move(self):
+        from approved_revisions import approved_source
+        with self.assertRaisesRegex(ValueError, "path mismatch"):
+            approved_source("Video Controls.md", "patterns/accordion/guide.md")
 
     def test_unapproved_external_link_is_rejected(self):
         code, output = self.altered(

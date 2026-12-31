@@ -10736,7 +10736,7 @@
             "fragment": "playback-and-sound"
           }
         ],
-        "note": "Video playback and captions/audio description controls; available services vary."
+        "note": "Shared playback and video-specific captions/audio description controls; available services vary."
       },
       "taxonomy": {
         "family_id": "fam-media-player-controls",
@@ -10779,16 +10779,16 @@
         "pat-audio-player-controls--audio"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/video-controls/guide.md",
-            "title": "Video Controls",
-            "role": "partial_guidance",
-            "fragment": "playback-and-sound"
+            "title": "Media Player Controls (Video Controls)",
+            "role": "guidance",
+            "fragment": "audio-only-player"
           }
         ],
-        "note": "Shared playback/seek/volume covered; audio-only and transcript/alternative access contract needs explicit guidance."
+        "note": "Core audio playback, seek, state, independent transcript access and recovery covered; specialist media production and service availability remain context-dependent."
       },
       "taxonomy": {
         "family_id": "fam-media-player-controls",
@@ -10829,10 +10829,10 @@
             "path": "patterns/video-controls/guide.md",
             "title": "Video Controls",
             "role": "guidance",
-            "fragment": "layout"
+            "fragment": "available-media-access-services"
           }
         ],
-        "note": "Video playback and captions/audio description controls; available services vary."
+        "note": "Applicable access services, state, failure and independently reachable alternatives; not a claim of media production coverage."
       },
       "taxonomy": {
         "family_id": "fam-media-player-controls",
@@ -63073,7 +63073,7 @@
       "id": "fam-media-player-controls",
       "name": "Media player controls",
       "scope": "Play, pause, seek and control audio or video, and choose available access services.",
-      "boundary": "Video and audio share playback controls; captions, audio description, tracks and alternatives apply only when relevant and available. Audio-only coverage is still partial."
+      "boundary": "Video and audio share playback controls; captions, audio description, tracks and alternatives apply only when relevant and available. The shared guide covers the core audio-only and video playback tasks; specialist media production remains a separate concern."
     },
     {
       "id": "fam-saving-and-resuming",

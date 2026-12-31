@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
   "source_repository": "Double-FW/Cosmos-UX-Design",
-  "source_revision": "1996e543314d428d57a0761ef6e5b8005f71b9c6",
+  "source_revision": "0857df7140a72b90127471abc49e1731ebbd5ce3",
   "source_count": 127,
   "selection": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified.",
   "sources": [
@@ -1360,7 +1360,7 @@
         "companion_path": "patterns/video-controls/guide.md"
       },
       "source_map": "patterns/video-controls/package.json",
-      "git_blob": "496c2fd4e1555fab3d42698b97c1d30d27e2faaf"
+      "git_blob": "cd88ac926ee613668330559ef613e1d03d2c7978"
     },
     {
       "id": "COS-S092",
@@ -1375,7 +1375,7 @@
         "companion_path": "patterns/video-controls/build.md"
       },
       "source_map": "patterns/video-controls/package.json",
-      "git_blob": "9431c4b2c6834fa84e498d6687ff41de245cf5ed"
+      "git_blob": "f3948ca25bf93546b7509fb922925198390c2cdb"
     },
     {
       "id": "COS-S093",
@@ -1792,7 +1792,7 @@
         "qualification": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified."
       },
       "source_map": null,
-      "git_blob": "f1e7f132bbc69289a071038865dcfe7841e4686e"
+      "git_blob": "ff83e0c6997885788c3f9927352b595922ff1388"
     },
     {
       "id": "COS-S125",
@@ -1890,7 +1890,7 @@
     "patterns/switches-and-toggle-buttons/package.json": "004c2bb210793ef18031b8d07fb0aa16a63ee10e",
     "patterns/tabs/package.json": "e4c44db5f97d235a03da326f2adcb4728d66124b",
     "patterns/tooltips/package.json": "5d026f0108133fc789ad34b5417491e4fbc7f5ad",
-    "patterns/video-controls/package.json": "e4a715b4eaa36c132ed87db1c8278eac83a9367f",
+    "patterns/video-controls/package.json": "b918d4919be6faf720165cb51de39b6a8d68291f",
     "qa/supplied/accordion.md": "dbb39aebccae5a859ce4a16ff1ebc49136927ccb",
     "qa/supplied/alternative-text.md": "bc180c68b7626bc9a941cbbf31cfca2476418b08",
     "qa/supplied/call-to-action.md": "eb1649df34256071b761c7e353a0e3bdd74213ee",

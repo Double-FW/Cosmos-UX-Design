@@ -1,9 +1,11 @@
 ---
 title: "Video Controls"
-description: "Help people operate web video and use its accessibility features."
+description: "Help people operate audio and video players and use the available access services."
 ---
 
 # Video Controls
+
+Also known as **Media Player Controls**: the shared pattern for audio and video.
 
 ## Contents
 
@@ -17,13 +19,13 @@ description: "Help people operate web video and use its accessibility features."
 
 ## Introduction
 
-Help people start, pause and seek through a video, control its sound and reach the available access services. Start with native browser controls. If you build a custom player, keep its most-used actions easy to find and preserve access when the enhancement fails. Use [Accessible Interactive Media Control](https://github.com/Double-FW/Inclusive-Media-Interfaces/blob/main/Accessible_Interactive_Media_Control.md) for broader media interaction and input guidance.
+Help people start, pause and seek through audio or video, control its sound and reach the available access services. Audio-only and video players share the playback contract; apply media-specific controls and alternatives only where relevant. Start with native browser controls. If you build a custom player, keep its most-used actions easy to find and preserve access when the enhancement fails. Use [Accessible Interactive Media Control](https://github.com/Double-FW/Inclusive-Media-Interfaces/blob/main/Accessible_Interactive_Media_Control.md) for broader media interaction and input guidance.
 
 <span id="recommended-markup"></span>
 
 ## Markup
 
-Start with the native video element and its controls. Use labelled buttons and a labelled range input when adding custom controls.
+Start with the native video or audio element and its controls. Use labelled buttons and a labelled range input when adding custom controls.
 
 <span id="recommended-layout"></span>
 
@@ -65,6 +67,20 @@ For a recording, use seconds for `min`, `max` and `value`, and set the maximum f
 
 For live media, use the actual seekable window if the stream supports seeking. When seeking is unavailable, remove or disable the seek control and explain its availability where that helps people understand the player.
 
+### Audio-only player
+
+Use native `<audio controls>` as the baseline for audio-only recordings or streams. Give each player a meaningful programme or recording name; distinguish multiple players on the same page using their surrounding headings or labelled groups. Where a browser exposes native controls differently, verify the actual names, operation and focus order on supported platforms.
+
+Apply the shared Play/Pause, mute and volume (where supported), seek, buffering, failure and end-of-playback behaviour to audio. Never start audible audio on load, focus, hover or scroll. Audio starts when the person chooses Play; switching focus or returning to the page must not restart a paused recording. If an explicitly opted-in sequence is supported, provide an off setting and cancel pending starts on pause or opt-out. Do not offer a video-only caption, fullscreen or picture-in-picture control for audio-only content.
+
+For a recording, expose elapsed time and duration; for a live stream, identify it as live and offer seeking only within its actual seekable window. Where speed, volume or skip controls are offered, label their purpose and current value and operate them through supported input methods. Reflect actual media state, including platform changes; do not announce every time update.
+
+Provide a clearly labelled transcript link beside prerecorded speech or meaningful sound, with the transcript accessible independently of the player and its scripts. The transcript describes relevant sounds as well as speech. For live audio, identify available live alternatives without promising an unavailable service. If playback fails, keep the transcript or other supplied alternative reachable and provide a clear recovery choice. A transcript is content access, not a playback control, and does not replace synchronised captions where these are required for video.
+
+### Available media access services
+
+Apply video captions, audio description, language tracks, described versions and sign-language versions according to the content and available services. Make their availability and selected state clear before and during playback. Use distinct labels for captions, audio description and transcripts; do not imply that captions provide audio description or that a transcript is synchronised. If a service is provided as a separate destination, label the link and keep it accessible independently of playback. Do not display an inoperative service control. If an offered service fails, explain the failure and identify any available alternative without silently changing the user's preference.
+
 <span id="reference-implementation"></span>
 
 ## Build this pattern
@@ -83,6 +99,22 @@ This baseline uses native playback and text-track controls. Replace the example 
 Select a fallback that can be used independently, such as an accessible video destination or a download with its matching caption file where appropriate. Provide access to the transcript or described version when supplied.
 
 Keep custom controls hidden until their event handling, state updates and available access services work. Replace the native controls only then. If the enhancement fails, restore native controls and keep alternative access links available. See [Progressive Enhancement](../../practices/progressive-enhancement.md).
+
+### Audio-only markup example
+
+Use the real recording and transcript paths in the host:
+
+```html
+<section aria-labelledby="episode-title">
+  <h2 id="episode-title">Programme interview</h2>
+  <audio controls preload="metadata" aria-labelledby="episode-title">
+    <source src="interview.mp3" type="audio/mpeg">
+  </audio>
+  <p><a href="interview-transcript.html">Read the programme interview transcript</a></p>
+</section>
+```
+
+Keep the transcript outside the audio element so that it remains reachable even when the source fails. Do not remove native controls until a custom replacement has been verified.
 
 ### Timeline markup
 
@@ -109,6 +141,10 @@ Run the checks on the supported browsers, devices and assistive technologies. Us
 | <span id="video-controls-07"></span> If opt-in autoplay is supported, enable it and reload. Pause the video, move focus away and scroll away and back. Turn autoplay off and reload. In a separate run, reload with reduced motion enabled. | Opted-in playback starts muted. A paused video stays paused during navigation within the page. Turning autoplay off or enabling reduced motion prevents automatic starts on load. The Play control remains usable for informational video. |
 | <span id="video-controls-08"></span> Let a clip finish with loop and auto-next off. Where those options exist, test them separately. Pause near the end or during any auto-next countdown. Turn auto-next off, navigate to another video and let it finish. | The default is one play-through. Each opted-in mode behaves as labelled. Pausing cancels any pending start. The next item waits for activation after opt-out, and focus remains usable throughout. |
 | <span id="video-controls-09"></span> Interrupt playback or seek with buffering, then simulate a playback failure. | Feedback is perceivable, controls reflect the actual state and the available recovery action is clear. |
+| <span id="video-controls-27"></span> Load an audio-only recording with scripts blocked and with enhancement failure; follow its transcript link; simulate a source failure. | A named native player remains operable if the source loads; the labelled transcript stays independently reachable and the error and available recovery are clear. |
+| <span id="video-controls-28"></span> Load audio with autoplay off; focus, hover and scroll; activate Play, change supported volume or speed controls, pause, move away and return. | Audio is silent until activation, state and available controls agree with actual playback, and paused audio does not restart. |
+| <span id="video-controls-29"></span> Seek a recording, then test live streams with and without a seekable window using supported inputs. | Recording position and duration agree; live seeking respects the actual available range, and unavailable seeking is not offered as operative. Routine time changes are not repeatedly announced. |
+| <span id="video-controls-30"></span> Navigate between two named players and inspect available audio-only and video access services; change an offered service and simulate its failure. | Players are distinguishable; only applicable services appear; controls expose their actual state, failures are clear, and independent alternatives remain reachable. |
 
 ### Supplied QA scripts
 
@@ -128,7 +164,8 @@ Apply these proposed rules where their applicability conditions are met. Use the
 
 ## Sources
 
-- [Accessible web video controls in Inclusive Media Interfaces](https://github.com/Double-FW/Inclusive-Media-Interfaces/blob/main/Accessible_Video_Controls_Organisation_Agnostic_Draft.md)
+- [Accessible web video player controls in Inclusive Media Interfaces](https://github.com/Double-FW/Inclusive-Media-Interfaces/blob/main/Accessible_Web_Video_Player_Controls.md)
+- [Historical video controls draft](https://github.com/Double-FW/Inclusive-Media-Interfaces/blob/main/Accessible_Video_Controls_Organisation_Agnostic_Draft.md)
 - [MDN: Using the ARIA group role](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques/Using_the_group_role)
 - [What is an accessible name?](https://developer.paciellogroup.com/blog/2017/04/what-is-an-accessible-name/)
 - [IE focus bugs with focusable elements](https://simplyaccessible.com/article/7-solutions-svgs/#acc-heading-4)

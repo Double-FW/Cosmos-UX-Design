@@ -25,7 +25,7 @@ class TaxonomyTests(unittest.TestCase):
             "pat-video-player-controls", "pat-audio-player-controls",
             "pat-media-accessibility-controls",
         })
-        self.assertEqual(self.resolve("pat-audio-player-controls")["record"]["guidance_coverage"]["status"], "partial")
+        self.assertEqual(self.resolve("pat-audio-player-controls")["record"]["guidance_coverage"]["status"], "covered")
         self.assertEqual(self.resolve("pat-media-accessibility-controls")["record"]["record_kind"], "capability")
 
     def test_exact_existing_id_wins_over_ambiguous_names(self):

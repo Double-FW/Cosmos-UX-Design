@@ -9,6 +9,8 @@ import subprocess
 from pathlib import Path
 from urllib.parse import unquote
 
+from approved_revisions import approved_source
+
 ROOT = Path(__file__).resolve().parents[1]
 LINK = re.compile(r"\]\(([^\s)]+)\)")
 BASELINE_TREE = "306f3760dc327e8498d23372528df258692ac029"
@@ -58,16 +60,20 @@ def main():
         try:
             before = subprocess.check_output(["git", "-C", str(ROOT), "show", f"{args.baseline_ref}:{old}"], stderr=subprocess.PIPE, text=True)
             after = (ROOT / new).read_text(encoding="utf-8")
-        except (OSError, subprocess.CalledProcessError) as error:
+            approved = approved_source(old, new)
+        except (OSError, ValueError, subprocess.CalledProcessError) as error:
             problems.append(f"{old}: cannot read source: {error}")
             continue
-        original, current = LINK.findall(before), LINK.findall(after)
+        # Approved revisions are already at the current path; resolve their
+        # relative links from that path, not from the historical filename.
+        compare_source = new if approved is not None else old
+        original, current = LINK.findall(approved if approved is not None else before), LINK.findall(after)
         if len(original) != len(current):
             problems.append(f"{old}: link count changed ({len(original)} to {len(current)})")
             continue
         for index, (first, second) in enumerate(zip(original, current), 1):
             checked += 1
-            old_dest, new_dest = destination(first, old, paths), destination(second, new, paths)
+            old_dest, new_dest = destination(first, compare_source, paths), destination(second, new, paths)
             if old_dest != new_dest:
                 key = (old, old_dest, new_dest)
                 if key in exceptions:

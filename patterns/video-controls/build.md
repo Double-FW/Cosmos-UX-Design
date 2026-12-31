@@ -13,7 +13,7 @@ description: "Specify and verify the Video Controls pattern in the host interfac
 
 ## Standalone build prompt
 
-Build Video Controls to make playback, seeking, captions and audio description operable. Help people start, pause and seek through a video, control its sound and reach the available access services. Start with native browser controls. If you build a custom player, keep its most-used actions easy to find and preserve access when the enhancement fails. Use Accessible Interactive Media Control for broader media interaction and input guidance.
+Build Media Player Controls (the Video Controls package) to make audio and video playback, seeking and applicable access services operable. Help people start, pause and seek through audio or video, control its sound and reach the available access services. For audio-only content, include an independently reachable transcript for prerecorded speech or meaningful sound, a named player, and only applicable controls. For live media, respect the actual seekable window. Start with native browser controls. If you build a custom player, keep its most-used actions easy to find and preserve access when the enhancement fails. Use Accessible Interactive Media Control for broader media interaction and input guidance.
 
 Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/contracts/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Video Controls matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
 
@@ -199,6 +199,43 @@ Feature: Video Controls
     When that video finishes
     Then the next item waits for activation
     And focus remains usable
+ 
+  @VIDEO-CONTROLS-27
+  Scenario: Use an audio recording and its independent transcript
+    Given an audio-only recording of speech has native controls and an adjacent transcript link
+    When scripts are blocked or enhancement fails
+    Then the named native player remains operable if the media loads
+    And the transcript remains reachable independently
+    When the source fails
+    Then the failure and available recovery are clear
+    And the transcript remains reachable
+
+  @VIDEO-CONTROLS-28
+  Scenario: Control audible audio without unexpected playback
+    Given a paused audio recording has autoplay off and supported volume or speed controls
+    When the page loads and the person focuses, hovers or scrolls past the audio
+    Then audio remains silent and paused
+    When the person activates Play, changes an available control, pauses, moves away and returns
+    Then the actual state and control names or values agree
+    And paused audio does not restart
+
+  @VIDEO-CONTROLS-29
+  Scenario: Seek recorded and live audio within the available range
+    Given a recording with known duration and live streams with and without a seekable window
+    When the person seeks using supported keyboard, touch or pointer inputs
+    Then the recording position and duration agree
+    And the live player permits seeking only within its actual seekable window
+    And unavailable seeking is not offered as operative
+    And routine time changes are not repeatedly announced
+
+  @VIDEO-CONTROLS-30
+  Scenario: Identify multiple players and available access services
+    Given two named players include an audio recording and a video with access services and independent alternatives
+    When the person navigates between players and changes an offered service
+    Then the players are distinguishable and only applicable controls are offered
+    And the selected state agrees with actual media output
+    When the offered service fails
+    Then the failure is clear and independent alternatives remain reachable
 ```
 
 ## Retrieval pack
@@ -214,6 +251,8 @@ Feature: Video Controls
 - [Playback and sound](guide.md#playback-and-sound)
 - [Looping and playing the next video](guide.md#looping-and-playing-the-next-video)
 - [Seek through the video](guide.md#seek-through-the-video)
+- [Audio-only player](guide.md#audio-only-player)
+- [Available media access services](guide.md#available-media-access-services)
 
 ## Verification and acceptance
 
@@ -259,5 +298,10 @@ Start, pause, seek and change tracks and verify fallback, captions and relevant 
 - `VIDEO-CONTROLS-22` · Use the verification sequence for `VIDEO-CONTROLS-08` above.
 
 - `VIDEO-CONTROLS-23` · Use the verification sequence for `VIDEO-CONTROLS-08` above.
+
+- `VIDEO-CONTROLS-27` · [Guide procedure and expected result](guide.md#video-controls-27)
+- `VIDEO-CONTROLS-28` · [Guide procedure and expected result](guide.md#video-controls-28)
+- `VIDEO-CONTROLS-29` · [Guide procedure and expected result](guide.md#video-controls-29)
+- `VIDEO-CONTROLS-30` · [Guide procedure and expected result](guide.md#video-controls-30)
 
 Use the [manual and ACT procedures](guide.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.
