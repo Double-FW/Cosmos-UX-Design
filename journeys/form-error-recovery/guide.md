@@ -43,6 +43,10 @@ Preserve valid answers and editable invalid values where appropriate. Where a fi
 
 On a service failure, explain whether the submission was accepted or still pending, keep recoverable inputs and offer a usable retry or support route. Confirm successful resubmission with a clear outcome.
 
+### Recover from specialised input and sensitive-field errors
+
+Use the [specialised field guidance](../../practices/html-form-elements.md#specialised-input-formats-and-units) for format, names, addresses and identifiers; use [character and word counts](../../practices/forms.md#character-and-word-counts) for constrained text. Test manual entry, paste, correction, available fallback and the actual format rules. Treat a failed lookup, identity match or payment verification as a service or verification problem unless the field itself is invalid. Maintain a safe retry or assistance route. For sensitive fields preserve or require re-entry according to the approved handling policy; the summary, messages and evidence must not expose credentials or unrelated personal details. Distinguish a declined optional equality question from a missing required answer.
+
 ## Build this pattern
 
 [Build Form Error Recovery](build.md) using the prompt, acceptance scenarios and verification plan. Confirm the host variant and its supported inputs before implementation.
@@ -60,6 +64,15 @@ The following IDs identify Cosmos verification procedures. Record the tested var
 | FORM-RECOVERY-03 | Recover without enhancement. Keyboard and screen reader. Save the returned page and a trace of the correction route. | Returned errors and links are usable in reading order and a valid submission succeeds. |
 | FORM-RECOVERY-04 | Separate failure from invalid input. Controlled browser fixture. Record failure, preserved input and retry result. | The failure identifies a next step, preserves recoverable values and leaves valid fields free of false field errors. |
 | FORM-RECOVERY-05 | Verify successful recovery. Browser and human review. Record the confirmed result and any assistance required. | Success is clear and obsolete validation errors are no longer exposed in the current view. |
+| FORM-RECOVERY-06 | Keyboard, paste, dictation where supported and server fixture; compare accepted input, caret and displayed unit. | Format and units are clear; valid data remains correctable and invalid or ambiguous data has a useful associated error. |
+| FORM-RECOVERY-07 | Exercise below/at/over-limit text including paste, composed characters and line breaks; repeat with scripts blocked. | The count, announcement and validation agree; text remains editable and the obsolete error is removed. |
+| FORM-RECOVERY-08 | Use synthetic names with one component, multiple components, punctuation and different scripts; inspect saved display. | Names are not silently altered or excluded by an unjustified format restriction. |
+| FORM-RECOVERY-09 | Simulate no match, failure and differing regional structures; test manual editing and review. | The address can be supplied and corrected without a successful lookup. |
+| FORM-RECOVERY-10 | Use provider test data, invalid format and unavailable verification fixtures; inspect redacted messages and review. | Account purpose, format and verification state are clear; sensitive details stay within the approved route. |
+| FORM-RECOVERY-11 | Use provider test fixtures for field correction, decline and uncertain result; review messages, retained information and authorised retry. | Card entry and correction are usable, credentials stay protected and the outcome is not misrepresented. |
+| FORM-RECOVERY-12 | Use recognised synthetic formats, spacing and case variants plus missing identifier; check labels and help. | Accepted formats are usable, invalid or missing entries have an explained route and the identifier is not unnecessarily disclosed. |
+| FORM-RECOVERY-13 | Use designated NHS test data and missing/invalid number fixtures; check alternative routing and redacted evidence. | The identifier can be entered and corrected, or the person can follow the appropriate alternative without a false identity claim. |
+| FORM-RECOVERY-14 | Test skip, decline and changes to conditional answers with synthetic data; inspect validation and completion. | The person can continue without disclosing optional data; any requested access support remains independently available. |
 
 ## Sources
 

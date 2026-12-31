@@ -12,6 +12,7 @@ description: Help people enter information, correct errors and submit a web form
 - [Form markup](#form-markup)
 - [Further Advice](#further-advice)
   - [Validation](#validation)
+  - [Character and word counts](#character-and-word-counts)
   - [Error messages](#error-messages)
 - [Correcting a field](#correcting-a-field)
 - [Checks](#checks)
@@ -46,6 +47,12 @@ Omit a general [Reset button](https://www.nngroup.com/articles/reset-and-cancel-
 Start a fresh form without `aria-invalid`. Validate on submission and give earlier feedback where it helps people fix a completed entry. If validating during typing, give people time to finish an answer and avoid repeatedly announcing intermediate errors. Use client-side validation to give convenient feedback. Validate submitted values on the server even when the browser has already checked them. Disable the browser’s validation UI with `novalidate` only when the form has an accessible alternative for reporting and recovering from errors.
 
 When validation identifies an error, set `aria-invalid="true"` and associate the visible error with the field. Keep the entered values and leave the fields editable. Keep the submit control available so a person can attempt submission and find out what needs attention. During a pending request, communicate progress and prevent duplicate submissions as needed. If an entry passes a format check, describe that result accurately. A valid format can still contain incorrect information.
+
+### Character and word counts
+
+Set a limit only when there is a justified task or service constraint. State the limit and what it counts (characters or words) before people enter text, in a visible hint associated with the field. Keep the current remaining amount or excess available as text, close to the field, and make it understandable without colour. A password strength indication is a distinct security aid, not a substitute for the limit and format instructions.
+
+Allow typing, dictation, pasting and editing even when the limit is exceeded; avoid cutting off an answer without explanation or losing entered text. Count the same way in client and server validation, including line breaks and composed or multi-code-point characters where supported. Announce useful threshold crossings or updates after a pause rather than every keystroke; use one appropriate live region without moving focus. The visible count should remain accurate while editing. If there is no enhancement, keep the limit visible and show an actionable associated error after submission, preserving the editable answer. Revalidate when corrected and remove the obsolete error. See [GOV.UK Character count](https://design-system.service.gov.uk/components/character-count/) for an implementation reference.
 
 ### Error messages
 
@@ -97,7 +104,8 @@ Detect missing or empty accessible names and broken ID references. Use manual ch
 2. Submit with several errors. Verify that entered values remain and each error can be located from the summary or submission feedback. Correct one field and check that the others still show their errors.
 3. Simulate a failed request and retry. Check that the draft remains available and success is communicated only after acceptance.
 4. Where autofill or a specialised input is offered, check that people can enter and correct values manually. Confirm that autofill puts the expected information in the right fields when it is enabled.
-5. Increase text size and test a narrow viewport separately. Repeat with forced colours. Check that labels, instructions, focus and errors remain visible and usable.
+5. Test any character or word limit by typing and pasting below, at and over the limit. Compare the visible count with server validation, test the announced update and correct the text without losing it. Repeat with scripts blocked.
+6. Increase text size and test a narrow viewport separately. Repeat with forced colours. Check that labels, instructions, focus and errors remain visible and usable.
 
 ### Supplied QA scripts
 
@@ -106,6 +114,8 @@ Detect missing or empty accessible names and broken ID references. Use manual ch
 Read the [applicability and review notes](../qa/Review.md) before using these scripts for release decisions.
 
 ## Sources
+
+- [GOV.UK Design System: Character count](https://design-system.service.gov.uk/components/character-count/)
 
 - [Problems with using placeholders for labels](https://www.smashingmagazine.com/2018/06/placeholder-attribute/)
 - [Native form validation](https://medium.com/samsung-internet-dev/native-form-validation-part-3-8e643e1dd06)

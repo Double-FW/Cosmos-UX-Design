@@ -2575,6 +2575,7 @@
         "source_id": "COS-S102",
         "role": "linked-guidance",
         "fragments": [
+          "character-and-word-counts",
           "validation"
         ],
         "linked_from": [
@@ -2586,7 +2587,16 @@
         "path": "practices/html-form-elements.md",
         "source_id": "COS-S105",
         "role": "linked-guidance",
-        "fragments": [],
+        "fragments": [
+          "specialised-input-formats-and-units",
+          "name-entry",
+          "address-entry",
+          "bank-detail-entry",
+          "payment-card-entry",
+          "national-insurance-number-entry",
+          "nhs-number-entry",
+          "equality-information-entry"
+        ],
         "linked_from": [
           "journeys/form-error-recovery/guide.md",
           "journeys/form-error-recovery/build.md"
@@ -6910,6 +6920,48 @@
         "source_id": "COS-S028",
         "role": "linked-guidance",
         "fragments": [],
+        "linked_from": [
+          "practices/html-form-elements.md"
+        ]
+      },
+      {
+        "path": "journeys/baskets-and-checkout/guide.md",
+        "source_id": "COS-S008",
+        "role": "linked-guidance",
+        "fragments": [
+          "confirm-or-recover"
+        ],
+        "linked_from": [
+          "practices/html-form-elements.md"
+        ]
+      },
+      {
+        "path": "patterns/notifications-and-status-messages/guide.md",
+        "source_id": "COS-S070",
+        "role": "linked-guidance",
+        "fragments": [
+          "confirmation-pages"
+        ],
+        "linked_from": [
+          "practices/html-form-elements.md"
+        ]
+      },
+      {
+        "path": "practices/informed-choice-and-preferences.md",
+        "source_id": "COS-S108",
+        "role": "linked-guidance",
+        "fragments": [],
+        "linked_from": [
+          "practices/html-form-elements.md"
+        ]
+      },
+      {
+        "path": "journeys/form-error-recovery/guide.md",
+        "source_id": "COS-S010",
+        "role": "linked-guidance",
+        "fragments": [
+          "testing-approach-and-act-scripts"
+        ],
         "linked_from": [
           "practices/html-form-elements.md"
         ]

@@ -27,6 +27,8 @@ Preserve valid answers and editable invalid values where appropriate. Where a fi
 
 On a service failure, explain whether the submission was accepted or still pending, keep recoverable inputs and offer a usable retry or support route. Confirm successful resubmission with a clear outcome.
 
+For specialised field variants use the [HTML Form Elements guide](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/practices/html-form-elements.md#specialised-input-formats-and-units) and [Forms character and word counts](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/practices/forms.md#character-and-word-counts). Use synthetic fixtures and the approved secure handling policy; do not expose personal identifiers or payment credentials in evidence. Distinguish field invalidity from lookup/verification failure, uncertain outcome and optional disclosure.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -64,6 +66,69 @@ Feature: Form Error Recovery
     Given all previously invalid fields have been corrected
     When the person submits the corrected form
     Then success is clear and obsolete validation errors are no longer exposed in the current view
+
+  @FORM-RECOVERY-06
+  Scenario: Edit specialised values without a forced format
+    Given a field collects a formatted identifier or a quantity with a unit
+    When the person pastes and edits a supported value and corrects an invalid value
+    Then the unit and format are clear and editing, leading zeroes and caret behaviour remain usable where relevant
+    And validation interprets the supported value correctly and reports ambiguity without loss
+
+  @FORM-RECOVERY-07
+  Scenario: Correct a character or word limit
+    Given a justified text limit is stated before entry
+    When the person types and pastes below, at and beyond the limit and then corrects the answer
+    Then the visible count and server result agree, and useful feedback is available without moving focus
+    And no text is silently discarded and the limit and correction remain available without enhancement
+
+  @FORM-RECOVERY-08
+  Scenario: Enter a name without an arbitrary format
+    Given the service has stated its actual name requirement
+    When the person enters a supported single name or name with non-English characters and corrects it
+    Then the field accepts the appropriate name structure or offers an explained alternative
+    And the stored display value preserves the intended spelling
+
+  @FORM-RECOVERY-09
+  Scenario: Enter an address when lookup fails
+    Given the address may not appear in the lookup service or may follow a different local structure
+    When the person tries the lookup, uses manual entry and reviews the result
+    Then the manual route remains usable when search fails or returns no match
+    And the confirmed address reflects their entry and inapplicable fields are not required
+
+  @FORM-RECOVERY-10
+  Scenario: Correct bank details securely
+    Given a secure service collects account details for an identified payment purpose
+    When the person pastes a supported account identifier, corrects an error and reviews it
+    Then the appropriate account format including leading zeroes is preserved and the actual validation result is clear
+    And correction or a secure alternative is available without exposing sensitive values in errors or evidence
+
+  @FORM-RECOVERY-11
+  Scenario: Recover from a card detail or provider failure
+    Given an approved payment route accepts a supported test card and can return an error or uncertain outcome
+    When the person corrects a field and encounters a separate provider failure
+    Then required card fields and security code instructions are understandable, and provider failure is distinguished from field invalidity
+    And the next step avoids duplicate commitments and does not expose credentials
+
+  @FORM-RECOVERY-12
+  Scenario: Enter or recover a National Insurance number
+    Given a service requires a National Insurance number and offers help
+    When the person pastes an accepted test format or cannot supply the identifier
+    Then the full label and format guidance remain clear and supported case and spacing are accepted
+    And an appropriate help or alternative route is available without equating format validity with identity
+
+  @FORM-RECOVERY-13
+  Scenario: Enter or recover an NHS number
+    Given the service uses NHS numbers with an approved alternative matching or assistance route
+    When the person enters a test number with spaces or cannot provide the number
+    Then the label, digit format and finding instructions are clear
+    And the alternative is usable and a format check is not represented as a confirmed patient match
+
+  @FORM-RECOVERY-14
+  Scenario: Decline optional equality monitoring
+    Given an optional monitoring question is separate from eligibility and access support
+    When the person skips or declines it and continues the main task
+    Then the optional nature and purpose are clear and no answer is inferred
+    And no hidden required follow-up or validation error blocks the task
 ```
 
 ## Retrieval pack
@@ -71,6 +136,15 @@ Feature: Form Error Recovery
 - [Owning guide and layout](guide.md#layout)
 - [Relevant Cosmos checks](guide.md#testing-approach-and-act-scripts)
 - [Forms field validation](../../practices/forms.md#validation)
+- [Character and word counts](../../practices/forms.md#character-and-word-counts)
+- [Specialised input formats and units](../../practices/html-form-elements.md#specialised-input-formats-and-units)
+- [Name entry](../../practices/html-form-elements.md#name-entry)
+- [Address entry](../../practices/html-form-elements.md#address-entry)
+- [Bank detail entry](../../practices/html-form-elements.md#bank-detail-entry)
+- [Payment card entry](../../practices/html-form-elements.md#payment-card-entry)
+- [National Insurance number entry](../../practices/html-form-elements.md#national-insurance-number-entry)
+- [NHS number entry](../../practices/html-form-elements.md#nhs-number-entry)
+- [Equality information entry](../../practices/html-form-elements.md#equality-information-entry)
 - [Persistent status feedback](../../patterns/notifications-and-status-messages/guide.md#persistent-inline-feedback)
 - [Focus indication](../../practices/focus.md#focus-indication)
 
@@ -85,5 +159,14 @@ Use the local scenarios for summary focus and recovery. Apply the [supplied Form
 | FORM-RECOVERY-03 | Keyboard and screen reader. Save the returned page and a trace of the correction route. |
 | FORM-RECOVERY-04 | Controlled browser fixture. Record failure, preserved input and retry result. |
 | FORM-RECOVERY-05 | Browser and human review. Record the confirmed result and any assistance required. |
+| FORM-RECOVERY-06 | Keyboard, paste, dictation where supported and server fixture; compare accepted input, caret and displayed unit. |
+| FORM-RECOVERY-07 | Exercise below/at/over-limit text including paste, composed characters and line breaks; repeat with scripts blocked. |
+| FORM-RECOVERY-08 | Use synthetic names with one component, multiple components, punctuation and different scripts; inspect saved display. |
+| FORM-RECOVERY-09 | Simulate no match, failure and differing regional structures; test manual editing and review. |
+| FORM-RECOVERY-10 | Use provider test data, invalid format and unavailable verification fixtures; inspect redacted messages and review. |
+| FORM-RECOVERY-11 | Use provider test fixtures for field correction, decline and uncertain result; review messages, retained information and authorised retry. |
+| FORM-RECOVERY-12 | Use recognised synthetic formats, spacing and case variants plus missing identifier; check labels and help. |
+| FORM-RECOVERY-13 | Use designated NHS test data and missing/invalid number fixtures; check alternative routing and redacted evidence. |
+| FORM-RECOVERY-14 | Test skip, decline and changes to conditional answers with synthetic data; inspect validation and completion. |
 
 For each applicable scenario record the host build, fixture, expected and observed outcome, and evidence. Record exclusions and incomplete checks with a reason.

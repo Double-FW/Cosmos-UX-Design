@@ -81,6 +81,29 @@ class TaxonomyTests(unittest.TestCase):
             self.assertEqual(ref["path"], "patterns/notifications-and-status-messages/guide.md")
             self.assertEqual(ref["fragment"], fragment)
 
+    def test_specialised_form_fields_and_recovery(self):
+        cases = {
+            "pat-specialised-input": ("practices/html-form-elements.md", "specialised-input-formats-and-units"),
+            "pat-name-entry": ("practices/html-form-elements.md", "name-entry"),
+            "pat-address-entry": ("practices/html-form-elements.md", "address-entry"),
+            "pat-bank-detail-entry": ("practices/html-form-elements.md", "bank-detail-entry"),
+            "pat-payment-card-entry": ("practices/html-form-elements.md", "payment-card-entry"),
+            "pat-national-insurance-number-entry": ("practices/html-form-elements.md", "national-insurance-number-entry"),
+            "pat-nhs-number-entry": ("practices/html-form-elements.md", "nhs-number-entry"),
+            "pat-equality-information-entry": ("practices/html-form-elements.md", "equality-information-entry"),
+            "pat-character-count": ("practices/forms.md", "character-and-word-counts"),
+        }
+        for pid, (path, fragment) in cases.items():
+            record = self.resolve(pid)["record"]
+            self.assertEqual(record["family_id"], "fam-form-fields")
+            coverage = record["guidance_coverage"]
+            self.assertEqual(coverage["status"], "covered")
+            self.assertEqual((coverage["references"][0]["path"], coverage["references"][0]["fragment"]), (path, fragment))
+        for pid in ("pat-field-validation", "pat-form-error-summary"):
+            record = self.resolve(pid)["record"]
+            self.assertEqual(record["family_id"], "fam-form-error-recovery")
+            self.assertEqual(record["guidance_coverage"]["status"], "covered")
+
     def test_exact_existing_id_wins_over_ambiguous_names(self):
         for pid in self.index[0]:
             with self.subTest(pid=pid):

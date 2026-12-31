@@ -215,7 +215,7 @@ Family ID: `fam-direct-manipulation`. Move, reorder or manipulate a selection wi
 
 Family ID: `fam-form-fields`. Collect structured information through accessible native or custom fields.
 
-**Boundary:** Field-specific purpose, validation, privacy, autofill and format requirements remain explicit; password and code entry have additional authentication constraints.
+**Boundary:** Field-specific purpose, validation, privacy, autofill and format requirements remain explicit; password and code entry have additional authentication constraints. Specialised fields share native input and validation but preserve the distinct purpose, format, privacy and recovery requirements of each data type.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
@@ -224,19 +224,19 @@ Family ID: `fam-form-fields`. Collect structured information through accessible 
 | <span id="pat-text-area"></span>[Text area](Public_Pattern_Register.md#pat-text-area) · `pat-text-area` | Behaviour variant | Covered | Textarea | — |
 | <span id="pat-password-field"></span>[Password field](Public_Pattern_Register.md#pat-password-field) · `pat-password-field` | Behaviour variant | Covered | Password input | [Authentication](#pat-authentication) |
 | <span id="pat-verification-code-input"></span>[Verification code input](Public_Pattern_Register.md#pat-verification-code-input) · `pat-verification-code-input` | Behaviour variant | Covered | OTP Input (narrower) | [Authentication](#pat-authentication); [Contact verification](#pat-contact-verification) |
-| <span id="pat-specialised-input"></span>[Specialised input](Public_Pattern_Register.md#pat-specialised-input) · `pat-specialised-input` | Behaviour variant | Partially covered | — | — |
-| <span id="pat-character-count"></span>[Character count](Public_Pattern_Register.md#pat-character-count) · `pat-character-count` | Capability | Guidance gap | — | [Counter](#pat-counter) |
-| <span id="pat-address-entry"></span>[Address entry](Public_Pattern_Register.md#pat-address-entry) · `pat-address-entry` | Behaviour variant | Partially covered | Address form (narrower) | — |
-| <span id="pat-bank-detail-entry"></span>[Bank detail entry](Public_Pattern_Register.md#pat-bank-detail-entry) · `pat-bank-detail-entry` | Behaviour variant | Partially covered | — | — |
+| <span id="pat-specialised-input"></span>[Specialised input](Public_Pattern_Register.md#pat-specialised-input) · `pat-specialised-input` | Behaviour variant | Covered | — | — |
+| <span id="pat-character-count"></span>[Character count](Public_Pattern_Register.md#pat-character-count) · `pat-character-count` | Capability | Covered | — | [Counter](#pat-counter) |
+| <span id="pat-address-entry"></span>[Address entry](Public_Pattern_Register.md#pat-address-entry) · `pat-address-entry` | Behaviour variant | Covered | Address form (narrower) | — |
+| <span id="pat-bank-detail-entry"></span>[Bank detail entry](Public_Pattern_Register.md#pat-bank-detail-entry) · `pat-bank-detail-entry` | Behaviour variant | Covered | — | — |
 | <span id="pat-email-entry"></span>[Email entry](Public_Pattern_Register.md#pat-email-entry) · `pat-email-entry` | Behaviour variant | Covered | Email address | — |
-| <span id="pat-equality-information-entry"></span>[Equality information entry](Public_Pattern_Register.md#pat-equality-information-entry) · `pat-equality-information-entry` | Behaviour variant | Partially covered | — | — |
-| <span id="pat-name-entry"></span>[Name entry](Public_Pattern_Register.md#pat-name-entry) · `pat-name-entry` | Behaviour variant | Partially covered | — | — |
-| <span id="pat-national-insurance-number-entry"></span>[National Insurance number entry](Public_Pattern_Register.md#pat-national-insurance-number-entry) · `pat-national-insurance-number-entry` | Behaviour variant | Partially covered | National Insurance numbers | — |
-| <span id="pat-payment-card-entry"></span>[Payment card entry](Public_Pattern_Register.md#pat-payment-card-entry) · `pat-payment-card-entry` | Behaviour variant | Partially covered | — | — |
+| <span id="pat-equality-information-entry"></span>[Equality information entry](Public_Pattern_Register.md#pat-equality-information-entry) · `pat-equality-information-entry` | Behaviour variant | Covered | — | — |
+| <span id="pat-name-entry"></span>[Name entry](Public_Pattern_Register.md#pat-name-entry) · `pat-name-entry` | Behaviour variant | Covered | — | — |
+| <span id="pat-national-insurance-number-entry"></span>[National Insurance number entry](Public_Pattern_Register.md#pat-national-insurance-number-entry) · `pat-national-insurance-number-entry` | Behaviour variant | Covered | National Insurance numbers | — |
+| <span id="pat-payment-card-entry"></span>[Payment card entry](Public_Pattern_Register.md#pat-payment-card-entry) · `pat-payment-card-entry` | Behaviour variant | Covered | — | — |
 | <span id="pat-phone-entry"></span>[Phone entry](Public_Pattern_Register.md#pat-phone-entry) · `pat-phone-entry` | Behaviour variant | Covered | Phone numbers | — |
 | <span id="pat-field-label"></span>[Field label](Public_Pattern_Register.md#pat-field-label) · `pat-field-label` | Design practice | Covered | Label (narrower) | [Text field](#pat-text-field) |
 | <span id="pat-supplementary-notes"></span>[Supplementary notes](Public_Pattern_Register.md#pat-supplementary-notes) · `pat-supplementary-notes` | Design practice | Covered | — | [Tooltip](#pat-tooltip) |
-| <span id="pat-nhs-number-entry"></span>[NHS number entry](Public_Pattern_Register.md#pat-nhs-number-entry) · `pat-nhs-number-entry` | Behaviour variant | Partially covered | NHS numbers | — |
+| <span id="pat-nhs-number-entry"></span>[NHS number entry](Public_Pattern_Register.md#pat-nhs-number-entry) · `pat-nhs-number-entry` | Behaviour variant | Covered | NHS numbers | — |
 
 <span id="fam-files"></span>
 
