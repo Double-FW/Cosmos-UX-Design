@@ -20,6 +20,7 @@ The legibility of every web component that includes text is affected by the desi
 - [Language direction](#language-direction)
 - [Text styling](#text-styling)
 - [Text contrast](#text-contrast)
+- [Code examples](#code-examples)
 - [Checkpoints for the Tester](#checkpoints-for-the-tester)
 - [Sources](#sources)
 
@@ -308,6 +309,16 @@ body * {
 }
 ```
 
+## Code examples
+
+Use a code example to present literal source, a command or configuration that a person needs to read, understand, select or reuse. Identify what it demonstrates, its language or format, relevant inputs, prerequisites and expected result in adjacent plain language. Distinguish illustrative code, executable commands, example output and errors. Present short inline code with the native code element and blocks as preformatted code (pre and code) when whitespace matters; escape literal markup so it is displayed rather than interpreted. Do not use screenshots as the only source. Use readable type, spacing, sufficient contrast for every meaningful syntax colour, and text/structure rather than colour alone for warnings or annotations. Keep a program's logical character order in mixed-direction content without changing literal characters.
+
+Let code text be selectable and available to assistive technology; distinguish meaningful whitespace, punctuation and line breaks from decorative line numbers, syntax styling or prompt prefixes. Make line references available when the explanation depends on them, but keep optional presentation markers out of the actual copied code. Use wrap where it does not change the literal text; when long lines must retain their layout, contain horizontal overflow inside the code block and follow [Scroll regions](layout.md#scroll-regions). Offer readable wrapping or an accessible plain-text route where appropriate, without claiming wrapping introduces actual newlines. Keep the surrounding page reflowing. At zoom, forced colours and text spacing, preserve syntax, focus and access to any controls.
+
+If a named Copy action is offered, identify the example it copies, copy only the intended literal source and communicate actual result without moving focus or silently modifying indentation. Retain manual selection and a recoverable route if clipboard access fails. A static example is not a live editor or execution interface; do not run code automatically, imply it has been tested, or use real credentials or secrets in examples. If an interactive demonstration is offered, label it separately and verify its permissions, safety, result and independence from the readable source. Check actual literal text, source order, wrapping, scrolling and selected or copied output as applicable with safe synthetic snippets.
+
+Use [INFORMATION-PANELS-14](../patterns/information-panels/guide.md#information-panels-14) for the static code-content check.
+
 ## Checkpoints for the Tester
 
 1. Ensure that the body font is large enough to read comfortably. For most fonts, ensure a minimum size of 16px for body content.
@@ -326,6 +337,9 @@ In Chrome go to _Preferences > Appearance > Customize fonts_. In Firefox, go to 
 In Windows, go to the Magnifier setting under the _Ease of Access section in the Windows control panel_.
 
 ## Sources
+
+- [WHATWG: Preformatted content](https://html.spec.whatwg.org/multipage/grouping-content.html#the-pre-element)
+- [WHATWG: Code element](https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-code-element)
 
 - [Readability: The Optimal Line Length](https://baymard.com/blog/line-length-readability)
 - _Typographie: A Manual on Design_, Emil Ruder

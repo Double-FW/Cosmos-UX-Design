@@ -245,6 +245,24 @@ class TaxonomyTests(unittest.TestCase):
             self.assertEqual(coverage["status"], "covered")
             self.assertEqual((coverage["references"][0]["path"], coverage["references"][0]["fragment"]), (path, fragment))
 
+    def test_layout_embedding_and_content_coverage(self):
+        cases = {
+            "pat-layout-panel-and-split-view": ("practices/layout.md", "layout-panels-and-split-views", "fam-layout-and-scrolling"),
+            "pat-scroll-region": ("practices/layout.md", "scroll-regions", "fam-layout-and-scrolling"),
+            "pat-embedded-content": ("practices/layout.md", "embedded-content", "fam-layout-and-scrolling"),
+            "pat-sticky-content": ("practices/layout.md", "sticky-content", "fam-layout-and-scrolling"),
+            "pat-pull-to-refresh": ("practices/dynamic-content.md", "pull-to-refresh", "fam-layout-and-scrolling"),
+            "pat-separator": ("practices/layout.md", "separators", "fam-content-presentation"),
+            "pat-code-example": ("practices/typography.md", "code-examples", "fam-content-presentation"),
+            "pat-quote-or-callout-text": ("practices/making-important-information-stand-out.md", "quotes-and-callout-text", "fam-content-presentation"),
+        }
+        for pid, (path, fragment, family) in cases.items():
+            record = self.resolve(pid)["record"]
+            self.assertEqual(record["family_id"], family)
+            coverage = record["guidance_coverage"]
+            self.assertEqual(coverage["status"], "covered")
+            self.assertEqual((coverage["references"][0]["path"], coverage["references"][0]["fragment"]), (path, fragment))
+
     def test_exact_existing_id_wins_over_ambiguous_names(self):
         for pid in self.index[0]:
             with self.subTest(pid=pid):

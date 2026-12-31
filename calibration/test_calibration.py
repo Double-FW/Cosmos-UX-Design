@@ -39,7 +39,7 @@ class CalibrationTests(unittest.TestCase):
         report = json.loads(output)
         self.assertEqual(report["historical_stubs_checked"], report["mapped_sources"])
         self.assertEqual(report["build_scenarios"], 390)
-        self.assertEqual(report["current_build_scenarios"], 476)
+        self.assertEqual(report["current_build_scenarios"], 484)
 
     def test_approved_navigation_wording_still_guarded(self):
         code, output = self.altered(
@@ -156,6 +156,35 @@ class CalibrationTests(unittest.TestCase):
                                       "https://example.invalid/unapproved", 1))
         self.assertNotEqual(code, 0)
         self.assertIn("Refusal, Cancellation and Exit.md link", output)
+
+    def test_approved_split_view_wording_still_guarded(self):
+        code, output = self.altered(
+            architecture, "practices/layout.md",
+            lambda text: text + "\nUnapproved layout wording.\n")
+        self.assertNotEqual(code, 0)
+        self.assertIn("Source wording differs: Layout.md", output)
+
+    def test_approved_embed_scenario_still_guarded(self):
+        code, output = self.altered(
+            architecture, "patterns/charts-graphs-and-maps/build.md",
+            lambda text: text.replace("@CGM-08", "@UNEXPECTED-08", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Scenario tags differ: build-patterns/Charts, Graphs and Maps.md", output)
+
+    def test_approved_refresh_scenario_still_guarded(self):
+        code, output = self.altered(
+            architecture, "patterns/notifications-and-status-messages/build.md",
+            lambda text: text.replace("@NOTIFICATIONS-AND-STATUS-MESSAGES-20", "@UNEXPECTED-20", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Scenario tags differ: build-patterns/Notifications and Status Messages.md", output)
+
+    def test_approved_code_source_still_guarded(self):
+        code, output = self.altered(
+            links, "practices/typography.md",
+            lambda text: text.replace("https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-code-element",
+                                      "https://example.invalid/unapproved", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Typography.md link", output)
 
     def test_current_links(self):
         code, output = self.invoke(links)

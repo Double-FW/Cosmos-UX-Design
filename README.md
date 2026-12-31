@@ -61,8 +61,8 @@ Reusable components and service journeys that help people complete a specific ta
 
 #### Panels and dialogs
 
-- [Drawer](patterns/drawer/guide.md) — non-modal side panels and modal drawers.
-- [Information Panels](patterns/information-panels/guide.md) — contextual panels, requested help, rich previews and optional feature tours.
+- [Drawer](patterns/drawer/guide.md) — non-modal side panels and modal drawers; companion checks for split views, scroll regions and sticky content.
+- [Information Panels](patterns/information-panels/guide.md) — contextual panels, requested help, rich previews and optional feature tours; static content companion checks.
 - [Dialogs (Modal Dialogs)](patterns/modal-dialogs/guide.md) — modal and non-modal focus, background access, dismissal and return.
 
 #### Data, input and media controls
@@ -108,24 +108,24 @@ Principles and techniques that apply across components, pages and journeys.
 - [Client-side Routing](practices/client-side-routing.md) — update page context and focus when the route changes.
 - [Headings](practices/headings.md) — section labels, heading levels and heading navigation.
 - [Landmarks](practices/landmarks.md) — roles, names and landmark navigation checks.
-- [Layout](practices/layout.md) — keep visual, reading and keyboard order meaningful.
+- [Layout](practices/layout.md) — meaningful visual, reading and keyboard order, split views, scroll regions, embeds, sticky content and separators.
 - [Page Metadata](practices/page-metadata.md) — declare the title, language, text direction and viewport.
 - [Page Structure](practices/page-structure.md) — document titles, page markup, skip links, page and app shells, public organisation identity, documentation pages, lists and collections.
 
 #### Visual design and content
 
-- [Charts, Graphs and Maps](patterns/charts-graphs-and-maps/guide.md) — data visualisation, structured alternatives and routes.
+- [Charts, Graphs and Maps](patterns/charts-graphs-and-maps/guide.md) — data visualisation, structured alternatives, routes and embedded-content checks.
 - [Colour, contrast and meaning](practices/colour-contrast-and-meaning.md) — communicate without relying on colour alone and support user display settings.
 - [Functional Alternative Text](practices/functional-alternative-text.md) — describe the purpose of an image in its context.
 - [Icons](practices/icons.md) — make icon meaning clear and support changes to display colours.
 - [Infographics](practices/infographics.md) — communicate a graphic’s main finding and make supporting information available.
 - [Motion and Animation](practices/motion-and-animation.md) — keep motion optional and respect reduced-motion preferences.
-- [Typography](practices/typography.md) — support readable type, spacing and text resizing.
+- [Typography](practices/typography.md) — readable type, spacing, text resizing and literal code examples.
 
 #### Interaction and changes
 
 - [Affordances, Signifiers and Design Conventions](practices/affordances-signifiers-and-design-conventions.md) — clues that help people recognise and predict actions.
-- [Dynamic Content](practices/dynamic-content.md) — update content, focus and announcements appropriately.
+- [Dynamic Content](practices/dynamic-content.md) — update content, focus and announcements appropriately, including pull to refresh.
 - [Focus](practices/focus.md) — keep keyboard focus visible and manage where it moves.
 - [Keyboard Navigation](practices/keyboard-navigation.md) — make tasks operable with a keyboard or equivalent input, with optional discoverable shortcuts.
 - [Progressive Enhancement](practices/progressive-enhancement.md) — keep essential content and actions usable when enhancements fail.
@@ -143,7 +143,7 @@ Principles and techniques that apply across components, pages and journeys.
 - [Visually Hidden Content](practices/visually-hidden-content.md) — choose how content is hidden and keep visibility, accessibility-tree exposure and focus behaviour consistent.
 - [Designing the Screen Reader Journey](practices/designing-the-screen-reader-journey.md) — task-level review of reading, focus and feedback.
 - [Informed Choice and Preferences](practices/informed-choice-and-preferences.md) — compare options, understand terms and control cookie, contact and resource permissions.
-- [Making Important Information Stand Out](practices/making-important-information-stand-out.md) — visual emphasis and screen reader announcements.
+- [Making Important Information Stand Out](practices/making-important-information-stand-out.md) — visual emphasis, quotation and callout text, and screen reader announcements.
 
 ## Using the guides
 

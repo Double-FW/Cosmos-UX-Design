@@ -11,6 +11,7 @@ description: Help people find, compare and act on information presented in chart
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [General embedded content](#general-embedded-content)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -77,6 +78,10 @@ Use one applied set of data, filters and selections for the graphic, explanation
 
 Keep the summary, data or route usable when scripts, map tiles or other enhancements fail. See [Progressive Enhancement](../../practices/progressive-enhancement.md).
 
+### General embedded content
+
+Follow the owning guidance for [Embedded content](../../practices/layout.md#embedded-content). The general embedding contract applies to other embedded experiences as well as charts and maps. Apply map-specific and comparative-data checks only to those actual variants.
+
 <span id="reference-implementation"></span>
 
 ## Build this pattern
@@ -112,6 +117,14 @@ Use the task identified at the start of design. Record the view, selected data, 
 | Follow an indoor route on another floor, then simulate a lift closure. | The directions and map identify the affected route, give the same current access information and show any verified alternative. |
 
 Automate agreement between displayed values and filter state where possible. Use assistive technology and task testing to check whether people can interpret the information and complete the intended action.
+
+### General embedded content checks
+
+The general embedding contract applies to other embedded experiences as well as charts and maps. Apply map-specific and comparative-data checks only to those actual variants.
+
+| Method and action | Expected result |
+| --- | --- |
+| <span id="cgm-08"></span> Test distinctive frame and document titles, keyboard entry/exit, internal controls, provider popup/full-screen and consent where offered, reflow, blocked dependency and actual alternative outcome. | The integrated and fallback routes support the intended task, not just a named frame. |
 
 ### Supplied QA scripts
 

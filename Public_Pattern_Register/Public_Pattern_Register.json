@@ -9053,15 +9053,22 @@
         "pat-code-example--code-snippet"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "practices/typography.md",
             "title": "Typography",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "code-examples"
+          },
+          {
+            "path": "patterns/information-panels/guide.md",
+            "title": "Information Panels",
+            "role": "guidance",
+            "fragment": "information-panels-14"
           }
         ],
-        "note": "No code-block reading, wrapping and copy contract."
+        "note": "The person can read and reuse the exact source, distinguish output and avoid unintended execution. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-content-presentation",
@@ -9144,20 +9151,27 @@
         "pat-quote-or-callout-text--engage-with-the-community"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "practices/making-important-information-stand-out.md",
             "title": "Making Important Information Stand Out",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "quotes-and-callout-text"
+          },
+          {
+            "path": "patterns/information-panels/guide.md",
+            "title": "Information Panels",
+            "role": "guidance",
+            "fragment": "information-panels-15"
           },
           {
             "path": "practices/typography.md",
             "title": "Typography",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Emphasis and presentation; semantic quote/callout distinction needs guidance."
+        "note": "The person distinguishes quoted material from the service instruction and identifies the relevant action. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-content-presentation",
@@ -9217,25 +9231,27 @@
         "pat-layout-panel-and-split-view--operable-pane-splitter"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "practices/layout.md",
             "title": "Layout",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "layout-panels-and-split-views"
           },
           {
             "path": "patterns/drawer/guide.md",
             "title": "Drawer",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "drawer-10"
           },
           {
             "path": "practices/focus.md",
             "title": "Focus",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Layout and focused content visibility; explicit resizing, scrolling and sticky region contracts need development."
+        "note": "Panel geometry and state agree with accessible values; all essential operations are available in each layout. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-layout-and-scrolling",
@@ -9274,25 +9290,27 @@
         "pat-scroll-region--scroll-gradient"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "practices/layout.md",
             "title": "Layout",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "scroll-regions"
           },
           {
             "path": "patterns/drawer/guide.md",
             "title": "Drawer",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "drawer-11"
           },
           {
             "path": "practices/focus.md",
             "title": "Focus",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Layout and focused content visibility; explicit resizing, scrolling and sticky region contracts need development."
+        "note": "The person can read and operate all content and predictably leave; the region does not cause page-wide overflow or a trap. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-layout-and-scrolling",
@@ -9319,15 +9337,22 @@
         "pat-embedded-content--1-keyboard-only"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
+          {
+            "path": "practices/layout.md",
+            "title": "Layout",
+            "role": "guidance",
+            "fragment": "embedded-content"
+          },
           {
             "path": "patterns/charts-graphs-and-maps/guide.md",
             "title": "Charts, Graphs and Maps",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "cgm-08"
           }
         ],
-        "note": "Embedded maps addressed; general iframe title, navigation and fallback scope missing."
+        "note": "The integrated and fallback routes support the intended task, not just a named frame. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-layout-and-scrolling",
@@ -9350,25 +9375,27 @@
         "pat-sticky-content--1-keyboard-only"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "practices/layout.md",
             "title": "Layout",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "sticky-content"
           },
           {
             "path": "patterns/drawer/guide.md",
             "title": "Drawer",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "drawer-12"
           },
           {
             "path": "practices/focus.md",
             "title": "Focus",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Layout and focused content visibility; explicit resizing, scrolling and sticky region contracts need development."
+        "note": "Author-created sticky regions do not entirely hide focused components; the whole control and focus indication remain visible where feasible and the essential task is retained. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-layout-and-scrolling",
@@ -9406,15 +9433,22 @@
         "pat-separator--separator-horizontal-rule-misconceptions"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "practices/layout.md",
             "title": "Layout",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "separators"
+          },
+          {
+            "path": "patterns/information-panels/guide.md",
+            "title": "Information Panels",
+            "role": "guidance",
+            "fragment": "information-panels-13"
           }
         ],
-        "note": "No separator semantics/resize distinction."
+        "note": "Meaningful boundaries survive presentation changes; only genuinely interactive dividers are operable controls. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-content-presentation",
@@ -12148,15 +12182,22 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "practices/dynamic-content.md",
             "title": "Dynamic Content",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "pull-to-refresh"
+          },
+          {
+            "path": "patterns/notifications-and-status-messages/guide.md",
+            "title": "Notifications and Status Messages",
+            "role": "guidance",
+            "fragment": "notifications-and-status-messages-20"
           }
         ],
-        "note": "Pull-to-refresh needs a non-gesture alternative and continuity contract."
+        "note": "Equivalent routes yield the same confirmed result; failed or stale data is identified and the person retains context. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-layout-and-scrolling",
@@ -63250,7 +63291,7 @@
       "id": "fam-content-presentation",
       "name": "Content and visual presentation",
       "scope": "Communicate the meaning or structure of images, icons, quotes, code and separators.",
-      "boundary": "Identity and code presentation have distinct requirements; semantic separators differ from resize handles."
+      "boundary": "Identity and code presentation have distinct requirements; semantic separators differ from resize handles. Distinguish decorative from thematic separators and operable splitters; quotes identify sourced words, callouts convey in-flow emphasis, and literal code examples are not editors or executable controls."
     },
     {
       "id": "fam-metadata-and-status-labels",
@@ -63262,7 +63303,7 @@
       "id": "fam-layout-and-scrolling",
       "name": "Layout, embedding and scrolling",
       "scope": "Reach content across panes, scroll regions and embedded surfaces.",
-      "boundary": "Gesture refresh needs a non-gesture route; preserve focus visibility at zoom and distinguish hosting from control behaviour."
+      "boundary": "Gesture refresh needs a non-gesture route; preserve focus visibility at zoom and distinguish hosting from control behaviour. Persistent split layouts, independent overflow, embedded experiences, sticky positioning and deliberate refresh have distinct task contracts; visual positioning does not establish a modal or composite role."
     },
     {
       "id": "fam-commerce",
