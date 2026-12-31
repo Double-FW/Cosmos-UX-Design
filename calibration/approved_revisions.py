@@ -11,8 +11,37 @@ ROOT = Path(__file__).resolve().parents[1]
 # PR #150 was merged without retaining the source commit as an ancestor.
 # Both media blobs were verified identical at the merged main revision.
 MEDIA_REVISION = "6a7794daa4b42d6af76b14af373eadeeef5ed221"
-PROGRESS_REVISION = "485846e421027abcef0c6cd53e5546017d261d16"
+# PR #151 was squash-merged; its three approved blobs were verified identical on main.
+PROGRESS_REVISION = "7a16053fdd4d43ce2514740bd62df79f6279b1f7"
+CONTEXT_REVISION = "6e9098c7a36dc90ee1cdd3ec1d2887a8b49d2b3a"
 APPROVED_REVISIONS = {
+    "Information Panels.md": {
+        "path": "patterns/information-panels/guide.md",
+        "revision": CONTEXT_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 3: explicit contextual-information choices, hover cards, toggletips and feature tours.",
+    },
+    "build-patterns/Information Panels.md": {
+        "path": "patterns/information-panels/build.md",
+        "revision": CONTEXT_REVISION,
+        "added_scenarios": [
+            "INFORMATION-PANELS-08", "INFORMATION-PANELS-09",
+            "INFORMATION-PANELS-10", "INFORMATION-PANELS-11", "INFORMATION-PANELS-12",
+        ],
+        "reason": "Phase 3 batch 3: five planned contextual-information checks.",
+    },
+    "Modal Dialogs.md": {
+        "path": "patterns/modal-dialogs/guide.md",
+        "revision": CONTEXT_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 3: explicitly non-modal dialog contract.",
+    },
+    "build-patterns/Modal Dialogs.md": {
+        "path": "patterns/modal-dialogs/build.md",
+        "revision": CONTEXT_REVISION,
+        "added_scenarios": ["MODAL-DIALOGS-12", "MODAL-DIALOGS-13"],
+        "reason": "Phase 3 batch 3: two planned non-modal-dialog checks.",
+    },
     "Visually Hidden Content.md": {
         "path": "practices/visually-hidden-content.md",
         "revision": PROGRESS_REVISION,
