@@ -9,7 +9,26 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 MEDIA_REVISION = "0857df7140a72b90127471abc49e1731ebbd5ce3"
+PROGRESS_REVISION = "485846e421027abcef0c6cd53e5546017d261d16"
 APPROVED_REVISIONS = {
+    "Visually Hidden Content.md": {
+        "path": "practices/visually-hidden-content.md",
+        "revision": PROGRESS_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 2: distinguish decorative skeletons from meaningful visually hidden content.",
+    },
+    "Progress Indicators.md": {
+        "path": "patterns/progress-indicators/guide.md",
+        "revision": PROGRESS_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 2: shared progress, loading and skeleton guidance.",
+    },
+    "build-patterns/Progress Indicators.md": {
+        "path": "patterns/progress-indicators/build.md",
+        "revision": PROGRESS_REVISION,
+        "added_scenarios": ["PROGRESS-06", "PROGRESS-07", "PROGRESS-08", "PROGRESS-09"],
+        "reason": "Phase 3 batch 2: four loading and recovery verification scenarios.",
+    },
     "Video Controls.md": {
         "path": "patterns/video-controls/guide.md",
         "revision": MEDIA_REVISION,
