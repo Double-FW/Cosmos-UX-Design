@@ -9136,15 +9136,22 @@
         "pat-copy-control--copy-button"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/share-tools/guide.md",
             "title": "Share Tools",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "copy-control"
+          },
+          {
+            "path": "patterns/share-tools/guide.md",
+            "title": "Share Tools",
+            "role": "guidance",
+            "fragment": "share-tools-09"
           }
         ],
-        "note": "Copy link addressed; general clipboard feedback and copied-value variants are missing."
+        "note": "The intended value is copied without unexpected clipboard writes or misleading feedback; a manual route remains available. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-sharing-and-output",
@@ -9511,15 +9518,22 @@
         "pat-product-detail-page--default"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "journeys/baskets-and-checkout/guide.md",
             "title": "Baskets and Checkout",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "product-detail-page"
+          },
+          {
+            "path": "journeys/baskets-and-checkout/guide.md",
+            "title": "Baskets and Checkout",
+            "role": "guidance",
+            "fragment": "baskets-and-checkout-09"
           }
         ],
-        "note": "Transaction guidance does not cover product inspection/wishlist price tracking."
+        "note": "The person can make an informed choice and add exactly the intended product and variant, or recover without unintended commitment. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-commerce",
@@ -9544,15 +9558,22 @@
         "pat-wishlist-price-update--standard"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "journeys/baskets-and-checkout/guide.md",
             "title": "Baskets and Checkout",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "wishlist-price-update"
+          },
+          {
+            "path": "journeys/baskets-and-checkout/guide.md",
+            "title": "Baskets and Checkout",
+            "role": "guidance",
+            "fragment": "baskets-and-checkout-10"
           }
         ],
-        "note": "Transaction guidance does not cover product inspection/wishlist price tracking."
+        "note": "The person can understand the saved item’s real current position and decide whether to act without misleading savings or unsolicited commitment. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-commerce",
@@ -12268,12 +12289,19 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/charts-graphs-and-maps/guide.md",
             "title": "Charts, Graphs and Maps",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "dashboard"
+          },
+          {
+            "path": "patterns/charts-graphs-and-maps/guide.md",
+            "title": "Charts, Graphs and Maps",
+            "role": "guidance",
+            "fragment": "cgm-09"
           },
           {
             "path": "patterns/data-tables/guide.md",
@@ -12281,7 +12309,7 @@
             "role": "dependency"
           }
         ],
-        "note": "Dashboard/spreadsheet composition and editing/interaction models absent."
+        "note": "The person can answer the same monitoring question and investigate the intended detail without relying on tile position, colour or dragging. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-data-visualisation",
@@ -12829,15 +12857,22 @@
         "pat-trace-waterfall--large-traces"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/charts-graphs-and-maps/guide.md",
             "title": "Charts, Graphs and Maps",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "trace-waterfall"
+          },
+          {
+            "path": "patterns/charts-graphs-and-maps/guide.md",
+            "title": "Charts, Graphs and Maps",
+            "role": "guidance",
+            "fragment": "cgm-10"
           }
         ],
-        "note": "Trace waterfall/timed expandable spans not addressed specifically."
+        "note": "The person can inspect span timing and hierarchy independently of position, colour and precise pointing. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-data-visualisation",
@@ -13342,15 +13377,22 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/chatbots/guide.md",
             "title": "Chatbots",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "conversational-clarification"
+          },
+          {
+            "path": "patterns/chatbots/guide.md",
+            "title": "Chatbots",
+            "role": "guidance",
+            "fragment": "chatbots-13"
           }
         ],
-        "note": "Clarification of ambiguous request before action requires explicit guidance."
+        "note": "The person can resolve the ambiguity, correct or decline the proposal and retain control, with no action attributed to silence or assumption. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-conversation",
@@ -13404,9 +13446,22 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "gap",
-        "references": [],
-        "note": "No print selection/preview/destination contract."
+        "status": "covered",
+        "references": [
+          {
+            "path": "patterns/share-tools/guide.md",
+            "title": "Share Tools",
+            "role": "guidance",
+            "fragment": "print"
+          },
+          {
+            "path": "patterns/share-tools/guide.md",
+            "title": "Share Tools",
+            "role": "guidance",
+            "fragment": "share-tools-10"
+          }
+        ],
+        "note": "The person can identify and output the intended content or cancel/recover, with truthful result reporting and no unauthorised disclosure. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-sharing-and-output",
@@ -63341,7 +63396,7 @@
       "id": "fam-data-visualisation",
       "name": "Data visualisation",
       "scope": "Understand relationships, geographical information and measures across views.",
-      "boundary": "Maps, trace waterfalls and dashboards require specialised alternatives and interaction; do not assume one chart implementation covers all."
+      "boundary": "Maps, trace waterfalls and dashboards require specialised alternatives and interaction; do not assume one chart implementation covers all. Dashboard monitoring across measures and trace waterfall timing/hierarchy are distinct compositions; spreadsheet editing requires its own contract."
     },
     {
       "id": "fam-content-presentation",
@@ -63365,7 +63420,7 @@
       "id": "fam-commerce",
       "name": "Commerce journey",
       "scope": "Inspect, save, review and purchase products.",
-      "boundary": "Product detail, wishlist price changes, basket and checkout are different tasks with distinct commitment and price transparency requirements."
+      "boundary": "Product detail, wishlist price changes, basket and checkout are different tasks with distinct commitment and price transparency requirements. Product inspection and saved-item price review precede commitment; neither is itself a checkout or payment."
     },
     {
       "id": "fam-notifications-and-status",
@@ -63401,7 +63456,7 @@
       "id": "fam-conversation",
       "name": "Conversational interfaces",
       "scope": "Send messages, clarify ambiguous intent and recover from conversational failure.",
-      "boundary": "Fallback and clarification are capabilities, not substitutes for a composer; consequential actions need review."
+      "boundary": "Fallback and clarification are capabilities, not substitutes for a composer; consequential actions need review. Resolve ambiguity before consequential action; clarification is distinct from final authorisation and confirmation."
     },
     {
       "id": "fam-agent-delegation",
@@ -63413,7 +63468,7 @@
       "id": "fam-sharing-and-output",
       "name": "Sharing, copying and output",
       "scope": "Transfer, copy, share or print information in a chosen form.",
-      "boundary": "Copy feedback, share destinations and print selection each have distinct privacy and recovery requirements."
+      "boundary": "Copy feedback, share destinations and print selection each have distinct privacy and recovery requirements. Copy writes a specific value to the clipboard, print prepares scoped printable content and sharing sends content to a chosen route; explicit activation and outcome evidence differ."
     },
     {
       "id": "fam-media-player-controls",

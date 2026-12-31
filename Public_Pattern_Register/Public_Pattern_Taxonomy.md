@@ -439,14 +439,14 @@ Family ID: `fam-collections`. Read, navigate, manage or edit collections and str
 
 Family ID: `fam-data-visualisation`. Understand relationships, geographical information and measures across views.
 
-**Boundary:** Maps, trace waterfalls and dashboards require specialised alternatives and interaction; do not assume one chart implementation covers all.
+**Boundary:** Maps, trace waterfalls and dashboards require specialised alternatives and interaction; do not assume one chart implementation covers all. Dashboard monitoring across measures and trace waterfall timing/hierarchy are distinct compositions; spreadsheet editing requires its own contract.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
 | <span id="pat-data-visualisation"></span>[Data visualisation](Public_Pattern_Register.md#pat-data-visualisation) · `pat-data-visualisation` | Interaction contract | Covered | Data visualizations; Infographics (narrower) | [Dashboard](#pat-dashboard); [Meter](#pat-meter) |
 | <span id="pat-map"></span>[Map](Public_Pattern_Register.md#pat-map) · `pat-map` | Behaviour variant | Covered | — | — |
-| <span id="pat-dashboard"></span>[Dashboard](Public_Pattern_Register.md#pat-dashboard) · `pat-dashboard` | Composition | Guidance gap | — | [Data visualisation](#pat-data-visualisation) |
-| <span id="pat-trace-waterfall"></span>[Trace waterfall](Public_Pattern_Register.md#pat-trace-waterfall) · `pat-trace-waterfall` | Behaviour variant | Guidance gap | — | — |
+| <span id="pat-dashboard"></span>[Dashboard](Public_Pattern_Register.md#pat-dashboard) · `pat-dashboard` | Composition | Covered | — | [Data visualisation](#pat-data-visualisation) |
+| <span id="pat-trace-waterfall"></span>[Trace waterfall](Public_Pattern_Register.md#pat-trace-waterfall) · `pat-trace-waterfall` | Behaviour variant | Covered | — | — |
 
 <span id="fam-content-presentation"></span>
 
@@ -503,12 +503,12 @@ Family ID: `fam-layout-and-scrolling`. Reach content across panes, scroll region
 
 Family ID: `fam-commerce`. Inspect, save, review and purchase products.
 
-**Boundary:** Product detail, wishlist price changes, basket and checkout are different tasks with distinct commitment and price transparency requirements.
+**Boundary:** Product detail, wishlist price changes, basket and checkout are different tasks with distinct commitment and price transparency requirements. Product inspection and saved-item price review precede commitment; neither is itself a checkout or payment.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
-| <span id="pat-product-detail-page"></span>[Product detail page](Public_Pattern_Register.md#pat-product-detail-page) · `pat-product-detail-page` | Composition | Guidance gap | — | [Shopping basket](#pat-shopping-basket) |
-| <span id="pat-wishlist-price-update"></span>[Wishlist price update](Public_Pattern_Register.md#pat-wishlist-price-update) · `pat-wishlist-price-update` | Capability | Guidance gap | — | [Review changed details](#pat-review-changed-details) |
+| <span id="pat-product-detail-page"></span>[Product detail page](Public_Pattern_Register.md#pat-product-detail-page) · `pat-product-detail-page` | Composition | Covered | — | [Shopping basket](#pat-shopping-basket) |
+| <span id="pat-wishlist-price-update"></span>[Wishlist price update](Public_Pattern_Register.md#pat-wishlist-price-update) · `pat-wishlist-price-update` | Capability | Covered | — | [Review changed details](#pat-review-changed-details) |
 | <span id="pat-shopping-basket"></span>[Shopping basket](Public_Pattern_Register.md#pat-shopping-basket) · `pat-shopping-basket` | Journey | Covered | — | [Product detail page](#pat-product-detail-page) |
 | <span id="pat-checkout"></span>[Checkout](Public_Pattern_Register.md#pat-checkout) · `pat-checkout` | Journey | Covered | — | [Review changed details](#pat-review-changed-details) |
 
@@ -589,13 +589,13 @@ Family ID: `fam-consent-and-preferences`. Choose, revisit or withdraw permission
 
 Family ID: `fam-conversation`. Send messages, clarify ambiguous intent and recover from conversational failure.
 
-**Boundary:** Fallback and clarification are capabilities, not substitutes for a composer; consequential actions need review.
+**Boundary:** Fallback and clarification are capabilities, not substitutes for a composer; consequential actions need review. Resolve ambiguity before consequential action; clarification is distinct from final authorisation and confirmation.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
 | <span id="pat-chat-and-message-composer"></span>[Chat and message composer](Public_Pattern_Register.md#pat-chat-and-message-composer) · `pat-chat-and-message-composer` | Interaction contract | Covered | — | [Conversational clarification](#pat-conversational-clarification); [Conversational fallback](#pat-conversational-fallback) |
 | <span id="pat-conversational-fallback"></span>[Conversational fallback](Public_Pattern_Register.md#pat-conversational-fallback) · `pat-conversational-fallback` | Capability | Covered | Fallback (narrower) | [Chat and message composer](#pat-chat-and-message-composer); [Contact service support](#pat-contact-service-support) |
-| <span id="pat-conversational-clarification"></span>[Conversational clarification](Public_Pattern_Register.md#pat-conversational-clarification) · `pat-conversational-clarification` | Capability | Partially covered | Front door responses and disambiguation (narrower) | [Chat and message composer](#pat-chat-and-message-composer); [Review before delegated action](#pat-review-before-delegated-action); [Task delegation](#pat-task-delegation) |
+| <span id="pat-conversational-clarification"></span>[Conversational clarification](Public_Pattern_Register.md#pat-conversational-clarification) · `pat-conversational-clarification` | Capability | Covered | Front door responses and disambiguation (narrower) | [Chat and message composer](#pat-chat-and-message-composer); [Review before delegated action](#pat-review-before-delegated-action); [Task delegation](#pat-task-delegation) |
 
 <span id="fam-agent-delegation"></span>
 
@@ -616,13 +616,13 @@ Family ID: `fam-agent-delegation`. Recognise AI involvement and delegate work wi
 
 Family ID: `fam-sharing-and-output`. Transfer, copy, share or print information in a chosen form.
 
-**Boundary:** Copy feedback, share destinations and print selection each have distinct privacy and recovery requirements.
+**Boundary:** Copy feedback, share destinations and print selection each have distinct privacy and recovery requirements. Copy writes a specific value to the clipboard, print prepares scoped printable content and sharing sends content to a chosen route; explicit activation and outcome evidence differ.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
-| <span id="pat-copy-control"></span>[Copy control](Public_Pattern_Register.md#pat-copy-control) · `pat-copy-control` | Interaction contract | Partially covered | Copy Button (narrower) | [Share control](#pat-share-control) |
+| <span id="pat-copy-control"></span>[Copy control](Public_Pattern_Register.md#pat-copy-control) · `pat-copy-control` | Interaction contract | Covered | Copy Button (narrower) | [Share control](#pat-share-control) |
 | <span id="pat-share-control"></span>[Share control](Public_Pattern_Register.md#pat-share-control) · `pat-share-control` | Interaction contract | Covered | Share Tools | [Copy control](#pat-copy-control) |
-| <span id="pat-print"></span>[Print](Public_Pattern_Register.md#pat-print) · `pat-print` | Interaction contract | Guidance gap | Printing | — |
+| <span id="pat-print"></span>[Print](Public_Pattern_Register.md#pat-print) · `pat-print` | Interaction contract | Covered | Printing | — |
 
 <span id="fam-media-player-controls"></span>
 

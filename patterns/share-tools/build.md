@@ -17,6 +17,8 @@ Build Share Tools to let people share a page or copy its link. Help people pass 
 
 Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/contracts/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Share Tools matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
 
+Apply the applicable specialist contract and local verification for copy control, print. Distinguish observed outcomes from planned acceptance and keep product-specific permissions and dependencies explicit.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -80,6 +82,20 @@ Feature: Share Tools
     Then focus returns to the opener and its state is collapsed
     And hidden controls leave keyboard and screen reader navigation
     And the person can reopen the panel or continue beyond it
+
+  @SHARE-TOOLS-09
+  Scenario: Copy a named value and recover from denied clipboard access
+    Given a page has two different selectable non-sensitive values, including a multiline or punctuated value, with named copy controls
+    When the person focuses without activation, copies each value and pastes into a test editor, then repeats with clipboard access denied
+    Then the intended exact value is copied only on activation and feedback identifies the target after confirmed success
+    And focus remains logical, failure is not reported as success and manual selection and copy remain usable
+
+  @SHARE-TOOLS-10
+  Scenario: Preview and print the intended content without exposing excluded data
+    Given a printable view contains a labelled selected subset, applied filters and excluded content with a native print route or managed queue
+    When the person reviews scope, opens print, checks settings and preview, cancels then retries where supported
+    Then preview and output retain the intended meaningful content and omit excluded data, with settings and destination available through the supported platform
+    And return preserves usable page state and the service does not claim completion without evidence
 ```
 
 ## Retrieval pack
@@ -96,6 +112,9 @@ Feature: Share Tools
 - [Open a service or show more options](guide.md#open-a-service-or-show-more-options)
 - [Copy the link](guide.md#copy-the-link)
 
+- [Copy control](guide.md#copy-control)
+- [Print](guide.md#print)
+
 ## Verification and acceptance
 
 Run clipboard assertions only for the copy enhancement and exercise the ordinary link and manual copy baseline independently. With assistive technology, check that names identify the destination and feedback reports the actual result. [QA applicability and review](../../qa/Review.md#contradictions-and-applicability).
@@ -111,5 +130,8 @@ Test share and copy paths including cancelled sharing and blocked clipboard. Aut
 - `SHARE-TOOLS-07` · Enable forced colours and Tab through; increase text size, then separately narrow the viewport.  [Guide procedure and expected result](guide.md#share-tools-07)
 
 - `SHARE-TOOLS-08` · Use the verification sequence for `SHARE-TOOLS-03` above.
+
+- `SHARE-TOOLS-09` · Paste synthetic values to verify precise scope, characters and line breaks; deny clipboard access, block scripts, test repeated activation, target change, keyboard, touch and screen reader. [Guide procedure and expected result](guide.md#share-tools-09)
+- `SHARE-TOOLS-10` · Use synthetic scoped content including excluded data, test preview and representative output, native dialogue handoff, keyboard and screen reader, page breaks, greyscale, cancellation and unavailable print. [Guide procedure and expected result](guide.md#share-tools-10)
 
 Use the [manual and ACT procedures](guide.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

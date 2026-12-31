@@ -11,6 +11,7 @@ description: "Help people start, read and control a text conversation and reach 
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [Conversational clarification](#conversational-clarification)
   - [AI disclosure](#ai-disclosure)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
@@ -63,6 +64,14 @@ Put disclosure next to the material content or decision, before reliance or cons
 
 Use the candidate [LGIR+S criteria LGIRS-1.6, 1.7, 1.9 and 2.9](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/main/SPECIFICATION.md#lgirs-1-6) for involvement, scope and memory, sources and another route. Test comprehension and comparable outcomes with people using relevant access routes; record evidence limits rather than declaring conformance from a label. The criteria are draft guidance, not a certified conformance scheme.
 
+### Conversational clarification
+
+Ask for clarification when ambiguity changes the intended task, entity, scope, constraint, consequence or authorisation and cannot safely be resolved from the available information. Do not ask people to repeat details already supplied or require unnecessary disclosure; distinguish what is known, uncertain and missing. A low-impact, reversible assumption can be stated and corrected without blocking useful progress. For consequential, irreversible, costly or privacy-sensitive action, stop the affected action until the necessary ambiguity is resolved and authorisation is obtained. Clarification is not confirmation of the final action.
+
+Ask one focused question at a time or group tightly related questions, in plain language. State what needs deciding and why it affects the outcome. Offer a small set of meaningful, mutually distinguishable options when available, with no misleading default, and allow a free-text alternative, correction, “not sure”, skip where safe or exit. Avoid asking a yes/no question about multiple alternatives; give each option a visible label and accessible name. Keep the original goal and relevant context available to reread, use ordinary links/buttons or native choice controls where appropriate, and provide another accessible input or support route rather than forcing speech, memory or a timed response.
+
+When someone answers, acknowledge the resolved choice and carry it into the revised plan; if uncertainty remains, give useful partial progress or route to support rather than repeating identical questions. Keep earlier valid answers, allow revision, and invalidate dependent assumptions when the choice changes. Do not treat silence, inferred intent, an ambiguous reply or a highlighted option as approval; record confirmed scope separately from suggested actions. Use [Task delegation](../../journeys/support-escalation-and-handoffs/guide.md#task-delegation), [Review before delegated action](../../journeys/showing-what-changed-before-confirmation/guide.md#review-before-delegated-action) and [AI disclosure](#ai-disclosure) where applicable. Keep transcript navigation and focus stable; make the question and any status change available without repetitive token announcements. Test an ambiguous request, correction, no reply, contradicted context and an unavailable choice, including an agent-mediated and non-agent route. Assess whether the person understands what they are deciding and retains control; use the [LGIR+S candidate principles](https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/main/SPECIFICATION.md) as draft design guidance, not conformance evidence.
+
 <span id="reference-implementation"></span>
 
 ## Build this pattern
@@ -95,6 +104,14 @@ Run these checks on the integrated host page. Record the supported browser, devi
 | <span id="chatbots-12"></span> Test synthetic AI-only, human-reviewed, proposed and confirmed items, actor changes, source limits, screen reader, reflow, available export context and alternative route; assess comprehension. | People distinguish actual AI contribution and verified state, know who is responsible and can challenge or choose another route. |
 
 Use the [Accessible Chatbot Testing Brief](https://github.com/Double-FW/Accessible-Chatbots/blob/c6da49d3bb35d51393898a5c117aa89cc5d6ed63/Accessible_Chatbot_Testing_Brief.md) for a fuller test matrix, including long histories, embeds, reauthentication, attachments and voice if supplied.
+
+### Specialist variant checks
+
+Apply the local checks to actual variants; imported rules or suites apply only within their own scope.
+
+| Method and action | Expected result |
+| --- | --- |
+| <span id="chatbots-13"></span> Use fictitious ambiguous low-risk and consequential requests, free text and option selection, correction, no reply, unavailable choices, keyboard, screen reader and alternate route; inspect actual action logs. | The person can resolve the ambiguity, correct or decline the proposal and retain control, with no action attributed to silence or assumption. |
 
 ### Related W3C ACT rules
 

@@ -11,6 +11,8 @@ description: Help people find, compare and act on information presented in chart
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [Dashboard](#dashboard)
+  - [Trace waterfall](#trace-waterfall)
   - [General embedded content](#general-embedded-content)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
@@ -82,6 +84,22 @@ Keep the summary, data or route usable when scripts, map tiles or other enhancem
 
 Follow the owning guidance for [Embedded content](../../practices/layout.md#embedded-content). The general embedding contract applies to other embedded experiences as well as charts and maps. Apply map-specific and comparative-data checks only to those actual variants.
 
+### Dashboard
+
+A dashboard brings together measures and work areas so people can monitor a situation, compare information and decide what to investigate or act on. Begin with the questions people need to answer. Give the dashboard a meaningful heading, a concise summary of important changes and a logical order of labelled sections. Identify each metric, unit, time period, source, applicable filters and last updated time; distinguish measured zero, missing, stale, estimated and partial values. A chart, count, table or action must remain meaningful apart from its visual tile position. Use the relevant [Data Tables](../data-tables/guide.md) and [meter contract](../progress-indicators/guide.md#meter); provide structured alternatives and consistent scales where comparisons require them.
+
+Offer a clear route to the details behind each summary and make global versus local filters and time ranges explicit. Keep selected filters, visible values, structured alternatives and authorised exports synchronised. When data refreshes, retain logical focus and valid selections, report material changes without announcing every tile, distinguish pending and confirmed data, and identify panels that cannot refresh rather than treating them as successfully updated. Handle an empty result, partial failure, stale response and retry independently. Use headings, landmarks where meaningful and native controls; avoid making all tiles Tab stops or imposing a grid role on a static visual layout.
+
+For configurable dashboards, provide named controls to add, remove, reorder and resize panels where offered, with keyboard and single-pointer alternatives to dragging. Keep edit and view modes distinguishable, present the consequences of changes, offer cancel or undo, and preserve the previous confirmed layout on failure. Use [Drag and Drop](../drag-and-drop/guide.md) and [Layout](../../practices/layout.md#layout-panels-and-split-views) for shared interaction. Preserve task order and comparable information at reflow; do not force a desktop grid or hide essential information. If the interface includes an actual spreadsheet or editable grid, assess its cell navigation, editing, formula and data semantics separately; a dashboard contract is not a spreadsheet implementation contract. Test representative questions against the same fixture using visual, structured and agent-mediated routes; preserve data permissions and do not infer user outcomes from visual similarity.
+
+### Trace waterfall
+
+A trace waterfall shows timed operations, typically spans in a trace, on a common time scale. Make the trace identity, time origin, measurement units, overall interval and selected time window clear. Identify each span with a meaningful label and stable identity; expose start offset, duration, end or incomplete state, parent relationship, service or operation and error status as applicable. Distinguish overlapping work, nested operations and sequential work. Do not infer causation from overlap or from visual proximity, or fabricate missing durations. Use text and non-colour cues for errors, selected spans and parent/child relationships.
+
+Provide an equivalent structured list or table in a logical order with the hierarchy, timings and status available as text. Use actual disclosure buttons for expandable spans, with names and expanded state, and keep descendants out of the focus order when collapsed. Ordinary table/list semantics are preferable to a custom composite when separate controls suffice; only use a treegrid if the supported interaction actually requires and implements its navigation and editing model. Keep focus on a logical surviving span after collapsing or filtering; distinguish focus from selected detail and make the selected span visible and identifiable. Offer labelled zoom/time-range and pan controls that work by keyboard and single pointer without requiring dragging; preserve the time window, selection and expansion state across compatible changes. Ensure tooltips do not contain the only timing or error information.
+
+Show a readable detail view and the effect of filtering (including omitted or hidden descendants). Keep the timeline, structured alternative, details and permitted export consistent; clarify missing, sampled, truncated, ongoing or inconsistent trace data. Do not expose sensitive payloads, credentials or identifiers beyond the user's authorisation. Check a synthetic trace with concurrent and nested spans, incomplete timestamps, failure and collapsed branches; ask the tester to locate the slowest operation, read its duration and identify its relationship through both routes.
+
 <span id="reference-implementation"></span>
 
 ## Build this pattern
@@ -125,6 +143,15 @@ The general embedding contract applies to other embedded experiences as well as 
 | Method and action | Expected result |
 | --- | --- |
 | <span id="cgm-08"></span> Test distinctive frame and document titles, keyboard entry/exit, internal controls, provider popup/full-screen and consent where offered, reflow, blocked dependency and actual alternative outcome. | The integrated and fallback routes support the intended task, not just a named frame. |
+
+### Specialist variant checks
+
+Apply the local checks to actual variants; imported rules or suites apply only within their own scope.
+
+| Method and action | Expected result |
+| --- | --- |
+| <span id="cgm-09"></span> Use synthetic multi-panel data, compare filter scope and values, test partial failure, obsolete responses, detail navigation, reflow, keyboard and screen reader, and add/reorder/cancel where supported. | The person can answer the same monitoring question and investigate the intended detail without relying on tile position, colour or dragging. |
+| <span id="cgm-10"></span> Compare timeline, structured rows and detail against a controlled trace; use keyboard, single tap, screen reader, zoom, time-range changes, filtering and collapse. | The person can inspect span timing and hierarchy independently of position, colour and precise pointing. |
 
 ### Supplied QA scripts
 

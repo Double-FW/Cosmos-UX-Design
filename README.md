@@ -79,18 +79,18 @@ Reusable components and service journeys that help people complete a specific ta
 #### Feedback, sharing and support
 
 - [Badge](patterns/badge/guide.md) — show status, tags and counts; distinguish filters and removable selections.
-- [Chatbots](patterns/chatbots/guide.md) — conversation, announcements, AI disclosure and alternative support.
+- [Chatbots](patterns/chatbots/guide.md) — conversation, clarification before action, announcements, AI disclosure and alternative support.
 - [Comments](patterns/comments/guide.md) — help people read, navigate and contribute to discussions, activity feeds and timelines.
 - [Customer Surveys and Feedback](patterns/customer-surveys-and-feedback/guide.md) — accessible feedback throughout the customer journey.
 - [Notifications and Status Messages](patterns/notifications-and-status-messages/guide.md) — make updates noticeable, actionable and available to revisit; cover service states, confirmed outcomes and submission records.
 - [Progress and Loading Indicators (Progress Indicators)](patterns/progress-indicators/guide.md) — measured and unknown progress, loading feedback, spinners, skeletons, step indicators and recovery; distinct bounded meters.
-- [Share Tools](patterns/share-tools/guide.md) — let people share a page or copy its link.
+- [Share Tools](patterns/share-tools/guide.md) — let people share a page, copy a specific value or print selected content.
 - [Support, Escalation and Handoffs](journeys/support-escalation-and-handoffs/guide.md) — help people reach support, follow clinically approved care signposting, delegate bounded tasks and understand who owns the next step.
 
 #### Transactions, choices and returning to a task
 
 - [Authentication](journeys/authentication/guide.md) — account creation, contact verification, sign-in and account recovery.
-- [Baskets and Checkout](journeys/baskets-and-checkout/guide.md) — basket editing, order review, payment and recovery.
+- [Baskets and Checkout](journeys/baskets-and-checkout/guide.md) — product inspection, saved-item price review, basket editing, order review, payment and recovery.
 - [Form Error Recovery](journeys/form-error-recovery/guide.md) — help people find, correct and resubmit form errors without losing valid answers.
 - [Call to Action](patterns/call-to-action/guide.md) — help people recognise and use actions, including grouped commands, menus, toolbars, overflow and launchers.
 - [Refusal, Cancellation and Exit](journeys/refusal-cancellation-and-exit/guide.md) — decline or revise choices, leave sensitive content quickly, leave a task or cancel a service.
@@ -114,7 +114,7 @@ Principles and techniques that apply across components, pages and journeys.
 
 #### Visual design and content
 
-- [Charts, Graphs and Maps](patterns/charts-graphs-and-maps/guide.md) — data visualisation, structured alternatives, routes and embedded-content checks.
+- [Charts, Graphs and Maps](patterns/charts-graphs-and-maps/guide.md) — data visualisation, structured alternatives, dashboards, trace waterfalls, routes and embedded-content checks.
 - [Colour, contrast and meaning](practices/colour-contrast-and-meaning.md) — communicate without relying on colour alone and support user display settings.
 - [Functional Alternative Text](practices/functional-alternative-text.md) — describe the purpose of an image in its context, including avatar identity and fallback.
 - [Icons](practices/icons.md) — make icon meaning clear and support changes to display colours.
