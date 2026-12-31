@@ -33,8 +33,58 @@ EDIT_REVISION = "6bbcad2df0dd7a19a308105191813f6ceb3e4eed"
 COLLECTION_REVISION = "50c09dfe81f6485dac80baadd6973645778152a7"
 # PR #161 was squash-merged; all nine approved source blobs match merged main.
 IDENTITY_REVISION = "08c39a37be65edd1f32bd045a17aff1c4db256d2"
-LAYOUT_REVISION = "a0033fb693d901a99ac17e8775f7c824fcf986e1"
+# PR #162 was squash-merged; all twelve approved source blobs match merged main.
+LAYOUT_REVISION = "cc1ee066f8696077a9f55b8ecdf6c918728c43df"
+VALUE_REVISION = "2f73e4fdb93d9a10d6b9e7c3274082d2fddeb2a7"
 APPROVED_REVISIONS = {
+    "Badge.md": {
+        "path": "patterns/badge/guide.md",
+        "revision": VALUE_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 14: values, metadata and presentation guidance and verification.",
+    },
+    "build-patterns/Badge.md": {
+        "path": "patterns/badge/build.md",
+        "revision": VALUE_REVISION,
+        "added_scenarios": ["BADGE-15", "BADGE-16", "BADGE-17"],
+        "reason": "Phase 3 batch 14: values, metadata and presentation guidance and verification.",
+    },
+    "Carousels and Sliders.md": {
+        "path": "patterns/carousels-and-sliders/guide.md",
+        "revision": VALUE_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 14: values, metadata and presentation guidance and verification.",
+    },
+    "build-patterns/Carousels and Sliders.md": {
+        "path": "patterns/carousels-and-sliders/build.md",
+        "revision": VALUE_REVISION,
+        "added_scenarios": ["CAROUSELS-AND-SLIDERS-13"],
+        "reason": "Phase 3 batch 14: values, metadata and presentation guidance and verification.",
+    },
+    "Metadata Strips.md": {
+        "path": "patterns/metadata-strips/guide.md",
+        "revision": VALUE_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 14: values, metadata and presentation guidance and verification.",
+    },
+    "build-patterns/Metadata Strips.md": {
+        "path": "patterns/metadata-strips/build.md",
+        "revision": VALUE_REVISION,
+        "added_scenarios": ["METADATA-STRIPS-05"],
+        "reason": "Phase 3 batch 14: values, metadata and presentation guidance and verification.",
+    },
+    "Colour, Contrast and Meaning.md": {
+        "path": "practices/colour-contrast-and-meaning.md",
+        "revision": VALUE_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 14: values, metadata and presentation guidance and verification.",
+    },
+    "Functional Alternative Text.md": {
+        "path": "practices/functional-alternative-text.md",
+        "revision": VALUE_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 14: values, metadata and presentation guidance and verification.",
+    },
     "Layout.md": {
         "path": "practices/layout.md",
         "revision": LAYOUT_REVISION,
@@ -277,9 +327,9 @@ APPROVED_REVISIONS = {
     },
     "HTML Form Elements.md": {
         "path": "practices/html-form-elements.md",
-        "revision": FORM_REVISION,
+        "revision": VALUE_REVISION,
         "added_scenarios": [],
-        "reason": "Phase 3 batches 5–6: specialised formats, sensitive entry and specialised selection controls.",
+        "reason": "Phase 3 batch 14: values, metadata and presentation; retains previous approved wording and scenario additions.",
     },
     "Forms.md": {
         "path": "practices/forms.md",
@@ -289,15 +339,15 @@ APPROVED_REVISIONS = {
     },
     "Form Error Recovery.md": {
         "path": "journeys/form-error-recovery/guide.md",
-        "revision": EDIT_REVISION,
+        "revision": VALUE_REVISION,
         "added_scenarios": [],
-        "reason": "Phase 3 batches 5–6 and 10: specialised entry, selection, attachment and editing recovery.",
+        "reason": "Phase 3 batch 14: values, metadata and presentation; retains previous approved wording and scenario additions.",
     },
     "build-patterns/Form Error Recovery.md": {
         "path": "journeys/form-error-recovery/build.md",
-        "revision": EDIT_REVISION,
-        "added_scenarios": ["FORM-RECOVERY-06", "FORM-RECOVERY-07", "FORM-RECOVERY-08", "FORM-RECOVERY-09", "FORM-RECOVERY-10", "FORM-RECOVERY-11", "FORM-RECOVERY-12", "FORM-RECOVERY-13", "FORM-RECOVERY-14", "FORM-RECOVERY-15", "FORM-RECOVERY-16", "FORM-RECOVERY-17", "FORM-RECOVERY-18", "FORM-RECOVERY-19", "FORM-RECOVERY-20", "FORM-RECOVERY-21", "FORM-RECOVERY-22", "FORM-RECOVERY-23"],
-        "reason": "Phase 3 batches 5–6 and 10: specialised entry, selection, attachment and editing verification scenarios.",
+        "revision": VALUE_REVISION,
+        "added_scenarios": ["FORM-RECOVERY-06", "FORM-RECOVERY-07", "FORM-RECOVERY-08", "FORM-RECOVERY-09", "FORM-RECOVERY-10", "FORM-RECOVERY-11", "FORM-RECOVERY-12", "FORM-RECOVERY-13", "FORM-RECOVERY-14", "FORM-RECOVERY-15", "FORM-RECOVERY-16", "FORM-RECOVERY-17", "FORM-RECOVERY-18", "FORM-RECOVERY-19", "FORM-RECOVERY-20", "FORM-RECOVERY-21", "FORM-RECOVERY-22", "FORM-RECOVERY-23", "FORM-RECOVERY-24", "FORM-RECOVERY-25"],
+        "reason": "Phase 3 batch 14: values, metadata and presentation; retains previous approved wording and scenario additions.",
     },
     "Notifications and Status Messages.md": {
         "path": "patterns/notifications-and-status-messages/guide.md",
@@ -351,15 +401,15 @@ APPROVED_REVISIONS = {
     },
     "Progress Indicators.md": {
         "path": "patterns/progress-indicators/guide.md",
-        "revision": SERVICE_REVISION,
+        "revision": VALUE_REVISION,
         "added_scenarios": [],
-        "reason": "Phase 3 batches 2 and 9: progress, loading, skeleton guidance and step indicators.",
+        "reason": "Phase 3 batch 14: values, metadata and presentation; retains previous approved wording and scenario additions.",
     },
     "build-patterns/Progress Indicators.md": {
         "path": "patterns/progress-indicators/build.md",
-        "revision": SERVICE_REVISION,
-        "added_scenarios": ["PROGRESS-06", "PROGRESS-07", "PROGRESS-08", "PROGRESS-09", "PROGRESS-10"],
-        "reason": "Phase 3 batches 2 and 9: loading and recovery checks plus step orientation.",
+        "revision": VALUE_REVISION,
+        "added_scenarios": ["PROGRESS-06", "PROGRESS-07", "PROGRESS-08", "PROGRESS-09", "PROGRESS-10", "PROGRESS-11"],
+        "reason": "Phase 3 batch 14: values, metadata and presentation; retains previous approved wording and scenario additions.",
     },
     "Video Controls.md": {
         "path": "patterns/video-controls/guide.md",

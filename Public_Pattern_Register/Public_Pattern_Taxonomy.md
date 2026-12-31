@@ -186,15 +186,15 @@ Family ID: `fam-selection`. Select values, modes, options or immediate settings.
 
 Family ID: `fam-values-and-measurement`. Choose or inspect a value, quantity, rating, colour or measurement.
 
-**Boundary:** A value slider is not a carousel; a meter reports a measurement, not task completion. Rating may be display-only or interactive.
+**Boundary:** A value slider is not a carousel; a meter reports a measurement, not task completion. Rating may be display-only or interactive. A numeric stepper changes a value, a colour selector chooses a named or exact colour, and a passive meter reports a bounded measurement; none is a process stage.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
 | <span id="pat-slider"></span>[Slider](Public_Pattern_Register.md#pat-slider) · `pat-slider` | Interaction contract | Covered | Range slider (narrower) | [Carousel](#pat-carousel) |
-| <span id="pat-numeric-stepper"></span>[Numeric stepper](Public_Pattern_Register.md#pat-numeric-stepper) · `pat-numeric-stepper` | Interaction contract | Partially covered | — | [Step indicator](#pat-step-indicator) |
+| <span id="pat-numeric-stepper"></span>[Numeric stepper](Public_Pattern_Register.md#pat-numeric-stepper) · `pat-numeric-stepper` | Interaction contract | Covered | — | [Step indicator](#pat-step-indicator) |
 | <span id="pat-rating"></span>[Rating](Public_Pattern_Register.md#pat-rating) · `pat-rating` | Interaction contract | Covered | Star Rating (narrower) | [Meter](#pat-meter) |
-| <span id="pat-colour-selection"></span>[Colour selection](Public_Pattern_Register.md#pat-colour-selection) · `pat-colour-selection` | Interaction contract | Partially covered | — | — |
-| <span id="pat-meter"></span>[Meter](Public_Pattern_Register.md#pat-meter) · `pat-meter` | Interaction contract | Guidance gap | — | [Data visualisation](#pat-data-visualisation); [Progress bar or gauge](#pat-progress-bar-or-gauge); [Rating](#pat-rating) |
+| <span id="pat-colour-selection"></span>[Colour selection](Public_Pattern_Register.md#pat-colour-selection) · `pat-colour-selection` | Interaction contract | Covered | — | — |
+| <span id="pat-meter"></span>[Meter](Public_Pattern_Register.md#pat-meter) · `pat-meter` | Interaction contract | Covered | — | [Data visualisation](#pat-data-visualisation); [Progress bar or gauge](#pat-progress-bar-or-gauge); [Rating](#pat-rating) |
 
 <span id="fam-direct-manipulation"></span>
 
@@ -376,12 +376,12 @@ Family ID: `fam-disclosure`. Reveal, hide or switch content without navigating t
 
 Family ID: `fam-browsing-previews`. Browse or preview related content, media or actions.
 
-**Boundary:** Carousel browsing differs from value selection; selectable cards use choice semantics; galleries are not necessarily media players.
+**Boundary:** Carousel browsing differs from value selection; selectable cards use choice semantics; galleries are not necessarily media players. A gallery exposes a collection and optional viewer; carousel controls are applicable only where paging is offered.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
 | <span id="pat-carousel"></span>[Carousel](Public_Pattern_Register.md#pat-carousel) · `pat-carousel` | Interaction contract | Covered | Filmstrip (narrower) | [Media gallery](#pat-media-gallery); [Slider](#pat-slider) |
-| <span id="pat-media-gallery"></span>[Media gallery](Public_Pattern_Register.md#pat-media-gallery) · `pat-media-gallery` | Composition | Partially covered | — | [Carousel](#pat-carousel); [Video player controls](#pat-video-player-controls) |
+| <span id="pat-media-gallery"></span>[Media gallery](Public_Pattern_Register.md#pat-media-gallery) · `pat-media-gallery` | Composition | Covered | — | [Carousel](#pat-carousel); [Video player controls](#pat-video-player-controls) |
 | <span id="pat-card"></span>[Card](Public_Pattern_Register.md#pat-card) · `pat-card` | Composition | Covered | Promos (narrower); Tile (narrower) | [Visual option card](#pat-visual-option-card) |
 
 <span id="fam-supplementary-information"></span>
@@ -460,7 +460,7 @@ Family ID: `fam-content-presentation`. Communicate the meaning or structure of i
 | --- | --- | --- | --- | --- |
 | <span id="pat-image-and-figure"></span>[Image and figure](Public_Pattern_Register.md#pat-image-and-figure) · `pat-image-and-figure` | Design practice | Covered | — | — |
 | <span id="pat-icon"></span>[Icon](Public_Pattern_Register.md#pat-icon) · `pat-icon` | Design practice | Covered | — | [Button](#pat-button) |
-| <span id="pat-avatar"></span>[Avatar](Public_Pattern_Register.md#pat-avatar) · `pat-avatar` | Behaviour variant | Guidance gap | — | — |
+| <span id="pat-avatar"></span>[Avatar](Public_Pattern_Register.md#pat-avatar) · `pat-avatar` | Behaviour variant | Covered | — | — |
 | <span id="pat-code-example"></span>[Code example](Public_Pattern_Register.md#pat-code-example) · `pat-code-example` | Composition | Covered | Code Snippet | — |
 | <span id="pat-quote-or-callout-text"></span>[Quote or callout text](Public_Pattern_Register.md#pat-quote-or-callout-text) · `pat-quote-or-callout-text` | Design practice | Covered | Blockquote (narrower); Inset text (narrower) | — |
 | <span id="pat-separator"></span>[Separator](Public_Pattern_Register.md#pat-separator) · `pat-separator` | Design practice | Covered | — | — |
@@ -471,15 +471,15 @@ Family ID: `fam-content-presentation`. Communicate the meaning or structure of i
 
 Family ID: `fam-metadata-and-status-labels`. Recognise contextual status, identifiers, quantities or associated metadata.
 
-**Boundary:** Passive badges and counts are not selectable or removable chips; currency notices describe content freshness.
+**Boundary:** Passive badges and counts are not selectable or removable chips; currency notices describe content freshness. Static tags, filters and removable selections have distinct interaction contracts; a counter reports a quantity, and currency notices identify publication, review and supersession.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
 | <span id="pat-badge-and-status-label"></span>[Badge and status label](Public_Pattern_Register.md#pat-badge-and-status-label) · `pat-badge-and-status-label` | Interaction contract | Covered | Lozenge (narrower) | [Counter](#pat-counter); [Tag or chip](#pat-tag-or-chip) |
-| <span id="pat-tag-or-chip"></span>[Tag or chip](Public_Pattern_Register.md#pat-tag-or-chip) · `pat-tag-or-chip` | Interaction contract | Partially covered | Tag; Chip | [Badge and status label](#pat-badge-and-status-label) |
+| <span id="pat-tag-or-chip"></span>[Tag or chip](Public_Pattern_Register.md#pat-tag-or-chip) · `pat-tag-or-chip` | Interaction contract | Covered | Tag; Chip | [Badge and status label](#pat-badge-and-status-label) |
 | <span id="pat-metadata-display"></span>[Metadata display](Public_Pattern_Register.md#pat-metadata-display) · `pat-metadata-display` | Interaction contract | Covered | Metadata strips | [Content currency notice](#pat-content-currency-notice) |
-| <span id="pat-counter"></span>[Counter](Public_Pattern_Register.md#pat-counter) · `pat-counter` | Behaviour variant | Partially covered | — | [Badge and status label](#pat-badge-and-status-label); [Character count](#pat-character-count); [File upload](#pat-file-upload) |
-| <span id="pat-content-currency-notice"></span>[Content currency notice](Public_Pattern_Register.md#pat-content-currency-notice) · `pat-content-currency-notice` | Behaviour variant | Partially covered | — | [Metadata display](#pat-metadata-display) |
+| <span id="pat-counter"></span>[Counter](Public_Pattern_Register.md#pat-counter) · `pat-counter` | Behaviour variant | Covered | — | [Badge and status label](#pat-badge-and-status-label); [Character count](#pat-character-count); [File upload](#pat-file-upload) |
+| <span id="pat-content-currency-notice"></span>[Content currency notice](Public_Pattern_Register.md#pat-content-currency-notice) · `pat-content-currency-notice` | Behaviour variant | Covered | — | [Metadata display](#pat-metadata-display) |
 
 <span id="fam-layout-and-scrolling"></span>
 

@@ -11,6 +11,8 @@ description: "Help people find, correct and resubmit form errors without losing 
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [Numeric stepper](#numeric-stepper)
+  - [Colour selection](#colour-selection)
   - [Recover from editing errors](#recover-from-editing-errors)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
@@ -56,6 +58,14 @@ Use [Specialised selection controls](../../practices/html-form-elements.md#speci
 
 Follow [Inline editing](../../practices/forms.md#inline-editing), [Rich text editors](../../practices/forms.md#rich-text-editors) and [Expression builders](../../practices/forms.md#expression-builders) for their owning contracts. Preserve the editable draft, meaningful selection or caret and unchanged values after a failed edit, and keep cancellation, preview and commitment separate. Test the applicable state and outcome using checks 21–23.
 
+### Numeric stepper
+
+Follow [Numeric stepper](../../practices/html-form-elements.md#numeric-stepper) for the owning contract. Apply this local check to the actual variant; do not impose form error recovery semantics on a different task.
+
+### Colour selection
+
+Follow [Colour selection](../../practices/colour-contrast-and-meaning.md#colour-selection) for the owning contract. Apply this local check to the actual variant; do not impose form error recovery semantics on a different task.
+
 ## Build this pattern
 
 [Build Form Error Recovery](build.md) using the prompt, acceptance scenarios and verification plan. Confirm the host variant and its supported inputs before implementation.
@@ -91,6 +101,15 @@ The following IDs identify Cosmos verification procedures. Record the tested var
 | <span id="form-recovery-21"></span> FORM-RECOVERY-21 | Test read/edit states, field naming, keyboard, touch, multiline behaviour, failed save, concurrent change and cancellation. | Edit and cancel are discoverable; validation and save outcome agree with the displayed value. |
 | <span id="form-recovery-22"></span> FORM-RECOVERY-22 | Test keyboard and screen reader editing, selection, pasted content, format state, link dialog, undo, failure and resulting semantic document; compare supported alternate route. | The editing route and actual output are usable and the chosen formatting is retained without unintended changes. |
 | <span id="form-recovery-23"></span> FORM-RECOVERY-23 | Test nested groups, precedence, invalid syntax or types, stale references, accessible move controls, equivalent route, preview and explicit application with synthetic data. | The person can inspect and correct the expression and distinguish preview from execution. |
+
+### Numeric and colour selection checks
+
+Use these local checks for the applicable variants; imported scripts apply only to their own scope.
+
+| Method and action | Expected result |
+| --- | --- |
+| <span id="form-recovery-24"></span> Exercise bounds, step mismatch, empty and fractional entries where applicable, typing and paste, keyboard, single tap, screen reader, narrow layout and server validation. | Quantity, limits and unit remain understandable and operable; only the intended valid value is applied. |
+| <span id="form-recovery-25"></span> Test finite palette and free-colour variants where offered, keyboard, single tap, screen reader, exact-value validity, forced colours, zoom, preview and cancellation. | A person can choose and confirm the intended colour using names or exact values without drag or colour-only cues. |
 
 ## Sources
 

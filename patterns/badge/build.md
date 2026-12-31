@@ -17,6 +17,8 @@ Build Badge to show a status, category or count alongside the item it describes.
 
 Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/contracts/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Badge matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
 
+Use the applicable local checks for avatar; tag or chip; counter. Distinguish passive presentation from interactive controls and apply imported suites only to their actual variants.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -125,6 +127,27 @@ Feature: Badge
     And the outcome is announced with context when it is a status message
     And focus remains where the person left it
     And duplicate or intermediate announcements are avoided
+
+  @BADGE-15
+  Scenario: Identify a person or group when the avatar is unavailable
+    Given individual avatars and an abbreviated group have known permitted names and one image can fail
+    When the person reads identities without images, opens a permitted profile or member list where offered and checks the count
+    Then identity, purpose and group count remain available without relying on appearance or duplicated speech
+    And decorative images add no focus stops and any action has an independent meaningful name
+
+  @BADGE-16
+  Scenario: Select and remove a tag while retaining context
+    Given a fixture contains static category labels, selectable filter chips and separately removable selected items
+    When the person reads labels, toggles a filter, removes an item and attempts a failed removal
+    Then the respective static, selected and removable semantics agree with visible state and actual applied values
+    And focus returns to a logical surviving control, success or failure is conveyed once and other selections remain intact
+
+  @BADGE-17
+  Scenario: Read confirmed counts during changes
+    Given a visible labelled count can report zero, one, many, unknown or capped values and responds to user actions
+    When the person reads the initial state, changes the quantity and observes rapid updates and a failed request
+    Then the count and underlying data agree, unknown and zero are distinguishable, and any approximation is labelled
+    And the meaningful outcome is conveyed once, focus is retained and failure does not falsely report a new confirmed count
 ```
 
 ## Retrieval pack
@@ -134,6 +157,10 @@ Feature: Badge
 - [Behaviour](guide.md#behaviour) — which transitions apply to this host?
 - [Original example (historical)](https://github.com/Double-FW/Cosmos-UX-Design/blob/6195ccd6b7c30e7ebf35eef7357aaedd11f8e068/Badge.md#reference-implementation) — inspect dependencies and starting state when translating the example.
 - [Sources](guide.md#sources) — check the scope of each technical claim.
+
+- [Avatar](../../practices/functional-alternative-text.md#avatar)
+- [Tag or chip](guide.md#tag-or-chip)
+- [Counter](guide.md#counter)
 
 ## Verification and acceptance
 
@@ -161,5 +188,9 @@ Inspect badge meaning and association by colour, text and accessibility tree and
 - `BADGE-13` · See the associated Badge verification notes and [guide procedure](guide.md#testing-approach-and-act-scripts).
 
 - `BADGE-14` · See the associated Badge verification notes and [guide procedure](guide.md#testing-approach-and-act-scripts).
+
+- `BADGE-15` · Inspect image alternatives, adjacent names, failed images, initials, unknown identities, group overflow, permitted member disclosure, focus, screen reader and zoom. [Guide procedure and expected result](guide.md#badge-15)
+- `BADGE-16` · Test static, link, filter and removable variants separately, accessible names and state, keyboard, single tap, reflow, removal of last item and failed removal. [Guide procedure and expected result](guide.md#badge-16)
+- `BADGE-17` · Review zero, singular/plural, capped and unknown cases; trigger successful, rapid and failed updates; compare data, visible wording, screen reader and focus. [Guide procedure and expected result](guide.md#badge-17)
 
 Use the [manual and ACT procedures](guide.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

@@ -263,6 +263,25 @@ class TaxonomyTests(unittest.TestCase):
             self.assertEqual(coverage["status"], "covered")
             self.assertEqual((coverage["references"][0]["path"], coverage["references"][0]["fragment"]), (path, fragment))
 
+    def test_values_metadata_and_presentation_coverage(self):
+        cases = {
+            "pat-numeric-stepper": ("practices/html-form-elements.md", "numeric-stepper", "fam-values-and-measurement", "form-recovery-24"),
+            "pat-colour-selection": ("practices/colour-contrast-and-meaning.md", "colour-selection", "fam-values-and-measurement", "form-recovery-25"),
+            "pat-media-gallery": ("patterns/carousels-and-sliders/guide.md", "media-gallery", "fam-browsing-previews", "carousels-and-sliders-13"),
+            "pat-avatar": ("practices/functional-alternative-text.md", "avatar", "fam-content-presentation", "badge-15"),
+            "pat-tag-or-chip": ("patterns/badge/guide.md", "tag-or-chip", "fam-metadata-and-status-labels", "badge-16"),
+            "pat-counter": ("patterns/badge/guide.md", "counter", "fam-metadata-and-status-labels", "badge-17"),
+            "pat-meter": ("patterns/progress-indicators/guide.md", "meter", "fam-values-and-measurement", "progress-11"),
+            "pat-content-currency-notice": ("patterns/metadata-strips/guide.md", "content-currency-notice", "fam-metadata-and-status-labels", "metadata-strips-05"),
+        }
+        for pid, (path, fragment, family, check) in cases.items():
+            record = self.resolve(pid)["record"]
+            self.assertEqual(record["family_id"], family)
+            coverage = record["guidance_coverage"]
+            self.assertEqual(coverage["status"], "covered")
+            self.assertEqual((coverage["references"][0]["path"], coverage["references"][0]["fragment"]), (path, fragment))
+            self.assertEqual(coverage["references"][1]["fragment"], check)
+
     def test_exact_existing_id_wins_over_ambiguous_names(self):
         for pid in self.index[0]:
             with self.subTest(pid=pid):

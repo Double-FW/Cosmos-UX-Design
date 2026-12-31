@@ -14,6 +14,7 @@ Help people understand the page and operate its controls when they cannot see an
   - [Decorative and informative images](#decorative-and-informative-images)
   - [Images in controls](#images-in-controls)
   - [Complex graphics and inline SVG](#complex-graphics-and-inline-svg)
+  - [Avatar](#avatar)
 - [Checks](#checks)
 - [Sources](#sources)
 
@@ -61,6 +62,14 @@ The link uses the sample home route. Place the submit button in the form it oper
 For a chart or diagram, put the conclusion, reading instructions or data people need in an adjacent section or a clearly identified link. A short `alt` can identify the chart and point readers towards the fuller explanation. Keep structured material, such as a data table, available through normal reading and navigation. Use `aria-describedby` when a short associated description helps, and verify how it is presented in supported combinations. See [Infographics](infographics.md) and [Data Tables](../patterns/data-tables/guide.md).
 
 For a meaningful inline SVG that stands on its own, use `role="img"` and give it an accessible name. For example, use `aria-labelledby` to reference its `title` by a unique ID. Keep any longer description available in nearby text. If the SVG is decorative inside a named control, follow [Icons](icons.md) for keeping it out of assistive technology and keyboard navigation.
+
+### Avatar
+
+An avatar represents a person, account, team or other identified entity. Prefer a persistent visible name alongside the image where identity matters. If the adjacent name identifies the same entity, give the image an empty alternative and do not repeat initials or its filename in speech. If the image is the sole identifier, provide an equivalent meaningful name based on the known identity, not an inferred identity from appearance. Avoid treating facial features, skin tone or an indistinct default silhouette as reliable identity, status or authority. Initials, generic icon and failed-image fallbacks must retain the same available identity text; if identity is unknown, state that rather than inventing it.
+
+For a group of avatars, expose a labelled list of members if listing them is the purpose. For an abbreviated group, give a truthful count and a named link or button to the remaining members if the product permits viewing them; never imply hidden people are identified by a count. Honour the host's permissions and only expose authorised identity information. If an avatar opens a profile or account menu, use the appropriate named link or button; distinguish that action from the image and provide a clear focus indication and accessible target. Presence or verification status needs separate textual meaning; follow [Badge](../patterns/badge/guide.md). Ensure compact groups wrap or expand without occlusion and that zoom, forced colours and failed images do not remove identity or operability.
+
+Use [BADGE-15](../patterns/badge/guide.md#badge-15) for the local outcome check.
 
 ## Checks
 

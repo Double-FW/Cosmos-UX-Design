@@ -51,10 +51,10 @@ Reusable components and service journeys that help people complete a specific ta
 
 - [Accordion](patterns/accordion/guide.md) — let people expand and scan related sections.
 - [Cards](patterns/cards/guide.md) — group related content and actions into items people can browse.
-- [Carousels and Sliders](patterns/carousels-and-sliders/guide.md) — paged slides, scrolling lists and value inputs.
+- [Carousels and Sliders](patterns/carousels-and-sliders/guide.md) — paged slides, scrolling lists, value inputs and media galleries.
 - [Disclosure](patterns/disclosure/guide.md) — show and hide supplementary content in place.
 - [Expandable Content Previews](patterns/expandable-content-previews/guide.md) — let people reveal more content and resume reading where the preview ended.
-- [Metadata Strips](patterns/metadata-strips/guide.md) — show supporting details such as source, publication time and duration.
+- [Metadata Strips](patterns/metadata-strips/guide.md) — show supporting details such as source, publication time, review and supersession status, and duration.
 - [Promotional Cards](patterns/promotional-cards/guide.md) — present featured content, a preview or a clear next action.
 - [Tabs](patterns/tabs/guide.md) — let people switch between related panels.
 - [Tooltips](patterns/tooltips/guide.md) — provide brief, non-interactive supplementary information without hiding labels.
@@ -78,12 +78,12 @@ Reusable components and service journeys that help people complete a specific ta
 
 #### Feedback, sharing and support
 
-- [Badge](patterns/badge/guide.md) — show a status, category or count alongside the item it describes.
+- [Badge](patterns/badge/guide.md) — show status, tags and counts; distinguish filters and removable selections.
 - [Chatbots](patterns/chatbots/guide.md) — conversation, announcements, AI disclosure and alternative support.
 - [Comments](patterns/comments/guide.md) — help people read, navigate and contribute to discussions, activity feeds and timelines.
 - [Customer Surveys and Feedback](patterns/customer-surveys-and-feedback/guide.md) — accessible feedback throughout the customer journey.
 - [Notifications and Status Messages](patterns/notifications-and-status-messages/guide.md) — make updates noticeable, actionable and available to revisit; cover service states, confirmed outcomes and submission records.
-- [Progress and Loading Indicators (Progress Indicators)](patterns/progress-indicators/guide.md) — measured and unknown progress, loading feedback, spinners, skeletons, step indicators and recovery.
+- [Progress and Loading Indicators (Progress Indicators)](patterns/progress-indicators/guide.md) — measured and unknown progress, loading feedback, spinners, skeletons, step indicators and recovery; distinct bounded meters.
 - [Share Tools](patterns/share-tools/guide.md) — let people share a page or copy its link.
 - [Support, Escalation and Handoffs](journeys/support-escalation-and-handoffs/guide.md) — help people reach support, follow clinically approved care signposting, delegate bounded tasks and understand who owns the next step.
 
@@ -116,7 +116,7 @@ Principles and techniques that apply across components, pages and journeys.
 
 - [Charts, Graphs and Maps](patterns/charts-graphs-and-maps/guide.md) — data visualisation, structured alternatives, routes and embedded-content checks.
 - [Colour, contrast and meaning](practices/colour-contrast-and-meaning.md) — communicate without relying on colour alone and support user display settings.
-- [Functional Alternative Text](practices/functional-alternative-text.md) — describe the purpose of an image in its context.
+- [Functional Alternative Text](practices/functional-alternative-text.md) — describe the purpose of an image in its context, including avatar identity and fallback.
 - [Icons](practices/icons.md) — make icon meaning clear and support changes to display colours.
 - [Infographics](practices/infographics.md) — communicate a graphic’s main finding and make supporting information available.
 - [Motion and Animation](practices/motion-and-animation.md) — keep motion optional and respect reduced-motion preferences.
@@ -133,7 +133,7 @@ Principles and techniques that apply across components, pages and journeys.
 #### Form design
 
 - [Forms](practices/forms.md) — help people enter information, edit values and structured content, manage text limits and files, correct errors and submit.
-- [HTML Form Elements](practices/html-form-elements.md) — use native fields, labels and instructions; support specialised formats, sensitive entry and selection controls.
+- [HTML Form Elements](practices/html-form-elements.md) — use native fields, labels and instructions; support specialised formats, sensitive entry, numeric steppers and selection controls.
 - [Labels](practices/labels.md) — give controls visible labels and meaningful accessible names.
 
 #### Understanding and choice
