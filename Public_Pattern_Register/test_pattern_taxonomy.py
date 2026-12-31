@@ -129,6 +129,28 @@ class TaxonomyTests(unittest.TestCase):
         for pid in ("pat-segmented-control", "pat-listbox", "pat-dual-list-selector", "pat-visual-option-card"):
             self.assertEqual(self.resolve(pid)["record"]["family_id"], "fam-selection")
 
+    def test_command_family_coverage_and_boundaries(self):
+        cases = {
+            "pat-button-group": ("patterns/call-to-action/guide.md", "button-groups"),
+            "pat-split-button": ("patterns/call-to-action/guide.md", "split-buttons"),
+            "pat-menu": ("patterns/call-to-action/guide.md", "command-menus-and-menubars"),
+            "pat-toolbar": ("patterns/call-to-action/guide.md", "toolbars"),
+            "pat-search-command-palette": ("patterns/search/guide.md", "search-command-palettes"),
+            "pat-overflow-controls": ("patterns/call-to-action/guide.md", "overflow-controls"),
+            "pat-keyboard-shortcut-hint": ("practices/keyboard-navigation.md", "keyboard-shortcut-hints"),
+            "pat-expandable-action-launcher": ("patterns/call-to-action/guide.md", "expandable-action-launchers"),
+        }
+        ids = set(self.resolve("fam-commands")["family"]["member_pattern_ids"])
+        self.assertTrue(set(cases).issubset(ids))
+        for pid, (path, fragment) in cases.items():
+            record = self.resolve(pid)["record"]
+            self.assertEqual(record["family_id"], "fam-commands")
+            coverage = record["guidance_coverage"]
+            self.assertEqual(coverage["status"], "covered")
+            self.assertEqual((coverage["references"][0]["path"], coverage["references"][0]["fragment"]), (path, fragment))
+        self.assertNotIn("pat-site-or-app-navigation", ids)
+        self.assertNotIn("pat-segmented-control", ids)
+
     def test_exact_existing_id_wins_over_ambiguous_names(self):
         for pid in self.index[0]:
             with self.subTest(pid=pid):

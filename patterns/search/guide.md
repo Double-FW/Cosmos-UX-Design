@@ -11,6 +11,7 @@ description: "Help people find content through site-wide or collection search."
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [Search command palettes](#search-command-palettes)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -52,6 +53,14 @@ A local search can stay visible within the collection it searches. If you offer 
 - Announce the updated count with a polite status message once the suggestions are ready, such as ‘3 suggestions available’. Keep the message separate from the links. Update it when the set for the current query is ready and avoid announcements during each intermediate update.
 - When suggestions are empty, unavailable or the query is cleared, remove stale links. If it would help, explain that people can still submit the query. If a refresh would remove a focused suggestion, keep it available until focus leaves or return focus to the field before removing it. Ensure a response for an older query cannot replace the current suggestions.
 - Prefer a simple reveal. If you animate the suggestions, honour [reduced motion preferences](../../practices/motion-and-animation.md#reduced-motion-preferences).
+
+### Search command palettes
+
+A command palette helps someone find and explicitly invoke an available command, rather than search for pages or choose a form value. Offer a visible named trigger and an ordinary route to the same commands; a keyboard shortcut is optional and follows [Keyboard shortcut hints](../../practices/keyboard-navigation.md#keyboard-shortcut-hints). If the palette opens in a modal, follow [Modal Dialogs](../modal-dialogs/guide.md): give it a name, focus its labelled query field, keep background controls unavailable and provide a clear dismissal control. For an inline non-modal palette apply its corresponding panel focus and dismissal rules.
+
+Choose a single interaction model. For an editable query with a listbox popup use the [Combobox](../combobox/guide.md) focus and active-option contract; do not also expose its options as a nested menu or as buttons inside options. For a simple filtered list of native buttons keep ordinary Tab navigation and distinguish it from combobox suggestions. Let people type, paste and edit, move between results using the chosen model and explicitly activate the intended command by keyboard, pointer or touch. Filtering, merely highlighting an option, receiving results or closing a popup must not execute a command. Do not silently run the first result on Enter when no active command has been intentionally chosen; if a default is offered, make the active choice and effect clear. If one command leads to another choice or a dialog, make that consequence apparent.
+
+Identify the current command scope, name each command by its effect and distinguish similar actions with useful context. Do not offer unauthorised commands as executable; explain unavailable commands where it helps without exposing restricted information. Separate loading, empty and failed results, ignore stale responses and preserve the query for correction. Keep the active command visible and do not activate a stale or replaced result. If filtering removes the active item, reset or move active state predictably and announce the changed result set once where appropriate. Use [Notifications and Status Messages](../notifications-and-status-messages/guide.md) for feedback and recovery. Execute against current permissions, context and availability; use the same review and confirmation requirements as the ordinary command route. Report the actual outcome and avoid duplicate consequential execution on uncertain response. Escape dismisses the popup or palette in the documented order; a Close or Cancel control remains available. If dismissed without acting, return focus to the opener or prior logical location. After execution use the command's destination or preserve the current task if it updates in place.
 
 <span id="reference-implementation"></span>
 
@@ -97,6 +106,8 @@ Run the checks that match the implementation. For suggestions, use a query with 
 | <span id="search-07"></span> On a touchscreen, enter a query, tap a suggestion, then return and submit with the button. | Both paths work by touch and submission works even when the on-screen keyboard ignores the hint. |
 | <span id="search-08"></span> Increase text size, then separately narrow the viewport. Use the field, buttons and suggestions by keyboard in each condition. | The controls and suggestions remain readable and operable. Focus stays visible as controls wrap. |
 | <span id="search-09"></span> Enable reduced motion if the suggestions are animated. Enter a query with suggestions and then clear it. | Suggestions appear and disappear without the non-essential motion. |
+| <span id="search-13"></span> Test visible trigger, keyboard, touch, query, active state and deliberate activation; compare ordinary command route. | The palette distinguishes navigation and command execution, and preserves the same safeguards and actual results. |
+| <span id="search-14"></span> Simulate empty, failure and out-of-order result responses and permission changes; test Escape, Close and ordinary fallback. | No stale or unauthorised command is invoked; state, focus, recovery and alternate route remain usable. |
 
 ### Supplied QA scripts
 

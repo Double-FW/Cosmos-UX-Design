@@ -1908,20 +1908,21 @@
         "pat-button-group--button-set"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/call-to-action/guide.md",
             "title": "Call to Action",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "button-groups"
           },
           {
             "path": "practices/html-form-elements.md",
             "title": "HTML form elements",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Grouped/split command semantics and keyboard interactions not specified."
+        "note": "Native grouped actions, distinct names and activation, ordering and reflow. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-commands",
@@ -1948,20 +1949,21 @@
         "pat-split-button--combo-button"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/call-to-action/guide.md",
             "title": "Call to Action",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "split-buttons"
           },
           {
             "path": "practices/html-form-elements.md",
             "title": "HTML form elements",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Grouped/split command semantics and keyboard interactions not specified."
+        "note": "Separate default and alternatives triggers, menu/disclosure keyboard contract, dismissal and fallback. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-commands",
@@ -2312,8 +2314,14 @@
         "pat-menu--menubar"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
+          {
+            "path": "patterns/call-to-action/guide.md",
+            "title": "Call to Action",
+            "role": "guidance",
+            "fragment": "command-menus-and-menubars"
+          },
           {
             "path": "patterns/site-menus/guide.md",
             "title": "Site Menus",
@@ -2325,7 +2333,7 @@
             "role": "dependency"
           }
         ],
-        "note": "Ordinary site navigation is not an ARIA command menu or toolbar composite."
+        "note": "Command menu, menubar, nested and checkable items, focus, keyboard, context invocation and dismissal. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-commands",
@@ -2402,8 +2410,14 @@
         "pat-toolbar--toolbar-example"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
+          {
+            "path": "patterns/call-to-action/guide.md",
+            "title": "Call to Action",
+            "role": "guidance",
+            "fragment": "toolbars"
+          },
           {
             "path": "patterns/site-menus/guide.md",
             "title": "Site Menus",
@@ -2415,7 +2429,7 @@
             "role": "dependency"
           }
         ],
-        "note": "Ordinary site navigation is not an ARIA command menu or toolbar composite."
+        "note": "Labelled composite, orientation, entry/exit, tool-specific semantics and overflow. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-commands",
@@ -11094,12 +11108,13 @@
         "pat-search-command-palette--dialog-combobox-tab-command-menu"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/search/guide.md",
             "title": "Search",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "search-command-palettes"
           },
           {
             "path": "patterns/combobox/guide.md",
@@ -11112,7 +11127,7 @@
             "role": "dependency"
           }
         ],
-        "note": "Search and dialog dependencies, but command execution/shortcut and focus contract missing."
+        "note": "Query and explicit command activation, result state, permission, review, focus and fallback. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-commands",
@@ -11166,25 +11181,31 @@
         "pat-overflow-controls--tag-overflow"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
+          {
+            "path": "patterns/call-to-action/guide.md",
+            "title": "Call to Action",
+            "role": "guidance",
+            "fragment": "overflow-controls"
+          },
           {
             "path": "patterns/global-navigation/guide.md",
             "title": "Global Navigation",
-            "role": "partial_guidance"
+            "role": "dependency"
           },
           {
             "path": "patterns/site-menus/guide.md",
             "title": "Site Menus",
-            "role": "partial_guidance"
+            "role": "dependency"
           },
           {
             "path": "patterns/mega-menu/guide.md",
             "title": "Mega Menu",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Navigation overflow is specified; generic command/toolbar overflow is not."
+        "note": "Responsive action relocation, disclosure or menu semantics, scroll access and reflow focus. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-commands",
@@ -11868,15 +11889,22 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "practices/keyboard-navigation.md",
             "title": "Keyboard Navigation",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "keyboard-shortcut-hints"
+          },
+          {
+            "path": "patterns/call-to-action/guide.md",
+            "title": "Call to Action",
+            "role": "guidance",
+            "fragment": "call-to-action-12"
           }
         ],
-        "note": "Shortcut discoverability and conflict guidance; standalone visual key hint semantics need a variant."
+        "note": "Discoverable key hints, actual binding, accessible presentation, conflict and optional shortcut behaviour. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-commands",
@@ -12554,20 +12582,21 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/call-to-action/guide.md",
             "title": "Call to Action",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "expandable-action-launchers"
           },
           {
             "path": "patterns/disclosure/guide.md",
             "title": "Disclosure",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Launcher expansion and actions reuse button/disclosure; focus, order and dismissal variant needed."
+        "note": "Labelled disclosure or command menu, non-hover opening, focus, dismissal and alternative route. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-commands",
@@ -62992,7 +63021,7 @@
       "id": "fam-commands",
       "name": "Actions and command controls",
       "scope": "Invoke a command, group actions or discover shortcuts and overflow.",
-      "boundary": "A button triggers; a command menu/toolbar has a different focus model; a palette composes search and command execution. Navigation overflow may use ordinary links."
+      "boundary": "A button triggers; a command menu/toolbar has a different focus model; a palette composes search and command execution. Navigation overflow may use ordinary links. Ordinary grouped actions use native tab stops; split buttons separate default from alternatives; composites have explicit keyboard contracts and shortcut hints are optional, not the only route."
     },
     {
       "id": "fam-selection",

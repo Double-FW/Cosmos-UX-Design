@@ -13,6 +13,7 @@ Make it possible to find, operate and leave each part of a web journey using a k
   - [Reach and operate each function](#reach-and-operate-each-function)
   - [Continue after a change](#continue-after-a-change)
   - [Shortcut keys](#shortcut-keys)
+  - [Keyboard shortcut hints](#keyboard-shortcut-hints)
 - [Checks](#checks)
 - [Sources](#sources)
 
@@ -47,6 +48,12 @@ Every component that receives keyboard focus needs a keyboard route out. If leav
 
 Use the standard keyboard interaction for the feature as the baseline. Where extra shortcuts are offered, make them discoverable and check for conflicts with the browser, operating system and assistive technology. Keep visible controls available for the same actions.
 
+### Keyboard shortcut hints
+
+Show a shortcut only when it actually invokes the named action in the supported environment. Place a visible hint next to the relevant command or in a discoverable labelled shortcuts reference; do not rely on hover-only tooltips. Use text or `kbd` markup for the keys, and readable words for symbols or platform-specific modifiers so the combination is understandable in speech, at large text size and in forced colours. A plus sign or sequence notation should make it clear whether keys are pressed together or in order. Keep the action name independently understandable; associate the hint as a description where useful rather than replacing the name with key characters. If using `aria-keyshortcuts`, its value describes the actual implemented shortcut; it neither implements the action nor guarantees it will be announced. Keep the visible hint and shortcut metadata in sync after remapping or disabling a shortcut.
+
+Do not make shortcuts a prerequisite for reaching the command. Test conflicts with operating system, browser, assistive technology and text editing conventions, including when focus is in an editable field. Under [WCAG 2.2 2.1.4 Character Key Shortcuts](https://www.w3.org/WAI/WCAG22/Understanding/character-key-shortcuts.html) (Level A), where a shortcut is implemented using only printable character keys, provide a way to turn it off, remap it to include a non-printable key, or limit it to when the relevant component has focus. Avoid capturing typing or speech-input characters unexpectedly. Use the same authorisation, review, confirmation and outcome as the ordinary control; the shortcut must not silently bypass safeguards. Keep an equivalent visible or labelled action route even when shortcut activation is unavailable.
+
 ## Checks
 
 Choose a representative task that crosses page sections or components, such as starting a search, completing a form, correcting an error and returning to the results. Run it with the keyboard while looking at the page, then with a supported screen reader using both reading and interaction commands. Where supported, include an external keyboard or keyboard-emulating switch on a touch device. Check that the test browser is configured to Tab to links and controls before reporting a failure. In Safari on macOS, check the Advanced settings for the option to highlight each item using Tab.
@@ -60,6 +67,7 @@ Choose a representative task that crosses page sections or components, such as s
 | Complete and submit the form using the keyboard. Trigger a validation error and correct it. | Values can be entered and changed, the error can be found and corrected, and the person can complete the task without a pointer or timed keystrokes. |
 | Open, operate and dismiss a component. Tab onward. Where the opener can disappear, repeat that path. | Focus moves according to the pattern, hidden controls are skipped and the person can leave the component. Focus returns to the opener or continues at the next logical destination. |
 | Repeat a representative task at increased zoom and in forced colours. | The focused item and its indicator remain visible, and all actions stay operable. Use [Focus checks](focus.md#act-style-checks) for detailed scenarios. |
+| Discover a shortcut, invoke it and invoke the same action from its visible control; test typing in other fields and remapping or disabling where applicable. | The displayed hint is accurate, understandable independently of appearance, and the ordinary route remains available. Conflicting or disabled shortcuts do not intercept unrelated input, and both routes follow the same action contract. |
 
 Record the browser, device, assistive technology, task, first failing step and what happened to focus. Use the component guide to verify specific keys and states.
 
@@ -70,6 +78,9 @@ Record the browser, device, assistive technology, task, first failing step and w
 Read the [applicability and review notes](../qa/Review.md) before using these scripts for release decisions.
 
 ## Sources
+
+- [WCAG 2.2 Understanding Character Key Shortcuts](https://www.w3.org/WAI/WCAG22/Understanding/character-key-shortcuts.html)
+- [WAI-ARIA 1.2: aria-keyshortcuts](https://www.w3.org/TR/wai-aria-1.2/#aria-keyshortcuts)
 
 - [Switch access](https://en.wikipedia.org/wiki/Switch_access)
 - [Screen reader survey findings on access barriers](https://webaim.org/projects/screenreadersurvey7/#problematic)
