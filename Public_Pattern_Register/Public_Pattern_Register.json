@@ -4459,20 +4459,27 @@
         "pat-specialised-input--price-alternative"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "practices/html-form-elements.md",
-            "title": "HTML form elements",
-            "role": "partial_guidance"
+            "title": "HTML Form Elements",
+            "role": "guidance",
+            "fragment": "specialised-input-formats-and-units"
+          },
+          {
+            "path": "journeys/form-error-recovery/guide.md",
+            "title": "Form Error Recovery",
+            "role": "guidance",
+            "fragment": "testing-approach-and-act-scripts"
           },
           {
             "path": "practices/forms.md",
             "title": "Forms",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Native types, input purpose and format validation; specialised masks/units need variants."
+        "note": "Native field choice, units, formatting, locale, caret and paste, manual entry and validation. Core Cosmos guidance; not proof of host implementation, identity, or service-specific validation."
       },
       "taxonomy": {
         "family_id": "fam-form-fields",
@@ -4504,20 +4511,22 @@
         "pat-character-count--example-2-character-meter"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "practices/forms.md",
             "title": "Forms",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "character-and-word-counts"
           },
           {
-            "path": "patterns/progress-indicators/guide.md",
-            "title": "Progress Indicators",
-            "role": "dependency"
+            "path": "journeys/form-error-recovery/guide.md",
+            "title": "Form Error Recovery",
+            "role": "guidance",
+            "fragment": "testing-approach-and-act-scripts"
           }
         ],
-        "note": "No character-limit counter or upload lifecycle contract; progress is only a dependency."
+        "note": "Justified limit, consistent visible count, announcement, pasting, correction and no-enhancement feedback. Core Cosmos guidance; not proof of host implementation, identity, or service-specific validation."
       },
       "taxonomy": {
         "family_id": "fam-form-fields",
@@ -5221,25 +5230,32 @@
         "pat-address-entry--identify-and-match-addresses-with-uprn-identifiers"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "practices/html-form-elements.md",
-            "title": "HTML form elements",
-            "role": "partial_guidance"
+            "title": "HTML Form Elements",
+            "role": "guidance",
+            "fragment": "address-entry"
+          },
+          {
+            "path": "journeys/form-error-recovery/guide.md",
+            "title": "Form Error Recovery",
+            "role": "guidance",
+            "fragment": "testing-approach-and-act-scripts"
           },
           {
             "path": "practices/forms.md",
             "title": "Forms",
-            "role": "partial_guidance"
+            "role": "dependency"
           },
           {
             "path": "practices/informed-choice-and-preferences.md",
             "title": "Informed Choice and Preferences",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Generic form and input-purpose coverage; field-specific formats, purpose, privacy and validation need explicit variants."
+        "note": "Address purpose, local formats, accessible lookup with manual fallback, review and correction. Core Cosmos guidance; not proof of host implementation, identity, or service-specific validation."
       },
       "taxonomy": {
         "family_id": "fam-form-fields",
@@ -5267,25 +5283,32 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "practices/html-form-elements.md",
-            "title": "HTML form elements",
-            "role": "partial_guidance"
+            "title": "HTML Form Elements",
+            "role": "guidance",
+            "fragment": "bank-detail-entry"
+          },
+          {
+            "path": "journeys/form-error-recovery/guide.md",
+            "title": "Form Error Recovery",
+            "role": "guidance",
+            "fragment": "testing-approach-and-act-scripts"
           },
           {
             "path": "practices/forms.md",
             "title": "Forms",
-            "role": "partial_guidance"
+            "role": "dependency"
           },
           {
             "path": "practices/informed-choice-and-preferences.md",
             "title": "Informed Choice and Preferences",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Generic form and input-purpose coverage; field-specific formats, purpose, privacy and validation need explicit variants."
+        "note": "Scheme-specific secure collection, format, review, verification and recovery. Core Cosmos guidance; not proof of host implementation, identity, or service-specific validation."
       },
       "taxonomy": {
         "family_id": "fam-form-fields",
@@ -5355,25 +5378,32 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "practices/html-form-elements.md",
-            "title": "HTML form elements",
-            "role": "partial_guidance"
+            "title": "HTML Form Elements",
+            "role": "guidance",
+            "fragment": "equality-information-entry"
+          },
+          {
+            "path": "journeys/form-error-recovery/guide.md",
+            "title": "Form Error Recovery",
+            "role": "guidance",
+            "fragment": "testing-approach-and-act-scripts"
           },
           {
             "path": "practices/forms.md",
             "title": "Forms",
-            "role": "partial_guidance"
+            "role": "dependency"
           },
           {
             "path": "practices/informed-choice-and-preferences.md",
             "title": "Informed Choice and Preferences",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Generic form and input-purpose coverage; field-specific formats, purpose, privacy and validation need explicit variants."
+        "note": "Purpose, voluntary monitoring, inclusive response options, conditional fields and separate access requirements. Core Cosmos guidance; not proof of host implementation, identity, or service-specific validation."
       },
       "taxonomy": {
         "family_id": "fam-form-fields",
@@ -5395,25 +5425,32 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "practices/html-form-elements.md",
-            "title": "HTML form elements",
-            "role": "partial_guidance"
+            "title": "HTML Form Elements",
+            "role": "guidance",
+            "fragment": "name-entry"
+          },
+          {
+            "path": "journeys/form-error-recovery/guide.md",
+            "title": "Form Error Recovery",
+            "role": "guidance",
+            "fragment": "testing-approach-and-act-scripts"
           },
           {
             "path": "practices/forms.md",
             "title": "Forms",
-            "role": "partial_guidance"
+            "role": "dependency"
           },
           {
             "path": "practices/informed-choice-and-preferences.md",
             "title": "Informed Choice and Preferences",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Generic form and input-purpose coverage; field-specific formats, purpose, privacy and validation need explicit variants."
+        "note": "Name purpose, single or structured name, international formats, supported alternatives and preservation. Core Cosmos guidance; not proof of host implementation, identity, or service-specific validation."
       },
       "taxonomy": {
         "family_id": "fam-form-fields",
@@ -5434,25 +5471,32 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "practices/html-form-elements.md",
-            "title": "HTML form elements",
-            "role": "partial_guidance"
+            "title": "HTML Form Elements",
+            "role": "guidance",
+            "fragment": "national-insurance-number-entry"
+          },
+          {
+            "path": "journeys/form-error-recovery/guide.md",
+            "title": "Form Error Recovery",
+            "role": "guidance",
+            "fragment": "testing-approach-and-act-scripts"
           },
           {
             "path": "practices/forms.md",
             "title": "Forms",
-            "role": "partial_guidance"
+            "role": "dependency"
           },
           {
             "path": "practices/informed-choice-and-preferences.md",
             "title": "Informed Choice and Preferences",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Generic form and input-purpose coverage; field-specific formats, purpose, privacy and validation need explicit variants."
+        "note": "Identifier purpose, format, correction, help and safe handling. Core Cosmos guidance; not proof of host implementation, identity, or service-specific validation."
       },
       "taxonomy": {
         "family_id": "fam-form-fields",
@@ -5480,25 +5524,32 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "practices/html-form-elements.md",
-            "title": "HTML form elements",
-            "role": "partial_guidance"
+            "title": "HTML Form Elements",
+            "role": "guidance",
+            "fragment": "payment-card-entry"
+          },
+          {
+            "path": "journeys/form-error-recovery/guide.md",
+            "title": "Form Error Recovery",
+            "role": "guidance",
+            "fragment": "testing-approach-and-act-scripts"
           },
           {
             "path": "practices/forms.md",
             "title": "Forms",
-            "role": "partial_guidance"
+            "role": "dependency"
           },
           {
             "path": "practices/informed-choice-and-preferences.md",
             "title": "Informed Choice and Preferences",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Generic form and input-purpose coverage; field-specific formats, purpose, privacy and validation need explicit variants."
+        "note": "Accessible provider or card fields, format, secure handling, review and failure recovery. Core Cosmos guidance; not proof of host implementation, identity, or service-specific validation."
       },
       "taxonomy": {
         "family_id": "fam-form-fields",
@@ -12038,25 +12089,32 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "practices/html-form-elements.md",
-            "title": "HTML form elements",
-            "role": "partial_guidance"
+            "title": "HTML Form Elements",
+            "role": "guidance",
+            "fragment": "nhs-number-entry"
+          },
+          {
+            "path": "journeys/form-error-recovery/guide.md",
+            "title": "Form Error Recovery",
+            "role": "guidance",
+            "fragment": "testing-approach-and-act-scripts"
           },
           {
             "path": "practices/forms.md",
             "title": "Forms",
-            "role": "partial_guidance"
+            "role": "dependency"
           },
           {
             "path": "practices/informed-choice-and-preferences.md",
             "title": "Informed Choice and Preferences",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Generic form and input-purpose coverage; field-specific formats, purpose, privacy and validation need explicit variants."
+        "note": "Identifier purpose, format, help, alternative matching and safe handling. Core Cosmos guidance; not proof of host implementation, identity, or service-specific validation."
       },
       "taxonomy": {
         "family_id": "fam-form-fields",
@@ -62914,7 +62972,7 @@
       "id": "fam-form-fields",
       "name": "Forms and input fields",
       "scope": "Collect structured information through accessible native or custom fields.",
-      "boundary": "Field-specific purpose, validation, privacy, autofill and format requirements remain explicit; password and code entry have additional authentication constraints."
+      "boundary": "Field-specific purpose, validation, privacy, autofill and format requirements remain explicit; password and code entry have additional authentication constraints. Specialised fields share native input and validation but preserve the distinct purpose, format, privacy and recovery requirements of each data type."
     },
     {
       "id": "fam-files",

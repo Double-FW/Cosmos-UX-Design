@@ -23,6 +23,14 @@ There are a few rules to using each of these elements that will help ensure they
 - [Instructions and error messages](#instructions-and-error-messages)
 - [Input purpose and autofill](#input-purpose-and-autofill)
 - [HTML5 input types](#html5-input-types)
+  - [Specialised input formats and units](#specialised-input-formats-and-units)
+  - [Name entry](#name-entry)
+  - [Address entry](#address-entry)
+  - [Bank detail entry](#bank-detail-entry)
+  - [Payment card entry](#payment-card-entry)
+  - [National Insurance number entry](#national-insurance-number-entry)
+  - [NHS number entry](#nhs-number-entry)
+  - [Equality information entry](#equality-information-entry)
 - [Buttons](#buttons)
 - [Checkpoints for the Tester](#checkpoints-for-the-tester)
 - [Sources](#sources)
@@ -175,6 +183,50 @@ Choose a native input type for the data, such as `email` for an email address an
 
 Use `type="number"` when changing the value by increments makes sense. For a digit-based identifier such as a reference number with leading zeroes, use text and consider `inputmode="numeric"` to request a suitable on-screen keyboard. Validate the expected value separately. For dates, check that people can enter and correct the date with a keyboard. Offer a labelled text-entry alternative if the picker cannot support that in the target environment. 
 
+### Specialised input formats and units
+
+Use a native text input or appropriate native type before implementing a mask. An identifier is not a quantity: preserve leading zeroes, allow ordinary editing and paste, and do not expose increment controls for codes. Select a keyboard hint that permits all required characters, such as numeric for digits or decimal for a decimal quantity. The hint does not validate the value. For currencies, measurements and other units, put the unit in the label or persistent associated hint as well as any visual prefix or suffix. Accept customary separators, spacing and symbols where their interpretation is unambiguous. Explain locale-specific decimal or grouping conventions rather than silently changing an ambiguous amount.
+
+If formatting is enhanced during entry, preserve the person's selection, caret and ability to insert, delete and correct characters; avoid forced focus movement or auto-submission. Allow pasted and autofilled values, and do not rely on a visual mask to communicate the format. Provide a usable text-entry path if enhancement is absent or does not work with a supported input method. Validate the agreed format on submission, explain errors in context and retain correctable values. Follow [Calendars and Date Pickers](../patterns/calendars-and-date-pickers/guide.md) for date selection and [Forms](forms.md#validation) for validation.
+
+### Name entry
+
+Ask for the name the service actually needs. Use one full-name text field with `autocomplete="name"` when separate components are not necessary; use clearly named fields and the corresponding autocomplete tokens when a specific downstream process needs them. Explain if a name must correspond to a particular document or account and distinguish it from a preferred name or name for correspondence. Do not require a family name, title, initials, or a particular ordering unless the service has a justified requirement and an alternative for people who cannot supply it.
+
+Accept single names, different scripts and diacritics, spaces, apostrophes and hyphens where supported; do not impose English-only validation. Preserve entered case, spelling and punctuation in the display. Test representative names and confirm any downstream constraints with the service owner rather than silently shortening or transliterating a name.
+
+### Address entry
+
+Identify which address is needed, such as correspondence, delivery or billing, and whether a different address can be used. Collect country or region where it changes the required fields; accommodate local address structures, not only a single domestic format. Use visible labels, appropriate autocomplete tokens and grouping for related fields. Do not require address lines or administrative areas that are not applicable.
+
+If a postcode or address search is used, provide an accessible choice list and a clearly discoverable manual-entry route before and after the search. Keep manual entry usable when results are absent, inaccurate, cannot load, or do not contain the person's address. Let people review and correct the selected address before proceeding. If a property identifier is used internally, do not require the person to know it; distinguish address matching from proof that someone lives there. Where the service permits, offer a correspondence or supported alternative for people without a fixed address. Do not discard their valid answers when a lookup fails.
+
+### Bank detail entry
+
+Distinguish providing an account for an incoming payment from authorising money to leave an account. Use a secure service or approved payment provider and ask only for details required by the relevant payment scheme. For a UK domestic account, label account holder name, sort code and account number separately; request additional references only where needed. Show the expected format, accept pasted values with ordinary spacing or separators and preserve leading zeroes. A numeric keyboard hint can help for digit-only entries; use text input rather than a number spinner. Support the actual scheme's alternative account formats where applicable rather than forcing a UK format.
+
+Allow users to review and correct details before committing. Explain if the account cannot be verified and distinguish a format check from confirmation of the account or payment. Do not ask people to send bank details through ordinary email or expose them in a shared log, error summary or confirmation message. Use a safe recovery route if verification fails, and do not promise to retain details where the approved provider does not allow it.
+
+### Payment card entry
+
+Use an approved payment provider where available and assess its interface with the same supported inputs and assistive technologies as the host journey. If collecting card details, give each required field its own label: card number, expiry, name on card and security code as applicable. Keep the merchant, amount and payment decision clear in the surrounding journey. For eligible fields use appropriate card-related autocomplete tokens under the provider's policy. Explain card-dependent security code location and format in text, not only through a logo or image; do not assume the cardholder's name matches another name in the service.
+
+Permit manual editing, paste and familiar separators, preserve leading zeroes where relevant and avoid treating the card number as an incrementable quantity. Make expiry format and correction explicit. Validate through the approved provider; a plausible format or accepted card type is not evidence of payment. Do not store or reproduce full card credentials in error summaries, analytics, receipts or support messages; follow the provider's secure review and re-entry requirements. A decline, provider failure or uncertain payment outcome needs a safe recovery path, not a false field error. Use [Baskets and Checkout](../journeys/baskets-and-checkout/guide.md#confirm-or-recover) and [Confirmation pages](../patterns/notifications-and-status-messages/guide.md#confirmation-pages).
+
+### National Insurance number entry
+
+Ask for a National Insurance number only when the service needs that identifier; do not use the number alone as proof of identity. Label it in full, use a single text field accepting letters and digits, and give a spaced example from the [GOV.UK National Insurance number pattern](https://design-system.service.gov.uk/patterns/national-insurance-numbers/). Accept lowercase and uppercase input and harmless spacing or punctuation; normalise a separate value for validation rather than deleting characters unexpectedly while someone types. Check the accepted structure against the relevant service's verified rules. Offer a way to find the number, and a supported alternative or help route where someone does not know or have it. Keep the number out of unrelated messages and avoid using real identifiers in fixtures.
+
+### NHS number entry
+
+In a service using the NHS number, explain why it is needed and help people find it, for example on an NHS document or in the appropriate NHS account. Use a single labelled text field with a numeric keyboard hint; preserve digits, accept spaces and show the familiar three-three-four grouping. Use an example or test identifier from the [NHS digital service manual](https://service-manual.nhs.uk/design-system/patterns/ask-for-nhs-numbers), not a real patient's details. Verify the format and any required check against the service's approved rules; do not treat a valid number as proof of the person's identity or of a correct patient match. Provide an alternative matching or assistance route for people who cannot supply the number, appropriate to the service's risk and access requirements. Keep identifier data out of unrelated outputs, logs and test evidence.
+
+### Equality information entry
+
+Separate optional equality monitoring from information needed to meet a person's access needs or establish service eligibility. Explain why the questions are asked, who can use the answers, how they will be used, and whether a response is optional. Do not make access to the service depend on optional monitoring answers. For optional questions offer a way to skip or decline without implying a negative answer; leave choices unselected by default.
+
+Use clearly worded questions, grouped native radios or checkboxes according to whether one or several answers are valid, and options that allow people to describe themselves where the service can support that. Do not infer identity, disability or access needs from another answer or force a person into an unsuitable category. If an answer reveals an additional field, keep its label, instructions, place in reading order and validation clear; skipping or declining must not leave an impossible required field. Review wording and categories with the accountable service and research teams, and follow [Informed Choice and Preferences](informed-choice-and-preferences.md) and [Double FW Data Ethics and Disability](https://github.com/Double-FW/Data_Ethics_and_Disability) for use and governance. Use only synthetic data in examples and test evidence.
+
 ## Buttons
 
 Standard HTML `button` elements are more accessible to screen reader and keyboard-only users, as they are more likely to be recognized and supported by their assistive technologies.
@@ -214,6 +266,8 @@ You must only submit a form when the user explicitly initiates it. For example, 
 1. Ensure that forms are not automatically submitted when the user changes the value of an element.
 1. For fields with autocomplete, inspect the token and try autofill using test data. Check that the correct values appear and that they can be entered or corrected manually.
 
+9. For the supported specialised fields, test ordinary editing, copy and paste, autofill where appropriate, accepted separators, leading zeroes and representative local or international names and addresses. Inspect the visible labels, hints, related errors and any unit. Test unavailable lookup and verification services, alternative routes, data handling and recovery with synthetic fixtures. Use the [Form Error Recovery scenarios](../journeys/form-error-recovery/guide.md#testing-approach-and-act-scripts) for variant-specific evidence.
+
 ### Supplied QA scripts
 
 - [Form fields and validation](../qa/supplied/form-validation.md) — Apply the field naming, instructions and state checks to the controls in scope.
@@ -222,6 +276,15 @@ You must only submit a form when the user explicitly initiates it. For example, 
 Read the [applicability and review notes](../qa/Review.md) before using these scripts for release decisions.
 
 ## Sources
+
+- [GOV.UK Design System: Names](https://design-system.service.gov.uk/patterns/names/)
+- [GOV.UK Design System: Addresses](https://design-system.service.gov.uk/patterns/addresses/)
+- [GOV.UK Design System: Bank details](https://design-system.service.gov.uk/patterns/bank-details/)
+- [GOV.UK Design System: Payment card details](https://design-system.service.gov.uk/patterns/payment-card-details/)
+- [GOV.UK Design System: National Insurance numbers](https://design-system.service.gov.uk/patterns/national-insurance-numbers/)
+- [NHS digital service manual: NHS numbers](https://service-manual.nhs.uk/design-system/patterns/ask-for-nhs-numbers)
+- [GOV.UK Design System: Equality information](https://design-system.service.gov.uk/patterns/equality-information/)
+- [NHS digital service manual: Text input](https://service-manual.nhs.uk/design-system/components/text-input)
 
 - [_The input element_ Whatwg HTML Living Standard](https://html.spec.whatwg.org/multipage/input.html)
 - For example, see the issue reported by Gov.UK of [incompatibility of input type of "email" and Dragon Naturally Speaking](https://github.com/alphagov/govuk-design-system/issues/2187) voice recognition software.

@@ -132,8 +132,8 @@ Principles and techniques that apply across components, pages and journeys.
 
 #### Form design
 
-- [Forms](practices/forms.md) — help people enter information, correct errors and submit.
-- [HTML Form Elements](practices/html-form-elements.md) — use native fields and associate them with labels and instructions.
+- [Forms](practices/forms.md) — help people enter information, manage character or word limits, correct errors and submit.
+- [HTML Form Elements](practices/html-form-elements.md) — use native fields, labels and instructions; support specialised formats, personal details and sensitive entry.
 - [Labels](practices/labels.md) — give controls visible labels and meaningful accessible names.
 
 #### Understanding and choice
