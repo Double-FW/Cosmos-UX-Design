@@ -228,6 +228,13 @@ class CalibrationTests(unittest.TestCase):
         self.assertNotEqual(code, 0)
         self.assertIn("Scenario tags differ: build-patterns/Chatbots.md", output)
 
+    def test_approved_tab_history_binding_still_guarded(self):
+        code, output = self.altered(
+            architecture, "patterns/tabs/build.md",
+            lambda text: text.replace("| TABS-HISTORY-11 | Cosmos direct links", "| TABS-HISTORY-11 | Unapproved check", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Source wording differs: build-patterns/Tabs.md", output)
+
     def test_current_links(self):
         code, output = self.invoke(links)
         self.assertEqual(code, 0, output)

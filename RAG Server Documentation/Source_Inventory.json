@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
   "source_repository": "Double-FW/Cosmos-UX-Design",
-  "source_revision": "f4fc79239b4301b8fe3ddcce95530d5b03f5fbfd",
+  "source_revision": "bca49e53e28467614b10cf067920cab7ac9ffd7a",
   "source_count": 127,
   "selection": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified.",
   "sources": [
@@ -1300,7 +1300,7 @@
         "companion_path": "patterns/tabs/guide.md"
       },
       "source_map": "patterns/tabs/package.json",
-      "git_blob": "023a1fdca46d04e6ca3d1a565021f9b9d8472997"
+      "git_blob": "05fd68eacf984fe76a8f6c21935b7414c1691190"
     },
     {
       "id": "COS-S088",
