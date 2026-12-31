@@ -1891,6 +1891,17 @@
         ]
       },
       {
+        "path": "journeys/saving-and-resuming-a-task/guide.md",
+        "source_id": "COS-S016",
+        "role": "linked-guidance",
+        "fragments": [
+          "save-changes"
+        ],
+        "linked_from": [
+          "patterns/data-tables/guide.md"
+        ]
+      },
+      {
         "path": "practices/focus.md",
         "source_id": "COS-S101",
         "role": "linked-guidance",
@@ -1942,6 +1953,17 @@
         "source_id": "COS-S124",
         "role": "linked-guidance",
         "fragments": [],
+        "linked_from": [
+          "patterns/data-tables/build.md"
+        ]
+      },
+      {
+        "path": "practices/page-structure.md",
+        "source_id": "COS-S116",
+        "role": "linked-guidance",
+        "fragments": [
+          "lists-and-collections"
+        ],
         "linked_from": [
           "patterns/data-tables/build.md"
         ]
@@ -8269,6 +8291,17 @@
         "role": "linked-guidance",
         "fragments": [
           "verification-and-acceptance"
+        ],
+        "linked_from": [
+          "practices/page-structure.md"
+        ]
+      },
+      {
+        "path": "patterns/data-tables/guide.md",
+        "source_id": "COS-S046",
+        "role": "linked-guidance",
+        "fragments": [
+          "data-tables-18"
         ],
         "linked_from": [
           "practices/page-structure.md"
