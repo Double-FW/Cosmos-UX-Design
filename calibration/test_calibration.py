@@ -39,7 +39,7 @@ class CalibrationTests(unittest.TestCase):
         report = json.loads(output)
         self.assertEqual(report["historical_stubs_checked"], report["mapped_sources"])
         self.assertEqual(report["build_scenarios"], 390)
-        self.assertEqual(report["current_build_scenarios"], 412)
+        self.assertEqual(report["current_build_scenarios"], 421)
 
     def test_current_links(self):
         code, output = self.invoke(links)
@@ -173,6 +173,35 @@ class CalibrationTests(unittest.TestCase):
                                       "https://example.invalid/unapproved", 1))
         self.assertNotEqual(code, 0)
         self.assertIn("Notifications and Status Messages.md link", output)
+
+    def test_approved_specialised_form_wording_still_guarded(self):
+        code, output = self.altered(
+            architecture, "practices/html-form-elements.md",
+            lambda text: text + "\nUnapproved specialised field wording.\n")
+        self.assertNotEqual(code, 0)
+        self.assertIn("Source wording differs: HTML Form Elements.md", output)
+
+    def test_approved_character_count_wording_still_guarded(self):
+        code, output = self.altered(
+            architecture, "practices/forms.md",
+            lambda text: text + "\nUnapproved character count wording.\n")
+        self.assertNotEqual(code, 0)
+        self.assertIn("Source wording differs: Forms.md", output)
+
+    def test_approved_new_form_recovery_scenario_still_guarded(self):
+        code, output = self.altered(
+            architecture, "journeys/form-error-recovery/build.md",
+            lambda text: text.replace("@FORM-RECOVERY-14", "@UNEXPECTED-14", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Scenario tags differ: build-patterns/Form Error Recovery.md", output)
+
+    def test_approved_specialised_form_link_still_guarded(self):
+        code, output = self.altered(
+            links, "practices/html-form-elements.md",
+            lambda text: text.replace("https://design-system.service.gov.uk/patterns/national-insurance-numbers/",
+                                      "https://example.invalid/unapproved", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("HTML Form Elements.md link", output)
 
     def test_unapproved_external_link_is_rejected(self):
         code, output = self.altered(

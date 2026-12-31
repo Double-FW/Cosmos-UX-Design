@@ -15,8 +15,38 @@ MEDIA_REVISION = "6a7794daa4b42d6af76b14af373eadeeef5ed221"
 PROGRESS_REVISION = "7a16053fdd4d43ce2514740bd62df79f6279b1f7"
 # PR #152 was squash-merged; all four approved blobs were verified identical on main.
 CONTEXT_REVISION = "0e02f95bf12b6d1e9f3ca4fd9ff5563d265bad2c"
-STATUS_REVISION = "e2d3721b55278e1f7bababe47204516b27ab7608"
+# PR #153 was squash-merged; both approved blobs were verified identical on main.
+STATUS_REVISION = "63bc1f014f57f6b6f8c3242be68f7c93a7d4b186"
+FORM_REVISION = "5cbc29bb5ec0a4f43afd0200226e24ebe1be3a52"
 APPROVED_REVISIONS = {
+    "HTML Form Elements.md": {
+        "path": "practices/html-form-elements.md",
+        "revision": FORM_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 5: specialised field formats, purpose, accessibility and safe handling.",
+    },
+    "Forms.md": {
+        "path": "practices/forms.md",
+        "revision": FORM_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 5: character and word limit feedback and recovery.",
+    },
+    "Form Error Recovery.md": {
+        "path": "journeys/form-error-recovery/guide.md",
+        "revision": FORM_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 5: explicit specialised and sensitive field recovery.",
+    },
+    "build-patterns/Form Error Recovery.md": {
+        "path": "journeys/form-error-recovery/build.md",
+        "revision": FORM_REVISION,
+        "added_scenarios": [
+            "FORM-RECOVERY-06", "FORM-RECOVERY-07", "FORM-RECOVERY-08",
+            "FORM-RECOVERY-09", "FORM-RECOVERY-10", "FORM-RECOVERY-11",
+            "FORM-RECOVERY-12", "FORM-RECOVERY-13", "FORM-RECOVERY-14",
+        ],
+        "reason": "Phase 3 batch 5: nine specialised entry and recovery checks.",
+    },
     "Notifications and Status Messages.md": {
         "path": "patterns/notifications-and-status-messages/guide.md",
         "revision": STATUS_REVISION,

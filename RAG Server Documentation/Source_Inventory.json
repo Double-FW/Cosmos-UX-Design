@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
   "source_repository": "Double-FW/Cosmos-UX-Design",
-  "source_revision": "e2d3721b55278e1f7bababe47204516b27ab7608",
+  "source_revision": "5cbc29bb5ec0a4f43afd0200226e24ebe1be3a52",
   "source_count": 127,
   "selection": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified.",
   "sources": [
@@ -130,7 +130,7 @@
         "companion_path": "journeys/form-error-recovery/guide.md"
       },
       "source_map": "journeys/form-error-recovery/package.json",
-      "git_blob": "51619663ace4f7cb44d71a3d05cebb1e2f8c36ab"
+      "git_blob": "9acd3ec60d3df6120960760fbe80148df95e3116"
     },
     {
       "id": "COS-S010",
@@ -145,7 +145,7 @@
         "companion_path": "journeys/form-error-recovery/build.md"
       },
       "source_map": "journeys/form-error-recovery/package.json",
-      "git_blob": "4087607f551310904e2b1b78a9057f85a1775695"
+      "git_blob": "5c028cb683413405b56b672eb6313ab5f0df7888"
     },
     {
       "id": "COS-S011",
@@ -1505,7 +1505,7 @@
         "qualification": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified."
       },
       "source_map": null,
-      "git_blob": "06e8a16dfc440413b763efbeecddb08bcda00854"
+      "git_blob": "b525fbb5034a175fc408a5a1c63b032754fb17e8"
     },
     {
       "id": "COS-S103",
@@ -1544,7 +1544,7 @@
         "qualification": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified."
       },
       "source_map": null,
-      "git_blob": "b797f053b2b7d01abee3e6793588795aa56edb26"
+      "git_blob": "27f29b163d7a507b814cc36eca2d4bd53c5b27bd"
     },
     {
       "id": "COS-S106",
@@ -1805,7 +1805,7 @@
         "qualification": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified."
       },
       "source_map": null,
-      "git_blob": "6d530deccd738db19b9bd4c691e8ab11df621a92"
+      "git_blob": "a485cd28ff72bba8247d2458d64923514c42e123"
     },
     {
       "id": "COS-S126",
@@ -1848,7 +1848,7 @@
     "index/path-map.json": "5b01d5a8fdc49de2a080a310aa1f0197da7e315f",
     "journeys/authentication/package.json": "b192e5220556356753ab9de0162012896e1e9619",
     "journeys/baskets-and-checkout/package.json": "27f4f8d14713e086df3a0e8e7be37bc69093c2e8",
-    "journeys/form-error-recovery/package.json": "80fbccda088215b7f4e21d2ccfa971b64a3d75c4",
+    "journeys/form-error-recovery/package.json": "e532252296c779dd3d58d55d6c4f3c074de53c4e",
     "journeys/interrupted-checkout/route.json": "dc1a330dfab697a6f1b32372976f612701e154d1",
     "journeys/refusal-cancellation-and-exit/package.json": "0a8dd03cace28299a574899aa5933d97146a9a4f",
     "journeys/reminders-and-saved-actions/package.json": "ceb4ba3c35709d68b14664d42d9c9612ccdc8ee9",
