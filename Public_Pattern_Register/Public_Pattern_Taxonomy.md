@@ -419,19 +419,19 @@ Family ID: `fam-overlays-and-onboarding`. Open a focused interaction, supplement
 
 Family ID: `fam-collections`. Read, navigate, manage or edit collections and structured records.
 
-**Boundary:** A table is not necessarily an interactive grid; tree, treegrid and spreadsheet differ in keyboard and editing models; feeds and boards need continuity.
+**Boundary:** A table is not necessarily an interactive grid; tree, treegrid and spreadsheet differ in keyboard and editing models; feeds and boards need continuity. Ordinary lists and feeds are reading structures; trees expose hierarchy, grids expose directional cell interaction, tree grids combine hierarchy and tabular context, spreadsheets add calculation, record management changes identifiable records, and Kanban boards change workflow stages. Do not conflate visual layout with a composite role.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
-| <span id="pat-list"></span>[List](Public_Pattern_Register.md#pat-list) · `pat-list` | Interaction contract | Partially covered | — | [Table](#pat-table) |
+| <span id="pat-list"></span>[List](Public_Pattern_Register.md#pat-list) · `pat-list` | Interaction contract | Covered | — | [Table](#pat-table) |
 | <span id="pat-table"></span>[Table](Public_Pattern_Register.md#pat-table) · `pat-table` | Interaction contract | Covered | Data tables | [Interactive grid](#pat-interactive-grid); [List](#pat-list) |
-| <span id="pat-tree"></span>[Tree](Public_Pattern_Register.md#pat-tree) · `pat-tree` | Interaction contract | Guidance gap | Tree View; Treeview | [Tree grid](#pat-tree-grid) |
-| <span id="pat-tree-grid"></span>[Tree grid](Public_Pattern_Register.md#pat-tree-grid) · `pat-tree-grid` | Interaction contract | Guidance gap | Treegrid; Table tree | [Interactive grid](#pat-interactive-grid); [Tree](#pat-tree) |
-| <span id="pat-activity-feed-or-timeline"></span>[Activity feed or timeline](Public_Pattern_Register.md#pat-activity-feed-or-timeline) · `pat-activity-feed-or-timeline` | Composition | Partially covered | — | — |
-| <span id="pat-interactive-grid"></span>[Interactive grid](Public_Pattern_Register.md#pat-interactive-grid) · `pat-interactive-grid` | Interaction contract | Guidance gap | — | [Spreadsheet](#pat-spreadsheet); [Table](#pat-table); [Tree grid](#pat-tree-grid) |
-| <span id="pat-kanban-board"></span>[Kanban board](Public_Pattern_Register.md#pat-kanban-board) · `pat-kanban-board` | Composition | Guidance gap | — | [Drag and drop](#pat-drag-and-drop) |
-| <span id="pat-record-management"></span>[Record management](Public_Pattern_Register.md#pat-record-management) · `pat-record-management` | Composition | Guidance gap | — | [Save changes](#pat-save-changes) |
-| <span id="pat-spreadsheet"></span>[Spreadsheet](Public_Pattern_Register.md#pat-spreadsheet) · `pat-spreadsheet` | Composition | Guidance gap | — | [Interactive grid](#pat-interactive-grid) |
+| <span id="pat-tree"></span>[Tree](Public_Pattern_Register.md#pat-tree) · `pat-tree` | Interaction contract | Covered | Tree View; Treeview | [Tree grid](#pat-tree-grid) |
+| <span id="pat-tree-grid"></span>[Tree grid](Public_Pattern_Register.md#pat-tree-grid) · `pat-tree-grid` | Interaction contract | Covered | Treegrid; Table tree | [Interactive grid](#pat-interactive-grid); [Tree](#pat-tree) |
+| <span id="pat-activity-feed-or-timeline"></span>[Activity feed or timeline](Public_Pattern_Register.md#pat-activity-feed-or-timeline) · `pat-activity-feed-or-timeline` | Composition | Covered | — | — |
+| <span id="pat-interactive-grid"></span>[Interactive grid](Public_Pattern_Register.md#pat-interactive-grid) · `pat-interactive-grid` | Interaction contract | Covered | — | [Spreadsheet](#pat-spreadsheet); [Table](#pat-table); [Tree grid](#pat-tree-grid) |
+| <span id="pat-kanban-board"></span>[Kanban board](Public_Pattern_Register.md#pat-kanban-board) · `pat-kanban-board` | Composition | Covered | — | [Drag and drop](#pat-drag-and-drop) |
+| <span id="pat-record-management"></span>[Record management](Public_Pattern_Register.md#pat-record-management) · `pat-record-management` | Composition | Covered | — | [Save changes](#pat-save-changes) |
+| <span id="pat-spreadsheet"></span>[Spreadsheet](Public_Pattern_Register.md#pat-spreadsheet) · `pat-spreadsheet` | Composition | Covered | — | [Interactive grid](#pat-interactive-grid) |
 
 <span id="fam-data-visualisation"></span>
 

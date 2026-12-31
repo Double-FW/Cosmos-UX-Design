@@ -11,6 +11,7 @@ description: "Help people read, navigate and take part in a discussion."
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [Activity feeds and timelines](#activity-feeds-and-timelines)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -61,6 +62,12 @@ For a reversible reaction, use a button with a stable visible label and update `
 
 For overflow actions, use a [Disclosure](../disclosure/guide.md) with the actions immediately after the trigger. Follow [Share Tools](../share-tools/guide.md) for sharing links. Keep buttons, sorting controls and focus indicators visible in forced colours.
 
+### Activity feeds and timelines
+
+Use a named chronological collection for events and activity, with meaningful item identity, actor, action and time, and associated context or details. Use a native list (with article elements where independently meaningful) for an ordinary timeline. Explain the time order, distinguish event time from last-updated time, and make meaningful dates and timezone where relevant available as text. Group by date when helpful; not just position, icons or colour. Offer an understandable sort and filter when useful and distinguish unread from actual event status.
+
+Keep reading position and focus stable when new events arrive; offer a named way to load new items rather than inserting them above a person unexpectedly. Provide explicit pagination or Load more with a route past the collection, and concise update feedback without making the entire stream a live region. Preserve identity and order across load failures and retries. Use the ARIA feed role only for a dynamic article-loading structure that implements its interoperability contract, including named articles, applicable position/set metadata, focus-based loading and documented article navigation and exit; otherwise use the ordinary list. Keep actual event history and permissions clear, distinguish corrected or removed records from inferred outcomes and do not imply that an event was successful simply because it appears. Test reading, updates, available actions and fallback separately from discussion posting.
+
 <span id="reference-implementation"></span>
 
 ## Build this pattern
@@ -93,6 +100,7 @@ Test the supported variants. Record the method, browser and assistive technology
 | <span id="comments-05"></span> Change the sort order with the keyboard. Repeat with a slow or failed response. | The selection and displayed order agree after success. Replies stay with their parents. Focus stays on a usable control and any wait or failure is communicated. |
 | <span id="comments-06"></span> Select, switch and withdraw reactions where supported. Open and close any overflow actions. | Reaction labels stay stable, pressed states and totals agree, and selected states are visible without colour. Overflow actions are reachable when open and skipped when collapsed. |
 | <span id="comments-07"></span> Block scripts and reload. In separate runs, narrow the viewport, increase text size and enable forced colours. | The documented baseline is available. The stream, reply structure, controls and keyboard focus remain visible and usable in the supported layouts. |
+| <span id="comments-16"></span> Test chronology, date/time meaning, stable focus, new events, loading and failure, permissions and any declared ARIA feed interaction. | The timeline remains readable and actual events are represented without inferred success. |
 
 ### Related W3C ACT rules
 
@@ -102,6 +110,8 @@ Apply these proposed rules where their applicability conditions are met. Use the
 - [Form field has non-empty accessible name (e086e5)](../../qa/w3c-act/e086e5.md)
 
 ## Sources
+
+- [W3C APG: Feed](https://www.w3.org/WAI/ARIA/apg/patterns/feed/)
 
 - [W3C APG: complementary landmark example](https://www.w3.org/TR/wai-aria-practices/examples/landmarks/complementary.html)
 - [Using the `aria-describedby` attribute](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques/Using_the_aria-describedby_attribute)

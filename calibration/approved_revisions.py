@@ -27,19 +27,45 @@ COMMAND_REVISION = "67301e672a8789417aa5c73e297f3237af42599f"
 NAV_REVISION = "f196cb3d8bf48c45172c530ca4619c236e65c74c"
 # PR #158 was squash-merged; all ten approved blobs were verified identical on main.
 SERVICE_REVISION = "82232ac1336ef9041b57f0fb5d67e17f4d6f87ec"
-EDIT_REVISION = "96f1292a16afa0b495090edda86b5e70be30a992"
+# PR #159 was squash-merged; all nine approved source blobs match merged main.
+EDIT_REVISION = "6bbcad2df0dd7a19a308105191813f6ceb3e4eed"
+COLLECTION_REVISION = "730da314d7a71af6470b6e5c425e58805804099e"
 APPROVED_REVISIONS = {
+    "Data Tables.md": {
+        "path": "patterns/data-tables/guide.md",
+        "revision": COLLECTION_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 11: collection and workspace contracts and acceptance checks.",
+    },
+    "build-patterns/Data Tables.md": {
+        "path": "patterns/data-tables/build.md",
+        "revision": COLLECTION_REVISION,
+        "added_scenarios": ["DATA-TABLES-18", "DATA-TABLES-19", "DATA-TABLES-20", "DATA-TABLES-21", "DATA-TABLES-22", "DATA-TABLES-23"],
+        "reason": "Phase 3 batch 11: collection and workspace contracts and acceptance checks.",
+    },
+    "Comments.md": {
+        "path": "patterns/comments/guide.md",
+        "revision": COLLECTION_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 11: collection and workspace contracts and acceptance checks.",
+    },
+    "build-patterns/Comments.md": {
+        "path": "patterns/comments/build.md",
+        "revision": COLLECTION_REVISION,
+        "added_scenarios": ["COMMENTS-16"],
+        "reason": "Phase 3 batch 11: collection and workspace contracts and acceptance checks.",
+    },
     "build-patterns/Drag and Drop.md": {
         "path": "patterns/drag-and-drop/build.md",
-        "revision": EDIT_REVISION,
-        "added_scenarios": ["DRAG-AND-DROP-08"],
-        "reason": "Phase 3 batch 10: image cropping verification.",
+        "revision": COLLECTION_REVISION,
+        "added_scenarios": ["DRAG-AND-DROP-08", "DRAG-AND-DROP-09"],
+        "reason": "Phase 3 batch 11: collection/workspace guidance and verification; retains prior approved changes.",
     },
     "Drag and Drop.md": {
         "path": "patterns/drag-and-drop/guide.md",
-        "revision": EDIT_REVISION,
+        "revision": COLLECTION_REVISION,
         "added_scenarios": [],
-        "reason": "Phase 3 batch 10: image cropping geometry and equivalent non-drag controls.",
+        "reason": "Phase 3 batch 11: collection/workspace guidance and verification; retains prior approved changes.",
     },
     "build-patterns/Combobox.md": {
         "path": "patterns/combobox/build.md",
@@ -106,9 +132,9 @@ APPROVED_REVISIONS = {
     },
     "Page_Structure.md": {
         "path": "practices/page-structure.md",
-        "revision": NAV_REVISION,
+        "revision": COLLECTION_REVISION,
         "added_scenarios": [],
-        "reason": "Phase 3 batch 8: app shells, public organisation identity and documentation pages.",
+        "reason": "Phase 3 batch 11: collection/workspace guidance and verification; retains prior approved changes.",
     },
     "Call to Action.md": {
         "path": "patterns/call-to-action/guide.md",

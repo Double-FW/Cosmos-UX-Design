@@ -11,6 +11,7 @@ description: "Help people move, reorder or drop items with controls they can use
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [Kanban boards](#kanban-boards)
   - [Image croppers](#image-croppers)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
@@ -75,6 +76,12 @@ Offer equivalent ways to move and resize the crop and select aspect ratio withou
 
 Keep changes as a preview until Apply or Save crop is explicitly chosen. Provide Reset to the documented starting crop and Cancel without changing the accepted image. Preserve the original where supported or disclose irreversible replacement before commitment; use [Undo and redo](../../journeys/saving-and-resuming-a-task/guide.md#undo-and-redo) when reversible. Ensure the preview and actual output use the same image orientation, crop coordinates and dimensions. On failure retain the editable crop and previous accepted image; distinguish processing from completed replacement. A non-visual user may need accessible image descriptions, a meaningful preset, an uncropped option or assistance with subjective framing; validate the actual task outcome rather than assuming numeric controls provide equivalent artistic judgement. Test all offered transformations, output geometry and alternative routes with representative users.
 
+### Kanban boards
+
+Use a Kanban board to organise identifiable records into named meaningful workflow stages. Use headings and ordered lists (if position matters) or unordered lists within stages, and expose each card identity, state and relevant ownership. Provide independent named card actions in ordinary reading and tab order; a visual board does not itself require grid semantics. Explain the allowed stage transitions and distinguish changing stage from changing position within a stage.
+
+For every supported drag action provide independently operable keyboard and single-pointer click or tap alternatives: a named Move to action with valid destinations, including empty groups, and position controls when order matters. Show the intended record, destination and any constraints before a significant move, with cancellation. Do not silently assign or complete work just by focusing or selecting a card. Check authority and current record version when committing. Give concise feedback about the actual recorded stage and position, distinguishing a pending move from confirmed, failed or uncertain results. Restore or reconcile state after failure and offer correction; return focus to the moved card or a logical surviving control. Keep headings, counts and card identity aligned with the actual stage; at narrow widths provide an equivalent list or stage view with the same essential moves. Test representative board operations both with and without dragging.
+
 <span id="reference-implementation"></span>
 
 ## Build this pattern
@@ -107,6 +114,7 @@ Use a list with at least three items, plus an empty destination if items can mov
 | <span id="drag-and-drop-05"></span> Enlarge text, then test narrow width and forced colours separately. Block scripts in another run. | Move actions and focus remain visible. The content stays available and essential editing has a working fallback. |
 | <span id="drag-and-drop-06"></span> For file upload, choose a file without dropping it. Repeat with an invalid file and remove it. | The chooser reaches the same outcome as dropping. File restrictions, errors and removal are usable without a gesture. |
 | <span id="drag-and-drop-08"></span> Use a synthetic known-size image; compare input routes, geometry, orientation, reset, cancel, actual output, failure, zoom and reflow; assess subjective framing support separately. | The same supported crop can be produced without dragging, and accepted image state matches the deliberate action. |
+| <span id="drag-and-drop-09"></span> Test named stage and card semantics, empty destinations, keyboard and pointer alternatives, order, permission, cancelled/failed move and reflow. | Equivalent routes reach the same permitted state; actual stage and focus remain clear. |
 
 ### Related W3C ACT rules
 

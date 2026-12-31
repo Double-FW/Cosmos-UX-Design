@@ -39,7 +39,7 @@ class CalibrationTests(unittest.TestCase):
         report = json.loads(output)
         self.assertEqual(report["historical_stubs_checked"], report["mapped_sources"])
         self.assertEqual(report["build_scenarios"], 390)
-        self.assertEqual(report["current_build_scenarios"], 462)
+        self.assertEqual(report["current_build_scenarios"], 470)
 
     def test_approved_navigation_wording_still_guarded(self):
         code, output = self.altered(
@@ -105,6 +105,28 @@ class CalibrationTests(unittest.TestCase):
             lambda text: text.replace("guide.md#undo-and-redo", "guide.md#unapproved", 1))
         self.assertNotEqual(code, 0)
         self.assertIn("Drag and Drop.md link", output)
+
+    def test_approved_collection_wording_still_guarded(self):
+        code, output = self.altered(
+            architecture, "patterns/data-tables/guide.md",
+            lambda text: text + "\nUnapproved collection wording.\n")
+        self.assertNotEqual(code, 0)
+        self.assertIn("Source wording differs: Data Tables.md", output)
+
+    def test_approved_workspace_scenario_still_guarded(self):
+        code, output = self.altered(
+            architecture, "patterns/data-tables/build.md",
+            lambda text: text.replace("@DATA-TABLES-23", "@UNEXPECTED-23", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Scenario tags differ: build-patterns/Data Tables.md", output)
+
+    def test_approved_feed_link_still_guarded(self):
+        code, output = self.altered(
+            links, "patterns/comments/guide.md",
+            lambda text: text.replace("https://www.w3.org/WAI/ARIA/apg/patterns/feed/",
+                                      "https://example.invalid/unapproved", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Comments.md link", output)
 
     def test_current_links(self):
         code, output = self.invoke(links)

@@ -209,6 +209,24 @@ class TaxonomyTests(unittest.TestCase):
             self.assertEqual((coverage["references"][0]["path"], coverage["references"][0]["fragment"]), (path, fragment))
         self.assertNotEqual(self.resolve("pat-undo-and-redo")["record"]["family_id"], self.resolve("pat-save-changes")["record"]["family_id"])
 
+    def test_collections_and_workspace_coverage(self):
+        cases = {
+            "pat-list": ("practices/page-structure.md", "lists-and-collections"),
+            "pat-tree": ("patterns/data-tables/guide.md", "trees"),
+            "pat-tree-grid": ("patterns/data-tables/guide.md", "tree-grids"),
+            "pat-interactive-grid": ("patterns/data-tables/guide.md", "interactive-grids"),
+            "pat-record-management": ("patterns/data-tables/guide.md", "record-management"),
+            "pat-spreadsheet": ("patterns/data-tables/guide.md", "spreadsheets"),
+            "pat-activity-feed-or-timeline": ("patterns/comments/guide.md", "activity-feeds-and-timelines"),
+            "pat-kanban-board": ("patterns/drag-and-drop/guide.md", "kanban-boards"),
+        }
+        for pid, (path, fragment) in cases.items():
+            record = self.resolve(pid)["record"]
+            self.assertEqual(record["family_id"], "fam-collections")
+            coverage = record["guidance_coverage"]
+            self.assertEqual(coverage["status"], "covered")
+            self.assertEqual((coverage["references"][0]["path"], coverage["references"][0]["fragment"]), (path, fragment))
+
     def test_exact_existing_id_wins_over_ambiguous_names(self):
         for pid in self.index[0]:
             with self.subTest(pid=pid):
