@@ -39,7 +39,7 @@ class CalibrationTests(unittest.TestCase):
         report = json.loads(output)
         self.assertEqual(report["historical_stubs_checked"], report["mapped_sources"])
         self.assertEqual(report["build_scenarios"], 390)
-        self.assertEqual(report["current_build_scenarios"], 446)
+        self.assertEqual(report["current_build_scenarios"], 454)
 
     def test_approved_navigation_wording_still_guarded(self):
         code, output = self.altered(
@@ -62,6 +62,28 @@ class CalibrationTests(unittest.TestCase):
                                       "https://example.invalid/unapproved", 1))
         self.assertNotEqual(code, 0)
         self.assertIn("Page_Structure.md link", output)
+
+    def test_approved_service_journey_wording_still_guarded(self):
+        code, output = self.altered(
+            architecture, "journeys/saving-and-resuming-a-task/guide.md",
+            lambda text: text + "\nUnapproved eligibility wording.\n")
+        self.assertNotEqual(code, 0)
+        self.assertIn("Source wording differs: Saving and Resuming a Task.md", output)
+
+    def test_approved_delegated_action_scenario_still_guarded(self):
+        code, output = self.altered(
+            architecture, "journeys/showing-what-changed-before-confirmation/build.md",
+            lambda text: text.replace("@SHOWING-WHAT-CHANGED-BEFORE-CONFIRMATION-07", "@UNEXPECTED-07", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Scenario tags differ: build-patterns/Showing What Changed Before Confirmation.md", output)
+
+    def test_approved_care_signposting_link_still_guarded(self):
+        code, output = self.altered(
+            links, "journeys/support-escalation-and-handoffs/guide.md",
+            lambda text: text.replace("https://service-manual.nhs.uk/design-system/patterns/help-users-decide-when-and-where-to-get-care",
+                                      "https://example.invalid/unapproved", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Support, Escalation and Handoffs.md link", output)
 
     def test_current_links(self):
         code, output = self.invoke(links)

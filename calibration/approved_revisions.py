@@ -23,8 +23,46 @@ FORM_REVISION = "b668884715aca1f82d4d2b1c9947f058c65b5abe"
 DATE_REVISION = "b668884715aca1f82d4d2b1c9947f058c65b5abe"
 # PR #156 was squash-merged; all five approved blobs were verified identical on main.
 COMMAND_REVISION = "67301e672a8789417aa5c73e297f3237af42599f"
-NAV_REVISION = "5a379c5ebfdae46e512d814908cd2d2b6a9034d8"
+# PR #157 was squash-merged; all three approved blobs were verified identical on main.
+NAV_REVISION = "f196cb3d8bf48c45172c530ca4619c236e65c74c"
+SERVICE_REVISION = "e5131a8fce94b08b03db97b37cc259707cbf5d5c"
 APPROVED_REVISIONS = {
+    "build-patterns/Showing What Changed Before Confirmation.md": {
+        "path": "journeys/showing-what-changed-before-confirmation/build.md",
+        "revision": SERVICE_REVISION,
+        "added_scenarios": ["SHOWING-WHAT-CHANGED-BEFORE-CONFIRMATION-06", "SHOWING-WHAT-CHANGED-BEFORE-CONFIRMATION-07"],
+        "reason": "Phase 3 batch 9: two review and commitment checks.",
+    },
+    "Showing What Changed Before Confirmation.md": {
+        "path": "journeys/showing-what-changed-before-confirmation/guide.md",
+        "revision": SERVICE_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 9: check answers and review before delegated action.",
+    },
+    "build-patterns/Support, Escalation and Handoffs.md": {
+        "path": "journeys/support-escalation-and-handoffs/build.md",
+        "revision": SERVICE_REVISION,
+        "added_scenarios": ["SUPPORT-ESCALATION-AND-HANDOFFS-04"],
+        "reason": "Phase 3 batch 9: care signposting check.",
+    },
+    "Support, Escalation and Handoffs.md": {
+        "path": "journeys/support-escalation-and-handoffs/guide.md",
+        "revision": SERVICE_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 9: care signposting presentation and approved handoff.",
+    },
+    "build-patterns/Saving and Resuming a Task.md": {
+        "path": "journeys/saving-and-resuming-a-task/build.md",
+        "revision": SERVICE_REVISION,
+        "added_scenarios": ["SAVING-AND-RESUMING-A-TASK-08", "SAVING-AND-RESUMING-A-TASK-09", "SAVING-AND-RESUMING-A-TASK-10", "SAVING-AND-RESUMING-A-TASK-11"],
+        "reason": "Phase 3 batch 9: four service progression checks.",
+    },
+    "Saving and Resuming a Task.md": {
+        "path": "journeys/saving-and-resuming-a-task/guide.md",
+        "revision": SERVICE_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 9: eligibility, service entry, task lists and multi-step journeys.",
+    },
     "Global Navigation.md": {
         "path": "patterns/global-navigation/guide.md",
         "revision": NAV_REVISION,
@@ -63,15 +101,15 @@ APPROVED_REVISIONS = {
     },
     "Search.md": {
         "path": "patterns/search/guide.md",
-        "revision": COMMAND_REVISION,
+        "revision": SERVICE_REVISION,
         "added_scenarios": [],
-        "reason": "Phase 3 batch 7: search command palette and deliberate command execution.",
+        "reason": "Phase 3 batches 7 and 9: command palette, deliberate command execution and independent touch suggestion navigation.",
     },
     "build-patterns/Search.md": {
         "path": "patterns/search/build.md",
-        "revision": COMMAND_REVISION,
+        "revision": SERVICE_REVISION,
         "added_scenarios": ["SEARCH-13", "SEARCH-14"],
-        "reason": "Phase 3 batch 7: two command palette and recovery checks.",
+        "reason": "Phase 3 batches 7 and 9: command palette checks and explicit no duplicate search submission on touch suggestion.",
     },
     "Keyboard Navigation.md": {
         "path": "practices/keyboard-navigation.md",
@@ -173,15 +211,15 @@ APPROVED_REVISIONS = {
     },
     "Progress Indicators.md": {
         "path": "patterns/progress-indicators/guide.md",
-        "revision": PROGRESS_REVISION,
+        "revision": SERVICE_REVISION,
         "added_scenarios": [],
-        "reason": "Phase 3 batch 2: shared progress, loading and skeleton guidance.",
+        "reason": "Phase 3 batches 2 and 9: progress, loading, skeleton guidance and step indicators.",
     },
     "build-patterns/Progress Indicators.md": {
         "path": "patterns/progress-indicators/build.md",
-        "revision": PROGRESS_REVISION,
-        "added_scenarios": ["PROGRESS-06", "PROGRESS-07", "PROGRESS-08", "PROGRESS-09"],
-        "reason": "Phase 3 batch 2: four loading and recovery verification scenarios.",
+        "revision": SERVICE_REVISION,
+        "added_scenarios": ["PROGRESS-06", "PROGRESS-07", "PROGRESS-08", "PROGRESS-09", "PROGRESS-10"],
+        "reason": "Phase 3 batches 2 and 9: loading and recovery checks plus step orientation.",
     },
     "Video Controls.md": {
         "path": "patterns/video-controls/guide.md",

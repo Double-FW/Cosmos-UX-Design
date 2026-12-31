@@ -3944,6 +3944,18 @@
         ]
       },
       {
+        "path": "journeys/saving-and-resuming-a-task/guide.md",
+        "source_id": "COS-S016",
+        "role": "linked-guidance",
+        "fragments": [
+          "multi-step-journeys",
+          "task-lists"
+        ],
+        "linked_from": [
+          "patterns/progress-indicators/guide.md"
+        ]
+      },
+      {
         "path": "qa/supplied/progress-indicator.md",
         "dependency_blob": "023d924809ef99ec0856c53a876c152831205294",
         "role": "dependency-review-only",
@@ -4542,6 +4554,48 @@
         ]
       },
       {
+        "path": "practices/page-structure.md",
+        "source_id": "COS-S116",
+        "role": "linked-guidance",
+        "fragments": [
+          "public-organisation-identifiers"
+        ],
+        "linked_from": [
+          "journeys/saving-and-resuming-a-task/guide.md"
+        ]
+      },
+      {
+        "path": "journeys/form-error-recovery/guide.md",
+        "source_id": "COS-S010",
+        "role": "linked-guidance",
+        "fragments": [],
+        "linked_from": [
+          "journeys/saving-and-resuming-a-task/guide.md"
+        ]
+      },
+      {
+        "path": "patterns/progress-indicators/guide.md",
+        "source_id": "COS-S074",
+        "role": "linked-guidance",
+        "fragments": [
+          "step-indicators"
+        ],
+        "linked_from": [
+          "journeys/saving-and-resuming-a-task/guide.md"
+        ]
+      },
+      {
+        "path": "journeys/showing-what-changed-before-confirmation/guide.md",
+        "source_id": "COS-S018",
+        "role": "linked-guidance",
+        "fragments": [
+          "check-answers"
+        ],
+        "linked_from": [
+          "journeys/saving-and-resuming-a-task/guide.md"
+        ]
+      },
+      {
         "path": "qa/w3c-act/e086e5.md",
         "dependency_blob": "814d41113b3a98da4d40170047ba79472f3084eb",
         "role": "dependency-review-only",
@@ -5017,6 +5071,15 @@
         "fragments": [
           "correcting-a-field"
         ],
+        "linked_from": [
+          "journeys/showing-what-changed-before-confirmation/guide.md"
+        ]
+      },
+      {
+        "path": "journeys/support-escalation-and-handoffs/guide.md",
+        "source_id": "COS-S020",
+        "role": "linked-guidance",
+        "fragments": [],
         "linked_from": [
           "journeys/showing-what-changed-before-confirmation/guide.md"
         ]

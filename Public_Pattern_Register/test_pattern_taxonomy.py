@@ -171,6 +171,25 @@ class TaxonomyTests(unittest.TestCase):
         self.assertNotEqual(self.resolve("pat-app-launcher")["record"]["family_id"], self.resolve("pat-expandable-action-launcher")["record"]["family_id"])
         self.assertNotEqual(self.resolve("pat-sign-language-content-discovery")["record"]["family_id"], self.resolve("pat-media-accessibility-controls")["record"]["family_id"])
 
+    def test_service_journey_and_review_coverage(self):
+        cases = {
+            "pat-eligibility-check": ("journeys/saving-and-resuming-a-task/guide.md", "eligibility-checks", "fam-service-journeys"),
+            "pat-service-entry": ("journeys/saving-and-resuming-a-task/guide.md", "service-entry", "fam-service-journeys"),
+            "pat-task-list": ("journeys/saving-and-resuming-a-task/guide.md", "task-lists", "fam-service-journeys"),
+            "pat-multi-step-journey": ("journeys/saving-and-resuming-a-task/guide.md", "multi-step-journeys", "fam-service-journeys"),
+            "pat-step-indicator": ("patterns/progress-indicators/guide.md", "step-indicators", "fam-service-journeys"),
+            "pat-care-signposting": ("journeys/support-escalation-and-handoffs/guide.md", "care-signposting", "fam-service-journeys"),
+            "pat-form-check-answers": ("journeys/showing-what-changed-before-confirmation/guide.md", "check-answers", "fam-review-and-confirm"),
+            "pat-review-before-delegated-action": ("journeys/showing-what-changed-before-confirmation/guide.md", "review-before-delegated-action", "fam-review-and-confirm"),
+        }
+        for pid, (path, fragment, family) in cases.items():
+            record = self.resolve(pid)["record"]
+            self.assertEqual(record["family_id"], family)
+            coverage = record["guidance_coverage"]
+            self.assertEqual(coverage["status"], "covered")
+            self.assertEqual((coverage["references"][0]["path"], coverage["references"][0]["fragment"]), (path, fragment))
+        self.assertNotEqual(self.resolve("pat-step-indicator")["record"]["family_id"], self.resolve("pat-progress-bar-or-gauge")["record"]["family_id"])
+
     def test_exact_existing_id_wins_over_ambiguous_names(self):
         for pid in self.index[0]:
             with self.subTest(pid=pid):

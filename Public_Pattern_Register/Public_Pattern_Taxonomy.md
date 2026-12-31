@@ -285,13 +285,13 @@ Family ID: `fam-form-error-recovery`. Find errors, correct entries and resume su
 
 Family ID: `fam-review-and-confirm`. Inspect, amend and confirm consequential information or actions.
 
-**Boundary:** Generic check-answers, changed-detail review and agent delegation have different authorisation and re-confirmation conditions.
+**Boundary:** Generic check-answers, changed-detail review and agent delegation have different authorisation and re-confirmation conditions. Checking current answers differs from approving a delegated action; approval is scoped to an authorised proposal and actual execution is verified separately.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
-| <span id="pat-form-check-answers"></span>[Form check answers](Public_Pattern_Register.md#pat-form-check-answers) · `pat-form-check-answers` | Journey | Partially covered | Check answers | [Confirmation page](#pat-confirmation-page) |
+| <span id="pat-form-check-answers"></span>[Form check answers](Public_Pattern_Register.md#pat-form-check-answers) · `pat-form-check-answers` | Journey | Covered | Check answers | [Confirmation page](#pat-confirmation-page) |
 | <span id="pat-review-changed-details"></span>[Review changed details](Public_Pattern_Register.md#pat-review-changed-details) · `pat-review-changed-details` | Journey | Covered | Showing What Changed Before Confirmation | [Checkout](#pat-checkout); [Wishlist price update](#pat-wishlist-price-update) |
-| <span id="pat-review-before-delegated-action"></span>[Review before delegated action](Public_Pattern_Register.md#pat-review-before-delegated-action) · `pat-review-before-delegated-action` | Journey | Partially covered | — | [Conversational clarification](#pat-conversational-clarification); [Task delegation](#pat-task-delegation) |
+| <span id="pat-review-before-delegated-action"></span>[Review before delegated action](Public_Pattern_Register.md#pat-review-before-delegated-action) · `pat-review-before-delegated-action` | Journey | Covered | — | [Conversational clarification](#pat-conversational-clarification); [Task delegation](#pat-task-delegation) |
 
 <span id="fam-editing"></span>
 
@@ -331,16 +331,16 @@ Family ID: `fam-authentication`. Create an account, verify access, sign in and r
 
 Family ID: `fam-service-journeys`. Understand eligibility, proceed through service tasks, locate the next action or seek care.
 
-**Boundary:** Step indicator describes position, not completion of running work. Care signposting needs specialist ownership.
+**Boundary:** Step indicator describes position, not completion of running work. Care signposting needs specialist ownership. Task lists track distinct tasks; step indicators orient within an ordered route, not measured work. Care signposting presents clinically approved decisions, not clinical rules.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
-| <span id="pat-eligibility-check"></span>[Eligibility check](Public_Pattern_Register.md#pat-eligibility-check) · `pat-eligibility-check` | Journey | Guidance gap | — | — |
-| <span id="pat-service-entry"></span>[Service entry](Public_Pattern_Register.md#pat-service-entry) · `pat-service-entry` | Journey | Guidance gap | — | — |
-| <span id="pat-task-list"></span>[Task list](Public_Pattern_Register.md#pat-task-list) · `pat-task-list` | Composition | Guidance gap | — | — |
-| <span id="pat-multi-step-journey"></span>[Multi-step journey](Public_Pattern_Register.md#pat-multi-step-journey) · `pat-multi-step-journey` | Journey | Partially covered | — | [Step indicator](#pat-step-indicator) |
-| <span id="pat-step-indicator"></span>[Step indicator](Public_Pattern_Register.md#pat-step-indicator) · `pat-step-indicator` | Capability | Partially covered | Progress tracker (narrower); Process list (narrower) | [Multi-step journey](#pat-multi-step-journey); [Numeric stepper](#pat-numeric-stepper); [Progress bar or gauge](#pat-progress-bar-or-gauge) |
-| <span id="pat-care-signposting"></span>[Care signposting](Public_Pattern_Register.md#pat-care-signposting) · `pat-care-signposting` | Journey | Guidance gap | — | — |
+| <span id="pat-eligibility-check"></span>[Eligibility check](Public_Pattern_Register.md#pat-eligibility-check) · `pat-eligibility-check` | Journey | Covered | — | — |
+| <span id="pat-service-entry"></span>[Service entry](Public_Pattern_Register.md#pat-service-entry) · `pat-service-entry` | Journey | Covered | — | — |
+| <span id="pat-task-list"></span>[Task list](Public_Pattern_Register.md#pat-task-list) · `pat-task-list` | Composition | Covered | — | — |
+| <span id="pat-multi-step-journey"></span>[Multi-step journey](Public_Pattern_Register.md#pat-multi-step-journey) · `pat-multi-step-journey` | Journey | Covered | — | [Step indicator](#pat-step-indicator) |
+| <span id="pat-step-indicator"></span>[Step indicator](Public_Pattern_Register.md#pat-step-indicator) · `pat-step-indicator` | Capability | Covered | Progress tracker (narrower); Process list (narrower) | [Multi-step journey](#pat-multi-step-journey); [Numeric stepper](#pat-numeric-stepper); [Progress bar or gauge](#pat-progress-bar-or-gauge) |
+| <span id="pat-care-signposting"></span>[Care signposting](Public_Pattern_Register.md#pat-care-signposting) · `pat-care-signposting` | Journey | Covered | — | — |
 
 <span id="fam-feedback-and-support"></span>
 
