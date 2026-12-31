@@ -5213,15 +5213,22 @@
         "pat-inline-edit--edit-in-place"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "practices/forms.md",
             "title": "Forms",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "inline-editing"
+          },
+          {
+            "path": "journeys/form-error-recovery/guide.md",
+            "title": "Form Error Recovery",
+            "role": "guidance",
+            "fragment": "form-recovery-21"
           }
         ],
-        "note": "No inline edit or rich-text editor interaction contract."
+        "note": "Explicit edit, save/cancel, focus, validation, accepted value and conflict recovery. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-editing",
@@ -5256,15 +5263,22 @@
         "pat-rich-text-editor--base"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "practices/forms.md",
             "title": "Forms",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "rich-text-editors"
+          },
+          {
+            "path": "journeys/form-error-recovery/guide.md",
+            "title": "Form Error Recovery",
+            "role": "guidance",
+            "fragment": "form-recovery-22"
           }
         ],
-        "note": "No inline edit or rich-text editor interaction contract."
+        "note": "Labelled text editing surface, formatting state, selection, semantic output, insertion, undo and accessible alternate route. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-editing",
@@ -11641,15 +11655,22 @@
         "pat-expression-builder--formula"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "practices/forms.md",
             "title": "Forms",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "expression-builders"
+          },
+          {
+            "path": "journeys/form-error-recovery/guide.md",
+            "title": "Form Error Recovery",
+            "role": "guidance",
+            "fragment": "form-recovery-23"
           }
         ],
-        "note": "No expression builder contract."
+        "note": "Structured operands, operator precedence, validation, preview versus execution and deliberate commitment. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-editing",
@@ -11818,12 +11839,13 @@
         "pat-token-field--text-input-with-tokens"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/combobox/guide.md",
             "title": "Combobox",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "token-fields"
           },
           {
             "path": "practices/html-form-elements.md",
@@ -11831,7 +11853,7 @@
             "role": "dependency"
           }
         ],
-        "note": "Token insertion/removal and focus not covered."
+        "note": "Multi-value entry, committed token identity, removal, validation, focus and actual submitted set. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-editing",
@@ -12015,20 +12037,21 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "journeys/saving-and-resuming-a-task/guide.md",
             "title": "Saving and Resuming a Task",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "save-changes"
           },
           {
             "path": "practices/forms.md",
             "title": "Forms",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Draft saving covered; general edit/commit/discard and concurrent changes need explicit variants."
+        "note": "Explicit or automatic save state, confirmed version, discard, failures and concurrency. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-saving-and-resuming",
@@ -12725,15 +12748,16 @@
         "pat-caret-triggered-suggestions--undo"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/combobox/guide.md",
             "title": "Combobox",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "caret-triggered-suggestions"
           }
         ],
-        "note": "Caret-position editing and insertion, unlike ordinary combobox, need a contract."
+        "note": "Current editing range, supported popup model, deliberate insertion, stale invalidation, dismissal and alternative route. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-editing",
@@ -12763,15 +12787,16 @@
         "pat-image-cropper--rotate-and-flip"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/drag-and-drop/guide.md",
             "title": "Drag and Drop",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "image-croppers"
           }
         ],
-        "note": "Image crop selection, resize and keyboard alternative not covered."
+        "note": "Crop geometry, equivalent keyboard and single-pointer controls, preview, deliberate apply, cancel and actual output. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-direct-manipulation",
@@ -13284,15 +13309,16 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "journeys/saving-and-resuming-a-task/guide.md",
             "title": "Saving and Resuming a Task",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "undo-and-redo"
           }
         ],
-        "note": "Draft recovery is not undo/redo state or history."
+        "note": "Scoped history, availability, distinct undo/redo, branching, actual reversal, focus and failure. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-editing",
@@ -63093,7 +63119,7 @@
       "id": "fam-direct-manipulation",
       "name": "Direct manipulation",
       "scope": "Move, reorder or manipulate a selection with equivalent controls.",
-      "boundary": "Image cropping requires size, position and keyboard alternatives beyond moving an item."
+      "boundary": "Image cropping requires size, position and keyboard alternatives beyond moving an item. Image cropping edits a region and output geometry; reordering changes item position. Both require applicable non-drag routes."
     },
     {
       "id": "fam-form-fields",
@@ -63129,7 +63155,7 @@
       "id": "fam-editing",
       "name": "Editing and reversible actions",
       "scope": "Edit content, structured expressions or tokens and reverse changes.",
-      "boundary": "An editor suggestion is not a search box; a rich editor, token field and expression builder have distinct insertion and navigation semantics."
+      "boundary": "An editor suggestion is not a search box; a rich editor, token field and expression builder have distinct insertion and navigation semantics. Token fields collect distinct values; caret suggestions insert at an editing range. Undo/redo reverses a scoped action, not merely saving or cancelling."
     },
     {
       "id": "fam-authentication",
@@ -63267,7 +63293,7 @@
       "id": "fam-saving-and-resuming",
       "name": "Saving, resuming and reminders",
       "scope": "Commit or retain work, return later or choose a reminder.",
-      "boundary": "Save changes, draft persistence and reminders have different consequences, persistence limits and recovery routes."
+      "boundary": "Save changes, draft persistence and reminders have different consequences, persistence limits and recovery routes. Saving changes commits a version to its declared scope; undo/redo is a separate history contract."
     },
     {
       "id": "fam-os-surfaces",

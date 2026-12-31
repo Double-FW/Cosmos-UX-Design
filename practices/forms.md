@@ -16,6 +16,9 @@ description: Help people enter information, correct errors and submit a web form
   - [Error messages](#error-messages)
   - [File upload](#file-upload)
   - [File preview and management](#file-preview-and-management)
+  - [Inline editing](#inline-editing)
+  - [Rich text editors](#rich-text-editors)
+  - [Expression builders](#expression-builders)
 - [Correcting a field](#correcting-a-field)
 - [Checks](#checks)
 - [Sources](#sources)
@@ -89,6 +92,28 @@ List each attached or stored file with a meaningful name, type, size where relev
 
 Explain whether Remove detaches the file from the current task or deletes a stored record, whether the operation is reversible and what will happen on submission. Use an appropriate confirmation or undo route for consequential changes. On replacement keep the previous accepted file until the replacement is accepted where the service supports that; otherwise make the risk and recovery clear before committing. After a successful removal or replacement, move focus to a logical surviving control if the original target disappears and report the actual result. If the request fails, retain the last confirmed record and give an actionable retry or support route; show uncertainty if the result is not known. Protect preview and download routes with the same authorisation and retention rules as the underlying file; explain expiry or unavailable records and avoid exposing sensitive filenames or content through unrelated feedback or evidence. Use the [submission record guidance](../patterns/notifications-and-status-messages/guide.md#keep-a-submission-record) for durable receipts.
 
+### Inline editing
+
+Use inline editing for a clearly identified value that can be changed in its current context. In the read state show the actual value and a visible Edit action identifying the field, such as Edit project name. Do not make the displayed text itself an undiscoverable hover target. When editing starts, use a labelled native field suited to the value, prefilled with the current value. Put focus in the field or at the first appropriate control, keep the original context visible and expose whether the field is editable or read-only. Allow typing, selection, paste and ordinary editing keys.
+
+Provide independently named Save and Cancel controls, with a predictable keyboard order. Define Enter and Escape for the actual field type; do not intercept newline entry in a multiline field or composition of text. Moving focus away must not silently commit a consequential change or discard work. On validation or request failure retain the proposed value, associate the error with the field and provide retry or correction. On confirmed save show the accepted value, restore focus to an appropriate Edit control if the field disappears and expose the result. Cancel restores the last accepted value without saving and returns focus logically. If another update arrived while editing, distinguish the newer value from the proposal and allow reconciliation. Follow [Save changes](../journeys/saving-and-resuming-a-task/guide.md#save-changes) for commitment and conflict handling. A separate edit form is a valid fallback for complex fields or unsupported enhancement.
+
+### Rich text editors
+
+Use a rich text editor when the task requires authoring meaning and structure, not merely decorative text. Prefer a native textarea for plain text. Identify and label the editing surface; a custom editable surface must expose a meaningful editable text role, multiline state and usable text selection, caret and reading behaviour in the supported browser and assistive technology. A placeholder is not its label. Make the entered text, caret and selection perceivable at reflow and under supported display preferences. Do not treat a contenteditable attribute alone as proof of an accessible editor.
+
+Offer clearly named formatting and insertion controls with states reflecting the current selection or insertion point; expose toggle state where appropriate and distinguish mixed formatting. Use ordinary buttons for simple groups or the [toolbar contract](../patterns/call-to-action/guide.md#toolbars) for a genuine composite. Provide a predictable way to move from editor to tools and back, preserving the relevant selection. Do not trap Tab or override text editing, platform shortcuts, speech input or input-method composition without a documented equivalent exit and interaction route. Dialogs for links, images or other insertions must support correction and cancellation, returning to the relevant caret or selection.
+
+Offer meaningful structures such as headings, paragraphs, lists and links, with appropriate authoring assistance for descriptive link text and image alternatives where supported. Preserve semantic structure in the saved output, not just visual styling. Explain unsupported pasted formatting before removing meaningful content; keep the result editable. Sanitize imported and saved content, check authorisation and validate on the service side, without silently changing the intended meaning. Keep the editing value and selection recoverable after failure; use [Undo and redo](../journeys/saving-and-resuming-a-task/guide.md#undo-and-redo) and [Save changes](../journeys/saving-and-resuming-a-task/guide.md#save-changes). Verify the rendered output separately from the editor's own accessibility. If an alternative authoring route is offered, test equivalent essential formatting and editing outcomes, not merely the ability to enter plain text.
+
+### Expression builders
+
+Use an expression builder when someone needs to compose a calculation, condition or rule from distinct operands, operators and groups. State the purpose, supported data types and syntax, available values and consequence of running or applying the expression. Provide labelled fields or controls for the parts, with meaning and ordering available as text. Use semantic groups or a real list; do not rely on coloured syntax highlighting, connector lines or indentation alone to convey precedence and nesting. Make Add, Remove, Change and group actions identify the affected operand or condition. Allow keyboard and single-pointer operation; if reordering is supported, use an equivalent non-drag route.
+
+Keep the editable expression and its equivalent readable representation synchronised. Expose ambiguous types, missing operands, invalid references and inconsistent grouping with a specific location and useful correction; retain valid work. Distinguish a syntax-valid expression from a verified correct result. Where safe, offer a preview or test against representative data and identify its input, uncertainty and scope. Preview must not apply a rule or trigger downstream execution. Provide an explicit Apply or Save action with review of significant effects and underlying authority; use [Review before delegated action](../journeys/showing-what-changed-before-confirmation/guide.md#review-before-delegated-action) where an agent proposes execution. Validate actual syntax, data scope and permissions at execution; do not evaluate arbitrary untrusted code as a convenience. Provide clear undo or discard, and an equivalent structured or text route where appropriate. Test complex nesting, rearrangement and error recovery with representative users and assistive technologies.
+
+Use the applicable [editing checks](../journeys/form-error-recovery/guide.md#form-recovery-21) and their [build acceptance scenarios](../journeys/form-error-recovery/build.md#verification-and-acceptance).
+
 ## Correcting a field
 
 When validation confirms that a field is corrected, set `aria-invalid="false"` or remove the attribute. Remove the obsolete text and its association. Keep separate hints linked to the field. Update any summary so it reflects the remaining errors. On another submission, confirm success only after the service accepts the form. Distinguish a submission or connection failure from a problem with a field value.
@@ -125,6 +150,8 @@ Detect missing or empty accessible names and broken ID references. Use manual ch
 
 7. Test upload and file management with synthetic files, including rejected types or sizes, interrupted requests, accepted files surviving another file failure, preview alternatives, replacement and removal. Verify the recorded state, fallback, focus, authorisation and feedback.
 
+8. Test inline edits, rich text and expressions using [FORM-RECOVERY-21–23](../journeys/form-error-recovery/guide.md#form-recovery-21); record actual edit, correction, cancellation and committed result as applicable.
+
 ### Supplied QA scripts
 
 - [Form fields and validation](../qa/supplied/form-validation.md) — Expectation 7 belongs to Promos. Exclude it from form scoring. Apply the Search guide’s compact search exception and accept either removing aria-invalid or setting it to false after correction.
@@ -132,6 +159,9 @@ Detect missing or empty accessible names and broken ID references. Use manual ch
 Read the [applicability and review notes](../qa/Review.md) before using these scripts for release decisions.
 
 ## Sources
+
+- [W3C APG: Toolbar](https://www.w3.org/WAI/ARIA/apg/patterns/toolbar/)
+- [Vaadin: Rich Text Editor](https://vaadin.com/docs/latest/components/rich-text-editor) (implementation example)
 
 - [GOV.UK Design System: File upload](https://design-system.service.gov.uk/components/file-upload/)
 

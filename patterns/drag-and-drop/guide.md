@@ -11,6 +11,7 @@ description: "Help people move, reorder or drop items with controls they can use
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [Image croppers](#image-croppers)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -66,6 +67,14 @@ If the move saves remotely, distinguish pending, accepted and failed states. Aft
 
 Use native controls as the baseline and add drag only when the enhancement is ready. Where ordering is essential to the service, provide server-backed move actions or a working alternative if JavaScript is blocked. A file chooser should remain available when a drop area cannot initialise. See [Progressive Enhancement](../../practices/progressive-enhancement.md).
 
+### Image croppers
+
+Use an image cropper to choose the region of an image to retain, before applying an edit. Identify the source image and crop purpose (for example, square profile picture); explain any required aspect ratio, minimum size and output dimensions. Label the crop controls by operation and direction. Show the crop boundary and preview with meaningful contrast and more than colour alone. Provide numeric or otherwise understandable values for crop position and size (with units, origin and image bounds); where zoom, rotation or flipping are offered, expose current values and the resulting orientation. Give the preview an appropriate accessible description of the image and crop geometry, without claiming that geometry alone communicates visual content.
+
+Offer equivalent ways to move and resize the crop and select aspect ratio without dragging: keyboard-operable labelled controls and a single-pointer click or tap route such as discrete movement/resize buttons or editable position and size fields. This separates the keyboard contract from WCAG 2.2 [Dragging Movements](https://www.w3.org/TR/WCAG22/#dragging-movements) (2.5.7, Level AA, subject to its exceptions). Do not rely on pinch, precise handles or pointer-only gestures. Keep the crop region within valid image bounds; explain limits, disabled adjustments and aspect-ratio constraints. Synchronise numerical controls, visible boundary and preview after each adjustment, keeping focus visible and the current value readable without excessive announcements. At enlargement, allow controls and preview to reflow without obscuring the essential editing route.
+
+Keep changes as a preview until Apply or Save crop is explicitly chosen. Provide Reset to the documented starting crop and Cancel without changing the accepted image. Preserve the original where supported or disclose irreversible replacement before commitment; use [Undo and redo](../../journeys/saving-and-resuming-a-task/guide.md#undo-and-redo) when reversible. Ensure the preview and actual output use the same image orientation, crop coordinates and dimensions. On failure retain the editable crop and previous accepted image; distinguish processing from completed replacement. A non-visual user may need accessible image descriptions, a meaningful preset, an uncropped option or assistance with subjective framing; validate the actual task outcome rather than assuming numeric controls provide equivalent artistic judgement. Test all offered transformations, output geometry and alternative routes with representative users.
+
 <span id="reference-implementation"></span>
 
 ## Build this pattern
@@ -87,7 +96,7 @@ Test the supported variants. Record the method, browser and assistive technology
 
 <span id="testing-notes"></span>
 
-Use a list with at least three items, plus an empty destination if items can move between groups. Record the browser, device, input and assistive technology used.
+Use a list with at least three items, plus an empty destination if items can move between groups. For image croppers use the synthetic image fixture in check 08 instead. Record the browser, device, input and assistive technology used.
 
 | Method and action | Expected result |
 | --- | --- |
@@ -97,6 +106,7 @@ Use a list with at least three items, plus an empty destination if items can mov
 | <span id="drag-and-drop-04"></span> Start a drag and release outside a valid destination. Repeat with any keyboard pickup and cancel controls. Simulate a failed save where applicable. | An abandoned move leaves the accepted order intact. An unsuccessful save explains the outcome and the recovery route. |
 | <span id="drag-and-drop-05"></span> Enlarge text, then test narrow width and forced colours separately. Block scripts in another run. | Move actions and focus remain visible. The content stays available and essential editing has a working fallback. |
 | <span id="drag-and-drop-06"></span> For file upload, choose a file without dropping it. Repeat with an invalid file and remove it. | The chooser reaches the same outcome as dropping. File restrictions, errors and removal are usable without a gesture. |
+| <span id="drag-and-drop-08"></span> Use a synthetic known-size image; compare input routes, geometry, orientation, reset, cancel, actual output, failure, zoom and reflow; assess subjective framing support separately. | The same supported crop can be produced without dragging, and accepted image state matches the deliberate action. |
 
 ### Related W3C ACT rules
 

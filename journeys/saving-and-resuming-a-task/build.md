@@ -19,6 +19,8 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 
 Select the applicable journey variants in the guide, including eligibility checks, service entry, task lists, multi-step journeys. Verify the actual service state and applicable dependencies; specialist decisions remain with the accountable owner.
 
+For undo and redo, save changes, use the applicable variant in the owning guide. Verify the actual editing state, correction, cancellation and commitment or insertion outcome.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -101,6 +103,20 @@ Feature: Saving and Resuming a Task
     When the person continues, returns to edit an earlier answer and follows the changed branch
     Then each view has a meaningful title and focus route, and independent valid answers remain available
     And obsolete dependent answers are revalidated or removed with explanation and no commitment occurs until the intended confirmation
+
+  @SAVING-AND-RESUMING-A-TASK-12
+  Scenario: Reverse and reapply the intended action
+    Given a task supports undo and redo for several identifiable edits
+    When the person undoes and redoes an edit, undoes again and creates a new edit, then separately encounters a failed reversal
+    Then the affected content, history availability and logical focus reflect the actual action or failure
+    And an obsolete redo branch cannot silently execute and irreversible or uncertain outcomes are not reported as reversed
+
+  @SAVING-AND-RESUMING-A-TASK-13
+  Scenario: Save the intended version or discard unsaved changes
+    Given an editable record supports explicit saving or autosave and concurrent updates
+    When the person edits, saves, edits while a save is pending and encounters a conflicting or failed save, then chooses whether to discard
+    Then feedback identifies the actually accepted version and preserves unsaved edits and the correction or retry route
+    And discard does not delete the committed record or silently overwrite newer work, and a later save reflects the intended current value
 ```
 
 ## Retrieval pack
@@ -122,6 +138,9 @@ Feature: Saving and Resuming a Task
 - [Task lists](guide.md#task-lists)
 - [Multi-step journeys](guide.md#multi-step-journeys)
 
+- [Undo and redo](guide.md#undo-and-redo)
+- [Save changes](guide.md#save-changes)
+
 ## Verification and acceptance
 
 Use controlled fixtures for session expiry, changed choices and draft conflicts. Compare stored data to what the person can review after return, and observe whether they can continue with the context provided. [QA applicability and review](../../qa/Review.md#contradictions-and-applicability).
@@ -142,5 +161,8 @@ Save, abandon, reload, reauthenticate and resume after changes and verify restor
 - `SAVING-AND-RESUMING-A-TASK-09` · Test new, returning, unavailable and direct entry routes, with enlarged text and keyboard or screen reader. [Guide procedure and expected result](guide.md#saving-and-resuming-a-task-09)
 - `SAVING-AND-RESUMING-A-TASK-10` · Test all task states, independent order, dependency changes, saved return, reflow and screen reader status associations. [Guide procedure and expected result](guide.md#saving-and-resuming-a-task-10)
 - `SAVING-AND-RESUMING-A-TASK-11` · Test keyboard and screen reader, browser Back, failed validation, branching, direct links, reauthentication where applicable and final review. [Guide procedure and expected result](guide.md#saving-and-resuming-a-task-11)
+
+- `SAVING-AND-RESUMING-A-TASK-12` · Test repeated undo/redo, boundary states, new edit after undo, keyboard shortcuts and ordinary controls, scope, concurrent changes and failed reversal. [Guide procedure and expected result](guide.md#saving-and-resuming-a-task-12)
+- `SAVING-AND-RESUMING-A-TASK-13` · Test manual and autosave variants, pending edits, late responses, version conflicts, failed requests, discard, navigation warning and reload from promised storage. [Guide procedure and expected result](guide.md#saving-and-resuming-a-task-13)
 
 Use the [manual and ACT procedures](guide.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.
