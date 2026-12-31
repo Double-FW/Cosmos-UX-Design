@@ -18,6 +18,7 @@ Dynamic content must be able to be perceived and operated upon by all users, inc
 - [Accessibility notes for the designer](#accessibility-notes-for-the-designer)
   - [Maintaining focus](#maintaining-focus)
   - [Status messages](#status-messages)
+  - [Pull to refresh](#pull-to-refresh)
 - [Accessibility notes for the developer](#accessibility-notes-for-the-developer)
   - [Announcing status updates](#announcing-status-updates)
 - [Accessibility notes for the tester](#accessibility-notes-for-the-tester)
@@ -66,6 +67,14 @@ Use [Notifications and Status Messages](../patterns/notifications-and-status-mes
 A status message describes a result, a waiting state or another change without taking focus. Make the update available to assistive technology.  Keep important messages near the task so people can find them again. Put associated actions next to the message in the normal reading and focus order.
 
 People read at different speeds and may need time to locate an update.  Keep the information available after any temporary presentation ends. See [why to avoid toasts](../patterns/notifications-and-status-messages/guide.md#why-avoid-toasts).
+
+### Pull to refresh
+
+Use pull to refresh to request an updated version of a collection or view, not to load the next page, reset the task, resubmit a transaction, or commit changes. Provide a visible named Refresh or Update action that can be operated by keyboard, screen reader and single click or tap independently of the gesture. Where the platform supports a gesture, respect ordinary scrolling, text selection and assistive technology gestures; do not require pulling a precise distance or intercept a system navigation gesture. Use optional motion only, and make the request state perceivable without relying on animation. The [Android swipe-to-refresh guidance](https://developer.android.com/develop/ui/views/touch-and-input/swipe/add-swipe-interface) is a platform example, not a replacement for a discoverable equivalent control.
+
+Show which view or data will update and retain compatible filters, sort, current selection, eligible draft and reading position. If an update would invalidate a selection or overwrite an edit, retain the proposed work and offer a clear review or reconciliation route; do not silently discard it. Use one deliberate request, distinguish refreshing from completion and avoid competing requests that can replace a newer result with an older response. Keep last accepted data available with a truthful stale or failed indication where appropriate; distinguish no new items from failure and an empty result from unavailable data. A timestamp must identify the last confirmed update rather than merely when a request began. Use concise persistent feedback and a suitable status announcement; avoid re-announcing the whole collection. If new content arrives above the person, keep the reading and focus anchor rather than jumping to the top; if the current item is removed, give a logical surviving location and communicate the change. Provide retry and a usable baseline, and do not claim data was refreshed if the service did not verify it. Test gesture and button separately, repeated requests, slow or out-of-order responses, changed and unchanged data, offline and recovery, zoom and assistive technology.
+
+Use [NOTIFICATIONS-AND-STATUS-MESSAGES-20](../patterns/notifications-and-status-messages/guide.md#notifications-and-status-messages-20) for the refresh outcome check.
 
 ## Accessibility notes for the developer
 
@@ -141,6 +150,8 @@ Elements with the `role="status"` attribute and value have an implicit `aria-liv
 Read the [applicability and review notes](../qa/Review.md) before using these scripts for release decisions.
 
 ## Sources
+
+- [Android Developers: Swipe to refresh](https://developer.android.com/develop/ui/views/touch-and-input/swipe/add-swipe-interface) (platform example)
 
 - [WCAG 2.1 SC 2.4.3: Focus Order (Level A)](https://www.w3.org/WAI/WCAG21/Understanding/focus-order)
 - [WCAG 2.1 SC 4.1.3: Status Messages (Level AA)](https://www.w3.org/WAI/WCAG21/Understanding/status-messages.html)

@@ -22,6 +22,8 @@ Build the views people need to understand a finding, compare values, find a plac
 
 Record the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/contracts/Component%20Semantics%20Contract.md#contract-template) for the interactive variants. Deliver the rendered interface, the contract checked against it and evidence for each applicable scenario.
 
+Use the applicable owning practice and local checks for embedded content. The general embedding contract applies to other embedded experiences as well as charts and maps. Apply map-specific and comparative-data checks only to those actual variants. Test actual task outcomes and distinguish planned acceptance from executed results.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -74,6 +76,13 @@ Feature: Charts, graphs and maps support equivalent tasks through structured alt
     Given filtered chart views are intended for comparison
     When the person compares those views
     Then the scale stays consistent
+
+  @CGM-08
+  Scenario: Use embedded content and an equivalent alternative
+    Given a host contains a titled embedded experience, controls before and after it, and an independent accessible task route
+    When the person enters, operates and exits the embed, uses its supported full-screen or dialog controls and repeats the task with the dependency blocked
+    Then the embed and provider context are identifiable, focus and reading order remain usable and actual loading or failure is clear
+    And the alternative achieves the same essential task without requiring the unavailable embed or unrelated permission
 ```
 
 ## Retrieval pack
@@ -83,6 +92,8 @@ Feature: Charts, graphs and maps support equivalent tasks through structured alt
 - [Filter and Sort build companion](../filter-and-sort/build.md) for applying, updating and clearing filters.
 - [Functional Alternative Text](../../practices/functional-alternative-text.md#complex-graphics-and-inline-svg) for describing informative graphics.
 - [Design practices testing matrix](../../testing-matrix/Design%20Practices.md) for applicable canonical tests and evidence.
+
+- [Embedded content](../../practices/layout.md#embedded-content)
 
 ## Verification and acceptance
 
@@ -97,5 +108,6 @@ Apply the embedded-map check only where the provider map is interactive. Evaluat
 | CGM-04 | Block the applicable dependency in separate runs. Record the fallback content and whether someone can still complete the original task. |
 | CGM-05 | Record focus, status and recovery in empty and failed states. Repeat with supported keyboard, screen reader and touch combinations. Check enlarged text and forced colours separately. |
 | CGM-06 | Record how keyboard focus enters, operates and leaves the provider frame. Check popups and any full-screen or consent controls present in the host. Repeat the location task with the embed blocked. |
+| CGM-08 | Test distinctive frame and document titles, keyboard entry/exit, internal controls, provider popup/full-screen and consent where offered, reflow, blocked dependency and actual alternative outcome. [Guide procedure and expected result](guide.md#cgm-08) |
 
 Use the [owning guide’s testing approach](guide.md#testing-approach-and-act-scripts) for further checks. Record the build, fixture, environment, expected and observed results, and evidence for each applicable scenario.

@@ -13,6 +13,7 @@ Help people notice what matters for their current task and find it again when th
 - [Guidance](#guidance)
   - [Decide what matters now](#decide-what-matters-now)
   - [Choose what needs announcing](#choose-what-needs-announcing)
+  - [Quotes and callout text](#quotes-and-callout-text)
 - [Implementation](#implementation)
   - [Example: a collection slot is no longer available](#example-a-collection-slot-is-no-longer-available)
 - [Checks](#checks)
@@ -46,6 +47,16 @@ Decide whether to announce a change separately from how strongly it is styled. K
 
 Group routine updates where a summary helps. Deduplicate retries and repeated events. If the interaction moves focus to a message and that focus change already communicates it, avoid a second live announcement of the same content. Keep genuine changes in consequence eligible for a fresh update. Follow [Dynamic Content](dynamic-content.md#announcing-status-updates) for implementation.
 
+### Quotes and callout text
+
+Use a quotation to present words attributed to another source and a callout to draw attention to an important instruction, example, note or summary. Keep these distinct even if they share visual styling. Use native blockquote for a quotation from another source and q for an inline quotation; provide visible attribution or an accessible source link as appropriate. The cite element identifies the title of a work, not the person quoted. Keep attribution outside the quoted words with a clear relationship in the reading order. For a quote within a quote, preserve the nesting and meaning; avoid decorative quotation-mark images or styling as the only cue. Do not use blockquote merely to indent original instructions.
+
+Use an ordinary paragraph or labelled section for an in-flow callout, or aside only when the content is tangential to its surrounding content. Choose a meaningful heading or plain-language label such as Important, Example or Note if the content's purpose would otherwise be unclear. Keep the text next to the relevant task, in reading order before the action when the information affects a choice. Use text and semantic structure for purpose and importance; colour, border, icon, italics or positioning may supplement but not replace meaning. Do not treat every note as an alert, dialog or additional interaction. Static information does not need a live region; use the [status and notification contract](../patterns/notifications-and-status-messages/guide.md) when a real update needs announcing. Keep essential terms and instructions visible, not only in optional contextual panels.
+
+Ensure text remains readable and associated with its attribution or affected action when resized, reflowed, read linearly or displayed in forced colours or with user styles. Keep links and any controls independently named and operable. Use the same treatment for repeated examples consistently, and reserve special emphasis for meaningful distinctions. Test both quotation and callout fixtures and ask people whether they understand whose words are quoted, what matters and what they need to do; visual salience alone is not proof of understanding.
+
+Use [INFORMATION-PANELS-15](../patterns/information-panels/guide.md#information-panels-15) for the static quote and callout outcome check.
+
 ## Implementation
 
 ### Example: a collection slot is no longer available
@@ -68,6 +79,9 @@ Use a representative page with a current task, routine updates and a consequenti
 A technical check can confirm markup, focus and event delivery. Use the [repeated-exposure evaluation](https://github.com/Double-FW/Cognitive-UX-Design/blob/523df2fe9e47f8dd75d30b7920a9179d57a89bba/Warnings_Habituation_and_Notification_Management.md#mem-nt-02--evaluate-repeated-exposure-and-meaningful-change) to assess whether people still notice and understand the cue after repeated use. The source evidence concerns repeated visual warning images. It leaves spoken-alert outcomes and the effectiveness of a specific design to be evaluated in context.
 
 ## Sources
+
+- [WHATWG: Block quotations](https://html.spec.whatwg.org/multipage/grouping-content.html#the-blockquote-element)
+- [WHATWG: Inline quotations and citations](https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-q-element)
 
 - [Cognitive Design Principles: Variable Stimuli and the Pop-Out Effect](https://github.com/Double-FW/Cognitive-UX-Design/blob/523df2fe9e47f8dd75d30b7920a9179d57a89bba/Cognitive%20Design%20Principles.md#8-variable-stimuli-and-the-pop-out-effect)
 - [Warnings, habituation and notification management](https://github.com/Double-FW/Cognitive-UX-Design/blob/523df2fe9e47f8dd75d30b7920a9179d57a89bba/Warnings_Habituation_and_Notification_Management.md)

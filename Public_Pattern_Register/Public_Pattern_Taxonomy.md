@@ -454,16 +454,16 @@ Family ID: `fam-data-visualisation`. Understand relationships, geographical info
 
 Family ID: `fam-content-presentation`. Communicate the meaning or structure of images, icons, quotes, code and separators.
 
-**Boundary:** Identity and code presentation have distinct requirements; semantic separators differ from resize handles.
+**Boundary:** Identity and code presentation have distinct requirements; semantic separators differ from resize handles. Distinguish decorative from thematic separators and operable splitters; quotes identify sourced words, callouts convey in-flow emphasis, and literal code examples are not editors or executable controls.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
 | <span id="pat-image-and-figure"></span>[Image and figure](Public_Pattern_Register.md#pat-image-and-figure) · `pat-image-and-figure` | Design practice | Covered | — | — |
 | <span id="pat-icon"></span>[Icon](Public_Pattern_Register.md#pat-icon) · `pat-icon` | Design practice | Covered | — | [Button](#pat-button) |
 | <span id="pat-avatar"></span>[Avatar](Public_Pattern_Register.md#pat-avatar) · `pat-avatar` | Behaviour variant | Guidance gap | — | — |
-| <span id="pat-code-example"></span>[Code example](Public_Pattern_Register.md#pat-code-example) · `pat-code-example` | Composition | Guidance gap | Code Snippet | — |
-| <span id="pat-quote-or-callout-text"></span>[Quote or callout text](Public_Pattern_Register.md#pat-quote-or-callout-text) · `pat-quote-or-callout-text` | Design practice | Partially covered | Blockquote (narrower); Inset text (narrower) | — |
-| <span id="pat-separator"></span>[Separator](Public_Pattern_Register.md#pat-separator) · `pat-separator` | Design practice | Guidance gap | — | — |
+| <span id="pat-code-example"></span>[Code example](Public_Pattern_Register.md#pat-code-example) · `pat-code-example` | Composition | Covered | Code Snippet | — |
+| <span id="pat-quote-or-callout-text"></span>[Quote or callout text](Public_Pattern_Register.md#pat-quote-or-callout-text) · `pat-quote-or-callout-text` | Design practice | Covered | Blockquote (narrower); Inset text (narrower) | — |
+| <span id="pat-separator"></span>[Separator](Public_Pattern_Register.md#pat-separator) · `pat-separator` | Design practice | Covered | — | — |
 
 <span id="fam-metadata-and-status-labels"></span>
 
@@ -487,15 +487,15 @@ Family ID: `fam-metadata-and-status-labels`. Recognise contextual status, identi
 
 Family ID: `fam-layout-and-scrolling`. Reach content across panes, scroll regions and embedded surfaces.
 
-**Boundary:** Gesture refresh needs a non-gesture route; preserve focus visibility at zoom and distinguish hosting from control behaviour.
+**Boundary:** Gesture refresh needs a non-gesture route; preserve focus visibility at zoom and distinguish hosting from control behaviour. Persistent split layouts, independent overflow, embedded experiences, sticky positioning and deliberate refresh have distinct task contracts; visual positioning does not establish a modal or composite role.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
-| <span id="pat-layout-panel-and-split-view"></span>[Layout panel and split view](Public_Pattern_Register.md#pat-layout-panel-and-split-view) · `pat-layout-panel-and-split-view` | Composition | Partially covered | — | [Drawer or sheet](#pat-drawer-or-sheet) |
-| <span id="pat-scroll-region"></span>[Scroll region](Public_Pattern_Register.md#pat-scroll-region) · `pat-scroll-region` | Interaction contract | Partially covered | — | [Pull to refresh](#pat-pull-to-refresh) |
-| <span id="pat-embedded-content"></span>[Embedded content](Public_Pattern_Register.md#pat-embedded-content) · `pat-embedded-content` | Composition | Partially covered | — | — |
-| <span id="pat-sticky-content"></span>[Sticky content](Public_Pattern_Register.md#pat-sticky-content) · `pat-sticky-content` | Design practice | Partially covered | — | — |
-| <span id="pat-pull-to-refresh"></span>[Pull to refresh](Public_Pattern_Register.md#pat-pull-to-refresh) · `pat-pull-to-refresh` | Behaviour variant | Guidance gap | — | [Scroll region](#pat-scroll-region) |
+| <span id="pat-layout-panel-and-split-view"></span>[Layout panel and split view](Public_Pattern_Register.md#pat-layout-panel-and-split-view) · `pat-layout-panel-and-split-view` | Composition | Covered | — | [Drawer or sheet](#pat-drawer-or-sheet) |
+| <span id="pat-scroll-region"></span>[Scroll region](Public_Pattern_Register.md#pat-scroll-region) · `pat-scroll-region` | Interaction contract | Covered | — | [Pull to refresh](#pat-pull-to-refresh) |
+| <span id="pat-embedded-content"></span>[Embedded content](Public_Pattern_Register.md#pat-embedded-content) · `pat-embedded-content` | Composition | Covered | — | — |
+| <span id="pat-sticky-content"></span>[Sticky content](Public_Pattern_Register.md#pat-sticky-content) · `pat-sticky-content` | Design practice | Covered | — | — |
+| <span id="pat-pull-to-refresh"></span>[Pull to refresh](Public_Pattern_Register.md#pat-pull-to-refresh) · `pat-pull-to-refresh` | Behaviour variant | Covered | — | [Scroll region](#pat-scroll-region) |
 
 <span id="fam-commerce"></span>
 

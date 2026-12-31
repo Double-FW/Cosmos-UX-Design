@@ -11,6 +11,7 @@ description: "Help people use a panel at the edge of a page while keeping or pau
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [Layout variants](#layout-variants)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -70,6 +71,10 @@ Prefer keeping the same interaction at different widths. A non-modal drawer can 
 
 Make opening and closing work without a swipe, drag, hover or click on the backdrop. Treat sliding as optional motion. Use [reduced motion preferences](../../practices/motion-and-animation.md#reduced-motion-preferences) and keep focus visible during any transition. If scripts or enhancement are unavailable, keep the task reachable through visible content, a native disclosure or a working link. See [Progressive Enhancement](../../practices/progressive-enhancement.md).
 
+### Layout variants
+
+Follow the owning guidance for [Layout panels and split views](../../practices/layout.md#layout-panels-and-split-views), [Scroll regions](../../practices/layout.md#scroll-regions), [Sticky content](../../practices/layout.md#sticky-content). Apply these practice checks to fixed or adjustable multi-panel layouts, scrolling and sticky content whether or not a drawer opens. Only run drawer-specific opening, dismissal and modal checks for an actual drawer.
+
 <span id="reference-implementation"></span>
 
 ## Build this pattern
@@ -106,6 +111,16 @@ Record the implemented variant, browser, device and assistive technology where r
 | <span id="drawer-05"></span> If the drawer edits information, try Apply, Cancel and any other dismissal separately with unsaved changes. | Each action has the stated effect. No dismissal unexpectedly applies or loses changes. |
 | <span id="drawer-06"></span> Increase text size, then separately test reflow at a width equivalent to 320 CSS pixels for vertically scrolling content. Scroll to the last action with the keyboard and cross any layout breakpoint with the drawer open. | Drawer content and controls remain reachable. Fixed content does not obscure focus. The layout preserves entered information and uses the correct focus and page-availability rules. |
 | <span id="drawer-07"></span> Repeat with forced colours and reduced motion, then block scripts and reload. | Boundaries and focus remain identifiable, the drawer works without non-essential motion, and a usable baseline remains. |
+
+### Layout variants checks
+
+Apply these practice checks to fixed or adjustable multi-panel layouts, scrolling and sticky content whether or not a drawer opens. Only run drawer-specific opening, dismissal and modal checks for an actual drawer.
+
+| Method and action | Expected result |
+| --- | --- |
+| <span id="drawer-10"></span> Test heading and panel association, splitter name/orientation/range, arrow direction, non-drag route, boundaries, collapse/restore, zoom, reflow, reading order and preserved task. | Panel geometry and state agree with accessible values; all essential operations are available in each layout. |
+| <span id="drawer-11"></span> Test keyboard reachability and actual scroll on each axis, names, focus, touch/pointer, nested boundaries, overflow cues, resize, updates and onward navigation. | The person can read and operate all content and predictably leave; the region does not cause page-wide overflow or a trap. |
+| <span id="drawer-12"></span> Test forward/backward focus, skip and anchor targets, error focus, nested scroll, multiple overlays, touch keyboard, high zoom, enlarged text, forced colours and flow fallback. | Author-created sticky regions do not entirely hide focused components; the whole control and focus indication remain visible where feasible and the essential task is retained. |
 
 ### Supplied QA scripts
 

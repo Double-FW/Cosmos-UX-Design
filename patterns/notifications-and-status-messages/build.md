@@ -19,6 +19,8 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 
 Select the relevant variant using the guide's behaviour sections. Distinguish a page notice from task feedback, empty data from loading or failure, and a partial outage from complete unavailability. For submission journeys verify the stored outcome before announcing success or offering retry, and specify the record's access, retrieval and retention.
 
+Use the applicable owning practice and local checks for pull to refresh. Refreshing a view is a distinct request with feedback; apply the refresh outcome check only where the service offers this interaction. Test actual task outcomes and distinguish planned acceptance from executed results.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -155,6 +157,13 @@ Feature: Notifications and Status Messages
     When the authorised person reopens it and uses any offered download or print option
     Then the record is accessible and agrees with the actual submission and outcome
     And unauthorised access is prevented and retrieval failure or expiry has an explained recovery route
+
+  @NOTIFICATIONS-AND-STATUS-MESSAGES-20
+  Scenario: Refresh a collection without a gesture or lost work
+    Given a collection offers pull to refresh and a named Refresh control with selected and edited items
+    When the person refreshes with keyboard and separately click or tap, then repeats with the gesture, reordered responses, changed data and a failed update
+    Then actual confirmed data, last update, preserved filters/draft and reading location agree across routes
+    And failure is not claimed as success; an older response cannot overwrite newer data and retry or reconciliation remains available
 ```
 
 ## Retrieval pack
@@ -174,6 +183,8 @@ Feature: Notifications and Status Messages
 - [Partial service availability](guide.md#partial-service-availability)
 - [Confirmation pages](guide.md#confirmation-pages)
 - [Keep a submission record](guide.md#keep-a-submission-record)
+
+- [Pull to refresh](../../practices/dynamic-content.md#pull-to-refresh)
 
 ## Verification and acceptance
 
@@ -206,5 +217,7 @@ Trigger success, repeated updates and failure and verify appropriate announcemen
 - `NOTIFICATIONS-AND-STATUS-MESSAGES-17` · Submit a test request with a known recorded outcome and review the returned page. [Guide procedure and expected result](guide.md#notifications-and-status-messages-17)
 - `NOTIFICATIONS-AND-STATUS-MESSAGES-18` · Simulate an interrupted response after sending a consequential request; check stored state and recovery. [Guide procedure and expected result](guide.md#notifications-and-status-messages-18)
 - `NOTIFICATIONS-AND-STATUS-MESSAGES-19` · Reopen a retained record, inspect accessible formats where offered, try unauthorised access and simulate retrieval failure or expiry. [Guide procedure and expected result](guide.md#notifications-and-status-messages-19)
+
+- `NOTIFICATIONS-AND-STATUS-MESSAGES-20` · Test named non-gesture control, touch gesture where offered, duplicate and delayed responses, changed/unchanged results, outdated data, offline, retry, focus and edits. [Guide procedure and expected result](guide.md#notifications-and-status-messages-20)
 
 Use the [manual and ACT procedures](guide.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

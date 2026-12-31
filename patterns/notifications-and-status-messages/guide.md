@@ -11,6 +11,7 @@ description: "Give people feedback they can read at their own pace, act on and f
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [Refresh feedback](#refresh-feedback)
   - [Page and service notices](#page-and-service-notices)
   - [Empty states](#empty-states)
   - [Service error pages](#service-error-pages)
@@ -100,6 +101,10 @@ A confirmation screen and a durable submission record are related but not interc
 
 Protect personal or sensitive details through appropriate authorisation, and avoid including them in unprotected messages or public links. If a record cannot be retrieved, explain the problem and provide an available recovery or support route. Explain expiration where applicable and offer a usable means of keeping necessary information before it expires. Verify the returned record against the actual submission, not a generic success message.
 
+### Refresh feedback
+
+Follow the owning guidance for [Pull to refresh](../../practices/dynamic-content.md#pull-to-refresh). Refreshing a view is a distinct request with feedback; apply the refresh outcome check only where the service offers this interaction.
+
 <span id="reference-implementation"></span>
 
 ## Build this pattern
@@ -166,6 +171,14 @@ Test the supported variants. Record the method, browser and assistive technology
 | <span id="notifications-and-status-messages-17"></span> Submit a test request with a known recorded outcome and review the returned page. | The confirmation matches the stored result, identifies any reference and next steps, and offers a way to revisit or follow up. |
 | <span id="notifications-and-status-messages-18"></span> Simulate an interrupted response after sending a consequential request; check stored state and recovery. | Uncertainty is explicit; the user has a status or support route, and the operation is not automatically repeated without establishing safety. |
 | <span id="notifications-and-status-messages-19"></span> Reopen a retained record, inspect accessible formats where offered, try unauthorised access and simulate retrieval failure or expiry. | The authorised record is accurate and accessible; unauthorised access is prevented, and retention limits and recovery are clear. |
+
+### Refresh feedback checks
+
+Refreshing a view is a distinct request with feedback; apply the refresh outcome check only where the service offers this interaction.
+
+| Method and action | Expected result |
+| --- | --- |
+| <span id="notifications-and-status-messages-20"></span> Test named non-gesture control, touch gesture where offered, duplicate and delayed responses, changed/unchanged results, outdated data, offline, retry, focus and edits. | Equivalent routes yield the same confirmed result; failed or stale data is identified and the person retains context. |
 
 ### Supplied QA scripts
 

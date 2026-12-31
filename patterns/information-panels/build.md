@@ -19,6 +19,8 @@ Confirm the supported variants, inputs, content and service dependencies. Before
 
 Distinguish the [panel choices](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/patterns/information-panels/guide.md#choose-the-interaction) before implementation. For a toggletip, use a named deliberate control and the simple-help or interactive-panel focus contract. For a hover card, preserve the source link, offer a separately named Preview button, keep optional hover/focus previews persistent while the trigger or card is in use, dismiss without reopening automatically and provide a touch and baseline route. For an optional tour or coachmark, identify the target and step, offer user-directed progression and visible exit, preserve task progress and offer a way to revisit help. Do not make the background inactive when someone needs to operate the feature. Handle missing targets, responsive layout and focus explicitly.
 
+Use the applicable owning practice and local checks for separators, code examples, quotes and callout text. These practice checks cover static content, including when displayed inside a panel. A separator, quotation, callout or code example does not itself require an opener, dismissal, dialog role or focus movement. Only apply overlay checks to an actual overlay. Test actual task outcomes and distinguish planned acceptance from executed results.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -110,6 +112,27 @@ Feature: Information Panels
     When the target becomes unavailable or the layout changes while a task control is focused
     Then the focused control and target remain usable or the person receives an explicit alternate route
     And no automatic advancement, lost focus or trapped interaction occurs
+
+  @INFORMATION-PANELS-13
+  Scenario: Distinguish decorative, meaningful and adjustable separators
+    Given a layout has a decorative border, a thematic content break and an adjustable divider in a separate fixture
+    When the person reads and navigates each fixture with keyboard and screen reader and tests forced colours and enlarged text
+    Then the meaningful structure remains understandable and decorative or static dividers introduce no irrelevant focus or announcement
+    And the adjustable variant alone exposes operable splitter state and semantics
+
+  @INFORMATION-PANELS-14
+  Scenario: Read and reuse a literal code example
+    Given a page offers labelled code, example output and a long indented line with optional copy
+    When the person reads the code using assistive technology, enlarges text, scrolls or wraps the block, selects it and uses copy where offered
+    Then literal characters, whitespace, language and example/output distinction remain understandable and the surrounding page reflows
+    And the copied or manually selected text matches the intended source without decorative labels or accidental execution
+
+  @INFORMATION-PANELS-15
+  Scenario: Read a quotation and an important in-flow callout
+    Given a page contains a cited quotation and a separate static callout with an instruction near a relevant action
+    When the person reads them in sequence with screen reader and at enlarged text, follows the source and identifies the intended action
+    Then quotation and attribution, callout purpose and associated action remain distinguishable without colour or decorative marks
+    And no static note generates unnecessary live announcements, focus changes or hidden essential instructions
 ```
 
 ## Retrieval pack
@@ -123,6 +146,10 @@ Feature: Information Panels
 - [Hover cards](guide.md#hover-cards-and-rich-previews)
 - [Feature tours](guide.md#feature-tours-and-coachmarks)
 - [Sources](guide.md#sources) — check the scope of each technical claim.
+
+- [Separators](../../practices/layout.md#separators)
+- [Code examples](../../practices/typography.md#code-examples)
+- [Quotes and callout text](../../practices/making-important-information-stand-out.md#quotes-and-callout-text)
 
 ## Verification and acceptance
 
@@ -144,5 +171,9 @@ Test configured dismissal, reading order, normal page access and return only whe
 - `INFORMATION-PANELS-10` · [Guide procedure and expected result](guide.md#information-panels-10)
 - `INFORMATION-PANELS-11` · [Guide procedure and expected result](guide.md#information-panels-11)
 - `INFORMATION-PANELS-12` · [Guide procedure and expected result](guide.md#information-panels-12)
+
+- `INFORMATION-PANELS-13` · Test distinct decorative, thematic and interactive fixtures; inspect reading order, semantic grouping, focus, CSS-disabled content, forced colours, text resize and applicable splitter checks. [Guide procedure and expected result](guide.md#information-panels-13)
+- `INFORMATION-PANELS-14` · Use a harmless synthetic indented snippet with special characters and long lines; check semantics, reading order, contrast, reflow, scroll, wrap, selection and actual clipboard content if offered. [Guide procedure and expected result](guide.md#information-panels-14)
+- `INFORMATION-PANELS-15` · Test quote and source semantics, visible attribution, callout label, reading order, relevant action, forced colours, zoom, user styles and comprehension. [Guide procedure and expected result](guide.md#information-panels-15)
 
 Use the [manual and ACT procedures](guide.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

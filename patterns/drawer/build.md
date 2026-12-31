@@ -17,6 +17,8 @@ Build Drawer to non-modal side panels and modal drawers. Use a drawer to give pe
 
 Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/contracts/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Drawer matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
 
+Use the applicable owning practice and local checks for layout panels and split views, scroll regions, sticky content. Apply these practice checks to fixed or adjustable multi-panel layouts, scrolling and sticky content whether or not a drawer opens. Only run drawer-specific opening, dismissal and modal checks for an actual drawer. Test actual task outcomes and distinguish planned acceptance from executed results.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -89,6 +91,27 @@ Feature: Drawer
     When the person presses Escape
     Then it closes
     And focus returns to an appropriate visible target
+
+  @DRAWER-10
+  Scenario: Resize or rearrange a split view without dragging
+    Given two related panels can be resized and an alternate narrow layout is available
+    When the person selects a record, resizes with keyboard and independently click or tap controls, collapses/restores where supported and switches to the narrow layout
+    Then the selected record, draft, panel names and actual size and orientation state agree, and the person can reach both panels
+    And focus stays visible and all essential work remains available without dragging or a fixed desktop arrangement
+
+  @DRAWER-11
+  Scenario: Reach, scroll and leave a named region
+    Given the page contains independent overflow content with controls before, inside and after it
+    When the person enters by keyboard, scrolls to all relevant edges, reads content with assistive technology, exits in both directions and repeats at narrow width
+    Then all content and actions remain reachable, focus remains visible and page scrolling is distinguishable from region scrolling
+    And resize or a content update retains the logical place or moves it to an identifiable surviving target without trapping navigation
+
+  @DRAWER-12
+  Scenario: Reach the focused target despite sticky content
+    Given a page has sticky header and footer actions, in-page destinations and a form error
+    When the person navigates using Tab and Shift+Tab, follows skip and anchor links, zooms, increases text and triggers the error
+    Then focused controls and their indications, target content and next steps remain readable and operable
+    And when sticky content cannot fit it reflows or returns to ordinary flow without losing the essential action
 ```
 
 ## Retrieval pack
@@ -104,6 +127,10 @@ Feature: Drawer
 - [Non-modal drawer](guide.md#non-modal-drawer)
 - [Modal drawer](guide.md#modal-drawer)
 - [Resizing, motion and fallback](guide.md#resizing-motion-and-fallback)
+
+- [Layout panels and split views](../../practices/layout.md#layout-panels-and-split-views)
+- [Scroll regions](../../practices/layout.md#scroll-regions)
+- [Sticky content](../../practices/layout.md#sticky-content)
 
 ## Verification and acceptance
 
@@ -122,5 +149,9 @@ Check modal and non-modal variants separately and verify background access and r
 - `DRAWER-08` · Use the verification sequence for `DRAWER-02` above.
 
 - `DRAWER-09` · Use the verification sequence for `DRAWER-04` above.
+
+- `DRAWER-10` · Test heading and panel association, splitter name/orientation/range, arrow direction, non-drag route, boundaries, collapse/restore, zoom, reflow, reading order and preserved task. [Guide procedure and expected result](guide.md#drawer-10)
+- `DRAWER-11` · Test keyboard reachability and actual scroll on each axis, names, focus, touch/pointer, nested boundaries, overflow cues, resize, updates and onward navigation. [Guide procedure and expected result](guide.md#drawer-11)
+- `DRAWER-12` · Test forward/backward focus, skip and anchor targets, error focus, nested scroll, multiple overlays, touch keyboard, high zoom, enlarged text, forced colours and flow fallback. [Guide procedure and expected result](guide.md#drawer-12)
 
 Use the [manual and ACT procedures](guide.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

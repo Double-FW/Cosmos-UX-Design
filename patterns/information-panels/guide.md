@@ -12,6 +12,7 @@ description: "Let people open and dismiss contextual information, rich previews,
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [Static content presentation](#static-content-presentation)
   - [Requested help (toggletip)](#requested-help-toggletip)
   - [Hover cards and rich previews](#hover-cards-and-rich-previews)
   - [Feature tours and coachmarks](#feature-tours-and-coachmarks)
@@ -89,6 +90,10 @@ Offer a clear start or dismissible invitation. Keep ordinary help and the actual
 
 Position the coachmark so it does not cover the target or another focusable control, and reflow on small screens. When the target is unavailable, hidden or no longer exists, offer a meaningful explanation, an equivalent route or skip the step with the person's knowledge. Do not strand focus or silently change the underlying task. Preserve any work and preferences if the person dismisses the tour. Return to the opener or a logical task control only when dismissal would remove the focused content; otherwise preserve their current focus. Exiting the tour does not mean the person has completed or understood it. Offer a discoverable way to reopen the help or restart the tour.
 
+### Static content presentation
+
+Follow the owning guidance for [Separators](../../practices/layout.md#separators), [Code examples](../../practices/typography.md#code-examples), [Quotes and callout text](../../practices/making-important-information-stand-out.md#quotes-and-callout-text). These practice checks cover static content, including when displayed inside a panel. A separator, quotation, callout or code example does not itself require an opener, dismissal, dialog role or focus movement. Only apply overlay checks to an actual overlay.
+
 <span id="reference-implementation"></span>
 
 ## Build this pattern
@@ -127,6 +132,16 @@ Run these checks in the supported browsers and screen readers. Include a focusab
 | <span id="information-panels-10"></span> Open brief help through its named button using keyboard and touch; read its text and dismiss with the button or documented Escape/Close route. | Help opens deliberately, state matches visibility, focus and reading order remain usable and essential help is not concealed. |
 | <span id="information-panels-11"></span> Start a multi-step tour, operate the target where applicable, move Next and Back, then skip or close and reopen from help. | Each step identifies its feature and position, controls are reachable, progression is user-directed, ordinary task access and entered values survive and dismissal is not recorded as completion. |
 | <span id="information-panels-12"></span> Trigger a coachmark when the referenced feature disappears or cannot fit. Test narrow viewport, zoom and reduced motion with a focused task control. | The target and focused control remain usable or an explicit alternate route is provided; no automatic advancement, lost focus or trapped interaction occurs. |
+
+### Static content presentation checks
+
+These practice checks cover static content, including when displayed inside a panel. A separator, quotation, callout or code example does not itself require an opener, dismissal, dialog role or focus movement. Only apply overlay checks to an actual overlay.
+
+| Method and action | Expected result |
+| --- | --- |
+| <span id="information-panels-13"></span> Test distinct decorative, thematic and interactive fixtures; inspect reading order, semantic grouping, focus, CSS-disabled content, forced colours, text resize and applicable splitter checks. | Meaningful boundaries survive presentation changes; only genuinely interactive dividers are operable controls. |
+| <span id="information-panels-14"></span> Use a harmless synthetic indented snippet with special characters and long lines; check semantics, reading order, contrast, reflow, scroll, wrap, selection and actual clipboard content if offered. | The person can read and reuse the exact source, distinguish output and avoid unintended execution. |
+| <span id="information-panels-15"></span> Test quote and source semantics, visible attribution, callout label, reading order, relevant action, forced colours, zoom, user styles and comprehension. | The person distinguishes quoted material from the service instruction and identifies the relevant action. |
 
 ### Supplied QA scripts
 
