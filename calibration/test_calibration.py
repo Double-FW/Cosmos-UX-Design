@@ -39,7 +39,7 @@ class CalibrationTests(unittest.TestCase):
         report = json.loads(output)
         self.assertEqual(report["historical_stubs_checked"], report["mapped_sources"])
         self.assertEqual(report["build_scenarios"], 390)
-        self.assertEqual(report["current_build_scenarios"], 484)
+        self.assertEqual(report["current_build_scenarios"], 492)
 
     def test_approved_navigation_wording_still_guarded(self):
         code, output = self.altered(
@@ -185,6 +185,27 @@ class CalibrationTests(unittest.TestCase):
                                       "https://example.invalid/unapproved", 1))
         self.assertNotEqual(code, 0)
         self.assertIn("Typography.md link", output)
+
+    def test_approved_colour_selection_wording_still_guarded(self):
+        code, output = self.altered(
+            architecture, "practices/colour-contrast-and-meaning.md",
+            lambda text: text + "\nUnapproved colour wording.\n")
+        self.assertNotEqual(code, 0)
+        self.assertIn("Source wording differs: Colour, Contrast and Meaning.md", output)
+
+    def test_approved_meter_scenario_still_guarded(self):
+        code, output = self.altered(
+            architecture, "patterns/progress-indicators/build.md",
+            lambda text: text.replace("@PROGRESS-11", "@UNEXPECTED-11", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Scenario tags differ: build-patterns/Progress Indicators.md", output)
+
+    def test_approved_tag_scenario_still_guarded(self):
+        code, output = self.altered(
+            architecture, "patterns/badge/build.md",
+            lambda text: text.replace("@BADGE-16", "@UNEXPECTED-16", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Scenario tags differ: build-patterns/Badge.md", output)
 
     def test_current_links(self):
         code, output = self.invoke(links)

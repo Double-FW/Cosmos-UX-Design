@@ -337,6 +337,38 @@
         ]
       },
       {
+        "path": "practices/functional-alternative-text.md",
+        "source_id": "COS-S103",
+        "role": "linked-guidance",
+        "fragments": [
+          "avatar"
+        ],
+        "linked_from": [
+          "patterns/badge/guide.md",
+          "patterns/badge/build.md"
+        ]
+      },
+      {
+        "path": "patterns/notifications-and-status-messages/guide.md",
+        "source_id": "COS-S070",
+        "role": "linked-guidance",
+        "fragments": [],
+        "linked_from": [
+          "patterns/badge/guide.md"
+        ]
+      },
+      {
+        "path": "practices/forms.md",
+        "source_id": "COS-S102",
+        "role": "linked-guidance",
+        "fragments": [
+          "character-and-word-counts"
+        ],
+        "linked_from": [
+          "patterns/badge/guide.md"
+        ]
+      },
+      {
         "path": "practices/anchors-and-links.md",
         "source_id": "COS-S095",
         "role": "linked-guidance",
@@ -1200,8 +1232,17 @@
         ]
       },
       {
-        "path": "practices/progressive-enhancement.md",
-        "source_id": "COS-S117",
+        "path": "practices/functional-alternative-text.md",
+        "source_id": "COS-S103",
+        "role": "linked-guidance",
+        "fragments": [],
+        "linked_from": [
+          "patterns/carousels-and-sliders/guide.md"
+        ]
+      },
+      {
+        "path": "patterns/modal-dialogs/guide.md",
+        "source_id": "COS-S068",
         "role": "linked-guidance",
         "fragments": [],
         "linked_from": [
@@ -1215,6 +1256,15 @@
         "fragments": [
           "seek-through-the-video"
         ],
+        "linked_from": [
+          "patterns/carousels-and-sliders/guide.md"
+        ]
+      },
+      {
+        "path": "practices/progressive-enhancement.md",
+        "source_id": "COS-S117",
+        "role": "linked-guidance",
+        "fragments": [],
         "linked_from": [
           "patterns/carousels-and-sliders/guide.md"
         ]
@@ -2739,6 +2789,7 @@
         "fragments": [
           "specialised-input-formats-and-units",
           "specialised-selection-controls",
+          "numeric-stepper",
           "name-entry",
           "address-entry",
           "bank-detail-entry",
@@ -2746,6 +2797,18 @@
           "national-insurance-number-entry",
           "nhs-number-entry",
           "equality-information-entry"
+        ],
+        "linked_from": [
+          "journeys/form-error-recovery/guide.md",
+          "journeys/form-error-recovery/build.md"
+        ]
+      },
+      {
+        "path": "practices/colour-contrast-and-meaning.md",
+        "source_id": "COS-S098",
+        "role": "linked-guidance",
+        "fragments": [
+          "colour-selection"
         ],
         "linked_from": [
           "journeys/form-error-recovery/guide.md",
@@ -6639,6 +6702,17 @@
         ]
       },
       {
+        "path": "journeys/form-error-recovery/guide.md",
+        "source_id": "COS-S010",
+        "role": "linked-guidance",
+        "fragments": [
+          "form-recovery-25"
+        ],
+        "linked_from": [
+          "practices/colour-contrast-and-meaning.md"
+        ]
+      },
+      {
         "path": "qa/supplied/dark-mode-switcher.md",
         "dependency_blob": "a5036ed288bdf0c64050dc7affcb26044f808426",
         "role": "dependency-review-only",
@@ -7231,6 +7305,17 @@
         ]
       },
       {
+        "path": "patterns/badge/guide.md",
+        "source_id": "COS-S024",
+        "role": "linked-guidance",
+        "fragments": [
+          "badge-15"
+        ],
+        "linked_from": [
+          "practices/functional-alternative-text.md"
+        ]
+      },
+      {
         "path": "qa/supplied/alternative-text.md",
         "dependency_blob": "bc180c68b7626bc9a941cbbf31cfca2476418b08",
         "role": "dependency-review-only",
@@ -7374,7 +7459,20 @@
         "source_id": "COS-S008",
         "role": "linked-guidance",
         "fragments": [
+          "update-the-basket",
           "confirm-or-recover"
+        ],
+        "linked_from": [
+          "practices/html-form-elements.md"
+        ]
+      },
+      {
+        "path": "journeys/form-error-recovery/guide.md",
+        "source_id": "COS-S010",
+        "role": "linked-guidance",
+        "fragments": [
+          "form-recovery-24",
+          "testing-approach-and-act-scripts"
         ],
         "linked_from": [
           "practices/html-form-elements.md"
@@ -7441,17 +7539,6 @@
         "source_id": "COS-S032",
         "role": "linked-guidance",
         "fragments": [],
-        "linked_from": [
-          "practices/html-form-elements.md"
-        ]
-      },
-      {
-        "path": "journeys/form-error-recovery/guide.md",
-        "source_id": "COS-S010",
-        "role": "linked-guidance",
-        "fragments": [
-          "testing-approach-and-act-scripts"
-        ],
         "linked_from": [
           "practices/html-form-elements.md"
         ]
