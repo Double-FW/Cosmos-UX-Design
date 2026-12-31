@@ -47,6 +47,10 @@ On a service failure, explain whether the submission was accepted or still pendi
 
 Use the [specialised field guidance](../../practices/html-form-elements.md#specialised-input-formats-and-units) for format, names, addresses and identifiers; use [character and word counts](../../practices/forms.md#character-and-word-counts) for constrained text. Test manual entry, paste, correction, available fallback and the actual format rules. Treat a failed lookup, identity match or payment verification as a service or verification problem unless the field itself is invalid. Maintain a safe retry or assistance route. For sensitive fields preserve or require re-entry according to the approved handling policy; the summary, messages and evidence must not expose credentials or unrelated personal details. Distinguish a declined optional equality question from a missing required answer.
 
+### Recover from selection and attachment errors
+
+Use [Specialised selection controls](../../practices/html-form-elements.md#specialised-selection-controls) for the choice model and [File upload](../../practices/forms.md#file-upload) and [File preview and management](../../practices/forms.md#file-preview-and-management) for attachment states. Test the actual stored selection or attachment rather than only the visual state. Retain accepted choices and files where authorised; explain unavailability, failed transfer or upload and give a correction route. Do not report a pending or failed operation as acceptance.
+
 ## Build this pattern
 
 [Build Form Error Recovery](build.md) using the prompt, acceptance scenarios and verification plan. Confirm the host variant and its supported inputs before implementation.
@@ -73,6 +77,12 @@ The following IDs identify Cosmos verification procedures. Record the tested var
 | FORM-RECOVERY-12 | Use recognised synthetic formats, spacing and case variants plus missing identifier; check labels and help. | Accepted formats are usable, invalid or missing entries have an explained route and the identifier is not unnecessarily disclosed. |
 | FORM-RECOVERY-13 | Use designated NHS test data and missing/invalid number fixtures; check alternative routing and redacted evidence. | The identifier can be entered and corrected, or the person can follow the appropriate alternative without a false identity claim. |
 | FORM-RECOVERY-14 | Test skip, decline and changes to conditional answers with synthetic data; inspect validation and completion. | The person can continue without disclosing optional data; any requested access support remains independently available. |
+| FORM-RECOVERY-15 | Test group name, focus, selection, reflow and submitted value. | The peer group is operable and the chosen value changes without unintended commitment. |
+| FORM-RECOVERY-16 | Test single/multiple variants separately, keyboard navigation, filtering, refresh, unavailable items and fallback. | Options and states are clear; focus remains visible and all selected values are reviewable and correctable. |
+| FORM-RECOVERY-17 | Transfer in both directions; test limits, failure, reflow and no dragging. | The final set is correct and reviewable; focus and transfer feedback remain usable. |
+| FORM-RECOVERY-18 | Test radio and checkbox variants, separate actions, image failure and magnification. | Choice, focus, description and secondary actions remain distinct and usable. |
+| FORM-RECOVERY-19 | Use synthetic accepted/rejected files, interrupted upload, cancel and scripts blocked. | Limits, progress and errors are clear; successful attachments survive and the fallback remains usable. |
+| FORM-RECOVERY-20 | Test preview accessibility, download, replacement, removal, denied access and failed request. | The person can review and manage the intended file; focus, data protection and confirmed state remain consistent. |
 
 ## Sources
 

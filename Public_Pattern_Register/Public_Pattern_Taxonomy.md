@@ -165,20 +165,20 @@ Family ID: `fam-commands`. Invoke a command, group actions or discover shortcuts
 
 Family ID: `fam-selection`. Select values, modes, options or immediate settings.
 
-**Boundary:** Do not interchange switches, pressed toggles, independent checkboxes, radios, native select, listbox and combobox; selection cards inherit the appropriate contract.
+**Boundary:** Do not interchange switches, pressed toggles, independent checkboxes, radios, native select, listbox and combobox; selection cards inherit the appropriate contract. Peer choice, standalone list selection, transfer between sets and a card presentation need distinct interaction and selection contracts.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
 | <span id="pat-toggle-button"></span>[Toggle button](Public_Pattern_Register.md#pat-toggle-button) · `pat-toggle-button` | Interaction contract | Covered | — | [Button](#pat-button); [Switch](#pat-switch) |
-| <span id="pat-segmented-control"></span>[Segmented control](Public_Pattern_Register.md#pat-segmented-control) · `pat-segmented-control` | Interaction contract | Partially covered | Segmented Buttons | [Tabs](#pat-tabs) |
+| <span id="pat-segmented-control"></span>[Segmented control](Public_Pattern_Register.md#pat-segmented-control) · `pat-segmented-control` | Interaction contract | Covered | Segmented Buttons | [Tabs](#pat-tabs) |
 | <span id="pat-checkbox"></span>[Checkbox](Public_Pattern_Register.md#pat-checkbox) · `pat-checkbox` | Interaction contract | Covered | Checkboxes | [Switch](#pat-switch) |
 | <span id="pat-radio-group"></span>[Radio group](Public_Pattern_Register.md#pat-radio-group) · `pat-radio-group` | Interaction contract | Covered | Radio buttons; Radio Cards (narrower) | — |
 | <span id="pat-switch"></span>[Switch](Public_Pattern_Register.md#pat-switch) · `pat-switch` | Interaction contract | Covered | — | [Checkbox](#pat-checkbox); [Toggle button](#pat-toggle-button) |
 | <span id="pat-select"></span>[Select](Public_Pattern_Register.md#pat-select) · `pat-select` | Interaction contract | Covered | — | [Listbox](#pat-listbox) |
-| <span id="pat-listbox"></span>[Listbox](Public_Pattern_Register.md#pat-listbox) · `pat-listbox` | Interaction contract | Partially covered | — | [Combobox](#pat-combobox); [Select](#pat-select) |
+| <span id="pat-listbox"></span>[Listbox](Public_Pattern_Register.md#pat-listbox) · `pat-listbox` | Interaction contract | Covered | — | [Combobox](#pat-combobox); [Select](#pat-select) |
 | <span id="pat-combobox"></span>[Combobox](Public_Pattern_Register.md#pat-combobox) · `pat-combobox` | Interaction contract | Covered | — | [Caret-triggered suggestions](#pat-caret-triggered-suggestions); [Listbox](#pat-listbox); [Token field](#pat-token-field) |
-| <span id="pat-dual-list-selector"></span>[Dual list selector](Public_Pattern_Register.md#pat-dual-list-selector) · `pat-dual-list-selector` | Interaction contract | Guidance gap | Transfer list; dueling-picklist | — |
-| <span id="pat-visual-option-card"></span>[Visual option card](Public_Pattern_Register.md#pat-visual-option-card) · `pat-visual-option-card` | Behaviour variant | Partially covered | — | [Card](#pat-card) |
+| <span id="pat-dual-list-selector"></span>[Dual list selector](Public_Pattern_Register.md#pat-dual-list-selector) · `pat-dual-list-selector` | Interaction contract | Covered | Transfer list; dueling-picklist | — |
+| <span id="pat-visual-option-card"></span>[Visual option card](Public_Pattern_Register.md#pat-visual-option-card) · `pat-visual-option-card` | Behaviour variant | Covered | — | [Card](#pat-card) |
 
 <span id="fam-values-and-measurement"></span>
 
@@ -244,12 +244,12 @@ Family ID: `fam-form-fields`. Collect structured information through accessible 
 
 Family ID: `fam-files`. Attach, inspect, replace, remove or otherwise manage files.
 
-**Boundary:** An upload lifecycle differs from managing files already present; progress and error feedback are dependencies.
+**Boundary:** An upload lifecycle differs from managing files already present; progress and error feedback are dependencies. Upload selection and pending processing are distinct from an accepted stored file and subsequent review, replacement or removal.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
-| <span id="pat-file-upload"></span>[File upload](Public_Pattern_Register.md#pat-file-upload) · `pat-file-upload` | Interaction contract | Guidance gap | File input (narrower); FileUploader | [Counter](#pat-counter); [Progress bar or gauge](#pat-progress-bar-or-gauge) |
-| <span id="pat-file-preview-and-management"></span>[File preview and management](Public_Pattern_Register.md#pat-file-preview-and-management) · `pat-file-preview-and-management` | Interaction contract | Guidance gap | File management | — |
+| <span id="pat-file-upload"></span>[File upload](Public_Pattern_Register.md#pat-file-upload) · `pat-file-upload` | Interaction contract | Covered | File input (narrower); FileUploader | [Counter](#pat-counter); [Progress bar or gauge](#pat-progress-bar-or-gauge) |
+| <span id="pat-file-preview-and-management"></span>[File preview and management](Public_Pattern_Register.md#pat-file-preview-and-management) · `pat-file-preview-and-management` | Interaction contract | Covered | File management | — |
 
 <span id="fam-date-and-time"></span>
 
@@ -257,14 +257,14 @@ Family ID: `fam-files`. Attach, inspect, replace, remove or otherwise manage fil
 
 Family ID: `fam-date-and-time`. Enter or select dates, times and intervals.
 
-**Boundary:** Typed entry and picker interaction require distinct keyboard, formatting, locale and timezone handling.
+**Boundary:** Typed entry and picker interaction require distinct keyboard, formatting, locale and timezone handling. A known date, calendar selection, time entry and combined date/time each retain their own format and availability rules.
 
 | Retained record | Classification | Coverage | Reviewed source terms | Related records |
 | --- | --- | --- | --- | --- |
 | <span id="pat-date-entry"></span>[Date entry](Public_Pattern_Register.md#pat-date-entry) · `pat-date-entry` | Behaviour variant | Covered | Date input; Memorable date (narrower) | [Date picker](#pat-date-picker); [Text field](#pat-text-field) |
 | <span id="pat-date-picker"></span>[Date picker](Public_Pattern_Register.md#pat-date-picker) · `pat-date-picker` | Behaviour variant | Covered | Date range picker (narrower) | [Date entry](#pat-date-entry) |
-| <span id="pat-time-picker"></span>[Time picker](Public_Pattern_Register.md#pat-time-picker) · `pat-time-picker` | Behaviour variant | Guidance gap | — | — |
-| <span id="pat-date-and-time-picker"></span>[Date and time picker](Public_Pattern_Register.md#pat-date-and-time-picker) · `pat-date-and-time-picker` | Behaviour variant | Guidance gap | Date time picker; datetime-picker | — |
+| <span id="pat-time-picker"></span>[Time picker](Public_Pattern_Register.md#pat-time-picker) · `pat-time-picker` | Behaviour variant | Covered | — | — |
+| <span id="pat-date-and-time-picker"></span>[Date and time picker](Public_Pattern_Register.md#pat-date-and-time-picker) · `pat-date-and-time-picker` | Behaviour variant | Covered | Date time picker; datetime-picker | — |
 
 <span id="fam-form-error-recovery"></span>
 
