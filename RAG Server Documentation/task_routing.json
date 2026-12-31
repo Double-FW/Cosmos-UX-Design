@@ -677,6 +677,17 @@
         ]
       },
       {
+        "path": "patterns/notifications-and-status-messages/guide.md",
+        "source_id": "COS-S070",
+        "role": "linked-guidance",
+        "fragments": [
+          "confirmation-pages"
+        ],
+        "linked_from": [
+          "patterns/calendars-and-date-pickers/guide.md"
+        ]
+      },
+      {
         "path": "qa/w3c-act/e086e5.md",
         "dependency_blob": "814d41113b3a98da4d40170047ba79472f3084eb",
         "role": "dependency-review-only",
@@ -2576,6 +2587,8 @@
         "role": "linked-guidance",
         "fragments": [
           "character-and-word-counts",
+          "file-upload",
+          "file-preview-and-management",
           "validation"
         ],
         "linked_from": [
@@ -2589,6 +2602,7 @@
         "role": "linked-guidance",
         "fragments": [
           "specialised-input-formats-and-units",
+          "specialised-selection-controls",
           "name-entry",
           "address-entry",
           "bank-detail-entry",
@@ -6724,6 +6738,47 @@
         ]
       },
       {
+        "path": "patterns/progress-indicators/guide.md",
+        "source_id": "COS-S074",
+        "role": "linked-guidance",
+        "fragments": [
+          "updating-existing-content-and-recovery"
+        ],
+        "linked_from": [
+          "practices/forms.md"
+        ]
+      },
+      {
+        "path": "patterns/notifications-and-status-messages/guide.md",
+        "source_id": "COS-S070",
+        "role": "linked-guidance",
+        "fragments": [
+          "persistent-inline-feedback",
+          "keep-a-submission-record"
+        ],
+        "linked_from": [
+          "practices/forms.md"
+        ]
+      },
+      {
+        "path": "patterns/information-panels/guide.md",
+        "source_id": "COS-S060",
+        "role": "linked-guidance",
+        "fragments": [],
+        "linked_from": [
+          "practices/forms.md"
+        ]
+      },
+      {
+        "path": "patterns/modal-dialogs/guide.md",
+        "source_id": "COS-S068",
+        "role": "linked-guidance",
+        "fragments": [],
+        "linked_from": [
+          "practices/forms.md"
+        ]
+      },
+      {
         "path": "qa/supplied/form-validation.md",
         "dependency_blob": "69b004b16be5519ae5ed64defc263a22d0c148f2",
         "role": "dependency-review-only",
@@ -6949,6 +7004,51 @@
       {
         "path": "practices/informed-choice-and-preferences.md",
         "source_id": "COS-S108",
+        "role": "linked-guidance",
+        "fragments": [],
+        "linked_from": [
+          "practices/html-form-elements.md"
+        ]
+      },
+      {
+        "path": "patterns/switches-and-toggle-buttons/guide.md",
+        "source_id": "COS-S086",
+        "role": "linked-guidance",
+        "fragments": [],
+        "linked_from": [
+          "practices/html-form-elements.md"
+        ]
+      },
+      {
+        "path": "patterns/tabs/guide.md",
+        "source_id": "COS-S088",
+        "role": "linked-guidance",
+        "fragments": [],
+        "linked_from": [
+          "practices/html-form-elements.md"
+        ]
+      },
+      {
+        "path": "patterns/combobox/guide.md",
+        "source_id": "COS-S040",
+        "role": "linked-guidance",
+        "fragments": [],
+        "linked_from": [
+          "practices/html-form-elements.md"
+        ]
+      },
+      {
+        "path": "patterns/drag-and-drop/guide.md",
+        "source_id": "COS-S050",
+        "role": "linked-guidance",
+        "fragments": [],
+        "linked_from": [
+          "practices/html-form-elements.md"
+        ]
+      },
+      {
+        "path": "patterns/cards/guide.md",
+        "source_id": "COS-S032",
         "role": "linked-guidance",
         "fragments": [],
         "linked_from": [

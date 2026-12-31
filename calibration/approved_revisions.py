@@ -17,25 +17,39 @@ PROGRESS_REVISION = "7a16053fdd4d43ce2514740bd62df79f6279b1f7"
 CONTEXT_REVISION = "0e02f95bf12b6d1e9f3ca4fd9ff5563d265bad2c"
 # PR #153 was squash-merged; both approved blobs were verified identical on main.
 STATUS_REVISION = "63bc1f014f57f6b6f8c3242be68f7c93a7d4b186"
-FORM_REVISION = "5cbc29bb5ec0a4f43afd0200226e24ebe1be3a52"
+# Batch 6 supersedes the four batch 5 form source files (verified identical on merged main).
+FORM_REVISION = "fe05722cebca5af492e5e29999e143fdac98420f"
+DATE_REVISION = "fe05722cebca5af492e5e29999e143fdac98420f"
 APPROVED_REVISIONS = {
+    "Calendars and Date Pickers.md": {
+        "path": "patterns/calendars-and-date-pickers/guide.md",
+        "revision": DATE_REVISION,
+        "added_scenarios": [],
+        "reason": "Phase 3 batch 6: time entry, combined date/time, availability and time zone.",
+    },
+    "build-patterns/Calendars and Date Pickers.md": {
+        "path": "patterns/calendars-and-date-pickers/build.md",
+        "revision": DATE_REVISION,
+        "added_scenarios": ["CALENDARS-AND-DATE-PICKERS-09", "CALENDARS-AND-DATE-PICKERS-10"],
+        "reason": "Phase 3 batch 6: two time and combined date/time checks.",
+    },
     "HTML Form Elements.md": {
         "path": "practices/html-form-elements.md",
         "revision": FORM_REVISION,
         "added_scenarios": [],
-        "reason": "Phase 3 batch 5: specialised field formats, purpose, accessibility and safe handling.",
+        "reason": "Phase 3 batches 5–6: specialised formats, sensitive entry and specialised selection controls.",
     },
     "Forms.md": {
         "path": "practices/forms.md",
         "revision": FORM_REVISION,
         "added_scenarios": [],
-        "reason": "Phase 3 batch 5: character and word limit feedback and recovery.",
+        "reason": "Phase 3 batches 5–6: character and word limits, file upload and management.",
     },
     "Form Error Recovery.md": {
         "path": "journeys/form-error-recovery/guide.md",
         "revision": FORM_REVISION,
         "added_scenarios": [],
-        "reason": "Phase 3 batch 5: explicit specialised and sensitive field recovery.",
+        "reason": "Phase 3 batches 5–6: specialised and sensitive field, selection and attachment recovery.",
     },
     "build-patterns/Form Error Recovery.md": {
         "path": "journeys/form-error-recovery/build.md",
@@ -44,8 +58,10 @@ APPROVED_REVISIONS = {
             "FORM-RECOVERY-06", "FORM-RECOVERY-07", "FORM-RECOVERY-08",
             "FORM-RECOVERY-09", "FORM-RECOVERY-10", "FORM-RECOVERY-11",
             "FORM-RECOVERY-12", "FORM-RECOVERY-13", "FORM-RECOVERY-14",
+            "FORM-RECOVERY-15", "FORM-RECOVERY-16", "FORM-RECOVERY-17",
+            "FORM-RECOVERY-18", "FORM-RECOVERY-19", "FORM-RECOVERY-20",
         ],
-        "reason": "Phase 3 batch 5: nine specialised entry and recovery checks.",
+        "reason": "Phase 3 batches 5–6: fifteen specialised entry, selection and attachment recovery checks.",
     },
     "Notifications and Status Messages.md": {
         "path": "patterns/notifications-and-status-messages/guide.md",

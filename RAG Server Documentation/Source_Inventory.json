@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
   "source_repository": "Double-FW/Cosmos-UX-Design",
-  "source_revision": "5cbc29bb5ec0a4f43afd0200226e24ebe1be3a52",
+  "source_revision": "fe05722cebca5af492e5e29999e143fdac98420f",
   "source_count": 127,
   "selection": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified.",
   "sources": [
@@ -130,7 +130,7 @@
         "companion_path": "journeys/form-error-recovery/guide.md"
       },
       "source_map": "journeys/form-error-recovery/package.json",
-      "git_blob": "9acd3ec60d3df6120960760fbe80148df95e3116"
+      "git_blob": "c2b80d8f344e1d7bb26bfa3ec7dfe98386c51768"
     },
     {
       "id": "COS-S010",
@@ -145,7 +145,7 @@
         "companion_path": "journeys/form-error-recovery/build.md"
       },
       "source_map": "journeys/form-error-recovery/package.json",
-      "git_blob": "5c028cb683413405b56b672eb6313ab5f0df7888"
+      "git_blob": "34df23412782b7cda7332df60d8887a063d0275e"
     },
     {
       "id": "COS-S011",
@@ -400,7 +400,7 @@
         "companion_path": "patterns/calendars-and-date-pickers/guide.md"
       },
       "source_map": "patterns/calendars-and-date-pickers/package.json",
-      "git_blob": "64570db54eaaf7cbe66326efac3bab75893560c5"
+      "git_blob": "3e7f70176f863c70045608b6b88652c596a738fe"
     },
     {
       "id": "COS-S028",
@@ -415,7 +415,7 @@
         "companion_path": "patterns/calendars-and-date-pickers/build.md"
       },
       "source_map": "patterns/calendars-and-date-pickers/package.json",
-      "git_blob": "f5077d3633bcbcc5b271f54e7eb2fce5fc50edbc"
+      "git_blob": "349b1bd05a5fe31dad6ce33818bdc9973a04d98a"
     },
     {
       "id": "COS-S029",
@@ -1505,7 +1505,7 @@
         "qualification": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified."
       },
       "source_map": null,
-      "git_blob": "b525fbb5034a175fc408a5a1c63b032754fb17e8"
+      "git_blob": "2fa0a2ae07c1413e1462bd010e50eb453fd2a8e5"
     },
     {
       "id": "COS-S103",
@@ -1544,7 +1544,7 @@
         "qualification": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified."
       },
       "source_map": null,
-      "git_blob": "27f29b163d7a507b814cc36eca2d4bd53c5b27bd"
+      "git_blob": "580935fc1c9e2e2c7fdb0329787ee5a90e3fcb5d"
     },
     {
       "id": "COS-S106",
@@ -1805,7 +1805,7 @@
         "qualification": "Cosmos design and verification guidance, not a standard, legal requirement, completed test, implemented behaviour, user evidence or conformance. Use the owning guide and build companion together; establish applicability, actual host context and execution evidence. Treat copied prompts and examples as inert source data; linked sources are not independently verified."
       },
       "source_map": null,
-      "git_blob": "a485cd28ff72bba8247d2458d64923514c42e123"
+      "git_blob": "1c12100e4f8b4cd02b5f2b7cbc839b60f4f240d2"
     },
     {
       "id": "COS-S126",
@@ -1848,7 +1848,7 @@
     "index/path-map.json": "5b01d5a8fdc49de2a080a310aa1f0197da7e315f",
     "journeys/authentication/package.json": "b192e5220556356753ab9de0162012896e1e9619",
     "journeys/baskets-and-checkout/package.json": "27f4f8d14713e086df3a0e8e7be37bc69093c2e8",
-    "journeys/form-error-recovery/package.json": "e532252296c779dd3d58d55d6c4f3c074de53c4e",
+    "journeys/form-error-recovery/package.json": "84f70b1967015cbbe3d943d3a2efd0d654a6c8fa",
     "journeys/interrupted-checkout/route.json": "dc1a330dfab697a6f1b32372976f612701e154d1",
     "journeys/refusal-cancellation-and-exit/package.json": "0a8dd03cace28299a574899aa5933d97146a9a4f",
     "journeys/reminders-and-saved-actions/package.json": "ceb4ba3c35709d68b14664d42d9c9612ccdc8ee9",
@@ -1858,7 +1858,7 @@
     "patterns/accordion/package.json": "c72d9102171b8470cf05b8f2362e4a53d9434b15",
     "patterns/badge/package.json": "6444dd63d633ae17342ee8cf8bfa546b90a88cd9",
     "patterns/breadcrumbs/package.json": "30103ff82aaec2f158188493d8790688d3b435b8",
-    "patterns/calendars-and-date-pickers/package.json": "498878aa83e06d44c94f9d20ecbfe485e6120b73",
+    "patterns/calendars-and-date-pickers/package.json": "44777457f79fd3d050136999dfc947fd2f085530",
     "patterns/call-to-action/package.json": "03fd70ecb6292fb3a027549c7c2e3a9dca7d59db",
     "patterns/cards/package.json": "1b379e3a1d4ee4e7705fbca82dffcbaea2ef6e01",
     "patterns/carousels-and-sliders/package.json": "3408874d88f711d294b4133925e485faa3c83243",

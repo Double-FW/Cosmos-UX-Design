@@ -39,7 +39,7 @@ class CalibrationTests(unittest.TestCase):
         report = json.loads(output)
         self.assertEqual(report["historical_stubs_checked"], report["mapped_sources"])
         self.assertEqual(report["build_scenarios"], 390)
-        self.assertEqual(report["current_build_scenarios"], 421)
+        self.assertEqual(report["current_build_scenarios"], 429)
 
     def test_current_links(self):
         code, output = self.invoke(links)
@@ -199,6 +199,35 @@ class CalibrationTests(unittest.TestCase):
         code, output = self.altered(
             links, "practices/html-form-elements.md",
             lambda text: text.replace("https://design-system.service.gov.uk/patterns/national-insurance-numbers/",
+                                      "https://example.invalid/unapproved", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("HTML Form Elements.md link", output)
+
+    def test_approved_time_wording_still_guarded(self):
+        code, output = self.altered(
+            architecture, "patterns/calendars-and-date-pickers/guide.md",
+            lambda text: text + "\nUnapproved time wording.\n")
+        self.assertNotEqual(code, 0)
+        self.assertIn("Source wording differs: Calendars and Date Pickers.md", output)
+
+    def test_approved_new_date_time_scenario_still_guarded(self):
+        code, output = self.altered(
+            architecture, "patterns/calendars-and-date-pickers/build.md",
+            lambda text: text.replace("@CALENDARS-AND-DATE-PICKERS-10", "@UNEXPECTED-10", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Scenario tags differ: build-patterns/Calendars and Date Pickers.md", output)
+
+    def test_approved_new_attachment_recovery_scenario_still_guarded(self):
+        code, output = self.altered(
+            architecture, "journeys/form-error-recovery/build.md",
+            lambda text: text.replace("@FORM-RECOVERY-20", "@UNEXPECTED-20", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Scenario tags differ: build-patterns/Form Error Recovery.md", output)
+
+    def test_approved_selection_link_still_guarded(self):
+        code, output = self.altered(
+            links, "practices/html-form-elements.md",
+            lambda text: text.replace("https://www.w3.org/WAI/ARIA/apg/patterns/listbox/",
                                       "https://example.invalid/unapproved", 1))
         self.assertNotEqual(code, 0)
         self.assertIn("HTML Form Elements.md link", output)
