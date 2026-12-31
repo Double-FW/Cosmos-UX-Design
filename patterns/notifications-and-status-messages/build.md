@@ -17,6 +17,8 @@ Build Notifications and Status Messages to make updates noticeable, actionable a
 
 Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/contracts/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Notifications and Status Messages matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
 
+Select the relevant variant using the guide's behaviour sections. Distinguish a page notice from task feedback, empty data from loading or failure, and a partial outage from complete unavailability. For submission journeys verify the stored outcome before announcing success or offering retry, and specify the record's access, retrieval and retention.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -104,6 +106,55 @@ Feature: Notifications and Status Messages
     Given a report has completed and scripts are blocked
     When the next page loads
     Then a working link provides access to the entry and updated count
+
+  @NOTIFICATIONS-AND-STATUS-MESSAGES-13
+  Scenario: Read a page or service notice
+    Given a service notice is present on arrival and can change during use
+    When the person reads the page, receives a material update and dismisses it if supported
+    Then the scope and next action are readable, including at magnification
+    And the update is announced once without moving focus and essential information remains available
+
+  @NOTIFICATIONS-AND-STATUS-MESSAGES-14
+  Scenario: Distinguish empty, pending and failed content
+    Given a list can return no items, no matches, a pending response or a failed response
+    When the person encounters each state and changes or clears a filter
+    Then the text identifies the actual state, with a useful action where applicable
+    And the filter and focus remain usable and a failed request offers recovery
+
+  @NOTIFICATIONS-AND-STATUS-MESSAGES-15
+  Scenario: Recover from a service interruption
+    Given a route can fail while the person has recoverable answers
+    When the person reaches the error page and follows an available recovery route
+    Then the page title and heading identify the problem and a safe next step
+    And recoverable answers remain available and any loss or expiry is explained
+
+  @NOTIFICATIONS-AND-STATUS-MESSAGES-16
+  Scenario: Continue during partial service availability
+    Given one service function fails while another remains available
+    When the person attempts both functions and later returns to the affected task
+    Then the affected function and consequences are identified and unaffected work remains usable
+    And a supported alternative or recovery route is available and restored availability is clear
+
+  @NOTIFICATIONS-AND-STATUS-MESSAGES-17
+  Scenario: Confirm a recorded submission outcome
+    Given a submission has a confirmed recorded outcome
+    When the person reaches and reviews the confirmation page
+    Then the title, heading and details accurately distinguish the recorded outcome from later decisions
+    And the reference, next steps and available follow-up can be found again
+
+  @NOTIFICATIONS-AND-STATUS-MESSAGES-18
+  Scenario: Resolve an uncertain submission outcome
+    Given a consequential request has been sent but its result cannot yet be determined
+    When the person sees the uncertain outcome and follows the status or support route
+    Then the service does not claim success or invite a duplicate commitment
+    And the person can check the recorded outcome or identify a safe retry
+
+  @NOTIFICATIONS-AND-STATUS-MESSAGES-19
+  Scenario: Retrieve a submission record
+    Given a submission record is retained under a stated access and retention policy
+    When the authorised person reopens it and uses any offered download or print option
+    Then the record is accessible and agrees with the actual submission and outcome
+    And unauthorised access is prevented and retrieval failure or expiry has an explained recovery route
 ```
 
 ## Retrieval pack
@@ -117,6 +168,12 @@ Feature: Notifications and Status Messages
 ### Variant and interaction decisions
 
 - [Why avoid toasts](guide.md#why-avoid-toasts)
+- [Page and service notices](guide.md#page-and-service-notices)
+- [Empty states](guide.md#empty-states)
+- [Service error pages](guide.md#service-error-pages)
+- [Partial service availability](guide.md#partial-service-availability)
+- [Confirmation pages](guide.md#confirmation-pages)
+- [Keep a submission record](guide.md#keep-a-submission-record)
 
 ## Verification and acceptance
 
@@ -141,5 +198,13 @@ Trigger success, repeated updates and failure and verify appropriate announcemen
 - `NOTIFICATIONS-AND-STATUS-MESSAGES-11` · Use the verification sequence for `NOTIFICATIONS-AND-STATUS-MESSAGES-07` above.
 
 - `NOTIFICATIONS-AND-STATUS-MESSAGES-12` · Use the verification sequence for `NOTIFICATIONS-AND-STATUS-MESSAGES-07` above.
+
+- `NOTIFICATIONS-AND-STATUS-MESSAGES-13` · Load a page with a notice, change it while using another control, and dismiss it where offered. [Guide procedure and expected result](guide.md#notifications-and-status-messages-13)
+- `NOTIFICATIONS-AND-STATUS-MESSAGES-14` · Exercise first-use empty, filtered no results, delayed loading and failed loading separately. [Guide procedure and expected result](guide.md#notifications-and-status-messages-14)
+- `NOTIFICATIONS-AND-STATUS-MESSAGES-15` · Interrupt a route with recoverable answers; inspect navigation, title, heading, retry, return and support. [Guide procedure and expected result](guide.md#notifications-and-status-messages-15)
+- `NOTIFICATIONS-AND-STATUS-MESSAGES-16` · Simulate a partial outage; use an unaffected function, attempt the affected function and restore service. [Guide procedure and expected result](guide.md#notifications-and-status-messages-16)
+- `NOTIFICATIONS-AND-STATUS-MESSAGES-17` · Submit a test request with a known recorded outcome and review the returned page. [Guide procedure and expected result](guide.md#notifications-and-status-messages-17)
+- `NOTIFICATIONS-AND-STATUS-MESSAGES-18` · Simulate an interrupted response after sending a consequential request; check stored state and recovery. [Guide procedure and expected result](guide.md#notifications-and-status-messages-18)
+- `NOTIFICATIONS-AND-STATUS-MESSAGES-19` · Reopen a retained record, inspect accessible formats where offered, try unauthorised access and simulate retrieval failure or expiry. [Guide procedure and expected result](guide.md#notifications-and-status-messages-19)
 
 Use the [manual and ACT procedures](guide.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

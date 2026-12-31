@@ -39,7 +39,7 @@ class CalibrationTests(unittest.TestCase):
         report = json.loads(output)
         self.assertEqual(report["historical_stubs_checked"], report["mapped_sources"])
         self.assertEqual(report["build_scenarios"], 390)
-        self.assertEqual(report["current_build_scenarios"], 405)
+        self.assertEqual(report["current_build_scenarios"], 412)
 
     def test_current_links(self):
         code, output = self.invoke(links)
@@ -151,6 +151,28 @@ class CalibrationTests(unittest.TestCase):
                                       "../accordion/guide.md", 1))
         self.assertNotEqual(code, 0)
         self.assertIn("Information Panels.md link", output)
+
+    def test_approved_service_status_wording_still_guarded(self):
+        code, output = self.altered(
+            architecture, "patterns/notifications-and-status-messages/guide.md",
+            lambda text: text + "\nUnapproved status wording.\n")
+        self.assertNotEqual(code, 0)
+        self.assertIn("Source wording differs: Notifications and Status Messages.md", output)
+
+    def test_approved_new_service_status_scenario_still_guarded(self):
+        code, output = self.altered(
+            architecture, "patterns/notifications-and-status-messages/build.md",
+            lambda text: text.replace("@NOTIFICATIONS-AND-STATUS-MESSAGES-19", "@UNEXPECTED-19", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Scenario tags differ: build-patterns/Notifications and Status Messages.md", output)
+
+    def test_approved_service_status_link_still_guarded(self):
+        code, output = self.altered(
+            links, "patterns/notifications-and-status-messages/guide.md",
+            lambda text: text.replace("../../journeys/baskets-and-checkout/guide.md#confirm-or-recover",
+                                      "https://example.invalid/unapproved", 1))
+        self.assertNotEqual(code, 0)
+        self.assertIn("Notifications and Status Messages.md link", output)
 
     def test_unapproved_external_link_is_rejected(self):
         code, output = self.altered(

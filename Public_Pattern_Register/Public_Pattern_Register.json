@@ -9615,20 +9615,21 @@
         "pat-page-notice--promotional"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/notifications-and-status-messages/guide.md",
             "title": "Notifications and Status Messages",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "page-and-service-notices"
           },
           {
             "path": "practices/dynamic-content.md",
             "title": "Dynamic Content",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Service-wide banner is signposted, but not fully specified in Cosmos."
+        "note": "Page and service-level notices, material changes, announcement priority, dismissal and persistent information. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-notifications-and-status",
@@ -9856,12 +9857,13 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/notifications-and-status-messages/guide.md",
             "title": "Notifications and Status Messages",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "empty-states"
           },
           {
             "path": "practices/client-side-routing.md",
@@ -9869,7 +9871,7 @@
             "role": "dependency"
           }
         ],
-        "note": "No dedicated empty-state or service error page recovery contract."
+        "note": "First-use empty and no-results states; distinguish pending and failed loading and retain controls. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-service-states",
@@ -9910,12 +9912,13 @@
         "pat-service-error-page--service-problem"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/notifications-and-status-messages/guide.md",
             "title": "Notifications and Status Messages",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "service-error-pages"
           },
           {
             "path": "practices/client-side-routing.md",
@@ -9923,7 +9926,7 @@
             "role": "dependency"
           }
         ],
-        "note": "No dedicated empty-state or service error page recovery contract."
+        "note": "Meaningful error route, safe recovery, retained work and uncertain outcome. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-service-states",
@@ -9966,20 +9969,21 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
-          {
-            "path": "journeys/baskets-and-checkout/guide.md",
-            "title": "Baskets and Checkout",
-            "role": "partial_guidance"
-          },
           {
             "path": "patterns/notifications-and-status-messages/guide.md",
             "title": "Notifications and Status Messages",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "confirmation-pages"
+          },
+          {
+            "path": "journeys/baskets-and-checkout/guide.md",
+            "title": "Baskets and Checkout",
+            "role": "dependency"
           }
         ],
-        "note": "Purchase confirmation/reference and revisitable outcomes; general submission record, download/print and next steps need explicit scope."
+        "note": "Recorded outcome, reference, next steps, uncertain results and safe recovery. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-confirmation-and-receipts",
@@ -11805,15 +11809,16 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/notifications-and-status-messages/guide.md",
             "title": "Notifications and Status Messages",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "partial-service-availability"
           }
         ],
-        "note": "Partial outage/continuity contract not specified."
+        "note": "Distinguish affected and unaffected functions, alternative routes and restoration. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-service-states",
@@ -12604,20 +12609,21 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
-          {
-            "path": "journeys/baskets-and-checkout/guide.md",
-            "title": "Baskets and Checkout",
-            "role": "partial_guidance"
-          },
           {
             "path": "patterns/notifications-and-status-messages/guide.md",
             "title": "Notifications and Status Messages",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "keep-a-submission-record"
+          },
+          {
+            "path": "journeys/baskets-and-checkout/guide.md",
+            "title": "Baskets and Checkout",
+            "role": "dependency"
           }
         ],
-        "note": "Purchase confirmation/reference and revisitable outcomes; general submission record, download/print and next steps need explicit scope."
+        "note": "Accurate accessible retained record, retrieval, authorisation, formats and expiry. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-confirmation-and-receipts",
@@ -63022,19 +63028,19 @@
       "id": "fam-notifications-and-status",
       "name": "Notifications and status messages",
       "scope": "Receive, revisit and act on task or service updates.",
-      "boundary": "Transient toast is not a durable notification centre; live announcements are an implementation mechanism, not a replacement for visible feedback."
+      "boundary": "Transient toast is not a durable notification centre; live announcements are an implementation mechanism, not a replacement for visible feedback. Page notices concern a page or service, not individual task feedback."
     },
     {
       "id": "fam-service-states",
       "name": "Empty, error and degraded service states",
       "scope": "Understand absent or unavailable content and recover.",
-      "boundary": "Empty, unavailable and partially available states need different explanations and alternative routes."
+      "boundary": "Empty, unavailable and partially available states need different explanations and alternative routes. Successful empty results are distinct from pending or failed loading; partial availability preserves unaffected functions."
     },
     {
       "id": "fam-confirmation-and-receipts",
       "name": "Confirmation and submission records",
       "scope": "Confirm an outcome, retain reference details and locate next steps.",
-      "boundary": "A confirmation screen is not itself proof of a durable receipt; preserve review and recovery."
+      "boundary": "A confirmation screen is not itself proof of a durable receipt; preserve review and recovery. A recorded result must be distinguished from an uncertain outcome and later decisions."
     },
     {
       "id": "fam-progress-and-loading",

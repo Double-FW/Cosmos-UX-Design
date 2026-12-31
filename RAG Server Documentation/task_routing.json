@@ -3548,7 +3548,64 @@
         "path": "patterns/progress-indicators/guide.md",
         "source_id": "COS-S074",
         "role": "linked-guidance",
-        "fragments": [],
+        "fragments": [
+          "updating-existing-content-and-recovery"
+        ],
+        "linked_from": [
+          "patterns/notifications-and-status-messages/guide.md"
+        ]
+      },
+      {
+        "path": "practices/client-side-routing.md",
+        "source_id": "COS-S097",
+        "role": "linked-guidance",
+        "fragments": [
+          "first-load-and-route-changes"
+        ],
+        "linked_from": [
+          "patterns/notifications-and-status-messages/guide.md"
+        ]
+      },
+      {
+        "path": "journeys/saving-and-resuming-a-task/guide.md",
+        "source_id": "COS-S016",
+        "role": "linked-guidance",
+        "fragments": [
+          "recover-changes-and-expiry"
+        ],
+        "linked_from": [
+          "patterns/notifications-and-status-messages/guide.md"
+        ]
+      },
+      {
+        "path": "journeys/support-escalation-and-handoffs/guide.md",
+        "source_id": "COS-S020",
+        "role": "linked-guidance",
+        "fragments": [
+          "provide-an-escalation-path"
+        ],
+        "linked_from": [
+          "patterns/notifications-and-status-messages/guide.md"
+        ]
+      },
+      {
+        "path": "journeys/baskets-and-checkout/guide.md",
+        "source_id": "COS-S008",
+        "role": "linked-guidance",
+        "fragments": [
+          "confirm-or-recover"
+        ],
+        "linked_from": [
+          "patterns/notifications-and-status-messages/guide.md"
+        ]
+      },
+      {
+        "path": "journeys/showing-what-changed-before-confirmation/guide.md",
+        "source_id": "COS-S018",
+        "role": "linked-guidance",
+        "fragments": [
+          "scope"
+        ],
         "linked_from": [
           "patterns/notifications-and-status-messages/guide.md"
         ]

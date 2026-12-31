@@ -11,6 +11,12 @@ description: "Give people feedback they can read at their own pace, act on and f
 - [Markup](#markup)
 - [Layout](#layout)
 - [Behaviour](#behaviour)
+  - [Page and service notices](#page-and-service-notices)
+  - [Empty states](#empty-states)
+  - [Service error pages](#service-error-pages)
+  - [Partial service availability](#partial-service-availability)
+  - [Confirmation pages](#confirmation-pages)
+  - [Keep a submission record](#keep-a-submission-record)
 - [Build this pattern](#build-this-pattern)
 - [Testing Approach and ACT Scripts](#testing-approach-and-act-scripts)
 - [Sources](#sources)
@@ -28,6 +34,9 @@ Use [Making Important Information Stand Out](../../practices/making-important-in
 | **Persistent inline message** | A saved change, a failed request or a next step in the current task. | Use a polite status region for routine updates and keep focus where the person is working. For validation, use field errors and the [Forms recovery guidance](../../practices/forms.md#error-messages), including summary focus where appropriate. | Keep it available while it matters. Clear or replace it when the state changes, or let the person dismiss it if they can still find any information they need. |
 | **Notification centre** | Background jobs, account updates and messages people may need across pages or visits. | Let the person open the destination. A dedicated page follows normal navigation. For an in-page panel, use its documented focus and dismissal behaviour. Let people read entries in order. | Keep entries according to a clear retention policy. Give people a way to revisit relevant notices and distinguish read, unread and actionable items. |
 | **Modal dialog** | A decision or acknowledgement that must happen before the current task can continue safely. | Move focus into the named dialog, make the background inactive and provide a keyboard route to dismiss or decline it. | Keep it available until the person responds or dismisses it. Follow [Modal Dialogs](../modal-dialogs/guide.md) for containment and focus return. |
+| **Page notice** | A condition affecting a page or service. | Use readable content on arrival; announce material in-place changes once. | While relevant, with essential information available after dismissal. |
+| **Empty, error or degraded state** | Explain absent or unavailable content and offer recovery. | Follow normal navigation for new pages; keep task context during in-place changes. | Until the state changes or recovery is complete. |
+| **Confirmation page and submission record** | Explain an actual outcome and offer future reference. | Follow normal navigation; do not announce success before it is known. | Confirmation while relevant; record available according to explained retention. |
 
 A live region is an announcement mechanism. Pair it with visible inline feedback or a persistent record where people need to read the message again.
 
@@ -54,6 +63,42 @@ Put task feedback where someone is working and keep recovery actions close to th
 A toast appears briefly and may vanish before someone can find it, read it or reach an action. Keep errors, undo opportunities, deadlines, terms and other information that affects a decision in a persistent place. Where a product uses a toast for a low-priority update, make the same information available through the task or notification history and avoid duplicate announcements.
 
 Review any time-limited prompt that pressures people to act or makes it harder to find a choice or material condition. See [Deceptive Patterns and Inclusive Experience Evaluation](https://github.com/Double-FW/Deceptive_Patterns_and-Inclusive_Experience_Evaluation).
+
+### Page and service notices
+
+Use a page notice or service-wide banner for information affecting the page or a defined service, rather than feedback on a particular field or action. State what is affected, who needs to act, what to do and when, if known. Give it a meaningful heading or label and keep it near the start of the affected content in reading order. Do not obscure content or controls when zoomed. Use text and meaningful links, not colour or an icon alone.
+
+On initial page load the notice is ordinary readable content, not an automatic alert. For a material update during use, announce the changed information once through the appropriate live region without moving focus; reserve assertive announcements for genuinely urgent changes. If dismissal is offered, make it keyboard operable and keep essential information available elsewhere. Do not hide a newly changed material condition merely because an earlier notice was dismissed.
+
+### Empty states
+
+Distinguish a successful response containing no items from content that is still loading or could not load. Explain why the area is empty when known. On first use show the next useful action, such as creating an item; for a filtered list with no matches, retain the search and filters and offer a way to change or clear them. An empty history may simply need an explanation rather than an invented action.
+
+Keep the heading and relevant controls available. For an in-place result change, use a polite status message where needed and leave focus at the initiating control unless it no longer exists. A failed request needs failure feedback and recovery, not a false “no results”. Follow [Progress Indicators](../progress-indicators/guide.md#updating-existing-content-and-recovery) for pending and failed loading.
+
+### Service error pages
+
+When a service or route cannot be delivered, give the error view a meaningful page title and main heading, explain the impact in plain language, and provide an available next step. Use normal [route-change behaviour](../../practices/client-side-routing.md#first-load-and-route-changes) for a replacement page; for an in-place failure keep the person's context and focus. Distinguish a missing page, a temporary interruption and an unknown transaction outcome. Do not expose internal diagnostics or personal data.
+
+Offer a safe retry when the operation can be repeated, a working route back or an alternative channel. Preserve recoverable answers and choices; explain any loss or expiry rather than promising recovery that is not available. For consequential submissions, check the stored outcome before inviting another submission. Follow [Saving and Resuming a Task](../../journeys/saving-and-resuming-a-task/guide.md#recover-changes-and-expiry) and [Support, Escalation and Handoffs](../../journeys/support-escalation-and-handoffs/guide.md#provide-an-escalation-path).
+
+### Partial service availability
+
+When only part of a service is unavailable, describe the affected functions and what still works. Make this information available both at service level and where the affected action is attempted. Keep unaffected functions and existing work accessible; do not replace the whole service with an outage page or leave unexplained disabled controls. Offer an alternative for the unavailable task when one exists and explain any consequences, limitations or changes to the person's saved work.
+
+Give an update time or estimated restoration only when supported by service information; distinguish an estimate from a commitment. Make recovery and restoration noticeable without repeatedly interrupting the current task. Preserve the person's context and provide a route to resume the affected work.
+
+### Confirmation pages
+
+A journey confirmation page describes the actual recorded result, not just the fact that a button was activated. Give it a meaningful page title and main heading using normal navigation behaviour. Clearly distinguish submitted, received, accepted, approved and paid when these are different service states. Show any relevant reference, what happens next, who is responsible, deadlines or expected timescales if known, how to find the outcome again and how to get help. Do not require the person to memorise or transcribe a reference number.
+
+When the outcome of a consequential submission is uncertain, say so rather than declaring either success or failure. Retain the request reference if available, provide a way to check the outcome and describe how to get help. Do not automatically repeat a consequential operation or invite a duplicate commitment until its recorded outcome or safe retry is established. Follow [Baskets and Checkout](../../journeys/baskets-and-checkout/guide.md#confirm-or-recover) for purchase-specific obligations and [Showing What Changed Before Confirmation](../../journeys/showing-what-changed-before-confirmation/guide.md#scope) when the decision needs renewed review.
+
+### Keep a submission record
+
+A confirmation screen and a durable submission record are related but not interchangeable. Where a person needs evidence or a future reference, provide a stable way to retrieve a record of the actual submission and outcome. Include the reference, relevant date, material details, status and how to follow up; distinguish the original submitted details from subsequent changes. Make the record readable as accessible HTML, and offer an accessible download or print option where useful. Do not make printing, downloading, or email the only means of reviewing essential information. Explain file type and any access or retention limits.
+
+Protect personal or sensitive details through appropriate authorisation, and avoid including them in unprotected messages or public links. If a record cannot be retrieved, explain the problem and provide an available recovery or support route. Explain expiration where applicable and offer a usable means of keeping necessary information before it expires. Verify the returned record against the actual submission, not a generic success message.
 
 <span id="reference-implementation"></span>
 
@@ -114,6 +159,13 @@ Test the supported variants. Record the method, browser and assistive technology
 | <span id="notifications-and-status-messages-05"></span> Test any modal used for urgent feedback. Open it, read its choices and dismiss it with the keyboard. | The modal identifies the decision, keeps the background inactive and can be dismissed. Focus returns to the opener or the next logical place. |
 | <span id="notifications-and-status-messages-06"></span> Review any remaining toast while magnified and with a screen reader. Let it disappear. | The same information can still be found. Any action or material condition is available in a persistent place. |
 | <span id="notifications-and-status-messages-07"></span> Follow the worked example from a background completion to marking the notice as read. Repeat with scripts blocked and simulate a failed read update separately. | The report adds one unread entry. With scripts blocked, the updated count and entry are available on the next page load. The centre opens from a working link. A successful read update decreases the count without removing the report entry. A failed update leaves the count and read state consistent and gives the person a way to retry. |
+| <span id="notifications-and-status-messages-13"></span> Load a page with a notice, change it while using another control, and dismiss it where offered. | The notice is readable without an initial forced alert; the material update is announced once, focus stays in context and essential information can still be found. |
+| <span id="notifications-and-status-messages-14"></span> Exercise first-use empty, filtered no results, delayed loading and failed loading separately. | Each state is distinguishable; search controls and appropriate next actions remain available, and failure is not described as no results. |
+| <span id="notifications-and-status-messages-15"></span> Interrupt a route with recoverable answers; inspect navigation, title, heading, retry, return and support. | The problem and next step are clear; recovery is safe and retained information is preserved or loss explained. |
+| <span id="notifications-and-status-messages-16"></span> Simulate a partial outage; use an unaffected function, attempt the affected function and restore service. | The outage scope and alternatives are clear, unaffected work remains usable and restoration does not disrupt the current task. |
+| <span id="notifications-and-status-messages-17"></span> Submit a test request with a known recorded outcome and review the returned page. | The confirmation matches the stored result, identifies any reference and next steps, and offers a way to revisit or follow up. |
+| <span id="notifications-and-status-messages-18"></span> Simulate an interrupted response after sending a consequential request; check stored state and recovery. | Uncertainty is explicit; the user has a status or support route, and the operation is not automatically repeated without establishing safety. |
+| <span id="notifications-and-status-messages-19"></span> Reopen a retained record, inspect accessible formats where offered, try unauthorised access and simulate retrieval failure or expiry. | The authorised record is accurate and accessible; unauthorised access is prevented, and retention limits and recovery are clear. |
 
 ### Supplied QA scripts
 
