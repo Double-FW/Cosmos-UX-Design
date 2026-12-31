@@ -40,7 +40,7 @@ Reusable components and service journeys that help people complete a specific ta
 
 - [Breadcrumbs](patterns/breadcrumbs/guide.md) — show where the current page sits in the site hierarchy.
 - [Filter and Sort](patterns/filter-and-sort/guide.md) — help people narrow results and change their order.
-- [Global Navigation](patterns/global-navigation/guide.md) — help people reach main destinations and shared services from the header.
+- [Global Navigation](patterns/global-navigation/guide.md) — help people reach main destinations and shared services, choose languages and apps, find signed content and navigate indexes and hubs.
 - [Load More](patterns/load-more/guide.md) — let people request another batch of results and continue from where they stopped.
 - [Mega Menu](patterns/mega-menu/guide.md) — organise groups of navigation links in expandable panels.
 - [Numbered Pagination](patterns/numbered-pagination/guide.md) — let people open a known page of results and return without losing their query or filters.
@@ -110,7 +110,7 @@ Principles and techniques that apply across components, pages and journeys.
 - [Landmarks](practices/landmarks.md) — roles, names and landmark navigation checks.
 - [Layout](practices/layout.md) — keep visual, reading and keyboard order meaningful.
 - [Page Metadata](practices/page-metadata.md) — declare the title, language, text direction and viewport.
-- [Page Structure](practices/page-structure.md) — document titles, page markup and skip links.
+- [Page Structure](practices/page-structure.md) — document titles, page markup, skip links, page and app shells, public organisation identity and documentation pages.
 
 #### Visual design and content
 

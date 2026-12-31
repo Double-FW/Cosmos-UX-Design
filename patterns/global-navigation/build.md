@@ -19,6 +19,8 @@ For adjacent targets in the enhanced header, aim for 44 × 44 CSS pixels. Apply 
 
 Confirm the supported variants, inputs, content and service dependencies. Before coding complete the [component semantics contract](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/contracts/Component%20Semantics%20Contract.md#contract-template). Record focus, reading order, state transitions, feedback, fallback and recovery. For a journey record each step, retained information and who owns the return route. Prefer native HTML when it supplies the required behaviour. Deliver the build, the contract reconciled with its rendered output, and evidence for each applicable scenario. Use the [Global Navigation matrix row](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/testing-matrix/Design%20Patterns.md) to select additional checks.
 
+For language, app launcher, sign-language discovery, alphabetical index and hub variants, use the relevant navigation contract. For page shell, public identity and documentation compositions use the [Page Structure guide](https://github.com/Double-FW/Cosmos-UX-Design/blob/main/practices/page-structure.md). Select only applicable variants and verify the real route, content and context.
+
 Record the Cosmos commit SHA used when copying or adapting this prompt.
 
 ```gherkin
@@ -108,6 +110,62 @@ Feature: Global Navigation
     When the person reads the navigation
     Then the empty priority list adds no announcement
     And destinations remain reachable
+
+  @GLOBAL-NAVIGATION-13
+  Scenario: Switch languages without losing task context
+    Given a task has multiple language destinations and one incomplete translation
+    When the person explores the language options, chooses a language and returns or encounters an unavailable equivalent
+    Then only deliberate selection changes language and the actual language and direction are correct
+    And the equivalent task or explained fallback and return remain available
+
+  @GLOBAL-NAVIGATION-14
+  Scenario: Choose an app or workspace
+    Given a labelled launcher offers a current app and other available workspaces
+    When the person opens, cancels and then chooses another permitted workspace
+    Then the launcher identifies destinations and follows its chosen focus and dismissal model
+    And context changes and unsaved work are explained before departure and the destination identifies the actual workspace
+
+  @GLOBAL-NAVIGATION-15
+  Scenario: Discover sign language content for the current task
+    Given a topic has signed information covering all or part of its content
+    When the person finds the signed route from normal navigation or relevant content and follows it
+    Then the language, topic and scope are identifiable before playback
+    And unavailable signed content is not represented as equivalent captions or transcripts and support is offered
+
+  @GLOBAL-NAVIGATION-16
+  Scenario: Find an item in an alphabetical index
+    Given an alphabetical collection includes actual entries, absent groups and alternative names
+    When the person follows a group link, reaches an item and returns to the index
+    Then group links reach real destinations in the meaningful reading order
+    And empty groups are not dead links and supported name variants and locale ordering are usable
+
+  @GLOBAL-NAVIGATION-17
+  Scenario: Choose a destination from a topic hub
+    Given a hub and related subpages group destinations by topic
+    When the person chooses a relevant link and returns to the topic
+    Then the topic, choice and current location are identifiable without images
+    And the hub does not impose an artificial task sequence or redundant focus stops
+
+  @GLOBAL-NAVIGATION-18
+  Scenario: Identify the shell across view changes
+    Given an app shell has shared controls and multiple views including loading or error
+    When the person navigates between views and enlarges the interface
+    Then the current app and view, title, main region and bypass route remain identifiable
+    And persistent regions do not obscure focus and error or loading states have an appropriate route onward
+
+  @GLOBAL-NAVIGATION-19
+  Scenario: Recognise the responsible public organisation
+    Given a public service identifies its owning organisation and may link to a delivery partner
+    When the person reads the identifier with images unavailable and follows its contact or organisation route
+    Then the identity, relationship and external hand-off are understandable
+    And official status and links agree with verified information from the responsible organisation
+
+  @GLOBAL-NAVIGATION-20
+  Scenario: Navigate and read a documentation page
+    Given a reference collection includes versions, section links and readable examples
+    When the person opens a deep link, identifies the applicable version, reads an example and returns to the collection
+    Then the section and status are clear and examples are accessible as text
+    And navigation and content remain usable at enlargement and without optional copy enhancement
 ```
 
 ## Retrieval pack
@@ -122,6 +180,15 @@ Feature: Global Navigation
 
 - [Baseline navigation](guide.md#baseline-navigation)
 - [More destinations](guide.md#more-destinations)
+
+- [Language selection](guide.md#language-selection)
+- [App launchers](guide.md#app-launchers)
+- [Sign language content discovery](guide.md#sign-language-content-discovery)
+- [Alphabetical index pages](guide.md#alphabetical-index-pages)
+- [Topic hubs](guide.md#topic-hubs)
+- [Page and app shells](../../practices/page-structure.md#page-and-app-shells)
+- [Public organisation identifiers](../../practices/page-structure.md#public-organisation-identifiers)
+- [Documentation pages](../../practices/page-structure.md#documentation-pages)
 
 ## Verification and acceptance
 
@@ -145,5 +212,14 @@ Check current link, collapsed links, focus on dismissal and bypass across pages.
 - `GLOBAL-NAVIGATION-11` · Use the verification sequence for `GLOBAL-NAVIGATION-03` above.
 
 - `GLOBAL-NAVIGATION-12` · Use the verification sequence for `GLOBAL-NAVIGATION-03` above.
+
+- `GLOBAL-NAVIGATION-13` · Test language names, current choice, selection, incomplete translation, return, persistence and fallback. [Guide procedure and expected result](guide.md#global-navigation-13)
+- `GLOBAL-NAVIGATION-14` · Test keyboard, touch, cancellation, permission change, unsaved work, failed destination and ordinary link route. [Guide procedure and expected result](guide.md#global-navigation-14)
+- `GLOBAL-NAVIGATION-15` · Test discoverability with sign-language users, search or navigation, textual labels, narrow layout and partial or unavailable signed content. [Guide procedure and expected result](guide.md#global-navigation-15)
+- `GLOBAL-NAVIGATION-16` · Test actual group links, empty groups, locale ordering, synonyms or search route, keyboard and reflow. [Guide procedure and expected result](guide.md#global-navigation-16)
+- `GLOBAL-NAVIGATION-17` · Test topic scope, direct destinations, link names, image-independent navigation and mini-hub return. [Guide procedure and expected result](guide.md#global-navigation-17)
+- `GLOBAL-NAVIGATION-18` · Follow the [Page and app shells](../../practices/page-structure.md#page-and-app-shells) guidance. Test view transitions, reflow, focus, bypass, current context and error recovery. [Guide procedure and expected result](guide.md#global-navigation-18)
+- `GLOBAL-NAVIGATION-19` · Follow [Public organisation identifiers](../../practices/page-structure.md#public-organisation-identifiers). Verify identity with the owner; test text-only identity, contact links, disclosure and hand-offs. [Guide procedure and expected result](guide.md#global-navigation-19)
+- `GLOBAL-NAVIGATION-20` · Follow [Documentation pages](../../practices/page-structure.md#documentation-pages). Test direct section links, status, reading order, example text and reflow. [Guide procedure and expected result](guide.md#global-navigation-20)
 
 Use the [manual and ACT procedures](guide.md#testing-approach-and-act-scripts) within their stated applicability. Record pass, fail, not applicable, not run or cannot tell for each outcome, with environment and evidence.

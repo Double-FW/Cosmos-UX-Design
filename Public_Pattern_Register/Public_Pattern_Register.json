@@ -1199,20 +1199,26 @@
         "pat-language-selection--two-languages"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
+          {
+            "path": "patterns/global-navigation/guide.md",
+            "title": "Global Navigation",
+            "role": "guidance",
+            "fragment": "language-selection"
+          },
           {
             "path": "practices/page-metadata.md",
             "title": "Page Metadata",
-            "role": "partial_guidance"
+            "role": "dependency"
           },
           {
             "path": "practices/anchors-and-links.md",
             "title": "Anchors and Links",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Language declaration/translation links are not a complete multilingual selector and persistence contract."
+        "note": "Language names, explicit choice, actual language, persistence and equivalent route or fallback. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-navigation",
@@ -1235,15 +1241,16 @@
         "pat-app-launcher--base"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/global-navigation/guide.md",
             "title": "Global Navigation",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "app-launchers"
           }
         ],
-        "note": "No app-launcher-specific contract."
+        "note": "Named app or workspace destinations, context and permission, dismissal and fallback. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-navigation",
@@ -1479,25 +1486,27 @@
         "pat-page-and-app-shell--header-state-agency-example-with-notifications"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
-          {
-            "path": "patterns/global-navigation/guide.md",
-            "title": "Global Navigation",
-            "role": "partial_guidance"
-          },
           {
             "path": "practices/page-structure.md",
             "title": "Page Structure",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "page-and-app-shells"
+          },
+          {
+            "path": "patterns/global-navigation/guide.md",
+            "title": "Global Navigation",
+            "role": "guidance",
+            "fragment": "global-navigation-18"
           },
           {
             "path": "practices/landmarks.md",
             "title": "Landmarks",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Header and page structure; app workspace shell composition needs more."
+        "note": "Persistent app identity, landmarks, current view, reflow, bypass, routing and recovery. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-page-structure",
@@ -11462,12 +11471,19 @@
         "pat-public-organisation-identifier--banner-toggle-banner-test"
       ],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
+          {
+            "path": "practices/page-structure.md",
+            "title": "Page Structure",
+            "role": "guidance",
+            "fragment": "public-organisation-identifiers"
+          },
           {
             "path": "patterns/global-navigation/guide.md",
             "title": "Global Navigation",
-            "role": "dependency"
+            "role": "guidance",
+            "fragment": "global-navigation-19"
           },
           {
             "path": "practices/functional-alternative-text.md",
@@ -11475,7 +11491,7 @@
             "role": "dependency"
           }
         ],
-        "note": "No official organisation identity/trust contract."
+        "note": "Verified public organisation and service relationship, text identity, authority links and external hand-offs. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-page-structure",
@@ -11635,25 +11651,32 @@
         "pat-documentation-page--engage-with-the-community"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "practices/page-structure.md",
             "title": "Page Structure",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "documentation-pages"
+          },
+          {
+            "path": "patterns/global-navigation/guide.md",
+            "title": "Global Navigation",
+            "role": "guidance",
+            "fragment": "global-navigation-20"
           },
           {
             "path": "practices/headings.md",
             "title": "Headings",
-            "role": "partial_guidance"
+            "role": "dependency"
           },
           {
             "path": "practices/anchors-and-links.md",
             "title": "Anchors and Links",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Foundational structure only; documentation navigation/example composition needs scope."
+        "note": "Structured reference navigation, version and status, stable section anchors, examples and reflow. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-page-structure",
@@ -12242,15 +12265,21 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "gap",
+        "status": "covered",
         "references": [
+          {
+            "path": "patterns/global-navigation/guide.md",
+            "title": "Global Navigation",
+            "role": "guidance",
+            "fragment": "sign-language-content-discovery"
+          },
           {
             "path": "patterns/video-controls/guide.md",
             "title": "Video Controls",
             "role": "dependency"
           }
         ],
-        "note": "Access services on a player are not sign-language content discovery."
+        "note": "Discovery of relevant signed content before playback, language, scope and distinct access services. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-navigation",
@@ -12310,25 +12339,26 @@
       ],
       "variant_ids": [],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/global-navigation/guide.md",
             "title": "Global Navigation",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "alphabetical-index-pages"
           },
           {
             "path": "practices/headings.md",
             "title": "Headings",
-            "role": "partial_guidance"
+            "role": "dependency"
           },
           {
             "path": "practices/anchors-and-links.md",
             "title": "Anchors and Links",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Navigation and headings are covered; alphabetical index/topic hub composition needs variants."
+        "note": "Locale-aware index grouping, real anchor targets, item names, reflow and return. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-navigation",
@@ -12352,25 +12382,26 @@
         "pat-topic-hub--mini-hub"
       ],
       "guidance_coverage": {
-        "status": "partial",
+        "status": "covered",
         "references": [
           {
             "path": "patterns/global-navigation/guide.md",
             "title": "Global Navigation",
-            "role": "partial_guidance"
+            "role": "guidance",
+            "fragment": "topic-hubs"
           },
           {
             "path": "practices/headings.md",
             "title": "Headings",
-            "role": "partial_guidance"
+            "role": "dependency"
           },
           {
             "path": "practices/anchors-and-links.md",
             "title": "Anchors and Links",
-            "role": "partial_guidance"
+            "role": "dependency"
           }
         ],
-        "note": "Navigation and headings are covered; alphabetical index/topic hub composition needs variants."
+        "note": "Related topic destinations, task-based grouping, mini-hub and return without imposed sequence. Core Cosmos guidance; not implementation evidence."
       },
       "taxonomy": {
         "family_id": "fam-navigation",
@@ -62997,7 +63028,7 @@
       "id": "fam-navigation",
       "name": "Navigation and wayfinding",
       "scope": "Find and reach destinations, navigate within a page or choose a content language.",
-      "boundary": "Tab-styled destination links are not in-place tabs; site navigation is not a command menu; sign-language discovery is not a player control."
+      "boundary": "Tab-styled destination links are not in-place tabs; site navigation is not a command menu; sign-language discovery is not a player control. App launchers navigate between apps or workspaces; language choice, alphabetical indexes and topic hubs have distinct navigation contracts."
     },
     {
       "id": "fam-collection-discovery",
@@ -63009,7 +63040,7 @@
       "id": "fam-page-structure",
       "name": "Page structure and templates",
       "scope": "Find structure, supporting regions, identity and reference content.",
-      "boundary": "Landmarks and headings are design practices; shell and documentation templates are compositions, not single widgets."
+      "boundary": "Landmarks and headings are design practices; shell and documentation templates are compositions, not single widgets. A public identifier names the accountable organisation and is not evidence of authenticity by appearance alone."
     },
     {
       "id": "fam-refusal-and-exit",

@@ -2737,10 +2737,14 @@
         "source_id": "COS-S116",
         "role": "linked-guidance",
         "fragments": [
-          "the-main-landmark"
+          "the-main-landmark",
+          "page-and-app-shells",
+          "public-organisation-identifiers",
+          "documentation-pages"
         ],
         "linked_from": [
-          "patterns/global-navigation/guide.md"
+          "patterns/global-navigation/guide.md",
+          "patterns/global-navigation/build.md"
         ]
       },
       {
@@ -2850,6 +2854,51 @@
       {
         "path": "practices/motion-and-animation.md",
         "source_id": "COS-S114",
+        "role": "linked-guidance",
+        "fragments": [],
+        "linked_from": [
+          "patterns/global-navigation/guide.md"
+        ]
+      },
+      {
+        "path": "practices/page-metadata.md",
+        "source_id": "COS-S115",
+        "role": "linked-guidance",
+        "fragments": [],
+        "linked_from": [
+          "patterns/global-navigation/guide.md"
+        ]
+      },
+      {
+        "path": "patterns/modal-dialogs/guide.md",
+        "source_id": "COS-S068",
+        "role": "linked-guidance",
+        "fragments": [],
+        "linked_from": [
+          "patterns/global-navigation/guide.md"
+        ]
+      },
+      {
+        "path": "patterns/video-controls/guide.md",
+        "source_id": "COS-S092",
+        "role": "linked-guidance",
+        "fragments": [],
+        "linked_from": [
+          "patterns/global-navigation/guide.md"
+        ]
+      },
+      {
+        "path": "practices/anchors-and-links.md",
+        "source_id": "COS-S095",
+        "role": "linked-guidance",
+        "fragments": [],
+        "linked_from": [
+          "patterns/global-navigation/guide.md"
+        ]
+      },
+      {
+        "path": "patterns/breadcrumbs/guide.md",
+        "source_id": "COS-S026",
         "role": "linked-guidance",
         "fragments": [],
         "linked_from": [
@@ -8054,6 +8103,37 @@
         "source_id": "COS-S080",
         "role": "linked-guidance",
         "fragments": [],
+        "linked_from": [
+          "practices/page-structure.md"
+        ]
+      },
+      {
+        "path": "patterns/global-navigation/guide.md",
+        "source_id": "COS-S058",
+        "role": "linked-guidance",
+        "fragments": [
+          "global-navigation-18"
+        ],
+        "linked_from": [
+          "practices/page-structure.md"
+        ]
+      },
+      {
+        "path": "practices/functional-alternative-text.md",
+        "source_id": "COS-S103",
+        "role": "linked-guidance",
+        "fragments": [],
+        "linked_from": [
+          "practices/page-structure.md"
+        ]
+      },
+      {
+        "path": "patterns/global-navigation/build.md",
+        "source_id": "COS-S057",
+        "role": "linked-guidance",
+        "fragments": [
+          "verification-and-acceptance"
+        ],
         "linked_from": [
           "practices/page-structure.md"
         ]
