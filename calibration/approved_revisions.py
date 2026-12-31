@@ -39,7 +39,8 @@ LAYOUT_REVISION = "cc1ee066f8696077a9f55b8ecdf6c918728c43df"
 VALUE_REVISION = "de6d40d6f2a0af81c54376c3b6c6a814ba242b43"
 # PR #164 was squash-merged; all eight approved source blobs match merged main.
 SPECIALIST_REVISION = "ab89ae8d394ad5bb775a813e87e2e2eb8172275a"
-ASSURANCE_REVISION = "bca49e53e28467614b10cf067920cab7ac9ffd7a"
+# PR #165 was squash-merged; the approved Tabs build blob matches the merged main tree.
+ASSURANCE_REVISION = "cc771567e8b1cc8189940b5e42b3152588487e9c"
 APPROVED_REVISIONS = {
     "build-patterns/Tabs.md": {
         "path": "patterns/tabs/build.md",

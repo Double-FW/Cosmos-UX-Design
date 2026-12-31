@@ -31,7 +31,19 @@ The former root and `build-patterns/` paths contain compatibility pages that lin
 
 ## Public pattern register and scope
 
-The [public pattern register](Public_Pattern_Register/Public_Pattern_Register.md) and [pattern taxonomy](Public_Pattern_Register/Public_Pattern_Taxonomy.md) are review-only discovery and coverage assessment aids. All 175 currently in-scope core user tasks have substantive Cosmos guidance; seven native OS surfaces retain specialist scope with explicit integration dependencies. These are not additional Cosmos implementation packages. Consult the target platform guidance and assign a native product owner when those surfaces enter a host task. Counts are editorial, not executed test or conformance results. See the [scope and maintenance instructions](Public_Pattern_Register/README.md#final-scope-disposition).
+The [public pattern register](Public_Pattern_Register/Public_Pattern_Register.md) and [pattern taxonomy](Public_Pattern_Register/Public_Pattern_Taxonomy.md) are review-only discovery and coverage assessment aids. All 175 currently in-scope core user tasks have substantive Cosmos guidance; seven native OS surfaces retain specialist scope with explicit integration dependencies. These are not additional Cosmos implementation packages. Consult the target platform guidance and assign a native product owner when those surfaces enter a host task. Counts are editorial, not executed test or conformance results.
+
+| Register measure | Final review (31 December 2026) |
+| --- | ---: |
+| Retained canonical pattern records | 182 |
+| Pattern families | 38 |
+| Reviewed terms | 129 |
+| Covered in-scope records | 175 |
+| Specialist native-platform records | 7 |
+| Outstanding in-scope guidance gaps or partial records | 0 |
+| Unresolved scope records | 0 |
+
+A family groups related user tasks for discovery; a record may represent a distinct variant or capability. Multiple records can therefore use one owning guide and its companion rather than separate packages. Use the [taxonomy lookup and maintenance instructions](Public_Pattern_Register/README.md#maintain-the-pattern-taxonomy) before creating a new guide. See the [final scope disposition](Public_Pattern_Register/README.md#final-scope-disposition) for the assessment boundaries and current register maintenance rules.
 
 ## Guide index
 
