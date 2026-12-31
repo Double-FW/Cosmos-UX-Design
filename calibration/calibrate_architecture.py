@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from cosmos_packages import get_journey, get_package  # noqa: E402
 from check_links import anchors_from_text  # noqa: E402
+from approved_revisions import APPROVED_REVISIONS, approved_source  # noqa: E402
 
 BASELINE_TREE = "306f3760dc327e8498d23372528df258692ac029"
 # PR #142 created compatibility stubs; subsequent commits retired them.
@@ -82,6 +83,7 @@ def main():
     mapping = inventory["paths"]
     errors = []
     source_scenarios = []
+    expected_current_scenarios = []
     checked_historical_stubs = 0
     try:
         retired_tree = set(subprocess.check_output(
@@ -101,7 +103,8 @@ def main():
             before = source_at(args.baseline_ref, old)
             after = (ROOT / new).read_text(encoding="utf-8")
             stub = source_at(STUB_REVISION, old)
-        except (OSError, subprocess.CalledProcessError) as error:
+            approved = approved_source(old, new)
+        except (OSError, ValueError, subprocess.CalledProcessError) as error:
             errors.append(f"Missing mapped source {old}: {error}")
             continue
         if old in retired_tree:
@@ -114,16 +117,25 @@ def main():
                     errors.append(f"Intentional change is not uniquely located: {old}")
                 else:
                     before = before.replace(change["old"], change["new"], 1)
-        if without_link_targets(before) != without_link_targets(after):
+        expected = approved if approved is not None else before
+        expected_tags = scenario_tags(before)
+        if approved is not None:
+            expected_tags += APPROVED_REVISIONS[old]["added_scenarios"]
+            if scenario_tags(approved) != expected_tags:
+                errors.append(f"Approved scenario additions differ: {old}")
+            for anchor in sorted(anchors_from_text(before) - anchors_from_text(after)):
+                errors.append(f"Missing current bookmark anchor {old}#{anchor}")
+        if without_link_targets(expected) != without_link_targets(after):
             errors.append(f"Source wording differs: {old}")
         checked_historical_stubs += 1
         for anchor in anchors_from_text(before):
             if anchor not in anchors_from_text(stub):
                 errors.append(f"Missing historical bookmark anchor {old}#{anchor}")
-        if scenario_tags(before) != scenario_tags(after):
+        if expected_tags != scenario_tags(after):
             errors.append(f"Scenario tags differ: {old}")
         if old.startswith("build-patterns/"):
             source_scenarios.extend(scenario_tags(before))
+            expected_current_scenarios.extend(expected_tags)
     if len(source_scenarios) != len(set(source_scenarios)):
         errors.append("Duplicate baseline scenario tags")
     catalogue = json.loads((ROOT / "index/catalogue.json").read_text(encoding="utf-8"))["packages"]
@@ -137,8 +149,10 @@ def main():
                     errors.append(f"Scenario missing verification reference: {tag}")
         except (OSError, ValueError, KeyError) as error:
             errors.append(f"Package {entry['name']}: {error}")
-    if sorted(source_scenarios) != sorted(package_scenarios):
-        errors.append("Package scenario tags do not match baseline build companions")
+    if len(expected_current_scenarios) != len(set(expected_current_scenarios)):
+        errors.append("Duplicate expected current scenario tags")
+    if sorted(expected_current_scenarios) != sorted(package_scenarios):
+        errors.append("Package scenario tags do not match baseline and approved additions")
     cases = json.loads((ROOT / "calibration/retrieval-cases.json").read_text(encoding="utf-8"))["cases"]
     for case in cases:
         try:
@@ -157,7 +171,8 @@ def main():
             errors.append(f"Retrieval case {case['task']}: {error}")
     result = {"status": "fail" if errors else "pass", "baseline_ref": args.baseline_ref,
               "baseline_tree": tree, "mapped_sources": len(mapping), "packages": len(catalogue),
-              "build_scenarios": len(source_scenarios), "retrieval_cases": len(cases),
+              "build_scenarios": len(source_scenarios), "current_build_scenarios": len(expected_current_scenarios),
+              "approved_content_revisions": APPROVED_REVISIONS, "retrieval_cases": len(cases),
               "intentional_wording_changes": wording_changes,
               "historical_stub_revision": STUB_REVISION,
               "historical_stubs_checked": checked_historical_stubs,
